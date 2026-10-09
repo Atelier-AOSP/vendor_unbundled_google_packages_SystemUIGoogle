@@ -19,6 +19,7 @@ import com.android.systemui.log.core.Logger
 import com.android.systemui.log.core.MessageBuffer
 import com.android.systemui.monet.ColorScheme
 import com.android.systemui.monet.TonalPalette
+import com.android.systemui.plugins.keyguard.ui.clocks.ThemeConfig
 import java.io.IOException
 import kotlin.math.abs
 
@@ -104,6 +105,11 @@ private constructor(
 
         throw IOException("Failed to parse color: $path")
     }
+
+    // Read from the host context: the plugin's resources aren't refreshed on monet overlay changes.
+    fun getDefaultColor(theme: ThemeConfig): Int = theme.getDefaultColor(hostCtx)
+
+    fun getAodColor(theme: ThemeConfig): Int = theme.getAodColor(hostCtx)
 
     private fun checkChroma(color: Int): Int {
         val chroma = overrideChroma ?: return color
