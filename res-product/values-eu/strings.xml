@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Bateriaren balio-bizitza luzatzen laguntzen du horrek, telefonoa denbora gehiegiz kargatzen uzten baduzu</string>
+    <string name="dwell_defender_notify_des" product="tablet">Bateriaren balio-bizitza luzatzen laguntzen du horrek, tableta denbora gehiegiz kargatzen uzten baduzu</string>
+    <string name="extreme_low_battery_notification_text" product="default">Telefonoa laster kargatzen ez baduzu, itzali egingo da</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Tableta laster kargatzen ez baduzu, itzali egingo da</string>
+    <string name="incompatible_charging_notify_des" product="default">Agian telefonoa ez da kargatzen ari edo oso mantso kargatzen ari da. Bizkorrago karga dadin, erabili gomendatutako egokigailu bat eta kable bat.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Agian tableta ez da kargatzen ari edo oso mantso kargatzen ari da. Bizkorrago karga dadin, erabili gomendatutako egokigailu bat eta kable bat.</string>
+</resources>

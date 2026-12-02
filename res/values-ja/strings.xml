@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="accessibility_action_expand">開く</string>
+    <string name="accessibility_assistant_poodle">音声検索</string>
+    <string name="accessibility_next_alarm">次のアラーム: %s</string>
+    <string name="accessibility_now_playing_container_recognition_result_content_description">曲を特定しました。%1$s、%2$s。</string>
+    <string name="accessibility_now_playing_container_song_searching_content_description">曲を特定しています</string>
+    <string name="accessibility_now_playing_like_icon">お気に入りから削除</string>
+    <string name="accessibility_now_playing_play_icon">デフォルトの音楽プレーヤーで再生</string>
+    <string name="accessibility_now_playing_unlike_icon">お気に入りに追加</string>
+    <string name="accessibility_settings_gear">Pixel Stand の設定</string>
+    <string name="adaptive_charging_notify_des">%1$sまでに充電が完了します。バッテリーの劣化を防ぐために、ゆっくりと充電しています。</string>
+    <string name="adaptive_charging_notify_title">アダプティブ充電は ON です</string>
+    <string name="adaptive_charging_notify_turn_off_once">一度だけ OFF にする</string>
+    <string name="adaptive_charging_time_estimate">%1$s • アダプティブ充電中 • %2$s までにフル充電</string>
+    <string name="assistant_scrim_label">認識しています。キャンセルするにはタップします</string>
+    <string name="battery_health_notify_learn_more">詳細</string>
+    <string name="battery_management_action">サイクル回数を表示</string>
+    <string name="battery_replacement_early_notify_des">バッテリーの充電サイクルは 375 回です。バッテリーが過熱する恐れがあるため、充電サイクルが 400 回に達すると、バッテリー容量と充電性能が低下します。バッテリーの交換をおすすめします。サポート オプションをご利用いただけます。詳しくは &lt;u>g.co/pixel/6abattery&lt;/u> をご覧ください。</string>
+    <string name="battery_replacement_notify_des">バッテリーが過熱する恐れがあるため、バッテリー容量と充電性能が低下しています。バッテリーの交換をおすすめします。サポート オプションをご利用いただけます。詳しくは &lt;u>g.co/pixel/6abattery&lt;/u> をご覧ください。</string>
+    <string name="battery_replacement_notify_title">バッテリーの交換をおすすめします</string>
+    <string name="charge_limit_discovery_notification_enable_button">今すぐ有効にする</string>
+    <string name="charge_limit_discovery_notification_text">バッテリー ヘルスを守り、長持ちさせるため、充電を 80% に制限する機能を有効にしてみましょう。これはいつでも [設定] で管理できます。</string>
+    <string name="charge_limit_discovery_notification_title">充電時にバッテリーを保護</string>
+    <string name="charging_reverse_text">電池を共有しています</string>
+    <string name="columbus_bouncer_message">クイックタップを完了するにはロックを解除してください</string>
+    <string name="columbus_target_request_dialog_allow">許可</string>
+    <string name="columbus_target_request_dialog_deny">許可しない</string>
+    <string name="columbus_target_request_dialog_summary">スマートフォンの背面を 2 回タップすると、%1$s が開きます。これは [設定] でいつでも変更できます。</string>
+    <string name="columbus_target_request_dialog_title">クイックタップで %1$s を開くことを許可しますか？</string>
+    <string name="defender_notify_resume_charge">このまま充電する</string>
+    <string name="defender_notify_title">バッテリーの保護</string>
+    <string name="defender_post_notify_des">バッテリーの劣化を防ぐために、%1$s から %2$s まで充電が制限されました</string>
+    <string name="defender_post_notify_title">バッテリーを保護するため、充電は制限されています</string>
+    <string name="dock_a11y_action_show_photo_text">フォトフレームを表示する</string>
+    <string name="dock_defender_first_run_des">バッテリーの劣化を防ぐために、タブレットをホルダーにセットしている間は充電を 90% で一時停止します。これはいつでも [設定] でオーバーライドできます。</string>
+    <string name="dock_defender_first_run_settings">設定</string>
+    <string name="dock_defender_first_run_title">充電を一時停止してバッテリーを保護</string>
+    <string name="dock_photo_preview_text">フォトフレームを開始しています...</string>
+    <string name="dock_promo_text">左にスワイプしてフォトフレームを表示</string>
+    <string name="dream_cast_complication_description">キャスト名、%1$s</string>
+    <string name="dwell_defender_notify_title">バッテリーを保護するため、充電を一時停止しています</string>
+    <string name="extreme_low_battery_notification_title">バッテリー残量: 非常に少ない</string>
+    <string name="face_reenroll_dialog_confirm">設定</string>
+    <string name="handle_invocation_prompt">スワイプして話しかけてください</string>
+    <string name="home_controls_tile_title">Home</string>
+    <string name="incompatible_charging_learn_more">詳細</string>
+    <string name="incompatible_charging_notify_title">充電用アクセサリーを確認してください</string>
+    <string name="keyguard_indication_charging_time_charge_limit">%2$s • %1$sまでに充電完了</string>
+    <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • %1$s後に充電完了</string>
+    <string name="keyguard_indication_charging_time_dock_v2">%2$s • %1$sまでに充電完了</string>
+    <string name="keyguard_indication_charging_time_fast_v2">%2$s • 急速充電中 • %1$sまでに完了</string>
+    <string name="keyguard_indication_charging_time_reach_charge_limit">%1$s • 充電完了</string>
+    <string name="keyguard_indication_charging_time_slowly_v2">%2$s • %1$sまでに充電完了</string>
+    <string name="keyguard_indication_charging_time_v2">%2$s • %1$sまでに充電完了</string>
+    <string name="keyguard_indication_charging_time_wireless_v2">%2$s • %1$sまでに充電完了</string>
+    <string name="keyguard_plugged_in_charging_fast_v2">%s • 急速充電中</string>
+    <string name="keyguard_plugged_in_charging_slowly_v2">%s • 充電中</string>
+    <string name="keyguard_plugged_in_dock_v2">%s • 充電中</string>
+    <string name="keyguard_plugged_in_v2">%s • 充電中</string>
+    <string name="keyguard_plugged_in_wireless_v2">%s • 充電中</string>
+    <string name="learnmore_action_sounddose">詳細</string>
+    <string name="low_battery_label">バッテリー残量: 少ない</string>
+    <string name="low_battery_notification_text">バッテリー セーバーを ON にするとバッテリーが長持ちします</string>
+    <string name="low_battery_notification_text_ebs">スーパー バッテリー セーバーを ON にするとバッテリーが長持ちします</string>
+    <string name="low_battery_notification_title">バッテリー残量: %s</string>
+    <string name="now_playing_label">この曲なに？</string>
+
+    <string name="post_shutdown_mode_dialog_description">"スマートフォンの温度が下がり、通常どおりに動作しています。
+
+次のような操作を行うと、スマートフォンが熱くなることがあります。
+\t• バッテリーを大量に消費する操作（動画、ゲーム、ナビなど）を行う
+\t• サイズの大きいファイルをダウンロードまたはアップロードする
+\t• 直射日光の当たる場所で使用する"</string>
+
+    <string name="post_shutdown_mode_dialog_learn_more_button_text">詳細</string>
+    <string name="post_shutdown_mode_dialog_title">温度上昇により一時的に低電力モードになりました</string>
+    <string name="pulsar_enabled_notification_text">Google Pixel ではバッテリー ヘルスやパフォーマンスを長期的に管理できます。この動作は設定で OFF にできます。</string>
+    <string name="pulsar_enabled_notification_title">バッテリー ヘルス アシスタントが ON になっています</string>
+    <string name="pulsar_reminder_notification_text">バッテリー ヘルス アシスタントを ON にすると、バッテリー ヘルスやパフォーマンスの長期的な維持に役立ちます</string>
+    <string name="pulsar_reminder_notification_title">バッテリー ヘルス アシスタントは OFF です</string>
+    <string name="qs_desktop_effects_background_full_blur_option">ぼかし（強）</string>
+    <string name="qs_desktop_effects_background_label">背景</string>
+    <string name="qs_desktop_effects_background_light_blur_option">ぼかし（弱）</string>
+    <string name="qs_desktop_effects_background_off_option">OFF</string>
+    <string name="qs_desktop_effects_camera_framing_label">カメラのフレーミング</string>
+    <string name="qs_desktop_effects_dialog_done_button">完了</string>
+    <string name="qs_desktop_effects_dialog_title">ビデオチャットのエフェクト</string>
+    <string name="qs_desktop_effects_face_retouch_label">ポートレート レタッチ</string>
+    <string name="qs_desktop_effects_label">ビデオチャット</string>
+    <string name="qs_desktop_effects_portrait_relight_label">明るさ補正</string>
+    <string name="qs_desktop_effects_studio_mic_label">スタジオ仕様マイク</string>
+    <string name="reverse_charging_device_name_text">もう一方の Pixel</string>
+    <string name="reverse_charging_device_providing_charge_text">%1$s から充電されています（%2$s）</string>
+    <string name="reverse_charging_on_notification_title">バッテリー シェアはオンです</string>
+    <string name="reverse_charging_title">バッテリー シェア</string>
+    <string name="saver_confirmation_dialog_dismiss_text">キャンセル</string>
+    <string name="saver_confirmation_dialog_subtitle">使用するモードを選択してください</string>
+    <string name="saver_confirmation_dialog_summary_extreme_mode">上記の変更がすべて反映されるほか、必須ではないアプリやその通知が一時停止されます。</string>
+    <string name="saver_confirmation_dialog_summary_standard_mode">視覚効果を抑え、バックグラウンド アクティビティを制限します。ダークモードが ON になっていない場合は ON になります。</string>
+    <string name="saver_confirmation_dialog_title">バッテリー セーバーへようこそ</string>
+    <string name="saver_confirmation_dialog_title_extreme_mode">スーパー バッテリー セーバー</string>
+    <string name="saver_confirmation_dialog_title_standard_mode">標準バッテリー セーバー</string>
+    <string name="screen_protector_absent_message">無効にすると、画面保護シートを使用していないときのタップの感度を高めることができます。</string>
+    <string name="screen_protector_disable_notification">通知を無効にする</string>
+    <string name="screen_protector_go_to_settings">設定に移動する</string>
+    <string name="screen_protector_got_it">OK</string>
+    <string name="screen_protector_mode_title">画面保護シート モード</string>
+    <string name="screen_protector_present_message">有効にすると、画面保護シートを使用しているときのタップの感度を高めることができます。</string>
+    <string name="screen_protector_v2_absent_message">画面保護シートがない状態で、誤ってタッチされるのを防げます</string>
+    <string name="screen_protector_v2_absent_title">感度の向上を OFF にしますか？</string>
+    <string name="screen_protector_v2_present_message">画面保護シートを使用している場合にタッチの感度を自動的に最適化して、操作性を向上させます</string>
+    <string name="screen_protector_v2_present_title">アダプティブ タッチを ON にしますか？</string>
+    <string name="screenshot_view_description">スクリーンショットを表示</string>
+    <string name="severe_battery_notification_switch_text">スーパー バッテリー セーバーに切り替えますか？\n\n必須ではないアプリやその通知を一時停止します。</string>
+    <string name="severe_battery_notification_text">スーパー バッテリー セーバーをオンにします。必須ではないアプリをすべて一時停止します</string>
+    <string name="severe_battery_notification_title">バッテリー残量: %s</string>
+    <string name="severe_low_battery_dialog_switch_action_text">切り替える</string>
+    <string name="shutdown_confirmation_dialog_cancel">キャンセル</string>
+    <string name="shutdown_confirmation_dialog_confirm">電源を切る</string>
+    <string name="shutdown_confirmation_dialog_description">温度が下がったら、再度 ON にする必要があります。</string>
+    <string name="shutdown_confirmation_dialog_title">スマートフォンの電源を切りますか？</string>
+    <string name="shutdown_mode_screen_description">スマートフォンの温度を下げるため、一時的に低電力モードになります。温度が下がったら、再び使用できるようになります。</string>
+    <string name="shutdown_mode_screen_shutdown_button_text">電源を切る</string>
+    <string name="shutdown_mode_screen_title">スマートフォンが熱くなっています</string>
+    <string name="squeeze_invocation_prompt">スクイーズして話しかけてください</string>
+    <string name="stylus_charging_text_percentage">タッチペンのバッテリー残量 %s</string>
+    <string name="stylus_turn_on_bluetooth_notification_text">タッチペンを最大限に活用するには、Bluetooth を ON にしてください</string>
+    <string name="stylus_turn_on_bluetooth_notification_title">タッチペンを接続する</string>
+    <string name="temp_defender_notify_des">バッテリーが長時間熱くなっていました。バッテリーの温度がさらに下がると、通常の充電が再開されます</string>
+    <string name="temp_defender_notify_title">バッテリーを保護するため、充電は制限されています</string>
+    <string name="thermometer_label">温度計</string>
+    <string name="too_hot_label">Pixel が過熱しています</string>
+    <string name="undo_action_sounddose">元に戻す</string>
+    <string name="volume_panel_clear_calling_title">クリア音声通話</string>
+    <string name="volume_panel_device_settings_title">デバイスの設定</string>
+    <string name="wireless_charging_label">ワイヤレスで充電しています</string>
+    <string name="wireless_charging_notification_text">ワイヤレス充電は有線での充電よりも電力使用量が増えることがあります。電力と時間を節約するには、有線充電器に切り替えてみてください。</string>
+    <string name="wireless_charging_notification_title">ワイヤレス充電中</string>
+</resources>

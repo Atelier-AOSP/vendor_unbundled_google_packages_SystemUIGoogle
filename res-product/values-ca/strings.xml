@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Això ajuda a allargar la vida útil de la bateria quan el telèfon es deixa carregant massa estona</string>
+    <string name="dwell_defender_notify_des" product="tablet">Això ajuda a allargar la vida útil de la bateria quan la tauleta es deixa carregant massa estona</string>
+    <string name="extreme_low_battery_notification_text" product="default">El telèfon s\'apagarà si no el carregues aviat</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">La tauleta s\'apagarà si no la carregues aviat</string>
+    <string name="incompatible_charging_notify_des" product="default">"És possible que el telèfon s'estigui carregant lentament o que no s'estigui carregant. Per carregar-lo ràpidament, utilitza un cable i un adaptador recomanats."</string>
+    <string name="incompatible_charging_notify_des" product="tablet">És possible que la tauleta s\'estigui carregant lentament o que no s\'estigui carregant. Per carregar-la ràpidament, utilitza un cable i un adaptador recomanats.</string>
+</resources>

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="accessibility_action_expand">Ανάπτυξη</string>
+    <string name="accessibility_assistant_poodle">Φωνητική αναζήτηση</string>
+    <string name="accessibility_next_alarm">Επόμενο ξυπνητήρι στις %s</string>
+    <string name="accessibility_now_playing_container_recognition_result_content_description">Το τραγούδι αναγνωρίστηκε. %1$s, %2$s.</string>
+    <string name="accessibility_now_playing_container_song_searching_content_description">Αναγνώριση τραγουδιού</string>
+    <string name="accessibility_now_playing_like_icon">Κατάργηση από τα αγαπημένα</string>
+    <string name="accessibility_now_playing_play_icon">Αναπαραγωγή στο προεπιλεγμένο πρόγραμμα αναπαραγωγής μουσικής</string>
+    <string name="accessibility_now_playing_unlike_icon">Προσθήκη στα αγαπημένα</string>
+    <string name="accessibility_settings_gear">Ρυθμίσεις Pixel Stand</string>
+    <string name="adaptive_charging_notify_des">Η μπαταρία θα έχει φορτίσει πλήρως έως τις %1$s. Σταθερή φόρτιση με σκοπό την επιμήκυνση της διάρκειας ζωής της μπαταρίας.</string>
+    <string name="adaptive_charging_notify_title">Η προσαρμοστική φόρτιση είναι ενεργή</string>
+    <string name="adaptive_charging_notify_turn_off_once">Απενεργοποίηση μία φορά</string>
+    <string name="adaptive_charging_time_estimate">%1$s • Προσαρμοστική φόρτιση • Πλήρης φόρτιση έως τις %2$s</string>
+    <string name="assistant_scrim_label">Ακρόαση, πατήστε για ακύρωση</string>
+    <string name="battery_health_notify_learn_more">Μάθετε περισσότερα</string>
+    <string name="battery_management_action">Εμφάνιση πλήθους κύκλων</string>
+    <string name="battery_replacement_early_notify_des">Η μπαταρία σας έχει 375 κύκλους φόρτισης. Λόγω πιθανού προβλήματος υπερθέρμανσης της μπαταρίας, όταν η μπαταρία συμπληρώσει 400 κύκλους φόρτισης, η χωρητικότητα μπαταρίας και η απόδοση φόρτισης θα μειωθούν και συνιστάται η αντικατάστασή της. Υπάρχουν διαθέσιμες επιλογές υποστήριξης. Επισκεφτείτε τη διεύθυνση &lt;u>g.co/pixel/6abattery&lt;/u> για περισσότερες πληροφορίες.</string>
+    <string name="battery_replacement_notify_des">Λόγω πιθανού προβλήματος υπερθέρμανσης της μπαταρίας, η χωρητικότητα μπαταρίας και η απόδοση φόρτισης θα μειωθούν και συνιστάται η αντικατάστασή της. Υπάρχουν διαθέσιμες επιλογές υποστήριξης. Επισκεφτείτε τη διεύθυνση &lt;u>g.co/pixel/6abattery&lt;/u> για περισσότερες πληροφορίες.</string>
+    <string name="battery_replacement_notify_title">Συνιστάται αντικατάσταση της μπαταρίας</string>
+    <string name="charge_limit_discovery_notification_enable_button">Ενεργοποίηση τώρα</string>
+    <string name="charge_limit_discovery_notification_text">Ενεργοποιήστε τη λειτουργία ορίου 80% για να προστατέψετε την υγεία και τη διάρκεια ζωής της μπαταρίας. Μπορείτε να διαχειριστείτε αυτή την επιλογή στις Ρυθμίσεις ανά πάσα στιγμή</string>
+    <string name="charge_limit_discovery_notification_title">Προστατέψτε την μπαταρία σας κατά τη διάρκεια της φόρτισης</string>
+    <string name="charging_reverse_text">Κοινή χρήση μπαταρίας σε εξέλιξη</string>
+    <string name="columbus_bouncer_message">Ξεκλειδώστε για ολοκλήρωση του Γρήγορου πατήματος</string>
+    <string name="columbus_target_request_dialog_allow">Αποδοχή</string>
+    <string name="columbus_target_request_dialog_deny">Να μην επιτραπεί</string>
+    <string name="columbus_target_request_dialog_summary">Πατήστε δύο φορές το πίσω μέρος του τηλεφώνου για άνοιγμα της εφαρμογής %1$s. Μπορείτε να αλλάξετε αυτήν τη ρύθμιση ανά πάσα στιγμή από τις Ρυθμίσεις.</string>
+    <string name="columbus_target_request_dialog_title">Να επιτραπεί το άνοιγμα της εφαρμογής %1$s με το Γρήγορο πάτημα;</string>
+    <string name="defender_notify_resume_charge">Φόρτιση ούτως ή άλλως</string>
+    <string name="defender_notify_title">Προστασία της μπαταρίας</string>
+    <string name="defender_post_notify_des">Για την επέκταση της διάρκειας ζωής της μπαταρίας, η φόρτιση περιορίστηκε από τις %1$s έως τις %2$s</string>
+    <string name="defender_post_notify_title">Η φόρτιση περιορίστηκε για προστασία της μπαταρίας</string>
+    <string name="dock_a11y_action_show_photo_text">Εμφάνιση κάδρου φωτογραφίας</string>
+    <string name="dock_defender_first_run_des">Για την επέκταση της διάρκειας ζωής μπαταρίας, η φόρτιση τίθεται σε αναμονή στο 90% όταν το tablet σας είναι στη βάση σύνδεσης. Μεταβείτε στις Ρυθμίσεις ανά πάσα στιγμή για παράκαμψη.</string>
+    <string name="dock_defender_first_run_settings">Ρυθμίσεις</string>
+    <string name="dock_defender_first_run_title">Η φόρτιση τέθηκε σε αναμονή για προστασία της μπαταρίας</string>
+    <string name="dock_photo_preview_text">Έναρξη κάδρου φωτογραφιών…</string>
+    <string name="dock_promo_text">Σύρετε αριστερά για κάδρο φωτογραφιών</string>
+    <string name="dream_cast_complication_description">Μετάδοση ονόματος, %1$s</string>
+    <string name="dwell_defender_notify_title">Η φόρτιση τέθηκε σε αναμονή για προστασία της μπαταρίας</string>
+    <string name="extreme_low_battery_notification_title">Πολύ χαμηλή μπαταρία</string>
+    <string name="face_reenroll_dialog_confirm">Ρύθμιση</string>
+    <string name="handle_invocation_prompt">Σύρετε για να μιλήσετε</string>
+    <string name="home_controls_tile_title">Home</string>
+    <string name="incompatible_charging_learn_more">Μάθετε περισσότερα</string>
+    <string name="incompatible_charging_notify_title">Έλεγχος αξεσουάρ φόρτισης</string>
+    <string name="keyguard_indication_charging_time_charge_limit">%2$s • Η φόρτιση θα ολοκληρωθεί έως τις %1$s</string>
+    <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Η φόρτιση θα ολοκληρωθεί σε %1$s</string>
+    <string name="keyguard_indication_charging_time_dock_v2">%2$s • Πλήρης φόρτιση έως τις %1$s</string>
+    <string name="keyguard_indication_charging_time_fast_v2">%2$s • Γρήγορη φόρτιση • Πλήρης φόρτιση έως τις %1$s</string>
+    <string name="keyguard_indication_charging_time_reach_charge_limit">%1$s • Η φόρτιση ολοκληρώθηκε</string>
+    <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Πλήρης φόρτιση έως τις %1$s</string>
+    <string name="keyguard_indication_charging_time_v2">%2$s • Πλήρης φόρτιση έως τις %1$s</string>
+    <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Πλήρης φόρτιση έως τις %1$s</string>
+    <string name="keyguard_plugged_in_charging_fast_v2">%s • Γρήγορη φόρτιση σε εξέλιξη</string>
+    <string name="keyguard_plugged_in_charging_slowly_v2">%s • Φόρτιση σε εξέλιξη</string>
+    <string name="keyguard_plugged_in_dock_v2">%s • Φόρτιση σε εξέλιξη</string>
+    <string name="keyguard_plugged_in_v2">%s • Φόρτιση σε εξέλιξη</string>
+    <string name="keyguard_plugged_in_wireless_v2">%s • Φόρτιση σε εξέλιξη</string>
+    <string name="learnmore_action_sounddose">Μάθετε περισσότερα</string>
+    <string name="low_battery_label">Χαμηλή στάθμη μπαταρίας</string>
+    <string name="low_battery_notification_text">Ενεργοποιήστε την Εξοικονόμηση μπαταρίας για να επεκτείνετε τη διάρκεια ζωής της μπαταρίας</string>
+    <string name="low_battery_notification_text_ebs">Ενεργοποιήστε τη Μέγιστη εξοικονόμηση μπαταρίας, για να επεκτείνετε τη διάρκεια ζωή μπαταρίας</string>
+    <string name="low_battery_notification_title">Απομένει %s μπαταρία</string>
+    <string name="now_playing_label">Ακούγεται τώρα</string>
+
+    <string name="post_shutdown_mode_dialog_description">"Η θερμοκρασία του τηλεφώνου έχει μειωθεί και το τηλέφωνο λειτουργεί ξανά κανονικά.
+
+Η θερμοκρασία του τηλεφώνου μπορεί να ανέβει πολύ όταν:
+\t• Κάνετε δραστηριότητες που καταναλώνουν πολλή μπαταρία, όπως βίντεο, παιχνίδια και πλοήγηση
+\t• Κατεβάζετε ή ανεβάζετε μεγάλα αρχεία
+\t• Το τηλέφωνο εκτίθεται σε άμεση ηλιακή ακτινοβολία"</string>
+
+    <string name="post_shutdown_mode_dialog_learn_more_button_text">Μάθετε περισσότερα</string>
+    <string name="post_shutdown_mode_dialog_title">Το τηλέφωνό σας ήταν σε κατάσταση χαμηλής κατανάλωσης ενέργειας λόγω ζέστης</string>
+    <string name="pulsar_enabled_notification_text">Το Pixel συμβάλλει πλέον στη διαχείριση της υγείας και της απόδοσης της μπαταρίας μακροπρόθεσμα. Μπορείτε να απενεργοποιήσετε αυτή τη λειτουργία στις Ρυθμίσεις.</string>
+    <string name="pulsar_enabled_notification_title">Η υποστήριξη για την υγεία μπαταρίας είναι ενεργή</string>
+    <string name="pulsar_reminder_notification_text">Ενεργοποιήστε την υποστήριξη για την υγεία μπαταρίας, για να διαχειριστείτε την υγεία και την απόδοση της μπαταρίας μακροπρόθεσμα</string>
+    <string name="pulsar_reminder_notification_title">Η υποστήριξη για την υγεία μπαταρίας είναι απενεργοποιημένη</string>
+    <string name="qs_desktop_effects_background_full_blur_option">Πλήρες θάμπωμα</string>
+    <string name="qs_desktop_effects_background_label">Φόντο</string>
+    <string name="qs_desktop_effects_background_light_blur_option">Ελαφρύ θάμπωμα</string>
+    <string name="qs_desktop_effects_background_off_option">Ανενεργό</string>
+    <string name="qs_desktop_effects_camera_framing_label">Πλαισίωση κάμερας</string>
+    <string name="qs_desktop_effects_dialog_done_button">Τέλος</string>
+    <string name="qs_desktop_effects_dialog_title">Εφέ συνομιλίας μέσω βίντεο</string>
+    <string name="qs_desktop_effects_face_retouch_label">Ρετουσάρισμα πορτρέτου</string>
+    <string name="qs_desktop_effects_label">Συνομιλία μέσω βίντεο</string>
+    <string name="qs_desktop_effects_portrait_relight_label">Βελτίωση φωτισμού</string>
+    <string name="qs_desktop_effects_studio_mic_label">Μικρόφωνο τύπου στούντιο</string>
+    <string name="reverse_charging_device_name_text">Άλλο Pixel</string>
+    <string name="reverse_charging_device_providing_charge_text">Η συσκευή %1$s παρέχει φόρτιση (%2$s)</string>
+    <string name="reverse_charging_on_notification_title">Η Κοινή χρήση μπαταρίας είναι ενεργή</string>
+    <string name="reverse_charging_title">Κοινή χρήση μπαταρίας</string>
+    <string name="saver_confirmation_dialog_dismiss_text">Ακύρωση</string>
+    <string name="saver_confirmation_dialog_subtitle">Επιλέξτε ποια λειτουργία θα χρησιμοποιηθεί</string>
+    <string name="saver_confirmation_dialog_summary_extreme_mode">Περιλαμβάνει όλες τις αλλαγές που αναφέρονται παραπάνω. Επίσης, θέτει σε παύση τις μη βασικές εφαρμογές και τις ειδοποιήσεις τους.</string>
+    <string name="saver_confirmation_dialog_summary_standard_mode">Περιορίζει τα οπτικά εφέ και τη δραστηριότητα στο παρασκήνιο. Ενεργοποιεί το Σκούρο θέμα, αν δεν είναι ήδη ενεργοποιημένο.</string>
+    <string name="saver_confirmation_dialog_title">Καλώς ορίσατε στην Εξοικονόμηση μπαταρίας</string>
+    <string name="saver_confirmation_dialog_title_extreme_mode">Μέγιστη εξοικονόμηση μπαταρίας</string>
+    <string name="saver_confirmation_dialog_title_standard_mode">Βασική εξοικονόμηση μπαταρίας</string>
+    <string name="screen_protector_absent_message">Η απενεργοποίηση της λειτουργίας προστατευτικού οθόνης βελτιώνει την αφή όταν δεν χρησιμοποιείται προστατευτικό οθόνης.</string>
+    <string name="screen_protector_disable_notification">Απενεργοποίηση ειδοποίησης</string>
+    <string name="screen_protector_go_to_settings">Μετάβαση στις ρυθμίσεις</string>
+    <string name="screen_protector_got_it">Το κατάλαβα</string>
+    <string name="screen_protector_mode_title">Λειτουργία προστατευτικού οθόνης</string>
+    <string name="screen_protector_present_message">Η ενεργ. της λειτουργίας προστατευτικού οθόνης βελτιώνει την αφή.</string>
+    <string name="screen_protector_v2_absent_message">Αυτό θα σας βοηθήσει να αποφύγετε τυχαία αγγίγματα, τώρα που δεν έχετε προστατευτικό οθόνης</string>
+    <string name="screen_protector_v2_absent_title">Απενεργοποίηση αυξημένης ευαισθησίας;</string>
+    <string name="screen_protector_v2_present_message">Αυτόματη βελτιστοποίηση της ευαισθησίας αφής, όταν χρησιμοποιείτε ένα προστατευτικό οθόνης για καλύτερη εμπειρία</string>
+    <string name="screen_protector_v2_present_title">Ενεργοποίηση προσαρμοστικού αγγίγματος;</string>
+    <string name="screenshot_view_description">Προβολή στιγμιότυπου οθόνης</string>
+    <string name="severe_battery_notification_switch_text">Εναλλαγή σε Μέγιστη εξοικονόμηση μπαταρίας; \n\nΑυτή η επιλογή θα θέσει σε παύση όλες τις μη βασικές εφαρμογές και τις ειδοποιήσεις τους</string>
+    <string name="severe_battery_notification_text">Ενεργοποίηση Μέγιστης εξοικονόμησης μπαταρίας. Αυτή η επιλογή θα θέσει σε παύση όλες τις μη βασικές εφαρμογές</string>
+    <string name="severe_battery_notification_title">Απομένει %s μπαταρία</string>
+    <string name="severe_low_battery_dialog_switch_action_text">Εναλλαγή</string>
+    <string name="shutdown_confirmation_dialog_cancel">Ακύρωση</string>
+    <string name="shutdown_confirmation_dialog_confirm">Απενεργοποίηση</string>
+    <string name="shutdown_confirmation_dialog_description">Αφού κρυώσει, θα πρέπει να το ενεργοποιήσετε ξανά.</string>
+    <string name="shutdown_confirmation_dialog_title">Απενεργοποίηση τηλεφώνου;</string>
+    <string name="shutdown_mode_screen_description">Το τηλέφωνό σας βρίσκεται προσωρινά σε κατάσταση χαμηλής ισχύος, για να κρυώσει. Θα είναι έτοιμο ξανά για χρήση, όταν η θερμοκρασία μειωθεί.</string>
+    <string name="shutdown_mode_screen_shutdown_button_text">Απενεργοποίηση</string>
+    <string name="shutdown_mode_screen_title">Η θερμοκρασία του τηλεφώνου είναι πολύ υψηλή</string>
+    <string name="squeeze_invocation_prompt">Πιέστε για να μιλήσετε</string>
+    <string name="stylus_charging_text_percentage">Μπαταρία γραφίδας %s</string>
+    <string name="stylus_turn_on_bluetooth_notification_text">Για να αξιοποιήσετε πλήρως τη γραφίδα σας, ενεργοποιήστε το Bluetooth.</string>
+    <string name="stylus_turn_on_bluetooth_notification_title">Σύνδεση της γραφίδας</string>
+    <string name="temp_defender_notify_des">Η μπαταρία ήταν ζεστή για μεγάλο χρονικό διάστημα. Η κανονική φόρτιση θα συνεχιστεί μόλις η μπαταρία κρυώσει περισσότερο</string>
+    <string name="temp_defender_notify_title">Η φόρτιση περιορίζεται για προστασία της μπαταρίας</string>
+    <string name="thermometer_label">Θερμόμετρο</string>
+    <string name="too_hot_label">Το Pixel είναι πολύ ζεστό</string>
+    <string name="undo_action_sounddose">Αναίρεση</string>
+    <string name="volume_panel_clear_calling_title">Κλήσεις με ευκρινή ήχο</string>
+    <string name="volume_panel_device_settings_title">Ρυθμίσεις συσκευής</string>
+    <string name="wireless_charging_label">Ασύρματη φόρτιση</string>
+    <string name="wireless_charging_notification_text">Η ασύρματη φόρτιση ενδέχεται να καταναλώνει περισσότερη ενέργεια από την ενσύρματη φόρτιση. Για να εξοικονομήσετε ηλεκτρική ενέργεια και χρόνο, δοκιμάστε να χρησιμοποιήσετε ενσύρματο φορτιστή.</string>
+    <string name="wireless_charging_notification_title">Ασύρματη φόρτιση</string>
+</resources>

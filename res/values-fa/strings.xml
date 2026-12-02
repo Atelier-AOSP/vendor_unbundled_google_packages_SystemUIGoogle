@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="accessibility_action_expand">ازهم بازکردن</string>
+    <string name="accessibility_assistant_poodle">جستجوی گفتاری</string>
+    <string name="accessibility_next_alarm">زنگ ساعت بعدی: %s</string>
+    <string name="accessibility_now_playing_container_recognition_result_content_description">ترانه شناسایی شد. ‫%1$s، %2$s.</string>
+    <string name="accessibility_now_playing_container_song_searching_content_description">شناسایی ترانه</string>
+    <string name="accessibility_now_playing_like_icon">برداشتن از موارد دلخواه</string>
+    <string name="accessibility_now_playing_play_icon">پخش کردن در «پخش‌کننده موسیقی پیش‌فرض»</string>
+    <string name="accessibility_now_playing_unlike_icon">افزودن به موارد دلخواه</string>
+    <string name="accessibility_settings_gear">تنظیمات Pixel Stand</string>
+    <string name="adaptive_charging_notify_des">شارژ باتری در ساعت %1$s کامل می‌شود. برای افزایش طول عمر باتری، شارژ پیوسته انجام می‌شود.</string>
+    <string name="adaptive_charging_notify_title">«شارژ تطبیقی» روشن است</string>
+    <string name="adaptive_charging_notify_turn_off_once">یک‌بار خاموش شود</string>
+    <string name="adaptive_charging_time_estimate">‫%1$s • شارژ تطبیقی • تا %2$s کامل می‌شود</string>
+    <string name="assistant_scrim_label">درحال گوش دادن، برای لغو تک‌ضرب بزنید</string>
+    <string name="battery_health_notify_learn_more">بیشتر بدانید</string>
+    <string name="battery_management_action">دیدن تعداد چرخه</string>
+    <string name="battery_replacement_early_notify_des">‏باتری شما به چرخه ۳۷۵ شارژ رسیده است. باتوجه‌به مشکل احتمالی گرم شدن بیش‌ازحد باتری، وقتی باتری شما به چرخه ۴۰۰ شارژ برسد، ظرفیت باتری و عملکرد شارژ کاهش می‌یابد و توصیه می‌شود آن را تعویض کنید. گزینه‌های پشتیبانی دردسترس‌اند. برای اطلاعات بیشتر به &lt;u>g.co/pixel/6abattery&lt;/u> مراجعه کنید.</string>
+    <string name="battery_replacement_notify_des">‏باتوجه‌به مشکل احتمالی گرم شدن بیش‌ازحد باتری، ظرفیت باتری و عملکرد شارژ کاهش یافته است و توصیه می‌شود آن را تعویض کنید. گزینه‌های پشتیبانی دردسترس‌اند. برای اطلاعات بیشتر به &lt;u>g.co/pixel/6abattery&lt;/u> مراجعه کنید.</string>
+    <string name="battery_replacement_notify_title">تعویض باتری توصیه می‌شود</string>
+    <string name="charge_limit_discovery_notification_enable_button">اکنون فعال شود</string>
+    <string name="charge_limit_discovery_notification_text">برای حفظ سلامت باتری و افزایش عمر آن، حداکثر شارژ را روی ۸۰٪ تنظیم کنید. هر زمان بخواهید می‌توانید این ویژگی را در تنظیمات مدیریت کنید</string>
+    <string name="charge_limit_discovery_notification_title">از باتری‌تان درحین شارژ شدن محافظت کنید</string>
+    <string name="charging_reverse_text">درحال اشتراک‌گذاری باتری</string>
+    <string name="columbus_bouncer_message">برای تکمیل «ضربه سریع»، قفل را باز کنید</string>
+    <string name="columbus_target_request_dialog_allow">اجازه دادن</string>
+    <string name="columbus_target_request_dialog_deny">اجازه ندادن</string>
+    <string name="columbus_target_request_dialog_summary">دوبار به پشت تلفنتان تک‌ضرب بزنید تا %1$s باز شود. هرزمان خواستید می‌توانید آن را در «تنظیمات» تغییر دهید.</string>
+    <string name="columbus_target_request_dialog_title">«ضربه سریع» اجازه دارد %1$s را باز کند؟</string>
+    <string name="defender_notify_resume_charge">درهرصورت شارژ شود</string>
+    <string name="defender_notify_title">درحال محافظت از باتری شما</string>
+    <string name="defender_post_notify_des">برای کمک به افزایش طول عمر باتری، شارژ از %1$s تا %2$s محدود شد</string>
+    <string name="defender_post_notify_title">برای محافظت از باتری، شارژ محدود شد</string>
+    <string name="dock_a11y_action_show_photo_text">نمایش قاب عکس</string>
+    <string name="dock_defender_first_run_des">برای کمک به افزایش طول عمر باتری، وقتی رایانه لوحی به پایه متصل است، شارژ روی ۹۰٪ موقتاً متوقف می‌شود. هرزمان خواستید برای ملغی کردن به «تنظیمات» بروید.</string>
+    <string name="dock_defender_first_run_settings">تنظیمات</string>
+    <string name="dock_defender_first_run_title">برای محافظت از باتری، شارژ موقتاً متوقف شده است</string>
+    <string name="dock_photo_preview_text">قاب عکس درحال شروع...</string>
+    <string name="dock_promo_text">برای قاب عکس، تند به چپ بکشید</string>
+    <string name="dream_cast_complication_description">نام دستگاه پخش محتوا، %1$s</string>
+    <string name="dwell_defender_notify_title">برای محافظت از باتری، شارژ موقتاً متوقف شده است</string>
+    <string name="extreme_low_battery_notification_title">باتری خیلی ضعیف است</string>
+    <string name="face_reenroll_dialog_confirm">تنظیم</string>
+    <string name="handle_invocation_prompt">برای صحبت کردن، تند بکشید</string>
+    <string name="home_controls_tile_title">Home</string>
+    <string name="incompatible_charging_learn_more">بیشتر بدانید</string>
+    <string name="incompatible_charging_notify_title">لوازم شارژ را بررسی کنید</string>
+    <string name="keyguard_indication_charging_time_charge_limit">‫%2$s • شارژ تا %1$s کامل می‌شود</string>
+    <string name="keyguard_indication_charging_time_charge_limit_v1">‫%2$s • %1$s تا شارژ کامل مانده است</string>
+    <string name="keyguard_indication_charging_time_dock_v2">‫%2$s • شارژ تا %1$s کامل می‌شود</string>
+    <string name="keyguard_indication_charging_time_fast_v2">‫%2$s • درحال شارژ سریع • تا %1$s کامل می‌شود</string>
+    <string name="keyguard_indication_charging_time_reach_charge_limit">‫%1$s • شارژ کامل شد</string>
+    <string name="keyguard_indication_charging_time_slowly_v2">‫%2$s • شارژ تا %1$s کامل می‌شود</string>
+    <string name="keyguard_indication_charging_time_v2">‫%2$s • شارژ تا %1$s کامل می‌شود</string>
+    <string name="keyguard_indication_charging_time_wireless_v2">‫%2$s • شارژ تا %1$s کامل می‌شود</string>
+    <string name="keyguard_plugged_in_charging_fast_v2">‫%s • درحال شارژ سریع</string>
+    <string name="keyguard_plugged_in_charging_slowly_v2">‫%s • درحال شارژ شدن</string>
+    <string name="keyguard_plugged_in_dock_v2">‫%s • درحال شارژ شدن</string>
+    <string name="keyguard_plugged_in_v2">‫%s • درحال شارژ شدن</string>
+    <string name="keyguard_plugged_in_wireless_v2">‫%s • درحال شارژ شدن</string>
+    <string name="learnmore_action_sounddose">بیشتر بدانید</string>
+    <string name="low_battery_label">باتری ضعیف</string>
+    <string name="low_battery_notification_text">برای افزایش عمر باتری، «بهینه‌سازی باتری» را روشن کنید</string>
+    <string name="low_battery_notification_text_ebs">«نهایت بهینه‌سازی باتری» را برای افزایش عمر باتری روشن کنید</string>
+    <string name="low_battery_notification_title">%s از شارژ باتری باقی مانده است</string>
+    <string name="now_playing_label">درحال پخش</string>
+
+    <string name="post_shutdown_mode_dialog_description">"تلفنتان خنک شده است و دوباره به‌طور عادی کار می‌کند.
+
+تلفنتان در شرایط زیر می‌تواند بیش‌از حد گرم شود:
+\t• هنگام فعالیت‌هایی که زیاد از باتری استفاده می‌کنند، مانند تماشای ویدیو، بازی کردن، و ناوبری
+\t• هنگام بارگیری یا بارگذاری فایل‌های بزرگ
+\t• درمعرض نور مستقیم خورشید"</string>
+
+    <string name="post_shutdown_mode_dialog_learn_more_button_text">بیشتر بدانید</string>
+    <string name="post_shutdown_mode_dialog_title">تلفنتان به‌دلیل داغ شدن، در حالت کم‌مصرف بود</string>
+    <string name="pulsar_enabled_notification_text">‏‫Pixel اکنون در مدیریت عملکرد و سلامت بلندمدت باتری به شما کمک می‌کند. می‌توانید این ویژگی را در «تنظیمات» خاموش کنید.</string>
+    <string name="pulsar_enabled_notification_title">دستیار سلامت باتری روشن است</string>
+    <string name="pulsar_reminder_notification_text">«دستیار سلامت باتری» را روشن کنید تا در مدیریت عملکرد و سلامت بلندمدت باتری به شما کمک کند</string>
+    <string name="pulsar_reminder_notification_title">«دستیار سلامت باتری» خاموش است</string>
+    <string name="qs_desktop_effects_background_full_blur_option">محو کردن کامل</string>
+    <string name="qs_desktop_effects_background_label">پس‌زمینه</string>
+    <string name="qs_desktop_effects_background_light_blur_option">محو کردن خفیف</string>
+    <string name="qs_desktop_effects_background_off_option">خاموش</string>
+    <string name="qs_desktop_effects_camera_framing_label">قاب‌بندی دوربین</string>
+    <string name="qs_desktop_effects_dialog_done_button">تمام</string>
+    <string name="qs_desktop_effects_dialog_title">جلوه‌های گپ تصویری</string>
+    <string name="qs_desktop_effects_face_retouch_label">رتوش چهره</string>
+    <string name="qs_desktop_effects_label">گپ تصویری</string>
+    <string name="qs_desktop_effects_portrait_relight_label">بهبود نورپردازی</string>
+    <string name="qs_desktop_effects_studio_mic_label">میکروفون استودیویی</string>
+    <string name="reverse_charging_device_name_text">‏Pixel دیگر</string>
+    <string name="reverse_charging_device_providing_charge_text">%1$s درحال انتقال دادن شارژ است (%2$s)</string>
+    <string name="reverse_charging_on_notification_title">«اشتراک باتری» روشن است</string>
+    <string name="reverse_charging_title">اشتراک باتری</string>
+    <string name="saver_confirmation_dialog_dismiss_text">لغو</string>
+    <string name="saver_confirmation_dialog_subtitle">حالت استفاده را انتخاب کنید</string>
+    <string name="saver_confirmation_dialog_summary_extreme_mode">شامل همه تغییرات فهرست‌شده در بالا می‌شود. همچنین برنامه‌های غیرضروری و اعلان‌هایشان را موقتاً متوقف می‌کند.</string>
+    <string name="saver_confirmation_dialog_summary_standard_mode">جلوه‌های دیداری و فعالیت پس‌زمینه را محدود می‌کند. «زمینه تیره» را روشن می‌کند (اگر روشن نباشد).</string>
+    <string name="saver_confirmation_dialog_title">به «بهینه‌سازی باتری» خوش آمدید</string>
+    <string name="saver_confirmation_dialog_title_extreme_mode">نهایت بهینه‌سازی باتری</string>
+    <string name="saver_confirmation_dialog_title_standard_mode">بهینه‌سازی باتری استاندارد</string>
+    <string name="screen_protector_absent_message">وقتی از محافظ صفحه‌نمایش استفاده نمی‌شود، غیرفعال کردن حالت محافظ صفحه‌نمایش کمک می‌کند لمس کردن بهبود یابد.</string>
+    <string name="screen_protector_disable_notification">غیرفعال کردن اعلان</string>
+    <string name="screen_protector_go_to_settings">رفتن به «تنظیمات»</string>
+    <string name="screen_protector_got_it">متوجهم</string>
+    <string name="screen_protector_mode_title">حالت محافظ صفحه‌نمایش</string>
+    <string name="screen_protector_present_message">هنگام استفاده از محافظ صفحه‌نمایش، فعال کردن حالت محافظ صفحه‌نمایش کمک می‌کند لمس کردن بهبود یابد.</string>
+    <string name="screen_protector_v2_absent_message">اکنون که محافظ صفحه‌نمایش ندارید، این کار به جلوگیری از لمس‌های تصادفی کمک می‌کند</string>
+    <string name="screen_protector_v2_absent_title">آیا افزایش حساسیت خاموش شود؟</string>
+    <string name="screen_protector_v2_present_message">برای تجربه بهتر، حساسیت لمس هنگام استفاده از محافظ صفحه‌نمایش به‌طور خودکار بهینه می‌شود</string>
+    <string name="screen_protector_v2_present_title">لمس تطبیقی روشن شود؟</string>
+    <string name="screenshot_view_description">مشاهده نماگرفت</string>
+    <string name="severe_battery_notification_switch_text">به «نهایت بهینه‌سازی باتری» می‌روید؟ \n\nبا این کار همه برنامه‌های غیرضروری و اعلان‌هایشان موقتاً متوقف خواهد شد.</string>
+    <string name="severe_battery_notification_text">«نهایت بهینه‌سازی باتری» را روشن کنید. با این کار همه برنامه‌های غیرضروری موقتاً متوقف خواهند شد.</string>
+    <string name="severe_battery_notification_title">%s از شارژ باتری باقی مانده است</string>
+    <string name="severe_low_battery_dialog_switch_action_text">عوض کردن</string>
+    <string name="shutdown_confirmation_dialog_cancel">لغو</string>
+    <string name="shutdown_confirmation_dialog_confirm">خاموش کردن</string>
+    <string name="shutdown_confirmation_dialog_description">پس‌از آنکه تلفن خنک شد، باید آن را دوباره روشن کنید.</string>
+    <string name="shutdown_confirmation_dialog_title">تلفن خاموش شود؟</string>
+    <string name="shutdown_mode_screen_description">تلفنتان موقتاً در حالت کم‌مصرف است تا خنک شود. پس‌از خنک شدن، می‌توانید دوباره از آن استفاده کنید.</string>
+    <string name="shutdown_mode_screen_shutdown_button_text">خاموش کردن</string>
+    <string name="shutdown_mode_screen_title">تلفن شما بیش‌از حد گرم شده است</string>
+    <string name="squeeze_invocation_prompt">برای صحبت کردن فشار دهید</string>
+    <string name="stylus_charging_text_percentage">شارژ باتری قلم %s</string>
+    <string name="stylus_turn_on_bluetooth_notification_text">برای بردن بیشترین بهره از قلم، بلوتوث را روشن کنید</string>
+    <string name="stylus_turn_on_bluetooth_notification_title">قلم را متصل کنید</string>
+    <string name="temp_defender_notify_des">باتری برای مدت زیادی گرم بود. شارژ عادی پس‌از خنک شدن بیشتر باتری ازسر گرفته خواهد شد</string>
+    <string name="temp_defender_notify_title">برای محافظت از باتری، شارژ محدود شده است</string>
+    <string name="thermometer_label">دماسنج</string>
+    <string name="too_hot_label">‏Pixel بیش‌ازحد داغ شده است</string>
+    <string name="undo_action_sounddose">واگرداندن</string>
+    <string name="volume_panel_clear_calling_title">تصفیه صدا</string>
+    <string name="volume_panel_device_settings_title">تنظیمات دستگاه</string>
+    <string name="wireless_charging_label">درحال شارژ شدن به‌صورت بی‌سیم</string>
+    <string name="wireless_charging_notification_text">شارژ بی‌سیم ممکن است نسبت به شارژ سیمی از برق بیشتری استفاده کند. برای صرفه‌جویی در زمان و مصرف برق، از شارژر سیمی استفاده کنید.</string>
+    <string name="wireless_charging_notification_title">درحال شارژ شدن به‌صورت بی‌سیم</string>
+</resources>

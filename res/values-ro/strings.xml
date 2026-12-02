@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="accessibility_action_expand">Extinde</string>
+    <string name="accessibility_assistant_poodle">Căutare vocală</string>
+    <string name="accessibility_next_alarm">Următoarea alarmă la %s</string>
+    <string name="accessibility_now_playing_container_recognition_result_content_description">Melodie identificată. %1$s, %2$s.</string>
+    <string name="accessibility_now_playing_container_song_searching_content_description">Se identifică melodia</string>
+    <string name="accessibility_now_playing_like_icon">Elimină din favorite</string>
+    <string name="accessibility_now_playing_play_icon">Redă în playerul muzical prestabilit</string>
+    <string name="accessibility_now_playing_unlike_icon">Adaugă la favorite</string>
+    <string name="accessibility_settings_gear">Setări Pixel Stand</string>
+    <string name="adaptive_charging_notify_des">Bateria se va încărca în %1$s. Încărcarea este constantă, pentru a mări durata de viață a bateriei.</string>
+    <string name="adaptive_charging_notify_title">S-a activat încărcarea adaptabilă</string>
+    <string name="adaptive_charging_notify_turn_off_once">Dezactivează o dată</string>
+    <string name="adaptive_charging_time_estimate">%1$s • Încărcare adaptabilă • Timp rămas %2$s</string>
+    <string name="assistant_scrim_label">Se ascultă, atinge pentru a anula</string>
+    <string name="battery_health_notify_learn_more">Află mai multe</string>
+    <string name="battery_management_action">Vezi numărul de cicluri</string>
+    <string name="battery_replacement_early_notify_des">Bateria a ajuns la 375 de cicluri de încărcare. Din cauza unei posibile probleme de supraîncălzire a bateriei, când bateria ajunge la 400 de cicluri de încărcare, capacitatea bateriei și performanța de încărcare vor scădea și se recomandă înlocuirea bateriei. Sunt disponibile opțiuni de asistență. Accesează &lt;u>g.co/pixel/6abattery&lt;/u> pentru mai multe informații.</string>
+    <string name="battery_replacement_notify_des">Din cauza unei posibile probleme de supraîncălzire a bateriei, capacitatea bateriei și performanța de încărcare au scăzut și se recomandă înlocuirea bateriei. Sunt disponibile opțiuni de asistență. Accesează &lt;u>g.co/pixel/6abattery&lt;/u> pentru mai multe informații.</string>
+    <string name="battery_replacement_notify_title">Se recomandă înlocuirea bateriei</string>
+    <string name="charge_limit_discovery_notification_enable_button">Activează acum</string>
+    <string name="charge_limit_discovery_notification_text">Activează funcția de limitare a încărcării la 80 % pentru a proteja starea și durata de viață ale bateriei. Poți gestiona oricând opțiunea din setări.</string>
+    <string name="charge_limit_discovery_notification_title">Protejează bateria în timpul încărcării</string>
+    <string name="charging_reverse_text">Se folosește încărcarea în comun</string>
+    <string name="columbus_bouncer_message">Deblochează pentru a finaliza Atingerea rapidă</string>
+    <string name="columbus_target_request_dialog_allow">Permite</string>
+    <string name="columbus_target_request_dialog_deny">Nu permite</string>
+    <string name="columbus_target_request_dialog_summary">Atinge de două ori partea din spate a telefonului pentru a deschide %1$s. Poți modifica oricând opțiunea din setări.</string>
+    <string name="columbus_target_request_dialog_title">Permiți ca Atingerea rapidă să deschidă %1$s?</string>
+    <string name="defender_notify_resume_charge">Încarcă oricum</string>
+    <string name="defender_notify_title">Protecția bateriei</string>
+    <string name="defender_post_notify_des">Pentru a mări durata de viață a bateriei, încărcarea a fost limitată între %1$s și %2$s</string>
+    <string name="defender_post_notify_title">Încărcarea a fost limitată pentru a proteja bateria</string>
+    <string name="dock_a11y_action_show_photo_text">Afișează cadrul foto</string>
+    <string name="dock_defender_first_run_des">Pentru a extinde durata de viață a bateriei, încărcarea este întreruptă la 90 % cât timp tableta este andocată. Accesează oricând Setările pentru a modifica opțiunea.</string>
+    <string name="dock_defender_first_run_settings">Setări</string>
+    <string name="dock_defender_first_run_title">Încărcarea s-a întrerupt pentru a proteja bateria</string>
+    <string name="dock_photo_preview_text">Se inițiază Cadru foto...</string>
+    <string name="dock_promo_text">Glisează spre stânga pentru Cadru foto</string>
+    <string name="dream_cast_complication_description">Numele proiecției, %1$s</string>
+    <string name="dwell_defender_notify_title">Încărcarea s-a întrerupt pentru a proteja bateria</string>
+    <string name="extreme_low_battery_notification_title">Nivel foarte scăzut al bateriei</string>
+    <string name="face_reenroll_dialog_confirm">Configurează</string>
+    <string name="handle_invocation_prompt">Glisează pentru a vorbi</string>
+    <string name="home_controls_tile_title">Home</string>
+    <string name="incompatible_charging_learn_more">Află mai multe</string>
+    <string name="incompatible_charging_notify_title">Verifică accesoriul de încărcare</string>
+    <string name="keyguard_indication_charging_time_charge_limit">%2$s • Încărcarea se încheie la %1$s</string>
+    <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Încărcarea se încheie în %1$s</string>
+    <string name="keyguard_indication_charging_time_dock_v2">%2$s • Complet încărcat la %1$s</string>
+    <string name="keyguard_indication_charging_time_fast_v2">%2$s • Încărcare rapidă • Complet încărcat la %1$s</string>
+    <string name="keyguard_indication_charging_time_reach_charge_limit">%1$s • Încărcarea s-a încheiat</string>
+    <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Complet încărcat la %1$s</string>
+    <string name="keyguard_indication_charging_time_v2">%2$s • Complet încărcat la %1$s</string>
+    <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Complet încărcat la %1$s</string>
+    <string name="keyguard_plugged_in_charging_fast_v2">%s • Încărcare rapidă</string>
+    <string name="keyguard_plugged_in_charging_slowly_v2">%s • Se încarcă</string>
+    <string name="keyguard_plugged_in_dock_v2">%s • Se încarcă</string>
+    <string name="keyguard_plugged_in_v2">%s • Se încarcă</string>
+    <string name="keyguard_plugged_in_wireless_v2">%s • Se încarcă</string>
+    <string name="learnmore_action_sounddose">Află mai multe</string>
+    <string name="low_battery_label">Nivel scăzut al bateriei</string>
+    <string name="low_battery_notification_text">Activează Economisirea bateriei pentru a mări autonomia bateriei</string>
+    <string name="low_battery_notification_text_ebs">Activează Economisirea extremă a bateriei pentru a mări autonomia</string>
+    <string name="low_battery_notification_title">Baterie rămasă: %s</string>
+    <string name="now_playing_label">Now Playing</string>
+
+    <string name="post_shutdown_mode_dialog_description">"Telefonul s-a răcit și funcționează din nou normal.
+
+Telefonul se poate încălzi prea mult atunci când:
+\t• realizezi activități care consumă multă baterie, cum ar fi rularea videoclipurilor, a jocurilor și a navigării;
+\t• descarci sau încarci fișiere mari;
+\t• este expus la lumina solară directă."</string>
+
+    <string name="post_shutdown_mode_dialog_learn_more_button_text">Află mai multe</string>
+    <string name="post_shutdown_mode_dialog_title">Telefonul a fost în modul Consum scăzut din cauza căldurii</string>
+    <string name="pulsar_enabled_notification_text">Pixel te ajută acum să gestionezi starea și performanța pe termen lung ale bateriei. Poți dezactiva această opțiune din Setări.</string>
+    <string name="pulsar_enabled_notification_title">Asistența pentru starea bateriei este activată</string>
+    <string name="pulsar_reminder_notification_text">Activează asistența pentru starea bateriei pentru a gestiona starea și performanța pe termen lung ale bateriei.</string>
+    <string name="pulsar_reminder_notification_title">Asistența pentru starea bateriei este dezactivată</string>
+    <string name="qs_desktop_effects_background_full_blur_option">Încețoșare completă</string>
+    <string name="qs_desktop_effects_background_label">Fundal</string>
+    <string name="qs_desktop_effects_background_light_blur_option">Încețoșare redusă</string>
+    <string name="qs_desktop_effects_background_off_option">Dezactivat</string>
+    <string name="qs_desktop_effects_camera_framing_label">Încadrare cu camera</string>
+    <string name="qs_desktop_effects_dialog_done_button">Gata</string>
+    <string name="qs_desktop_effects_dialog_title">Efecte de chat video</string>
+    <string name="qs_desktop_effects_face_retouch_label">Retușarea portretului</string>
+    <string name="qs_desktop_effects_label">Chat video</string>
+    <string name="qs_desktop_effects_portrait_relight_label">Îmbunătățește iluminarea</string>
+    <string name="qs_desktop_effects_studio_mic_label">Microfon de studio</string>
+    <string name="reverse_charging_device_name_text">Alt dispozitiv Pixel</string>
+    <string name="reverse_charging_device_providing_charge_text">%1$s încarcă (%2$s)</string>
+    <string name="reverse_charging_on_notification_title">Încărcarea în comun a fost activată</string>
+    <string name="reverse_charging_title">Încărcare în comun</string>
+    <string name="saver_confirmation_dialog_dismiss_text">Anulează</string>
+    <string name="saver_confirmation_dialog_subtitle">Selectează modul de folosit</string>
+    <string name="saver_confirmation_dialog_summary_extreme_mode">Include toate modificările menționate mai sus. Întrerupe și aplicațiile neesențiale și notificările aferente.</string>
+    <string name="saver_confirmation_dialog_summary_standard_mode">Limitează efectele vizuale și activitatea din fundal. Activează Tema întunecată dacă nu este deja activată.</string>
+    <string name="saver_confirmation_dialog_title">Bun venit la Economisirea bateriei!</string>
+    <string name="saver_confirmation_dialog_title_extreme_mode">Economisirea extremă a bateriei</string>
+    <string name="saver_confirmation_dialog_title_standard_mode">Economisirea bateriei standard</string>
+    <string name="screen_protector_absent_message">Dezactivarea modului protecție pentru ecran îmbunătățește atingerea atunci când nu se folosește o protecție pentru ecran.</string>
+    <string name="screen_protector_disable_notification">Dezactivează notificarea</string>
+    <string name="screen_protector_go_to_settings">Accesează setările</string>
+    <string name="screen_protector_got_it">OK</string>
+    <string name="screen_protector_mode_title">Modul protecție pentru ecran</string>
+    <string name="screen_protector_present_message">Activarea modului protecție pentru ecran îmbunătățește atingerea atunci când se folosește o protecție pentru ecran.</string>
+    <string name="screen_protector_v2_absent_message">Astfel, vei evita atingerile accidentale acum că nu mai ai o protecție pentru ecran</string>
+    <string name="screen_protector_v2_absent_title">Dezactivezi sensibilitatea crescută?</string>
+    <string name="screen_protector_v2_present_message">Optimizează automat sensibilitatea la atingere când folosești o protecție pentru ecran pentru o experiență mai bună</string>
+    <string name="screen_protector_v2_present_title">Activezi atingerea adaptivă?</string>
+    <string name="screenshot_view_description">Vezi captura de ecran</string>
+    <string name="severe_battery_notification_switch_text">Treci la Economisirea extremă a bateriei? \n\nAstfel, toate aplicațiile neesențiale și notificările asociate vor fi întrerupte.</string>
+    <string name="severe_battery_notification_text">Activează Economisirea extremă a bateriei. Astfel, toate aplicațiile neesențiale vor fi întrerupte.</string>
+    <string name="severe_battery_notification_title">Baterie rămasă: %s</string>
+    <string name="severe_low_battery_dialog_switch_action_text">Comută</string>
+    <string name="shutdown_confirmation_dialog_cancel">Anulează</string>
+    <string name="shutdown_confirmation_dialog_confirm">Oprește</string>
+    <string name="shutdown_confirmation_dialog_description">După ce se răcește, va trebui să-l repornești.</string>
+    <string name="shutdown_confirmation_dialog_title">Oprești telefonul?</string>
+    <string name="shutdown_mode_screen_description">Telefonul este temporar în modul de consum redus de energie pentru a se răci. Va fi gata să fie folosit din nou când îi scade temperatura.</string>
+    <string name="shutdown_mode_screen_shutdown_button_text">Oprește</string>
+    <string name="shutdown_mode_screen_title">Telefonul este prea cald</string>
+    <string name="squeeze_invocation_prompt">Strânge telefonul pentru a vorbi</string>
+    <string name="stylus_charging_text_percentage">Bateria creionului: %s</string>
+    <string name="stylus_turn_on_bluetooth_notification_text">Pentru a profita din plin de creion, activează Bluetooth</string>
+    <string name="stylus_turn_on_bluetooth_notification_title">Conectează creionul</string>
+    <string name="temp_defender_notify_des">Bateria a fost caldă mult timp. Încărcarea normală va fi reluată după ce bateria se mai răcește.</string>
+    <string name="temp_defender_notify_title">Încărcarea este limitată pentru a proteja bateria</string>
+    <string name="thermometer_label">Termometru</string>
+    <string name="too_hot_label">Pixel este prea fierbinte</string>
+    <string name="undo_action_sounddose">Anulează</string>
+    <string name="volume_panel_clear_calling_title">Apelare cu sunet clar</string>
+    <string name="volume_panel_device_settings_title">Setările dispozitivului</string>
+    <string name="wireless_charging_label">Se încarcă wireless</string>
+    <string name="wireless_charging_notification_text">Încărcarea wireless poate consuma mai multă energie decât cea cu fir. Ca să economisești electricitate și timp, treci la un încărcător cu fir.</string>
+    <string name="wireless_charging_notification_title">Se încarcă wireless</string>
+</resources>

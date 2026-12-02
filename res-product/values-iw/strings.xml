@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">הפעולה הזו מאפשרת להאריך את משך חיי הסוללה כשהטלפון נשאר בטעינה יותר מדי זמן</string>
+    <string name="dwell_defender_notify_des" product="tablet">הפעולה הזו מאפשרת להאריך את משך חיי הסוללה כשהטאבלט נשאר בטעינה יותר מדי זמן</string>
+    <string name="extreme_low_battery_notification_text" product="default">אם הטלפון לא ייטען בקרוב, הוא יכבה</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">אם הטאבלט לא ייטען בקרוב, הוא יכבה</string>
+    <string name="incompatible_charging_notify_des" product="default">יכול להיות שהטלפון נטען לאט או לא נטען. לטעינה מהירה יותר, כדאי להשתמש במתאם ובכבל מומלצים.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">יכול להיות שהטאבלט נטען לאט או לא נטען. לטעינה מהירה יותר, כדאי להשתמש במתאם ובכבל מומלצים.</string>
+</resources>

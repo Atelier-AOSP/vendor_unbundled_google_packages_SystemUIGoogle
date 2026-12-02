@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="accessibility_action_expand">Desplega</string>
+    <string name="accessibility_assistant_poodle">Cerca per veu</string>
+    <string name="accessibility_next_alarm">Pròxima alarma a les %s</string>
+    <string name="accessibility_now_playing_container_recognition_result_content_description">S\'ha identificat la cançó. %1$s, %2$s.</string>
+    <string name="accessibility_now_playing_container_song_searching_content_description">S\'està identificant la cançó</string>
+    <string name="accessibility_now_playing_like_icon">Suprimeix de preferits</string>
+    <string name="accessibility_now_playing_play_icon">Reprodueix al reproductor de música predeterminat</string>
+    <string name="accessibility_now_playing_unlike_icon">Afegeix als preferits</string>
+    <string name="accessibility_settings_gear">Configuració de Pixel Stand</string>
+    <string name="adaptive_charging_notify_des">La bateria s\'haurà completat a les %1$s. Es carrega de manera estable per allargar-ne la vida útil.</string>
+    <string name="adaptive_charging_notify_title">La càrrega intel·ligent està activada</string>
+    <string name="adaptive_charging_notify_turn_off_once">Desactiva una vegada</string>
+    <string name="adaptive_charging_time_estimate">%1$s • Càrrega intel·ligent • S\'haurà completat a les %2$s</string>
+    <string name="assistant_scrim_label">"S'està escoltant; toca per cancel·lar."</string>
+    <string name="battery_health_notify_learn_more">Més informació</string>
+    <string name="battery_management_action">Mostra el recompte de cicles</string>
+    <string name="battery_replacement_early_notify_des">"La bateria ha completat 375 cicles de càrrega. A causa d'un possible problema de sobreescalfament de la bateria, quan la bateria arribi als 400 cicles de càrrega, es reduiran la capacitat de la bateria i el rendiment de la càrrega i es recomanarà substituir la bateria. Hi ha opcions d'assistència disponibles. Visita &lt;u>g.co/pixel/6abattery&lt;/u> per obtenir més informació."</string>
+    <string name="battery_replacement_notify_des">"A causa d'un possible problema de sobreescalfament de la bateria, la capacitat de la bateria i el rendiment de la càrrega han disminuït, i es recomana substituir la bateria. Hi ha opcions d'assistència disponibles. Visita &lt;u>g.co/pixel/6abattery&lt;/u> per obtenir més informació."</string>
+    <string name="battery_replacement_notify_title">Es recomana substituir la bateria</string>
+    <string name="charge_limit_discovery_notification_enable_button">Activa ara</string>
+    <string name="charge_limit_discovery_notification_text">Prova d\'activar la funció de límit de càrrega del 80 % per protegir l\'estat i la vida útil de la bateria. Pots gestionar-ho a la configuració en qualsevol moment.</string>
+    <string name="charge_limit_discovery_notification_title">Protegeix la bateria durant la càrrega</string>
+    <string name="charging_reverse_text">"S'està compartint la bateria"</string>
+    <string name="columbus_bouncer_message">Desbloqueja per completar Toc ràpid</string>
+    <string name="columbus_target_request_dialog_allow">Permet</string>
+    <string name="columbus_target_request_dialog_deny">No permetis</string>
+    <string name="columbus_target_request_dialog_summary">Fes doble toc a la part posterior del telèfon per obrir %1$s. Pots canviar aquesta opció en qualsevol moment a Configuració.</string>
+    <string name="columbus_target_request_dialog_title">Vols permetre que Toc ràpid obri %1$s?</string>
+    <string name="defender_notify_resume_charge">Carrega igualment</string>
+    <string name="defender_notify_title">"S'està protegint la bateria"</string>
+    <string name="defender_post_notify_des">"Per ajudar-te a allargar la vida útil de la bateria, la càrrega s'ha limitat des de les %1$s fins a les %2$s"</string>
+    <string name="defender_post_notify_title">"La càrrega s'ha limitat per protegir la bateria"</string>
+    <string name="dock_a11y_action_show_photo_text">Mostra el marc de fotos</string>
+    <string name="dock_defender_first_run_des">"Per ajudar-te a allargar la vida útil de la bateria, la càrrega s'ha posat en espera al 90 % mentre la tauleta està acoblada. Ves a Configuració en qualsevol moment per anul·lar aquesta opció."</string>
+    <string name="dock_defender_first_run_settings">Configuració</string>
+    <string name="dock_defender_first_run_title">"La càrrega s'ha posat en espera per protegir la bateria"</string>
+    <string name="dock_photo_preview_text">"S'està iniciant el marc de fotos..."</string>
+    <string name="dock_promo_text">"Llisca cap a l'esquerra per configurar un marc de fotos"</string>
+    <string name="dream_cast_complication_description">"Nom de l'emissió, %1$s"</string>
+    <string name="dwell_defender_notify_title">"La càrrega s'ha posat en espera per protegir la bateria"</string>
+    <string name="extreme_low_battery_notification_title">Bateria molt baixa</string>
+    <string name="face_reenroll_dialog_confirm">Configura</string>
+    <string name="handle_invocation_prompt">Llisca per parlar</string>
+    <string name="home_controls_tile_title">Home</string>
+    <string name="incompatible_charging_learn_more">Més informació</string>
+    <string name="incompatible_charging_notify_title">"Revisa l'accessori de càrrega"</string>
+    <string name="keyguard_indication_charging_time_charge_limit">%2$s • La càrrega es completarà a les %1$s</string>
+    <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • La càrrega es completarà d\'aquí a %1$s</string>
+    <string name="keyguard_indication_charging_time_dock_v2">%2$s • Càrrega completa a les %1$s</string>
+    <string name="keyguard_indication_charging_time_fast_v2">%2$s • Càrrega ràpida • S\'haurà completat a les %1$s</string>
+    <string name="keyguard_indication_charging_time_reach_charge_limit">%1$s • La càrrega s\'ha completat</string>
+    <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Càrrega completa a les %1$s</string>
+    <string name="keyguard_indication_charging_time_v2">%2$s • Càrrega completa a les %1$s</string>
+    <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Càrrega completa a les %1$s</string>
+    <string name="keyguard_plugged_in_charging_fast_v2">%s • Càrrega ràpida</string>
+    <string name="keyguard_plugged_in_charging_slowly_v2">%s • S\'està carregant</string>
+    <string name="keyguard_plugged_in_dock_v2">%s • S\'està carregant</string>
+    <string name="keyguard_plugged_in_v2">%s • S\'està carregant</string>
+    <string name="keyguard_plugged_in_wireless_v2">%s • S\'està carregant</string>
+    <string name="learnmore_action_sounddose">Més informació</string>
+    <string name="low_battery_label">Bateria baixa</string>
+    <string name="low_battery_notification_text">Activa Estalvi de bateria per allargar la durada de la bateria</string>
+    <string name="low_battery_notification_text_ebs">Activa l\'estalvi de bateria extrem per allargar-ne la durada</string>
+    <string name="low_battery_notification_title">Queda un %s de bateria</string>
+    <string name="now_playing_label">Està sonant</string>
+
+    <string name="post_shutdown_mode_dialog_description">"El telèfon s'ha refredat i torna a funcionar amb normalitat.
+
+El telèfon es pot sobreescalfar quan:
+\t• Es fan activitats que consumeixen molta bateria, com ara mirar vídeos, jugar o navegar.
+\t• Es baixen o es pengen fitxers grans.
+\t• Està exposat a la llum solar directa."</string>
+
+    <string name="post_shutdown_mode_dialog_learn_more_button_text">Més informació</string>
+    <string name="post_shutdown_mode_dialog_title">El telèfon estava en mode de baix consum per la calor</string>
+    <string name="pulsar_enabled_notification_text">Ara, Pixel t\'ajuda a gestionar l\'estat i el rendiment a llarg termini de la bateria. Pots desactivar aquesta opció a Configuració.</string>
+    <string name="pulsar_enabled_notification_title">L\'assistència sobre l\'estat de la bateria està activada</string>
+    <string name="pulsar_reminder_notification_text">Activa l\'assistència sobre l\'estat de la bateria per gestionar-ne l\'estat i el rendiment a llarg termini</string>
+    <string name="pulsar_reminder_notification_title">L\'assistència sobre l\'estat de la bateria està desactivada</string>
+    <string name="qs_desktop_effects_background_full_blur_option">Desenfocament complet</string>
+    <string name="qs_desktop_effects_background_label">Fons</string>
+    <string name="qs_desktop_effects_background_light_blur_option">Desenfocament suau</string>
+    <string name="qs_desktop_effects_background_off_option">Desactivat</string>
+    <string name="qs_desktop_effects_camera_framing_label">Enquadrament de la càmera</string>
+    <string name="qs_desktop_effects_dialog_done_button">Fet</string>
+    <string name="qs_desktop_effects_dialog_title">Efectes del xat de vídeo</string>
+    <string name="qs_desktop_effects_face_retouch_label">Retoc de retrat</string>
+    <string name="qs_desktop_effects_label">Xat de vídeo</string>
+    <string name="qs_desktop_effects_portrait_relight_label">Millora la il·luminació</string>
+    <string name="qs_desktop_effects_studio_mic_label">"Micròfon d'estudi"</string>
+    <string name="reverse_charging_device_name_text">Un altre dispositiu Pixel</string>
+    <string name="reverse_charging_device_providing_charge_text">%1$s està proporcionant la càrrega (%2$s)</string>
+    <string name="reverse_charging_on_notification_title">La funció Compartició de bateria està activada</string>
+    <string name="reverse_charging_title">Compartició de bateria</string>
+    <string name="saver_confirmation_dialog_dismiss_text">Cancel·la</string>
+    <string name="saver_confirmation_dialog_subtitle">Selecciona el mode que vols utilitzar</string>
+    <string name="saver_confirmation_dialog_summary_extreme_mode">Inclou tots els canvis anteriors. També posa en pausa aplicacions no essencials i les seves notificacions.</string>
+    <string name="saver_confirmation_dialog_summary_standard_mode">Limita els efectes visuals i l\'activitat en segon pla. Activa el tema fosc si encara no està activat.</string>
+    <string name="saver_confirmation_dialog_title">Et donem la benvinguda a Estalvi de bateria</string>
+    <string name="saver_confirmation_dialog_title_extreme_mode">Estalvi de bateria extrem</string>
+    <string name="saver_confirmation_dialog_title_standard_mode">Estalvi de bateria estàndard</string>
+    <string name="screen_protector_absent_message">En desactivar-lo, millora la resposta tàctil quan no s\'utilitza un protector de pantalla.</string>
+    <string name="screen_protector_disable_notification">Desactiva la notificació</string>
+    <string name="screen_protector_go_to_settings">Ves a la configuració</string>
+    <string name="screen_protector_got_it">Entesos</string>
+    <string name="screen_protector_mode_title">Mode de protector de pantalla</string>
+    <string name="screen_protector_present_message">En activar-lo, millora la resposta tàctil quan s\'utilitza un protector de pantalla.</string>
+    <string name="screen_protector_v2_absent_message">Això t\'ajudarà a evitar els tocs accidentals ara que no tens un protector de pantalla</string>
+    <string name="screen_protector_v2_absent_title">Vols desactivar la sensibilitat augmentada?</string>
+    <string name="screen_protector_v2_present_message">Optimitza automàticament la sensibilitat tàctil quan utilitzis un protector de pantalla per obtenir una millor experiència</string>
+    <string name="screen_protector_v2_present_title">Vols activar el tacte adaptatiu?</string>
+    <string name="screenshot_view_description">Mostra la captura de pantalla</string>
+    <string name="severe_battery_notification_switch_text">Vols canviar a Estalvi de bateria extrem? \n\nAquesta acció posarà en pausa totes les aplicacions no essencials i les seves notificacions</string>
+    <string name="severe_battery_notification_text">Activa l\'estalvi de bateria extrem i es posaran en pausa totes les aplicacions no essencials</string>
+    <string name="severe_battery_notification_title">Queda un %s de bateria</string>
+    <string name="severe_low_battery_dialog_switch_action_text">Canvia</string>
+    <string name="shutdown_confirmation_dialog_cancel">Cancel·la</string>
+    <string name="shutdown_confirmation_dialog_confirm">Apaga</string>
+    <string name="shutdown_confirmation_dialog_description">"Un cop s'hagi refredat, hauràs de tornar a engegar-lo."</string>
+    <string name="shutdown_confirmation_dialog_title">Vols apagar el telèfon?</string>
+    <string name="shutdown_mode_screen_description">"El telèfon està temporalment en mode de baix consum per refredar-se. Podràs tornar a utilitzar-lo quan s'hagi refredat."</string>
+    <string name="shutdown_mode_screen_shutdown_button_text">Apaga</string>
+    <string name="shutdown_mode_screen_title">El telèfon està massa calent</string>
+    <string name="squeeze_invocation_prompt">Estreny per parlar</string>
+    <string name="stylus_charging_text_percentage">Bateria del llapis òptic: %s</string>
+    <string name="stylus_turn_on_bluetooth_notification_text">Per treure el màxim profit del llapis òptic, activa el Bluetooth</string>
+    <string name="stylus_turn_on_bluetooth_notification_title">Connecta el llapis òptic</string>
+    <string name="temp_defender_notify_des">"La bateria ha estat calenta durant un període llarg de temps. La càrrega normal es reprendrà quan la bateria s'hagi refredat més."</string>
+    <string name="temp_defender_notify_title">La càrrega està limitada per protegir la bateria</string>
+    <string name="thermometer_label">Termòmetre</string>
+    <string name="too_hot_label">El Pixel està massa calent</string>
+    <string name="undo_action_sounddose">Desfés</string>
+    <string name="volume_panel_clear_calling_title">Trucades nítides</string>
+    <string name="volume_panel_device_settings_title">Configuració del dispositiu</string>
+    <string name="wireless_charging_label">"S'està carregant sense fil"</string>
+    <string name="wireless_charging_notification_text">És possible que la càrrega sense fil utilitzi més energia que la càrrega amb cable. Per estalviar electricitat i temps, prova de canviar a un carregador amb cable.</string>
+    <string name="wireless_charging_notification_title">Càrrega sense fil</string>
+</resources>

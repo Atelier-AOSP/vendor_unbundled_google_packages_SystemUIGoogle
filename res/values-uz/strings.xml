@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="accessibility_action_expand">Yoyish</string>
+    <string name="accessibility_assistant_poodle">Ovozli qidiruv</string>
+    <string name="accessibility_next_alarm">Keyingi signal: %s</string>
+    <string name="accessibility_now_playing_container_recognition_result_content_description">Tarona aniqlandi. %1$s, %2$s.</string>
+    <string name="accessibility_now_playing_container_song_searching_content_description">Tarona aniqlanmoqda</string>
+    <string name="accessibility_now_playing_like_icon">Sevimlilardan olib tashlash</string>
+    <string name="accessibility_now_playing_play_icon">Standart musiqa pleyerida ijro qilish</string>
+    <string name="accessibility_now_playing_unlike_icon">Sevimlilarga kiritish</string>
+    <string name="accessibility_settings_gear">Pixel Stand sozlamalari</string>
+    <string name="adaptive_charging_notify_des">Batareya toʻliq quvvat olishiga %1$s qoldi. Batareyaning ishlash muddatini uzaytirish uchun doimo quvvatlang.</string>
+    <string name="adaptive_charging_notify_title">Moslashuvchan quvvatlash yoniq</string>
+    <string name="adaptive_charging_notify_turn_off_once">Bir marta faolsizlantirish</string>
+    <string name="adaptive_charging_time_estimate">%1$s • Moslashuvchan quvvatlash • %2$s qoldi</string>
+    <string name="assistant_scrim_label">Tinglanmoqda, bekor qilish uchun bosing</string>
+    <string name="battery_health_notify_learn_more">Batafsil</string>
+    <string name="battery_management_action">Sikllar sonini koʻrish</string>
+    <string name="battery_replacement_early_notify_des">Batareyangiz quvvatlash sikli: 375. Batareya qizib ketishi bilan aloqador muammo tufayli batareyangiz quvvatlash sikli 400 ga yetganda batareya sigʻimi va quvvatlash unumdorligi kamayadi hamda batareyani almashtirish tavsiya etiladi. Yordam variantlari mavjud, batafsil axborot uchun &lt;u>g.co/pixel/6abattery&lt;/u> manziliga kiring.</string>
+    <string name="battery_replacement_notify_des">Batareya qizib ketishi bilan aloqador muammo tufayli batareya sigʻimi va quvvatlash unumdorligi kamayadi hamda batareyani almashtirish tavsiya etiladi. Yordam variantlari mavjud, batafsil axborot uchun &lt;u>g.co/pixel/6abattery&lt;/u> manziliga kiring.</string>
+    <string name="battery_replacement_notify_title">Batareyani almashtirish tavsiya etiladi</string>
+    <string name="charge_limit_discovery_notification_enable_button">Yoqish</string>
+    <string name="charge_limit_discovery_notification_text">Xizmat davrini uzaytirish va himoyalash uchun batareyani 80% quvvat bilan cheklang. Buni istalgan vaqt sozlamalar orqali boshqarish mumkin.</string>
+    <string name="charge_limit_discovery_notification_title">Quvvatlashda batareyani himoyalang</string>
+    <string name="charging_reverse_text">Batareya quvvati ulashilmoqda</string>
+    <string name="columbus_bouncer_message">Qisqa teginish uchun qulfni oching</string>
+    <string name="columbus_target_request_dialog_allow">Ruxsat</string>
+    <string name="columbus_target_request_dialog_deny">Rad etish</string>
+    <string name="columbus_target_request_dialog_summary">%1$s ilovasini ochish uchun telefonning orqa tomoniga ikki marta tegining. Buni istalgan vaqtda sozlamalardan oʻzgartirish mumkin.</string>
+    <string name="columbus_target_request_dialog_title">%1$s ilovasini qisqa teginish yordamida ochishga ruxsat berilsinmi?</string>
+    <string name="defender_notify_resume_charge">Baribir quvvatlash</string>
+    <string name="defender_notify_title">Batareyangizni himoyalash</string>
+    <string name="defender_post_notify_des">Batareyaning ishlash muddatini kengaytirishga yordam berish maqsadida quvvatlash %1$s — %2$s foizlarida cheklangan.</string>
+    <string name="defender_post_notify_title">Batareyani himoyalash maqsadida quvvatlash cheklangan</string>
+    <string name="dock_a11y_action_show_photo_text">Fotoramkani koʻrsatish</string>
+    <string name="dock_defender_first_run_des">Batareyaning ishlash muddatini kengaytirishga yordam berish maqsadida planshet dokka ulanganda quvvatlash 90% da tutib turiladi. Almashtirish uchun istalgan vaqt Sozlamalarga kiring.</string>
+    <string name="dock_defender_first_run_settings">Sozlamalar</string>
+    <string name="dock_defender_first_run_title">Batareyani himoyalash uchun quvvatlash toʻxtatildi</string>
+    <string name="dock_photo_preview_text">Fotoramka yasalmoqda...</string>
+    <string name="dock_promo_text">Fotoramkadan foydalanish uchun chapga suring</string>
+    <string name="dream_cast_complication_description">Translatsiya nomi, %1$s</string>
+    <string name="dwell_defender_notify_title">Batareyani himoyalash uchun quvvatlash toʻxtatildi</string>
+    <string name="extreme_low_battery_notification_title">Batareya quvvati juda kam</string>
+    <string name="face_reenroll_dialog_confirm">Sozlash</string>
+    <string name="handle_invocation_prompt">Assistentni ochish uchun suring</string>
+    <string name="home_controls_tile_title">Home</string>
+    <string name="incompatible_charging_learn_more">Batafsil</string>
+    <string name="incompatible_charging_notify_title">Quvvatlash aksessuarini tekshiring</string>
+    <string name="keyguard_indication_charging_time_charge_limit">%2$s • Quvvatlanishiga %1$s qoldi</string>
+    <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Quvvatlanishiga %1$s qoldi</string>
+    <string name="keyguard_indication_charging_time_dock_v2">%2$s • Toʻliq quvvatlananishiga %1$s qoldi</string>
+    <string name="keyguard_indication_charging_time_fast_v2">%2$s • Tezkor quvvatlash • Toʻlishiga %1$s qoldi</string>
+    <string name="keyguard_indication_charging_time_reach_charge_limit">%1$s • Quvvatlandi</string>
+    <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Toʻliq quvvatlananishiga %1$s qoldi</string>
+    <string name="keyguard_indication_charging_time_v2">%2$s • Toʻliq quvvatlananishiga %1$s qoldi</string>
+    <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Toʻliq quvvatlananishiga %1$s qoldi</string>
+    <string name="keyguard_plugged_in_charging_fast_v2">%s • Tezkor quvvatlash</string>
+    <string name="keyguard_plugged_in_charging_slowly_v2">%s • Quvvatlanmoqda</string>
+    <string name="keyguard_plugged_in_dock_v2">%s • Quvvatlanmoqda</string>
+    <string name="keyguard_plugged_in_v2">%s • Quvvatlanmoqda</string>
+    <string name="keyguard_plugged_in_wireless_v2">%s • Quvvatlanmoqda</string>
+    <string name="learnmore_action_sounddose">Batafsil</string>
+    <string name="low_battery_label">Batareya quvvati kam</string>
+    <string name="low_battery_notification_text">Batareya quvvatini tejash uchun Quvvat tejash funksiyasini yoqing</string>
+    <string name="low_battery_notification_text_ebs">Batareya quvvatini tejash uchun Batareyani qattiq tejash funksiyasini yoqing</string>
+    <string name="low_battery_notification_title">Batareya quvvati %s qoldi</string>
+    <string name="now_playing_label">Hozir ijroda</string>
+
+    <string name="post_shutdown_mode_dialog_description">"Telefoningiz sovidi va normal ishlamoqda.
+
+Telefoningiz quyidagi hollarda qizib ketishi mumkin:
+\t• Video, oʻyin va navigatsiya kabi batareya sarfi yuqori faoliyat turlaridan foydalanish
+\t• Katta hajmdagi fayllarni yuklab olish yoki yuklash
+\t• Tik quyosh ostida"</string>
+
+    <string name="post_shutdown_mode_dialog_learn_more_button_text">Batafsil</string>
+    <string name="post_shutdown_mode_dialog_title">Telefoningiz isib ketishi tufayli past quvvat rejimida edi</string>
+    <string name="pulsar_enabled_notification_text">Pixel endi batareyaning uzoq muddatli salomatligi va unumdorligini boshqarishga yordam bermoqda. Buni Sozlamalarda faolsizlantirishingiz mumkin.</string>
+    <string name="pulsar_enabled_notification_title">Batareya salomatligiga yordam yoniq</string>
+    <string name="pulsar_reminder_notification_text">Batareyaning uzoq muddatli salomatligi va unumdorligini boshqarishga yordam berish uchun batareya salomatligiga yordam funksiyasini yoqing</string>
+    <string name="pulsar_reminder_notification_title">Batareya salomatligiga yordam funksiyasi oʻchiq</string>
+    <string name="qs_desktop_effects_background_full_blur_option">Toʻliq fokus</string>
+    <string name="qs_desktop_effects_background_label">Orqa fon</string>
+    <string name="qs_desktop_effects_background_light_blur_option">Yengil fokus</string>
+    <string name="qs_desktop_effects_background_off_option">Yoqilmagan</string>
+    <string name="qs_desktop_effects_camera_framing_label">Kamerani freymlash</string>
+    <string name="qs_desktop_effects_dialog_done_button">Tayyor</string>
+    <string name="qs_desktop_effects_dialog_title">Video chat effektlari</string>
+    <string name="qs_desktop_effects_face_retouch_label">Yuzni retushlash</string>
+    <string name="qs_desktop_effects_label">Video chat</string>
+    <string name="qs_desktop_effects_portrait_relight_label">Yoritish darajasini yaxshilash</string>
+    <string name="qs_desktop_effects_studio_mic_label">Studiyaviy mikrofon</string>
+    <string name="reverse_charging_device_name_text">Boshqa Pixel</string>
+    <string name="reverse_charging_device_providing_charge_text">%1$s quvvatlamoqda (%2$s)</string>
+    <string name="reverse_charging_on_notification_title">Quvvat ulashish yoniq</string>
+    <string name="reverse_charging_title">Quvvat ulashish</string>
+    <string name="saver_confirmation_dialog_dismiss_text">Bekor qilish</string>
+    <string name="saver_confirmation_dialog_subtitle">Foydalanish rejimini tanlang</string>
+    <string name="saver_confirmation_dialog_summary_extreme_mode">Yuqorida roʻyxatga kiritilgan barcha oʻzgartirishlarni oʻz ichiga oladi. Shuningdek, muhim boʻlmagan ilovalar va ularning bildirishnomalarini pauza qiladi.</string>
+    <string name="saver_confirmation_dialog_summary_standard_mode">Vizual effektlar va fondagi faollikni cheklaydi. Agar allaqachon yoqilmagan boʻlsa, tungi mavzuni yoqadi.</string>
+    <string name="saver_confirmation_dialog_title">Quvvat tejashga xush kelibsiz</string>
+    <string name="saver_confirmation_dialog_title_extreme_mode">Batareyani qattiq tejash</string>
+    <string name="saver_confirmation_dialog_title_standard_mode">Standart quvvat tejash</string>
+    <string name="screen_protector_absent_message">Ekran himoyasi jildi ishlatmasangiz, ekran himoyasi rejimini faolsizlantiring.</string>
+    <string name="screen_protector_disable_notification">Bildirishnomani faolsizlantirish</string>
+    <string name="screen_protector_go_to_settings">Sozlamalarni ochish</string>
+    <string name="screen_protector_got_it">OK</string>
+    <string name="screen_protector_mode_title">Ekran himoyasi rejimi</string>
+    <string name="screen_protector_present_message">Ekran himoyasi jildi ishlatsangiz, ekran himoyasi rejimini yoqing.</string>
+    <string name="screen_protector_v2_absent_message">Ekran himoyasi boʻlmaganida endi bu funksiya tasodifiy teginishlardan saqlanishga yordam beradi</string>
+    <string name="screen_protector_v2_absent_title">Oshirilgan sezgirlik faolsizlantirilsinmi?</string>
+    <string name="screen_protector_v2_present_message">Yaxshiroq tajriba uchun ekran himoyasidan foydalanganda sensor sezgirligini avtomatik optimallashtirish</string>
+    <string name="screen_protector_v2_present_title">Moslashuvchan sensor yoqilsinmi?</string>
+    <string name="screenshot_view_description">Skrinshotni ochish</string>
+    <string name="severe_battery_notification_switch_text">Batareyani qattiq tejash rejimiga almashilsinmi? \n\nBunda barcha keraksiz ilovalar va ularning bildirishnomalari pauza qilinadi</string>
+    <string name="severe_battery_notification_text">Batareyani qattiq tejash rejimini yoqish. Barcha asosiy boʻlmagan ilovalar pauza qilinadi.</string>
+    <string name="severe_battery_notification_title">Batareya quvvati %s qoldi</string>
+    <string name="severe_low_battery_dialog_switch_action_text">Almashish</string>
+    <string name="shutdown_confirmation_dialog_cancel">Bekor qilish</string>
+    <string name="shutdown_confirmation_dialog_confirm">Oʻchirish</string>
+    <string name="shutdown_confirmation_dialog_description">Sovigandan keyin uni qayta yoqishingiz kerak boʻladi.</string>
+    <string name="shutdown_confirmation_dialog_title">Telefon oʻchirilsinmi?</string>
+    <string name="shutdown_mode_screen_description">Telefoningiz sovishi uchun vaqtincha quvvat tejash rejimida olindi. Sovishi bilan ishlatish mumkin.</string>
+    <string name="shutdown_mode_screen_shutdown_button_text">Oʻchirish</string>
+    <string name="shutdown_mode_screen_title">Telefoningiz juda issiq</string>
+    <string name="squeeze_invocation_prompt">Assistentni ishga tushirish uchun telefonni siqing</string>
+    <string name="stylus_charging_text_percentage">Stilus batareyasi: %s</string>
+    <string name="stylus_turn_on_bluetooth_notification_text">Stilusning barcha imkoniyatlaridan foydalanish uchun Bluetooth aloqasini yoqing</string>
+    <string name="stylus_turn_on_bluetooth_notification_title">Stilusni ulang</string>
+    <string name="temp_defender_notify_des">Batareya uzoq muddat qizib ketgan. Batareya soviganidan keyin odatiy tarzda quvvatlanishda davom etadi</string>
+    <string name="temp_defender_notify_title">Batareyani himoyalash uchun quvvatlash cheklandi</string>
+    <string name="thermometer_label">Termometr</string>
+    <string name="too_hot_label">Pixel juda qizib ketdi</string>
+    <string name="undo_action_sounddose">Bekor qilish</string>
+    <string name="volume_panel_clear_calling_title">Tiniq ovoz</string>
+    <string name="volume_panel_device_settings_title">Qurilma sozlamalari</string>
+    <string name="wireless_charging_label">Simsiz quvvat olmoqda</string>
+    <string name="wireless_charging_notification_text">Simsiz quvvatlash simli quvvatlashdan koʻra koʻproq quvvat sarflashi mumkin. Elektr quvvati va vaqtni tejash uchun simli quvvatlagichni ulang.</string>
+    <string name="wireless_charging_notification_title">Simsiz quvvat olmoqda</string>
+</resources>

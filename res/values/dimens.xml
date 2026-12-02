@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <dimen name="ambient_indication_extended_container_non_text_width">212dp</dimen>
+    <dimen name="ambient_indication_extended_text_container_end_padding">14dp</dimen>
+    <dimen name="ambient_indication_extended_text_container_start_padding_collapsed">2dp</dimen>
+    <dimen name="ambient_indication_extended_text_container_start_padding_expanded">16dp</dimen>
+    <dimen name="ambient_indication_first_recognition_animation_translation_y">21.5dp</dimen>
+    <dimen name="ambient_indication_icon_size">20dp</dimen>
+    <dimen name="ambient_indication_note_icon_size">14dp</dimen>
+    <dimen name="ambient_indication_song_change_animation_translation_y">21.5dp</dimen>
+    <dimen name="ambient_indication_song_searching_animation_translation_y">12dp</dimen>
+    <dimen name="assist_prompt_rise_distance">31dp</dimen>
+    <dimen name="assist_prompt_start_height">11dp</dimen>
+
+    <!-- Quick Tap Target Request Dialog -->
+    <dimen name="columbus_target_request_dialog_bottom_padding">18dp</dimen>
+
+    <dimen name="columbus_target_request_dialog_button_background_radius">18dp</dimen>
+    <dimen name="columbus_target_request_dialog_button_background_vertical_insets">6dp</dimen>
+    <dimen name="columbus_target_request_dialog_button_height">48dp</dimen>
+    <dimen name="columbus_target_request_dialog_button_to_button_space">8dp</dimen>
+    <dimen name="columbus_target_request_dialog_content_line_height">20sp</dimen>
+    <dimen name="columbus_target_request_dialog_content_text_size">14sp</dimen>
+    <dimen name="columbus_target_request_dialog_content_to_button_space">32dp</dimen>
+    <dimen name="columbus_target_request_dialog_end_padding">24dp</dimen>
+    <dimen name="columbus_target_request_dialog_icon_size">32dp</dimen>
+    <dimen name="columbus_target_request_dialog_icon_to_title_space">16dp</dimen>
+    <dimen name="columbus_target_request_dialog_start_padding">24dp</dimen>
+    <dimen name="columbus_target_request_dialog_title_line_height">32sp</dimen>
+    <dimen name="columbus_target_request_dialog_title_text_size">24sp</dimen>
+    <dimen name="columbus_target_request_dialog_title_to_content_space">16dp</dimen>
+    <dimen name="columbus_target_request_dialog_top_padding">24dp</dimen>
+    <dimen name="dock_logo_min_size">48dp</dimen>
+    <dimen name="dock_photo_diff">48dp</dimen>
+    <dimen name="dock_promo_padding">48dp</dimen>
+    <dimen name="dock_top_logo_padding">8dp</dimen>
+    <dimen name="dream_cast_icon_dimen">16dp</dimen>
+    <dimen name="dream_cast_icon_inset_dimen">2dp</dimen>
+    <dimen name="dream_cast_icon_padding">4dp</dimen>
+    <dimen name="dream_cast_name_text_size">16sp</dimen>
+    <item name="elmyra_progress_alpha" format="float" type="dimen">0.35</item>
+    <item name="elmyra_progress_detect_threshold" format="float" type="dimen">0.5</item>
+    <item name="elmyra_progress_report_threshold" format="float" type="dimen">0.55</item>
+    <item name="elmyra_screen_off_adjustment" format="float" type="dimen">-0.1</item>
+    <dimen name="enhanced_smartspace_text_size_medium">16sp</dimen>
+    <dimen name="opa_diamond_translation">16dp</dimen>
+    <dimen name="opa_disabled_home_diameter">@dimen/navigation_icon_size</dimen>
+    <dimen name="opa_dot_diam">10dp</dimen>
+    <dimen name="opa_line_x_trans_bg">30dp</dimen>
+    <dimen name="opa_line_x_trans_ry">15dp</dimen>
+    <dimen name="opa_line_y_translation">16dp</dimen>
+    <dimen name="opa_lockscreen_canned_bg">29dp</dimen>
+    <dimen name="opa_lockscreen_canned_ry">13dp</dimen>
+    <dimen name="opa_lockscreen_padding_bottom">20dp</dimen>
+    <dimen name="opa_lockscreen_translation_bg">21dp</dimen>
+    <dimen name="opa_lockscreen_translation_ry">7dp</dimen>
+    <dimen name="scrim_touchable_height">132dp</dimen>
+    <dimen name="settings_gear_margin">30dp</dimen>
+    <dimen name="settings_gear_touch_target_size">48dp</dimen>
+    <dimen name="shutdown_mode_screen_description_text_size">16sp</dimen>
+    <dimen name="shutdown_mode_screen_shutdown_button_text_size">14sp</dimen>
+    <dimen name="shutdown_mode_screen_title_text_size">24sp</dimen>
+    <dimen name="swipe_arrow_height">48dp</dimen>
+    <dimen name="swipe_arrow_width">48dp</dimen>
+    <dimen name="transcription_space_bottom_margin">73dp</dimen>
+    <dimen name="transcription_text_size">16sp</dimen>
+    <dimen name="weather_dream_complication_icon_dimen">36dp</dimen>
+    <dimen name="weather_dream_complication_icon_inset">1dp</dimen>
+    <dimen name="weather_dream_complication_text_descent_extra_padding">1dp</dimen>
+    <dimen name="weather_dream_overlay_complication_line_height">52dp</dimen>
+    <dimen name="weather_dream_overlay_complication_text_size">45dp</dimen>
+</resources>

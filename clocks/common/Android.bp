@@ -1,0 +1,30 @@
+//
+// SPDX-FileCopyrightText: 2025 The Android Open Source Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_library {
+    name: "SystemUIClocks-CoreLib",
+
+    srcs: ["src/**/*.kt"],
+    resource_dirs: ["res"],
+    use_resource_processor: true,
+
+    kotlincflags: ["-Xjvm-default=all"],
+
+    libs: [
+        "SystemUIPluginLib",
+    ],
+    static_libs: [
+        "SystemUIClocks-CommonLib",
+        "monet",
+    ],
+
+    min_sdk_version: "current",
+
+    optimize: {
+        proguard_flags_files: ["proguard_clocks.flags"],
+        included_proguard_flags_files: [":sysui_proguard_common_and_kotlin"],
+        export_proguard_flags_files: true,
+    },
+}

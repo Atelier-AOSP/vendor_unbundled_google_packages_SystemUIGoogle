@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">See aitab pikendada aku eluiga, kui telefon jäetakse liiga kauaks laadima</string>
+    <string name="dwell_defender_notify_des" product="tablet">See aitab pikendada aku eluiga, kui tahvelarvuti jäetakse liiga kauaks laadima</string>
+    <string name="extreme_low_battery_notification_text" product="default">Kui telefoni varsti ei laeta, siis lülitub see välja</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Kui tahvelarvutit varsti ei laeta, siis lülitub see välja</string>
+    <string name="incompatible_charging_notify_des" product="default">Teie telefoni võidakse laadida aeglaselt või üldse mitte. Kiiremaks laadimiseks kasutage soovitatavat kaablit ja adapterit.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Teie tahvelarvutit võidakse laadida aeglaselt või üldse mitte. Kiiremaks laadimiseks kasutage soovitatavat kaablit ja adapterit.</string>
+</resources>

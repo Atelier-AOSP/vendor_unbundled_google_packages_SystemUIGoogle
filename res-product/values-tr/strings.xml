@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Bu, telefonunuz çok uzun süre şarjda kaldığında pil kullanım ömrünün uzamasına yardımcı olur</string>
+    <string name="dwell_defender_notify_des" product="tablet">Bu, tabletiniz çok uzun süre şarjda kaldığında pil kullanım ömrünün uzamasına yardımcı olur</string>
+    <string name="extreme_low_battery_notification_text" product="default">Kısa bir süre içinde şarj edilmezse telefonunuz kapanacak</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Kısa bir süre içinde şarj edilmezse tabletiniz kapanacak</string>
+    <string name="incompatible_charging_notify_des" product="default">Telefonunuz yavaş şarj oluyor veya hiç şarj olmuyor olabilir. Daha hızlı şarj için önerilen bir kablo ve adaptör kullanın.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Tabletiniz yavaş şarj oluyor veya hiç şarj olmuyor olabilir. Daha hızlı şarj için önerilen bir kablo ve adaptör kullanın.</string>
+</resources>

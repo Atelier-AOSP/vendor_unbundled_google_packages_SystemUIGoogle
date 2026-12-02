@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2025 The Android Open Source Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="digital_clock_metro_name">සංක්‍රාන්ති ඩිජිටල්</string>
+    <string name="digital_clock_metro_description">ඩිජිටල් සංක්‍රාන්ති ඔරලෝසුව</string>
+</resources>

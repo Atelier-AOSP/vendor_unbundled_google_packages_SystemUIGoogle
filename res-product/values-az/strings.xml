@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Bu, telefon uzun müddət şarj edildikdə batareya ömrünü uzatmağa kömək edir</string>
+    <string name="dwell_defender_notify_des" product="tablet">Bu, planşet uzun müddət şarj edildikdə batareya ömrünü uzatmağa kömək edir</string>
+    <string name="extreme_low_battery_notification_text" product="default">Tezliklə şarj edilməsə, telefon sönəcək</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Tezliklə şarj edilməsə, planşet sönəcək</string>
+    <string name="incompatible_charging_notify_des" product="default">Telefon asta şarj edilə, yaxud şarj edilməyə bilər. Sürətli şarj üçün tövsiyə edilən kabel və adapter istifadə edin.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Planşet asta şarj edilə, yaxud şarj edilməyə bilər. Sürətli şarj üçün tövsiyə edilən kabel və adapter istifadə edin.</string>
+</resources>

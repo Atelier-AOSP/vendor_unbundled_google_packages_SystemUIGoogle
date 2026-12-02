@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="accessibility_action_expand">Utöka</string>
+    <string name="accessibility_assistant_poodle">Röstsökning</string>
+    <string name="accessibility_next_alarm">Nästa alarm är kl. %s</string>
+    <string name="accessibility_now_playing_container_recognition_result_content_description">Låten har identifierats. %1$s, %2$s.</string>
+    <string name="accessibility_now_playing_container_song_searching_content_description">Identifierar låt</string>
+    <string name="accessibility_now_playing_like_icon">Ta bort från Favoriter</string>
+    <string name="accessibility_now_playing_play_icon">Spela upp i standardmusikspelare</string>
+    <string name="accessibility_now_playing_unlike_icon">Lägg till i Favoriter</string>
+    <string name="accessibility_settings_gear">Inställningar för Pixel Stand</string>
+    <string name="adaptive_charging_notify_des">Batteriet är fulladdat kl. %1$s. Laddas kontinuerligt för att förlänga batteriets livslängd.</string>
+    <string name="adaptive_charging_notify_title">Smart laddning har aktiverats</string>
+    <string name="adaptive_charging_notify_turn_off_once">Stäng av en gång</string>
+    <string name="adaptive_charging_time_estimate">%1$s • Smart laddning • Fulladdat kl. %2$s</string>
+    <string name="assistant_scrim_label">Lyssnar, tryck för att avbryta</string>
+    <string name="battery_health_notify_learn_more">Läs mer</string>
+    <string name="battery_management_action">Se antal cykler</string>
+    <string name="battery_replacement_early_notify_des">Batteriet har nått 375 laddningscykler. På grund av ett potentiellt problem med överhettning av batteriet minskar batterikapaciteten och laddningsprestandan när batteriet når 400 laddningscykler. Vi rekommenderar att du byter ut batteriet. Läs mer om tillgängliga supportalternativ på &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
+    <string name="battery_replacement_notify_des">På grund av ett potentiellt problem med överhettning av batteriet har batterikapaciteten och laddningsprestandan minskat. Vi rekommenderar att du byter ut batteriet. Läs mer om tillgängliga supportalternativ på &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
+    <string name="battery_replacement_notify_title">Batteribyte rekommenderas</string>
+    <string name="charge_limit_discovery_notification_enable_button">Aktivera nu</string>
+    <string name="charge_limit_discovery_notification_text">Testa att aktivera begränsningsfunktionen på 80 % för att skydda batterihälsan och batteriets livslängd. Du kan hantera detta i inställningarna.</string>
+    <string name="charge_limit_discovery_notification_title">Skydda batteriet under laddning</string>
+    <string name="charging_reverse_text">Delar batteri</string>
+    <string name="columbus_bouncer_message">Lås upp för att slutföra snabbtryck</string>
+    <string name="columbus_target_request_dialog_allow">Tillåt</string>
+    <string name="columbus_target_request_dialog_deny">Tillåt inte</string>
+    <string name="columbus_target_request_dialog_summary">Öppna %1$s genom att trycka snabbt två gånger på baksidan av telefonen. Du kan när som helst ändra detta i inställningarna.</string>
+    <string name="columbus_target_request_dialog_title">Vill du tillåta att %1$s öppnas med snabbtryck?</string>
+    <string name="defender_notify_resume_charge">Ladda ändå</string>
+    <string name="defender_notify_title">Skydda ditt batteri</string>
+    <string name="defender_post_notify_des">För att förlänga batteriets livslängd begränsades laddningen från %1$s till %2$s</string>
+    <string name="defender_post_notify_title">Laddningen begränsades för att skydda batteriet</string>
+    <string name="dock_a11y_action_show_photo_text">Visa fotoram</string>
+    <string name="dock_defender_first_run_des">För att förlänga batteriets livslängd har laddningen pausats vid 90 % medan surfplattan är dockad. Öppna inställningarna när som helst för att åsidosätta detta.</string>
+    <string name="dock_defender_first_run_settings">Inställningar</string>
+    <string name="dock_defender_first_run_title">Laddningen har pausats för att skydda batteriet</string>
+    <string name="dock_photo_preview_text">Fotoram startas …</string>
+    <string name="dock_promo_text">Svep åt vänster för fotoram</string>
+    <string name="dream_cast_complication_description">Castnamn, %1$s</string>
+    <string name="dwell_defender_notify_title">Laddningen har pausats för att skydda batteriet</string>
+    <string name="extreme_low_battery_notification_title">Mycket låg batterinivå</string>
+    <string name="face_reenroll_dialog_confirm">Konfigurera</string>
+    <string name="handle_invocation_prompt">Svep och prata</string>
+    <string name="home_controls_tile_title">Home</string>
+    <string name="incompatible_charging_learn_more">Läs mer</string>
+    <string name="incompatible_charging_notify_title">Kontrollera laddningstillbehöret</string>
+    <string name="keyguard_indication_charging_time_charge_limit">%2$s • Har laddats klart kl. %1$s</string>
+    <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Laddas klart om %1$s</string>
+    <string name="keyguard_indication_charging_time_dock_v2">%2$s • Fulladdat kl. %1$s</string>
+    <string name="keyguard_indication_charging_time_fast_v2">%2$s • Snabbladdning • Fulladdat kl. %1$s</string>
+    <string name="keyguard_indication_charging_time_reach_charge_limit">%1$s • har laddats</string>
+    <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Fulladdat kl. %1$s</string>
+    <string name="keyguard_indication_charging_time_v2">%2$s • Fulladdat kl. %1$s</string>
+    <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Fulladdat kl. %1$s</string>
+    <string name="keyguard_plugged_in_charging_fast_v2">%s • Snabbladdning</string>
+    <string name="keyguard_plugged_in_charging_slowly_v2">%s • Laddas</string>
+    <string name="keyguard_plugged_in_dock_v2">%s • Laddas</string>
+    <string name="keyguard_plugged_in_v2">%s • Laddas</string>
+    <string name="keyguard_plugged_in_wireless_v2">%s • Laddas</string>
+    <string name="learnmore_action_sounddose">Läs mer</string>
+    <string name="low_battery_label">Låg batterinivå</string>
+    <string name="low_battery_notification_text">Förläng batteritiden genom att aktivera batterisparläget</string>
+    <string name="low_battery_notification_text_ebs">Aktivera effektivare batterisparläge för att förlänga batteritiden</string>
+    <string name="low_battery_notification_title">%s av batteriet återstår</string>
+    <string name="now_playing_label">Nu spelas</string>
+
+    <string name="post_shutdown_mode_dialog_description">"Telefonen har svalnat och fungerar som vanligt igen.
+
+Telefonen kan bli för varm om du
+\t• utför batterikrävande aktiviteter som video, spel och navigering
+\t• laddar ned eller laddar upp stora filer
+\t• utsätter den för direkt solljus."</string>
+
+    <string name="post_shutdown_mode_dialog_learn_more_button_text">Läs mer</string>
+    <string name="post_shutdown_mode_dialog_title">Telefonen var i energisparläge på grund av värme</string>
+    <string name="pulsar_enabled_notification_text">Pixel hjälper nu till att hantera batteriets hälsa och prestanda på lång sikt. Du kan inaktivera detta i inställningarna.</string>
+    <string name="pulsar_enabled_notification_title">Hjälp med batterihälsan har aktiverats</string>
+    <string name="pulsar_reminder_notification_text">Aktivera hjälp med batterihälsa för att hantera batteriets hälsa och prestanda på lång sikt</string>
+    <string name="pulsar_reminder_notification_title">Hjälp med batterihälsa är inaktiverat</string>
+    <string name="qs_desktop_effects_background_full_blur_option">Full oskärpa</string>
+    <string name="qs_desktop_effects_background_label">Bakgrund</string>
+    <string name="qs_desktop_effects_background_light_blur_option">Lätt oskärpa</string>
+    <string name="qs_desktop_effects_background_off_option">Av</string>
+    <string name="qs_desktop_effects_camera_framing_label">Inramning</string>
+    <string name="qs_desktop_effects_dialog_done_button">Klar</string>
+    <string name="qs_desktop_effects_dialog_title">Effekter för videochatt</string>
+    <string name="qs_desktop_effects_face_retouch_label">Förbättra porträtt</string>
+    <string name="qs_desktop_effects_label">Videochatt</string>
+    <string name="qs_desktop_effects_portrait_relight_label">Bättre ljus</string>
+    <string name="qs_desktop_effects_studio_mic_label">Studiomikrofon</string>
+    <string name="reverse_charging_device_name_text">En annan Pixel</string>
+    <string name="reverse_charging_device_providing_charge_text">%1$s används för att ladda (%2$s)</string>
+    <string name="reverse_charging_on_notification_title">Batteridelning är på</string>
+    <string name="reverse_charging_title">Batteridelning</string>
+    <string name="saver_confirmation_dialog_dismiss_text">Avbryt</string>
+    <string name="saver_confirmation_dialog_subtitle">Välj vilket läge du vill använda</string>
+    <string name="saver_confirmation_dialog_summary_extreme_mode">Omfattar alla ändringar som anges ovan. Appar som inte är viktiga och deras aviseringar pausas också.</string>
+    <string name="saver_confirmation_dialog_summary_standard_mode">Begränsar visuella effekter och aktivitet i bakgrunden. Mörkt tema aktiveras om det inte redan är på.</string>
+    <string name="saver_confirmation_dialog_title">Välkommen till Batterisparläge</string>
+    <string name="saver_confirmation_dialog_title_extreme_mode">Effektivare batterisparläge</string>
+    <string name="saver_confirmation_dialog_title_standard_mode">Standardbatterisparläge</string>
+    <string name="screen_protector_absent_message">Inaktivera skärmskyddsläget för bättre tryckrespons när inget skärmskydd används.</string>
+    <string name="screen_protector_disable_notification">Inaktivera avisering</string>
+    <string name="screen_protector_go_to_settings">Öppna inställningar</string>
+    <string name="screen_protector_got_it">OK</string>
+    <string name="screen_protector_mode_title">Skärmskyddsläge</string>
+    <string name="screen_protector_present_message">Aktivera skärmskyddsläget för bättre tryckrespons när skärmskydd används.</string>
+    <string name="screen_protector_v2_absent_message">Detta hjälper dig att undvika att trycka av misstag nu när du är utan skärmskydd</string>
+    <string name="screen_protector_v2_absent_title">Vill du inaktivera ökad känslighet?</string>
+    <string name="screen_protector_v2_present_message">Optimera tryckkänsligheten automatiskt när du använder skärmskydd för att förbättra upplevelsen</string>
+    <string name="screen_protector_v2_present_title">Vill du aktivera smart tryck?</string>
+    <string name="screenshot_view_description">Visa skärmbild</string>
+    <string name="severe_battery_notification_switch_text">Vill du byta till effektivare batterisparläge? \n\nDetta pausar alla appar som inte är viktiga och deras aviseringar</string>
+    <string name="severe_battery_notification_text">Aktivera det effektivare batterisparläget. Detta pausar alla appar som inte är viktiga</string>
+    <string name="severe_battery_notification_title">%s av batteriet återstår</string>
+    <string name="severe_low_battery_dialog_switch_action_text">Byt</string>
+    <string name="shutdown_confirmation_dialog_cancel">Avbryt</string>
+    <string name="shutdown_confirmation_dialog_confirm">Stäng av</string>
+    <string name="shutdown_confirmation_dialog_description">När den har svalnat måste du slå på den igen.</string>
+    <string name="shutdown_confirmation_dialog_title">Vill du stänga av telefonen?</string>
+    <string name="shutdown_mode_screen_description">Telefonen är tillfälligt i energisparläge för att svalna. Den kan användas igen när den har svalnat.</string>
+    <string name="shutdown_mode_screen_shutdown_button_text">Stäng av</string>
+    <string name="shutdown_mode_screen_title">Telefonen är för varm</string>
+    <string name="squeeze_invocation_prompt">Kläm och prata</string>
+    <string name="stylus_charging_text_percentage">E-pennans batteri: %s</string>
+    <string name="stylus_turn_on_bluetooth_notification_text">Få ut så mycket som möjligt av e-pennan genom att aktivera Bluetooth</string>
+    <string name="stylus_turn_on_bluetooth_notification_title">Anslut e-pennan</string>
+    <string name="temp_defender_notify_des">Batteriet var varmt under en längre tid. Normal laddning återupptas när batteriet har svalnat ytterligare.</string>
+    <string name="temp_defender_notify_title">Laddningen begränsas för att skydda batteriet</string>
+    <string name="thermometer_label">Termometer</string>
+    <string name="too_hot_label">Pixel är för varm</string>
+    <string name="undo_action_sounddose">Ångra</string>
+    <string name="volume_panel_clear_calling_title">Klart samtalsljud</string>
+    <string name="volume_panel_device_settings_title">Enhetsinställningar</string>
+    <string name="wireless_charging_label">Laddas trådlöst</string>
+    <string name="wireless_charging_notification_text">Trådlös laddning kan dra mer ström än laddning med kabel. Prova att byta till en laddningskabel för att spara el och tid.</string>
+    <string name="wireless_charging_notification_title">Laddas trådlöst</string>
+</resources>

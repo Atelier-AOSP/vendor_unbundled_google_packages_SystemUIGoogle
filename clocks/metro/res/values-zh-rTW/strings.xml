@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2025 The Android Open Source Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="digital_clock_metro_name">傳輸 (數位)</string>
+    <string name="digital_clock_metro_description">數位傳輸時鐘</string>
+</resources>

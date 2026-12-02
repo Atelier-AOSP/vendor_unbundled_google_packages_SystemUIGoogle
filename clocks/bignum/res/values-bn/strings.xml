@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2025 The Android Open Source Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="analog_clock_bignum_name">BigNum অন্যালগ</string>
+    <string name="analog_clock_bignum_description">অ্যানালগ বোল্ড ফন্ট</string>
+</resources>

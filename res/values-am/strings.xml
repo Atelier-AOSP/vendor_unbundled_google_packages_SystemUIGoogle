@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="accessibility_action_expand">ዘርጋ</string>
+    <string name="accessibility_assistant_poodle">የድምፅ ፍለጋ</string>
+    <string name="accessibility_next_alarm">%s ላይ ቀጣዩ ማንቂያ</string>
+    <string name="accessibility_now_playing_container_recognition_result_content_description">የተለየ ዘፈን። %1$s፣ %2$s።</string>
+    <string name="accessibility_now_playing_container_song_searching_content_description">ዘፈንን በመለየት ላይ</string>
+    <string name="accessibility_now_playing_like_icon">ከተወዳጆች አስወግድ</string>
+    <string name="accessibility_now_playing_play_icon">ነባሪ የሙዚቃ ማጫወቻ ላይ አጫውት</string>
+    <string name="accessibility_now_playing_unlike_icon">ወደ ተወዳጆች አክል</string>
+    <string name="accessibility_settings_gear">የPixel Stand ቅንብሮች</string>
+    <string name="adaptive_charging_notify_des">ባትሪ እስከ %1$s ድረስ ይሞላል። የባትሪ የዕድሜ ዘመንን ለማራዘም ያለማቋረጥ ኃይል በመሙላት ላይ።</string>
+    <string name="adaptive_charging_notify_title">ተስማሚ ኃይል መሙላት በርቷል</string>
+    <string name="adaptive_charging_notify_turn_off_once">አንዴ አጥፋ</string>
+    <string name="adaptive_charging_time_estimate">%1$s • ተስማሚ የኃይል መሙላት • እስከ %2$s ድረስ ይሞላል</string>
+    <string name="assistant_scrim_label">በማዳመጥ ላይ፣ ለመሰረዝ መታ ያድርጉ</string>
+    <string name="battery_health_notify_learn_more">የበለጠ መረዳት</string>
+    <string name="battery_management_action">የዑደት ቁጥርን ይመልከቱ</string>
+    <string name="battery_replacement_early_notify_des">ባትሪዎ 375 የኃይል መሙያ ዑደቶች ላይ ነው። የባትሪ ግለት ችግር ሊሆን በሚችል ምክንያት ባትሪዎ 400 የኃይል መሙያ ዑደቶች ላይ ሲደርስ የባትሪ አቅም እና የኃይል መሙላት አፈጻጸም ይቀንሳል እና የባትሪ መተካት ይመከራል። የድጋፍ አማራጮች ይገኛሉ፣ ተጨማሪ መረጃ ለማግኘት &lt;u>g.co/pixel/6abattery&lt;/u> ይጎብኙ።</string>
+    <string name="battery_replacement_notify_des">የባትሪ ግለት ችግር ሊሆን በሚችል ምክንያት የባትሪ አቅም እና የኃይል መሙላት አፈጻጸም ይቀንሳል እና የባትሪ መተካት ይመከራል። የድጋፍ አማራጮች ይገኛሉ፣ ተጨማሪ መረጃ ለማግኘት &lt;u>g.co/pixel/6abattery&lt;/u> ይጎብኙ።</string>
+    <string name="battery_replacement_notify_title">ባትሪውን መተካት ይመከራል</string>
+    <string name="charge_limit_discovery_notification_enable_button">አሁን ያንቁ</string>
+    <string name="charge_limit_discovery_notification_text">የባትሪ ጤናን እና የህይወት ዘመንን ለመጠበቅ የ80% ገደብ ባህሪን ለማብራት ይሞክሩ። ይህን በማንኛውም ጊዜ በቅንብሮች ውስጥ ማስተዳደር ይችላሉ</string>
+    <string name="charge_limit_discovery_notification_title">ኃይል በሚሞላበት ጊዜ ባትሪዎን ይጠብቁ</string>
+    <string name="charging_reverse_text">ባትሪን በማጋራት ላይ</string>
+    <string name="columbus_bouncer_message">በፍጥነት መታ ማድረግን ለማጠናቀቅ ይክፈቱ</string>
+    <string name="columbus_target_request_dialog_allow">ፍቀድ</string>
+    <string name="columbus_target_request_dialog_deny">አትፍቀድ</string>
+    <string name="columbus_target_request_dialog_summary">%1$sን ለመክፈት የስልክዎን ጀርባ ሁለት ጊዜ መታ ያድርጉ። ይህን በማንኛውም ጊዜ በቅንብሮች ውስጥ መቀየር ይችላሉ።</string>
+    <string name="columbus_target_request_dialog_title">ፈጣን መታ ማድረግ %1$sን እንዲከፍት ይፈቀድለት?</string>
+    <string name="defender_notify_resume_charge">ለማንኛውም ኃይል ሙላ</string>
+    <string name="defender_notify_title">ባትሪዎን በመጠበቅ ላይ</string>
+    <string name="defender_post_notify_des">የባትሪ የዕድሜ ዘመንን ለማራዘም ለማገዝ፣ ኃይል መሙላት ከ%1$s ወደ %2$s ተገድቧል</string>
+    <string name="defender_post_notify_title">ኃይል መሙላት ባትሪን ለመጠበቅ ተገድቧል</string>
+    <string name="dock_a11y_action_show_photo_text">የፎቶ ክፈፍ አሳይ</string>
+    <string name="dock_defender_first_run_des">የባትሪ የዕድሜ ዘመንን ለማራዘም ለማገዝ፣ ጡባዊዎ በተሰካበት ጊዜ ኃይል መሙላት በ90% ላይ በይቆይ ላይ ይሆናል። ለመሻር በማንኛውም ጊዜ ወደ ቅንብሮች ይሂዱ።</string>
+    <string name="dock_defender_first_run_settings">ቅንብሮች</string>
+    <string name="dock_defender_first_run_title">ባትሪን ለመጠበቅ ኃይል መሙላት በይቆይ ላይ</string>
+    <string name="dock_photo_preview_text">የፎቶ ክፈፍ በመጀመር ላይ...</string>
+    <string name="dock_promo_text">ለፎቶ ክፈፍ በጣት ወደ ግራ ይጥረጉ</string>
+    <string name="dream_cast_complication_description">የCast ስም፣ %1$s</string>
+    <string name="dwell_defender_notify_title">ባትሪን ለመጠበቅ ኃይል መሙላት በይቆይ ላይ</string>
+    <string name="extreme_low_battery_notification_title">በጣም ዝቅተኛ ባትሪ</string>
+    <string name="face_reenroll_dialog_confirm">አዋቅር</string>
+    <string name="handle_invocation_prompt">ለመናገር በጣት ጠረግ ያድርጉ</string>
+    <string name="home_controls_tile_title">Home</string>
+    <string name="incompatible_charging_learn_more">የበለጠ ለመረዳት</string>
+    <string name="incompatible_charging_notify_title">የኃይል መሙላት መለዋወጫን ይፈትሹ</string>
+    <string name="keyguard_indication_charging_time_charge_limit">%2$s • %1$s ላይ ኃይል መሙላት ተጠናቅቋል</string>
+    <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • %1$s ውስጥ ኃይል መሙላት ተጠናቅቋል</string>
+    <string name="keyguard_indication_charging_time_dock_v2">%2$s • እስከ %1$s ድረስ ሙሉ ለሙሉ ይሞላል</string>
+    <string name="keyguard_indication_charging_time_fast_v2">%2$s • ፈጣን መሙያ • እስከ %1$s ድረስ ይሞላል</string>
+    <string name="keyguard_indication_charging_time_reach_charge_limit">%1$s • ኃይል መሙላት ተጠናቅቋል</string>
+    <string name="keyguard_indication_charging_time_slowly_v2">%2$s • እስከ %1$s ድረስ ሙሉ ለሙሉ ይሞላል</string>
+    <string name="keyguard_indication_charging_time_v2">%2$s • እስከ %1$s ድረስ ሙሉ ለሙሉ ይሞላል</string>
+    <string name="keyguard_indication_charging_time_wireless_v2">%2$s • እስከ %1$s ድረስ ሙሉ ለሙሉ ይሞላል</string>
+    <string name="keyguard_plugged_in_charging_fast_v2">%s • ፈጣን መሙያ</string>
+    <string name="keyguard_plugged_in_charging_slowly_v2">%s • ኃይል በመሙላት ላይ</string>
+    <string name="keyguard_plugged_in_dock_v2">%s • ኃይል በመሙላት ላይ</string>
+    <string name="keyguard_plugged_in_v2">%s • ኃይል በመሙላት ላይ</string>
+    <string name="keyguard_plugged_in_wireless_v2">%s • ኃይል በመሙላት ላይ</string>
+    <string name="learnmore_action_sounddose">የበለጠ ለመረዳት</string>
+    <string name="low_battery_label">ዝቅተኛ ባትሪ</string>
+    <string name="low_battery_notification_text">የባትሪ ዕድሜን ለማራዘም የባትሪ ኃይል ቆጣቢን ያብሩ</string>
+    <string name="low_battery_notification_text_ebs">የባትሪ ዕድሜን ለማራዘም ከፍተኛ ባትሪ ቆጣቢን ያብሩ</string>
+    <string name="low_battery_notification_title">%s ባትሪ ቀርቷል</string>
+    <string name="now_playing_label">አሁን በመጫወት ላይ</string>
+
+    <string name="post_shutdown_mode_dialog_description">"ስልክዎ ቀዝቀዟል እና እንደገና በመደበኛ መልኩ እያሄደ ነው።
+
+ስልክዎ የሚከተሉትን ሲሆን በጣም ሙቀት ያለው ሊሆን ይችላል፦
+\t• እንደ ቪድዮ፣ ጨዋታ እና አሰሳ ያሉ ባትሪ በጣም የሚጠቀሙ መተግበሪያዎችን ሲጠቀም
+\t• ትልቅ ፋይሎችን ሲያወርዱ ወይም ሲሰቅሉ
+\t• በቀጥታ ፀሐይ ላይ ሲሆን"</string>
+
+    <string name="post_shutdown_mode_dialog_learn_more_button_text">የበለጠ ለመረዳት</string>
+    <string name="post_shutdown_mode_dialog_title">ስልክዎ በሙቀት ምክንያት በዝቅተኛ ኃይል ሁነታ ውስጥ ነበር</string>
+    <string name="pulsar_enabled_notification_text">Pixel አሁን የባትሪዎን የረዥም ጊዜ ጤና እና አፈጻጸም ለማስተዳደር እያገዘዎት ነው። ይህን በቅንብሮች ውስጥ ሊያጠፉት ይችላሉ።</string>
+    <string name="pulsar_enabled_notification_title">የባትሪ ጤና ረዳት በርቷል</string>
+    <string name="pulsar_reminder_notification_text">የባትሪዎን የረዥም ጊዜ ጤና እና አፈጻጸም ለማስተዳደር የባትሪ ጤና ረዳትን ያብሩ</string>
+    <string name="pulsar_reminder_notification_title">የባትሪ ጤና ረዳት ጠፍቷል</string>
+    <string name="qs_desktop_effects_background_full_blur_option">ሙሉ ብዥታ</string>
+    <string name="qs_desktop_effects_background_label">ዳራ</string>
+    <string name="qs_desktop_effects_background_light_blur_option">ፈዘዝ ያለ ብዥታ</string>
+    <string name="qs_desktop_effects_background_off_option">ጠፍቷል</string>
+    <string name="qs_desktop_effects_camera_framing_label">የካሜራ በክፈፍ ውስጥ መክተት</string>
+    <string name="qs_desktop_effects_dialog_done_button">ተከናውኗል</string>
+    <string name="qs_desktop_effects_dialog_title">የቪድዮ ውይይት ተጽዕኖዎች</string>
+    <string name="qs_desktop_effects_face_retouch_label">የቁም ፎቶ ማሳመሪያ</string>
+    <string name="qs_desktop_effects_label">የቪድዮ ውይይት</string>
+    <string name="qs_desktop_effects_portrait_relight_label">ብርሃን አሻሽል</string>
+    <string name="qs_desktop_effects_studio_mic_label">የስቱዲዮ-ቅጥ ማይክሮፎን</string>
+    <string name="reverse_charging_device_name_text">ሌላ Pixel</string>
+    <string name="reverse_charging_device_providing_charge_text">%1$s ኃይልን በማቅረብ ላይ ነው (%2$s)</string>
+    <string name="reverse_charging_on_notification_title">ባትሪን ማጋራት በርቷል</string>
+    <string name="reverse_charging_title">ባትሪ አጋራ</string>
+    <string name="saver_confirmation_dialog_dismiss_text">ይቅር</string>
+    <string name="saver_confirmation_dialog_subtitle">ለመጠቀም ሁነታውን ይምረጡ</string>
+    <string name="saver_confirmation_dialog_summary_extreme_mode">ከላይ የተዘረዘሩትን ሁሉንም ለውጦች ያካትታል። እንዲሁም መሠረታዊ ያልሆኑ መተግበሪያዎችን እና ማሳወቂያዎቻቸውን ባሉበት ያቆማል።</string>
+    <string name="saver_confirmation_dialog_summary_standard_mode">የሚታዩ ነገሮች ተጽዕኖዎች እና የዳራ እንቅስቃሴን ይገድባል። ጠቆር ያለ ገጽታ ቀድሞውኑ ካልበራ ያበራዋል።</string>
+    <string name="saver_confirmation_dialog_title">ወደ የባትሪ ኃይል ቆጣቢ እንኳን ደህና መጡ</string>
+    <string name="saver_confirmation_dialog_title_extreme_mode">ከፍተኛ ባትሪ ቆጣቢ</string>
+    <string name="saver_confirmation_dialog_title_standard_mode">መደበኛ የባትሪ ኃይል ቆጣቢ</string>
+    <string name="screen_protector_absent_message">የማያ ገፅ መከላከያ ሁነታን ማሰናከል የማያ ገፅ መከላከያ ጥቅም ላይ ሳይውል ሲቀር ንክኪን ያሻሽላል።</string>
+    <string name="screen_protector_disable_notification">ማሳወቂያን አቦዝን</string>
+    <string name="screen_protector_go_to_settings">ወደ ቅንብሮች ሂድ</string>
+    <string name="screen_protector_got_it">ገባኝ</string>
+    <string name="screen_protector_mode_title">የማያ ገፅ መከላከያ ሁነታ</string>
+    <string name="screen_protector_present_message">የማያ ገፅ መከላከያን ማንቃት የማያ ገፅ መከላከያን በሚጠቀሙ ጊዜ ንክኪን ያሻሽላል።</string>
+    <string name="screen_protector_v2_absent_message">ይህ አሁን የማያ ገፅ መከላከያ ከሌለዎት ያልታሰበባቸው መንካቶችን ለማስቀረት ያግዛል</string>
+    <string name="screen_protector_v2_absent_title">ከፍ ያለ ስሜታዊነት ይጥፋ?</string>
+    <string name="screen_protector_v2_present_message">ለተሻለ ተሞክሮ የማያ ገፅ መከላከያ ሲጠቀሙ የመነካካት ስሜትን በራስ-ሰር ያትቡ</string>
+    <string name="screen_protector_v2_present_title">የሚለምደዉ ንክኪ ይብራ?</string>
+    <string name="screenshot_view_description">ቅጽበታዊ ገፅ እይታን አሳይ</string>
+    <string name="severe_battery_notification_switch_text">ወደ ከፍተኛ ባትሪ ቆጣቢ ይቀየር? \n\nይህ ሁሉንም መሠረታዊ ያልሆኑ መተግበሪያዎችን እና ማሳወቂያዎቻቸውን ባሉበት ያቆማል</string>
+    <string name="severe_battery_notification_text">ከፍተኛ ባትሪ ቆጣቢን ያቡሩ። ይህ ሁሉንም መሠረታዊ ያልሆኑ መተግበሪያዎችን ባሉበት ያቆማል</string>
+    <string name="severe_battery_notification_title">%s ባትሪ ቀርቷል</string>
+    <string name="severe_low_battery_dialog_switch_action_text">ቀይር</string>
+    <string name="shutdown_confirmation_dialog_cancel">ይቅር</string>
+    <string name="shutdown_confirmation_dialog_confirm">ኃይል አጥፋ</string>
+    <string name="shutdown_confirmation_dialog_description">አንዴ ከቀዘቀዘ በኋላ እሱን መልሰው ማብራት ያስፈልግዎታል።</string>
+    <string name="shutdown_confirmation_dialog_title">የስልክ ኃይል ይጥፋ?</string>
+    <string name="shutdown_mode_screen_description">ስልክዎ ለመቀዝቀዝ በጊዜያዊነት በዝቅተኛ ኃይል ሁነታ ውስጥ ነው። አንዴ ከቀዘቀዘ በኋላ እንደገና ለመጠቀም ዝግጁ ይሆናል።</string>
+    <string name="shutdown_mode_screen_shutdown_button_text">ኃይል አጥፋ</string>
+    <string name="shutdown_mode_screen_title">ስልክዎ በጣም ሞቋል።</string>
+    <string name="squeeze_invocation_prompt">ለመናገር ጨመቅ ያድርጉ</string>
+    <string name="stylus_charging_text_percentage">የብሮስፌ ባትሪ %s</string>
+    <string name="stylus_turn_on_bluetooth_notification_text">ከእርስዎ ብሮስፌ ምርጡን ለማግኘት ብሉቱዝ ያብሩ</string>
+    <string name="stylus_turn_on_bluetooth_notification_title">ብሮስፌዎን ያገናኙ</string>
+    <string name="temp_defender_notify_des">ባትሪዎ ለረጅም ጊዜ ሞቅ ያለ ነበር። መደበኛ ኃይል መሙላት ባትሪዎ በኋላ ላይ ከቀዘቀዘ በኋላ ከቆመበት ይቀጥላል</string>
+    <string name="temp_defender_notify_title">ኃይል መሙላት ባትሪን ለመጠበቅ ተገድቧል</string>
+    <string name="thermometer_label">ቴርሞሜትር</string>
+    <string name="too_hot_label">Pixel በጣም ግሏል</string>
+    <string name="undo_action_sounddose">ቀልብስ</string>
+    <string name="volume_panel_clear_calling_title">ግልፅ ጥሪ</string>
+    <string name="volume_panel_device_settings_title">የመሣሪያ ቅንብሮች</string>
+    <string name="wireless_charging_label">በገመድ አልባ ሃይል በመሙላት ላይ</string>
+    <string name="wireless_charging_notification_text">የሽቦ አልባ ኃይል መሙያ ከባለገመድ ኃይል መሙያ የበለጠ ኃይል ሊጠቀም ይችላል። ኤሌክትሪክን እና ጊዜን ለመቆጠብ ወደ ባለገመድ ኃይል መሙያ ለመቀየር ይሞክሩ።</string>
+    <string name="wireless_charging_notification_title">በሽቦ አልባ ኃይል በመሙላት ላይ</string>
+</resources>

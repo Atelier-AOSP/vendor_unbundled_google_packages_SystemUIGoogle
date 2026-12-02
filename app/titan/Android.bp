@@ -1,0 +1,39 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_library {
+    name: "sysuig_titan",
+    srcs: [
+        "src/**/*.java",
+        "src/**/*.kt",
+    ],
+    use_resource_processor: true,
+    libs: [
+        "keepanno-annotations",
+    ],
+    kotlincflags: [
+        "-Xjvm-default=all",
+        "-opt-in=kotlinx.coroutines.ExperimentalCoroutinesApi",
+        "-P plugin:androidx.compose.compiler.plugins.kotlin:sourceInformation=true",
+    ],
+    plugins: [
+        "androidx.room_room-compiler-plugin",
+        "dagger2-compiler",
+    ],
+    static_libs: [
+        // Stock SystemUITitan ships sysuig_phone too: the tablet component extends
+        // SysUIGoogleSysUIComponent and includes SystemUIGoogleModule.
+        "sysuig_phone",
+        "sysuig_monolith",
+        "com.android.systemui.bundle.phone_dagger",
+        "dagger2",
+    ],
+    enable_ksp: true,
+    annotation_processor_flags: [
+        "dagger.fastInit=enabled",
+        "dagger.explicitBindingConflictsWithInject=ERROR",
+        "dagger.strictMultibindingValidation=enabled",
+        "dagger.useBindingGraphFix=ENABLED",
+    ],
+}

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="accessibility_action_expand">הרחבה</string>
+    <string name="accessibility_assistant_poodle">חיפוש קולי</string>
+    <string name="accessibility_next_alarm">השעון המעורר הבא ב-%s</string>
+    <string name="accessibility_now_playing_container_recognition_result_content_description">השיר זוהה. %1$s, ‏%2$s.</string>
+    <string name="accessibility_now_playing_container_song_searching_content_description">מתבצע זיהוי של השיר</string>
+    <string name="accessibility_now_playing_like_icon">הסרה מהמועדפים</string>
+    <string name="accessibility_now_playing_play_icon">הפעלה בנגן המוזיקה שמוגדר כברירת מחדל</string>
+    <string name="accessibility_now_playing_unlike_icon">הוספה למועדפים</string>
+    <string name="accessibility_settings_gear">הגדרות Pixel Stand</string>
+    <string name="adaptive_charging_notify_des">הסוללה תיטען במלואה עד %1$s. מתבצעת טעינה אחידה כדי להאריך את משך חיי הסוללה.</string>
+    <string name="adaptive_charging_notify_title">הטעינה הדינמית מופעלת</string>
+    <string name="adaptive_charging_notify_turn_off_once">השבתה פעם אחת</string>
+    <string name="adaptive_charging_time_estimate">‫%1$s • טעינה דינמית • טעינה מלאה עד %2$s</string>
+    <string name="assistant_scrim_label">ההאזנה מתבצעת, יש ללחוץ כדי לבטל</string>
+    <string name="battery_health_notify_learn_more">מידע נוסף</string>
+    <string name="battery_management_action">למספר מחזורי הטעינה</string>
+    <string name="battery_replacement_early_notify_des">‏הסוללה שלך עברה 375 מחזורי טעינה. עלולה להיווצר בעיה של התחממות יתר של הסוללה. לכן, אחרי 400 מחזורי טעינה, קיבולת הסוללה מצטמצמת וקצב הטעינה איטי יותר. בשלב הזה מומלץ להחליף את הסוללה. יש אפשרויות תמיכה. מידע נוסף זמין בכתובת &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
+    <string name="battery_replacement_notify_des">‏עלולה להיווצר בעיה של התחממות יתר של הסוללה. לכן, קיבולת הסוללה מצומצמת וקצב הטעינה איטי יותר. מומלץ להחליף את הסוללה. יש אפשרויות תמיכה. מידע נוסף זמין בכתובת &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
+    <string name="battery_replacement_notify_title">מומלץ להחליף את הסוללה</string>
+    <string name="charge_limit_discovery_notification_enable_button">להפעלה</string>
+    <string name="charge_limit_discovery_notification_text">מומלץ להפעיל את תכונת ההגבלה ל-80% כדי להגן על תקינות הסוללה ועל תוחלת החיים שלה. אפשר לנהל את זה ב\'הגדרות\' בכל שלב</string>
+    <string name="charge_limit_discovery_notification_title">הגנה על הסוללה בזמן הטעינה</string>
+    <string name="charging_reverse_text">הסוללה משותפת</string>
+    <string name="columbus_bouncer_message">כדי להשלים את הלחיצה המהירה, צריך לבטל את הנעילה</string>
+    <string name="columbus_target_request_dialog_allow">אישור</string>
+    <string name="columbus_target_request_dialog_deny">אין אישור</string>
+    <string name="columbus_target_request_dialog_summary">כדי לפתוח את %1$s, לוחצים פעמיים על גב הטלפון. תמיד אפשר לשנות זאת ב\'הגדרות\'.</string>
+    <string name="columbus_target_request_dialog_title">להשתמש בלחיצה מהירה כדי לפתוח את %1$s?</string>
+    <string name="defender_notify_resume_charge">אני רוצה להטעין בכל זאת</string>
+    <string name="defender_notify_title">הגנה על הסוללה</string>
+    <string name="defender_post_notify_des">כדי להאריך את משך חיי הסוללה, הטעינה הוגבלה מהשעה %1$s עד השעה %2$s</string>
+    <string name="defender_post_notify_title">הטעינה הוגבלה כדי להגן על הסוללה</string>
+    <string name="dock_a11y_action_show_photo_text">הצגת האלבום הדיגיטלי</string>
+    <string name="dock_defender_first_run_des">"כדי לשפר את משך חיי הסוללה, הטעינה מושהית כשהסוללה מגיעה ל-90% בזמן שהטבאלט באביזר העגינה. אפשר לעבור ל'הגדרות' בכל שלב כדי לשנות מברירת המחדל."</string>
+    <string name="dock_defender_first_run_settings">הגדרות</string>
+    <string name="dock_defender_first_run_title">הטעינה הושהתה כדי להגן על הסוללה</string>
+    <string name="dock_photo_preview_text">הפעלת האלבום הדיגיטלי מתחילה…</string>
+    <string name="dock_promo_text">כדי להציג את האלבום הדיגיטלי, יש להחליק שמאלה</string>
+    <string name="dream_cast_complication_description">‏השם של הפעלת ה-Cast‏, %1$s</string>
+    <string name="dwell_defender_notify_title">הטעינה הושהתה כדי להגן על הסוללה</string>
+    <string name="extreme_low_battery_notification_title">הסוללה חלשה מאוד</string>
+    <string name="face_reenroll_dialog_confirm">הגדרה</string>
+    <string name="handle_invocation_prompt">אפשר להחליק ואז לדבר</string>
+    <string name="home_controls_tile_title">Home</string>
+    <string name="incompatible_charging_learn_more">מידע נוסף</string>
+    <string name="incompatible_charging_notify_title">בדיקה של אביזר הטעינה</string>
+    <string name="keyguard_indication_charging_time_charge_limit">‫%2$s • טעינה מלאה עד %1$s</string>
+    <string name="keyguard_indication_charging_time_charge_limit_v1">‫%2$s • הטעינה תסתיים בעוד %1$s</string>
+    <string name="keyguard_indication_charging_time_dock_v2">‫%2$s • טעינה מלאה עד %1$s</string>
+    <string name="keyguard_indication_charging_time_fast_v2">‫%2$s • טעינה מהירה • טעינה מלאה עד %1$s</string>
+    <string name="keyguard_indication_charging_time_reach_charge_limit">‫%1$s • הטעינה הסתיימה</string>
+    <string name="keyguard_indication_charging_time_slowly_v2">‫%2$s • טעינה מלאה עד %1$s</string>
+    <string name="keyguard_indication_charging_time_v2">‫%2$s • טעינה מלאה עד %1$s</string>
+    <string name="keyguard_indication_charging_time_wireless_v2">‫%2$s • טעינה מלאה עד %1$s</string>
+    <string name="keyguard_plugged_in_charging_fast_v2">‫%s • טעינה מהירה</string>
+    <string name="keyguard_plugged_in_charging_slowly_v2">‫%s • בטעינה</string>
+    <string name="keyguard_plugged_in_dock_v2">‫%s • בטעינה</string>
+    <string name="keyguard_plugged_in_v2">‫%s • בטעינה</string>
+    <string name="keyguard_plugged_in_wireless_v2">‫%s • בטעינה</string>
+    <string name="learnmore_action_sounddose">מידע נוסף</string>
+    <string name="low_battery_label">הסוללה חלשה</string>
+    <string name="low_battery_notification_text">כדי להאריך את חיי הסוללה, צריך להפעיל את האפשרות \'חיסכון בסוללה\'</string>
+    <string name="low_battery_notification_text_ebs">ניתן להפעיל את \'חיסכון משמעותי בסוללה\' כדי להאריך את חיי הסוללה</string>
+    <string name="low_battery_notification_title">%s נותרו בסוללה</string>
+    <string name="now_playing_label">מה שומעים?</string>
+
+    <string name="post_shutdown_mode_dialog_description">"הוא כבר התקרר ועכשיו הכול פועל כרגיל.
+
+סיבות להתחממות יתר:
+\t• משתמשים בו לפעילויות שמכבידות על הסוללה, כמו צפייה בסרטונים, גיימינג וניווט
+\t• מורידים או מעלים קבצים גדולים
+\t• הוא חשוף לאור שמש ישיר"</string>
+
+    <string name="post_shutdown_mode_dialog_learn_more_button_text">מידע נוסף</string>
+    <string name="post_shutdown_mode_dialog_title">הטלפון התחמם ולכן עבר למצב חיסכון בסוללה</string>
+    <string name="pulsar_enabled_notification_text">‏עכשיו Pixel עוזר לך לשמור על התקינות והביצועים של הסוללה לאורך זמן. אפשר להשבית את התכונה הזו בהגדרות.</string>
+    <string name="pulsar_enabled_notification_title">הסיוע לתקינות הסוללה פועל</string>
+    <string name="pulsar_reminder_notification_text">כדי לשמור על התקינות והביצועים של הסוללה לאורך זמן, צריך להפעיל את התכונה \"עזרה בנושא תקינות הסוללה\".</string>
+    <string name="pulsar_reminder_notification_title">התכונה \"עזרה בנושא תקינות הסוללה\" מושבתת</string>
+    <string name="qs_desktop_effects_background_full_blur_option">טשטוש מלא</string>
+    <string name="qs_desktop_effects_background_label">רקע</string>
+    <string name="qs_desktop_effects_background_light_blur_option">טשטוש עדין</string>
+    <string name="qs_desktop_effects_background_off_option">מושבת</string>
+    <string name="qs_desktop_effects_camera_framing_label">מרכוז המצלמה</string>
+    <string name="qs_desktop_effects_dialog_done_button">סיום</string>
+    <string name="qs_desktop_effects_dialog_title">"אפקטים לווידאו צ'אט"</string>
+    <string name="qs_desktop_effects_face_retouch_label">שיפור המראה של הפנים</string>
+    <string name="qs_desktop_effects_label">"וידאו צ'אט"</string>
+    <string name="qs_desktop_effects_portrait_relight_label">תאורה משופרת</string>
+    <string name="qs_desktop_effects_studio_mic_label">מיקרופון בסגנון אולפן</string>
+    <string name="reverse_charging_device_name_text">‏מכשיר Pixel אחר</string>
+    <string name="reverse_charging_device_providing_charge_text">%1$s מספק טעינה מהסוללה (%2$s)</string>
+    <string name="reverse_charging_on_notification_title">שיתוף הסוללה פועל</string>
+    <string name="reverse_charging_title">שיתוף סוללה</string>
+    <string name="saver_confirmation_dialog_dismiss_text">ביטול</string>
+    <string name="saver_confirmation_dialog_subtitle">בחירת המצב לשימוש</string>
+    <string name="saver_confirmation_dialog_summary_extreme_mode">כל השינויים שרשומים למעלה, וגם השהיית אפליקציות לא חיוניות וההתראות שלהן.</string>
+    <string name="saver_confirmation_dialog_summary_standard_mode">האפקטים הוויזואליים והפעילות ברקע יוגבלו. העיצוב הכהה יופעל.</string>
+    <string name="saver_confirmation_dialog_title">נעים להכיר: מצב חיסכון בסוללה</string>
+    <string name="saver_confirmation_dialog_title_extreme_mode">חיסכון משמעותי בסוללה</string>
+    <string name="saver_confirmation_dialog_title_standard_mode">חיסכון סטנדרטי בסוללה</string>
+    <string name="screen_protector_absent_message">השבתת מצב מגן מסך משפרת את הרגישות למגע כשאין על המסך מגן.</string>
+    <string name="screen_protector_disable_notification">השבתת ההתראה</string>
+    <string name="screen_protector_go_to_settings">מעבר להגדרות</string>
+    <string name="screen_protector_got_it">הבנתי</string>
+    <string name="screen_protector_mode_title">מצב מגן מסך</string>
+    <string name="screen_protector_present_message">הפעלת מצב מגן מסך משפרת את הרגישות למגע כשיש על המסך מגן.</string>
+    <string name="screen_protector_v2_absent_message">עכשיו כשאין מגן מסך, זאת דרך טובה למנוע זיהוי של מגע מקרי</string>
+    <string name="screen_protector_v2_absent_title">להשבית את הרגישות המוגברת?</string>
+    <string name="screen_protector_v2_present_message">המערכת תתאים אוטומטית את רגישות המגע לחוויה טובה יותר כשמשתמשים במגן מסך</string>
+    <string name="screen_protector_v2_present_title">להפעיל את הרגישות הדינמית למגע?</string>
+    <string name="screenshot_view_description">צפייה בצילום מסך</string>
+    <string name="severe_battery_notification_switch_text">לעבור למצב \'חיסכון משמעותי בסוללה\'? \n\nהפעולה הזו תשהה את כל האפליקציות הלא חיוניות ואת ההתראות שלהן</string>
+    <string name="severe_battery_notification_text">הפעלת המצב \'חיסכון משמעותי בסוללה\'. הפעולה הזו תשהה את כל האפליקציות הלא חיוניות</string>
+    <string name="severe_battery_notification_title">%s נותרו בסוללה</string>
+    <string name="severe_low_battery_dialog_switch_action_text">מעבר</string>
+    <string name="shutdown_confirmation_dialog_cancel">ביטול</string>
+    <string name="shutdown_confirmation_dialog_confirm">כיבוי</string>
+    <string name="shutdown_confirmation_dialog_description">אחרי שהמכשיר יתקרר, יהיה צריך להפעיל אותו מחדש.</string>
+    <string name="shutdown_confirmation_dialog_title">לכבות את הטלפון?</string>
+    <string name="shutdown_mode_screen_description">הטלפון עבר זמנית למצב חיסכון בסוללה כדי להתקרר. הוא יהיה מוכן לשימוש כשהוא יתקרר.</string>
+    <string name="shutdown_mode_screen_shutdown_button_text">כיבוי</string>
+    <string name="shutdown_mode_screen_title">הטלפון חם מדי</string>
+    <string name="squeeze_invocation_prompt">יש ללחוץ משני צדי המכשיר כדי לדבר</string>
+    <string name="stylus_charging_text_percentage">רמת הטעינה בסוללה של הסטיילוס: %s</string>
+    <string name="stylus_turn_on_bluetooth_notification_text">‏כדי להפיק את המקסימום מהסטיילוס, צריך להפעיל Bluetooth</string>
+    <string name="stylus_turn_on_bluetooth_notification_title">חיבור הסטיילוס</string>
+    <string name="temp_defender_notify_des">הסוללה הייתה חמה במשך זמן רב. הטעינה הרגילה תתחדש כשהסוללה תתקרר עוד יותר</string>
+    <string name="temp_defender_notify_title">הטעינה מוגבלת כדי להגן על הסוללה</string>
+    <string name="thermometer_label">מדחום</string>
+    <string name="too_hot_label">‏מכשיר ה-Pixel התחמם יותר מדי</string>
+    <string name="undo_action_sounddose">ביטול</string>
+    <string name="volume_panel_clear_calling_title">שיחה בלי רעשי רקע</string>
+    <string name="volume_panel_device_settings_title">הגדרות המכשיר</string>
+    <string name="wireless_charging_label">טעינה אלחוטית</string>
+    <string name="wireless_charging_notification_text">טעינה אלחוטית עשויה לצרוך יותר חשמל מאשר טעינה חוטית. כדי לחסוך בחשמל ובזמן, כדאי להחליף למטען חוטי.</string>
+    <string name="wireless_charging_notification_title">טעינה אלחוטית</string>
+</resources>

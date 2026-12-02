@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">ეს ხელს უწყობს ბატარეის ხანგრძლივობას მაშინ, როდესაც ტელეფონს დიდი ხნით ტოვებთ დასატენად</string>
+    <string name="dwell_defender_notify_des" product="tablet">ეს ხელს უწყობს ბატარეის ხანგრძლივობას მაშინ, როდესაც ტაბლეტს დიდი ხნით ტოვებთ დასატენად</string>
+    <string name="extreme_low_battery_notification_text" product="default">თუ დროულად არ დატენით, თქვენი ტელეფონი მალე გამოირთვება</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">თუ დროულად არ დატენით, თქვენი ტაბლეტი მალე გამოირთვება</string>
+    <string name="incompatible_charging_notify_des" product="default">თქვენი ტელეფონი შესაძლოა ნელა ან საერთოდ არ იმუხტებოდეს. უფრო სწრაფად დატენვისთვის გამოიყენეთ რეკომენდებული კაბელი და ადაპტერი.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">თქვენი ტაბლეტი შესაძლოა ნელა ან საერთოდ არ იმუხტებოდეს. უფრო სწრაფად დატენვისთვის გამოიყენეთ რეკომენდებული კაბელი და ადაპტერი.</string>
+</resources>

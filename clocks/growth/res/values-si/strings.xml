@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2025 The Android Open Source Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="digital_clock_growth_name">ග්‍රෝව්ත් ඩිජිටල්</string>
+    <string name="digital_clock_growth_description">ඩිජිටල් කටහන් කැපීම</string>
+</resources>

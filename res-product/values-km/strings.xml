@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">ពេលទុកឱ្យទូរសព្ទរបស់អ្នកសាកថ្មយូរពេក ការធ្វើបែបនេះជួយបង្កើនអាយុកាលថ្ម</string>
+    <string name="dwell_defender_notify_des" product="tablet">ពេលទុកឱ្យថេប្លេតរបស់អ្នកសាកថ្មយូរពេក ការធ្វើបែបនេះជួយបង្កើនអាយុកាលថ្ម</string>
+    <string name="extreme_low_battery_notification_text" product="default">ទូរសព្ទ​របស់អ្នក​នឹង​បិទ ប្រសិនបើមិនសាកថ្មឧបករណ៍នេះឱ្យបានឆាប់ទេ</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">ថេប្លេតរបស់អ្នកនឹងបិទ ប្រសិនបើមិនសាកថ្មឧបករណ៍នេះឱ្យបានឆាប់ទេ</string>
+    <string name="incompatible_charging_notify_des" product="default">ទូរសព្ទរបស់អ្នកអាចនឹងសាកថ្មយឺត ឬមិនសាក។ សម្រាប់ការសាកថ្មរហ័ស សូមប្រើខ្សែ និងអាដាប់ទ័រតាមការណែនាំ។</string>
+    <string name="incompatible_charging_notify_des" product="tablet">ថេប្លេតរបស់អ្នកអាចនឹងសាកថ្មយឺត ឬមិនសាក។ សម្រាប់ការសាកថ្មរហ័ស សូមប្រើខ្សែ និងអាដាប់ទ័រតាមការណែនាំ។</string>
+</resources>

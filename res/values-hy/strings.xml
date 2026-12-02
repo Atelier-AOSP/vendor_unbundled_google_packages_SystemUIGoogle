@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="accessibility_action_expand">Ծավալել</string>
+    <string name="accessibility_assistant_poodle">Ձայնային որոնում</string>
+    <string name="accessibility_next_alarm">Հաջորդ զարթուցիչը՝ %s</string>
+    <string name="accessibility_now_playing_container_recognition_result_content_description">Երգը նույնականացվել է։ %1$s, %2$s։</string>
+    <string name="accessibility_now_playing_container_song_searching_content_description">Երգի նույնականացում</string>
+    <string name="accessibility_now_playing_like_icon">Հեռացնել ընտրանուց</string>
+    <string name="accessibility_now_playing_play_icon">Նվագարկել կանխադրված երաժշտական նվագարկիչում</string>
+    <string name="accessibility_now_playing_unlike_icon">Ավելացնել ընտրանիում</string>
+    <string name="accessibility_settings_gear">Pixel Stand – կարգավորումներ</string>
+    <string name="adaptive_charging_notify_des">Լիցքավորումը կավարտվի %1$s։ Այն դանդաղ է ընթանում՝ մարտկոցի աշխատաժամանակը երկարացնելու համար։</string>
+    <string name="adaptive_charging_notify_title">Հարմարվող լիցքավորումը միացված է</string>
+    <string name="adaptive_charging_notify_turn_off_once">Անջատել մեկ անգամ</string>
+    <string name="adaptive_charging_time_estimate">%1$s • Հարմարվող լիցքավորում • Կավարտվի %2$s</string>
+    <string name="assistant_scrim_label">Օգնականը լսում է։ Հպեք՝ չեղարկելու համար։</string>
+    <string name="battery_health_notify_learn_more">Իմանալ ավելին</string>
+    <string name="battery_management_action">Տեսնել ցիկլերի քանակը</string>
+    <string name="battery_replacement_early_notify_des">Ձեր մարտկոցը լիցքավորման 375 ցիկլ է անցել։ Երբ ցիկլերի քանակը հասնի 400-ի, մարտկոցը կարող է սկսել գերտաքանալ, ուստի դրա տարողունակությունը և լիցքավորման արդյունավետությունը կնվազեցվեն։ Խորհուրդ ենք տալիս փոխարինել մարտկոցը։ Կան աջակցման տարբերակներ։ Լրացուցիչ տեղեկությունների համար անցեք &lt;u>g.co/pixel/6abattery&lt;/u> էջ։</string>
+    <string name="battery_replacement_notify_des">Մարտկոցի տարողունակությունը և լիցքավորման արդյունավետությունը նվազեցվել են գերտաքացման հնարավոր խնդրի պատճառով։ Խորհուրդ ենք տալիս փոխարինել մարտկոցը։ Կան աջակցման տարբերակներ։ Լրացուցիչ տեղեկությունների համար անցեք &lt;u>g.co/pixel/6abattery&lt;/u> էջ։</string>
+    <string name="battery_replacement_notify_title">Խորհուրդ է տրվում փոխարինել մարտկոցը</string>
+    <string name="charge_limit_discovery_notification_enable_button">Միացնել հիմա</string>
+    <string name="charge_limit_discovery_notification_text">Փորձեք միացնել 80%-ով սահմանափակման գործառույթը՝ մարտկոցի վիճակը բարելավելու և աշխատաժամանակը երկարացնելու համար։ Սա կարող եք ցանկացած ժամանակ փոխել կարգավորումներում</string>
+    <string name="charge_limit_discovery_notification_title">Պաշտպանեք մարտկոցը լիցքավորման ժամանակ</string>
+    <string name="charging_reverse_text">Մարտկոցի լիցքի փոխանցում</string>
+    <string name="columbus_bouncer_message">Արագ հպումը կատարելու համար ապակողպեք էկրանը</string>
+    <string name="columbus_target_request_dialog_allow">Թույլատրել</string>
+    <string name="columbus_target_request_dialog_deny">Չթույլատրել</string>
+    <string name="columbus_target_request_dialog_summary">Կրկնակի հպեք հեռախոսի հետևի կողմին՝ %1$s հավելվածը բացելու համար։ Այս գործառույթը ցանկացած ժամանակ կարող եք փոփոխել Կարգավորումներում։</string>
+    <string name="columbus_target_request_dialog_title">Թույլատրե՞լ, որ %1$s հավելվածը բացվի կարճ հպումով</string>
+    <string name="defender_notify_resume_charge">Լիցքավորել</string>
+    <string name="defender_notify_title">Մարտկոցի պաշտպանություն</string>
+    <string name="defender_post_notify_des">Մարտկոցի աշխատաժամանակը երկարացնելու համար լիցքավորումը սահմանափակվել է՝ %1$s – %2$s</string>
+    <string name="defender_post_notify_title">Լիցքավորումը սահմանափակել է՝ մարտկոցը պաշտպանելու համար</string>
+    <string name="dock_a11y_action_show_photo_text">Ցուցադրել ֆոտոշրջանակը</string>
+    <string name="dock_defender_first_run_des">Մարտկոցի աշխատաժամանակը երկարացնելու համար լիցքավորումը դադարեցվում է 90% մակարդակում, քանի դեռ պլանշետը դոկ-կայանում է: Այս պարամետրը ցանկացած ժամանակ կարող եք փոխել Կարգավորումներում։</string>
+    <string name="dock_defender_first_run_settings">Կարգավորումներ</string>
+    <string name="dock_defender_first_run_title">Լիցքավորումը դադարեցվել է՝ մարտկոցը պաշտպանելու համար</string>
+    <string name="dock_photo_preview_text">Ֆոտոշրջանակը գործարկվում է…</string>
+    <string name="dock_promo_text">Էկրանի վրա մատը սահեցրեք ձախ՝ ֆոտոշրջանակը կիրառելու համար</string>
+    <string name="dream_cast_complication_description">Հեռարձակման անվանումը, %1$s</string>
+    <string name="dwell_defender_notify_title">Լիցքավորումը դադարեցվել է՝ մարտկոցը պաշտպանելու համար</string>
+    <string name="extreme_low_battery_notification_title">Մարտկոցի լիցքը շատ ցածր է</string>
+    <string name="face_reenroll_dialog_confirm">Կարգավորել</string>
+    <string name="handle_invocation_prompt">Մատը սահեցրեք և խոսեք</string>
+    <string name="home_controls_tile_title">Home</string>
+    <string name="incompatible_charging_learn_more">Իմանալ ավելին</string>
+    <string name="incompatible_charging_notify_title">Ստուգեք լիցքավորիչը</string>
+    <string name="keyguard_indication_charging_time_charge_limit">%2$s • Լիցքավորումը կավարտվի %1$s</string>
+    <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Լիցքավորումը կավարտվի %1$s հետո</string>
+    <string name="keyguard_indication_charging_time_dock_v2">%2$s • Ամբողջովին կլիցքավորվի մինչև %1$s</string>
+    <string name="keyguard_indication_charging_time_fast_v2">%2$s • Արագ լիցքավորում • Ամբողջովին կլիցքավորվի մինչև %1$s</string>
+    <string name="keyguard_indication_charging_time_reach_charge_limit">%1$s • Լիցքավորումն ավարտված է</string>
+    <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Ամբողջովին կլիցքավորվի մինչև %1$s</string>
+    <string name="keyguard_indication_charging_time_v2">%2$s • Ամբողջովին կլիցքավորվի մինչև %1$s</string>
+    <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Ամբողջովին կլիցքավորվի մինչև %1$s</string>
+    <string name="keyguard_plugged_in_charging_fast_v2">%s • Արագ լիցքավորում</string>
+    <string name="keyguard_plugged_in_charging_slowly_v2">%s • Լիցքավորում</string>
+    <string name="keyguard_plugged_in_dock_v2">%s • Լիցքավորում</string>
+    <string name="keyguard_plugged_in_v2">%s • Լիցքավորում</string>
+    <string name="keyguard_plugged_in_wireless_v2">%s • Լիցքավորում</string>
+    <string name="learnmore_action_sounddose">Իմանալ ավելին</string>
+    <string name="low_battery_label">Մարտկոցի լիցքը քիչ է</string>
+    <string name="low_battery_notification_text">Միացրեք Մարտկոցի տնտեսումը՝ մարտկոցի աշխատաժամանակը երկարացնելու համար</string>
+    <string name="low_battery_notification_text_ebs">Միացրեք մարտկոցի առավելագույն տնտեսումը՝ դրա աշխատաժամանակը երկարացնելու համար</string>
+    <string name="low_battery_notification_title">Մնացել է %s մարտկոցի լիցք</string>
+    <string name="now_playing_label">Այժմ հնչում է</string>
+
+    <string name="post_shutdown_mode_dialog_description">"Հեռախոսը հովացել է և նորից նորմալ աշխատում է։
+
+Գերտաքացման պատճառ կարող են լինել՝
+\t• Էներգատար գործողությունները, օրինակ՝ տեսանյութեր դիտելը, խաղ խաղալը կամ նավիգացիայից օգտվելը
+\t• Մեծ ֆայլեր ներբեռնելը կամ վերբեռնելը
+\t• Արևի ուղիղ ճառագայթների տակ գտնվելը"</string>
+
+    <string name="post_shutdown_mode_dialog_learn_more_button_text">Իմանալ ավելին</string>
+    <string name="post_shutdown_mode_dialog_title">Գերտաքացման պատճառով հեռախոսը էներգախնայողության ռեժիմում էր</string>
+    <string name="pulsar_enabled_notification_text">Pixel-ն այժմ օգնում է երկարաժամկետ կտրվածքով կառավարել մարտկոցի վիճակը և արդյունավետությունը։ Դուք կարող եք անջատել այս գործառույթը Կարգավորումներում։</string>
+    <string name="pulsar_enabled_notification_title">Մարտկոցի վիճակի վերահսկումը միացված է</string>
+    <string name="pulsar_reminder_notification_text">Միացրեք մարտկոցի վիճակի վերահսկումը, որպեսզի օգնեք երկարաժամկետ կտրվածքով կառավարել մարտկոցի վիճակը և արդյունավետությունը</string>
+    <string name="pulsar_reminder_notification_title">Մարտկոցի վիճակի վերահսկումն անջատված է</string>
+    <string name="qs_desktop_effects_background_full_blur_option">Լրիվ շաղում</string>
+    <string name="qs_desktop_effects_background_label">Ֆոն</string>
+    <string name="qs_desktop_effects_background_light_blur_option">Թույլ շաղում</string>
+    <string name="qs_desktop_effects_background_off_option">Անջատված է</string>
+    <string name="qs_desktop_effects_camera_framing_label">Կադրավորում</string>
+    <string name="qs_desktop_effects_dialog_done_button">Պատրաստ է</string>
+    <string name="qs_desktop_effects_dialog_title">Տեսազրույցի էֆեկտներ</string>
+    <string name="qs_desktop_effects_face_retouch_label">Դիմանկարի ռետուշ</string>
+    <string name="qs_desktop_effects_label">Տեսազրույց</string>
+    <string name="qs_desktop_effects_portrait_relight_label">Բարելավված լուսավորություն</string>
+    <string name="qs_desktop_effects_studio_mic_label">Ձայնագրման ստուդիայի խոսափող</string>
+    <string name="reverse_charging_device_name_text">Այլ Pixel սարք</string>
+    <string name="reverse_charging_device_providing_charge_text">%1$s-ը փոխանցում է իր լիցքը (%2$s)</string>
+    <string name="reverse_charging_on_notification_title">Մարտկոցի լիցքի փոխանցումը միացված է</string>
+    <string name="reverse_charging_title">Մարտկոցի լիցքի փոխանցում</string>
+    <string name="saver_confirmation_dialog_dismiss_text">Չեղարկել</string>
+    <string name="saver_confirmation_dialog_subtitle">Ընտրեք ռեժիմ</string>
+    <string name="saver_confirmation_dialog_summary_extreme_mode">Ներառում է վերը թվարկված բոլոր փոփոխությունները։ Ինչպես նաև դադարեցնում է երկրորդական հավելվածների աշխատանքը և անջատում դրանց ծանուցումները։</string>
+    <string name="saver_confirmation_dialog_summary_standard_mode">Սահմանափակում է վիզուալ էֆեկտները և աշխատանքը ֆոնային ռեժիմում։ Միացնում է մուգ թեման, եթե այն դեռ միացված չէ։</string>
+    <string name="saver_confirmation_dialog_title">Բարի գալուստ մարտկոցի տնտեսման ռեժիմ</string>
+    <string name="saver_confirmation_dialog_title_extreme_mode">Մարտկոցի առավելագույն տնտեսում</string>
+    <string name="saver_confirmation_dialog_title_standard_mode">Մարտկոցի տնտեսման ստանդարտ ռեժիմ</string>
+    <string name="screen_protector_absent_message">Եթե անջատեք էկրանի պաշտպանիչի ռեժիմը, հպէկրանի զգայունության մակարդակը կբարձրանա էկրանի պաշտպանիչ չօգտագործելու դեպքում։</string>
+    <string name="screen_protector_disable_notification">Անջատել ծանուցումը</string>
+    <string name="screen_protector_go_to_settings">Անցնել կարգավորումներ</string>
+    <string name="screen_protector_got_it">Եղավ</string>
+    <string name="screen_protector_mode_title">Էկրանի պաշտպանիչի ռեժիմ</string>
+    <string name="screen_protector_present_message">Էկրանի պաշտպանիչի ռեժիմում հպէկրանի զգայունությունը մեծանում է էկրանի պաշտպանիչ օգտագործելու դեպքում։</string>
+    <string name="screen_protector_v2_absent_message">Դա կօգնի կանխել պատահական հպումները, քանի որ այժմ դուք էկրանի պաշտպանիչ չունեք</string>
+    <string name="screen_protector_v2_absent_title">Անջատե՞լ զգայունության բարձրացումը</string>
+    <string name="screen_protector_v2_present_message">Փոխազդեցությունը բարելավելու համար ավտոմատ օպտիմալացրեք էկրանի զգայունությունը, եթե էկրանի պաշտպանիչ եք օգտագործում</string>
+    <string name="screen_protector_v2_present_title">Միացնե՞լ հարմարվող հպէկրանը</string>
+    <string name="screenshot_view_description">Դիտել սքրինշոթը</string>
+    <string name="severe_battery_notification_switch_text">Անցնե՞լ մարտկոցի առավելագույն տնտեսմանը։ \n\nԲոլոր ոչ կարևոր հավելվածների աշխատանքը և ծանուցումները կդադարեցվեն։</string>
+    <string name="severe_battery_notification_text">Միացրեք մարտկոցի առավելագույն տնտեսումը։ Բոլոր ոչ կարևոր հավելվածների աշխատանքը կդադարեցվի</string>
+    <string name="severe_battery_notification_title">Մնացել է մարտկոցի %s լիցք</string>
+    <string name="severe_low_battery_dialog_switch_action_text">Անցնել</string>
+    <string name="shutdown_confirmation_dialog_cancel">Չեղարկել</string>
+    <string name="shutdown_confirmation_dialog_confirm">Անջատել</string>
+    <string name="shutdown_confirmation_dialog_description">Երբ հեռախոսի ջերմաստիճանը նվազի, այն պետք է նորից միացնեք։</string>
+    <string name="shutdown_confirmation_dialog_title">Անջատե՞լ հեռախոսը</string>
+    <string name="shutdown_mode_screen_description">Հեռախոսը ժամանակավորապես էներգախնայողության ռեժիմում է, որպեսզի հովանա, որից հետո կկարողանաք նորից օգտագործել այն։</string>
+    <string name="shutdown_mode_screen_shutdown_button_text">Անջատել</string>
+    <string name="shutdown_mode_screen_title">Հեռախոսը շատ է տաքացել</string>
+    <string name="squeeze_invocation_prompt">Սեղմեք և խոսեք</string>
+    <string name="stylus_charging_text_percentage">Ստիլուսի մարտկոցի լիցքը՝ %s</string>
+    <string name="stylus_turn_on_bluetooth_notification_text">Ստիլուսի բոլոր հնարավորություններից օգտվելու համար միացրեք Bluetooth-ը</string>
+    <string name="stylus_turn_on_bluetooth_notification_title">Միացրեք ստիլուսը</string>
+    <string name="temp_defender_notify_des">Մարտկոցը երկար ժամանակ տաքացած էր։ Սովորական ռեժիմում լիցքավորումը կվերսկսվի, երբ մարտկոցը հովանա։</string>
+    <string name="temp_defender_notify_title">Լիցքավորումը սահմանափակվել է՝ մարտկոցը պաշտպանելու համար</string>
+    <string name="thermometer_label">Ջերմաչափ</string>
+    <string name="too_hot_label">Pixel-ը գերտաքացած է</string>
+    <string name="undo_action_sounddose">Հետարկել</string>
+    <string name="volume_panel_clear_calling_title">Մաքուր ձայնով զանգեր</string>
+    <string name="volume_panel_device_settings_title">Սարքի կարգավորումներ</string>
+    <string name="wireless_charging_label">Անլար լիցքավորում</string>
+    <string name="wireless_charging_notification_text">Անլար լիցքավորման ժամանակ կարող է ավելի շատ էներգիա ծախսվել, քան լարով լիցքավորման ժամանակ։ Էլեկտրաէներգիա և ժամանակ խնայելու համար օգտագործեք լարով լիցքավորիչ։</string>
+    <string name="wireless_charging_notification_title">Անլար լիցքավորում</string>
+</resources>

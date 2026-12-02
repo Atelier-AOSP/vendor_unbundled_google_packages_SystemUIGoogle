@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="accessibility_action_expand">Espandi</string>
+    <string name="accessibility_assistant_poodle">Ricerca vocale</string>
+    <string name="accessibility_next_alarm">Prossima sveglia alle ore %s</string>
+    <string name="accessibility_now_playing_container_recognition_result_content_description">Brano identificato. %1$s, %2$s.</string>
+    <string name="accessibility_now_playing_container_song_searching_content_description">Identificazione del brano in corso…</string>
+    <string name="accessibility_now_playing_like_icon">Rimuovi dai preferiti</string>
+    <string name="accessibility_now_playing_play_icon">Riproduci sul lettore musicale predefinito</string>
+    <string name="accessibility_now_playing_unlike_icon">Aggiungi ai preferiti</string>
+    <string name="accessibility_settings_gear">Impostazioni Pixel Stand</string>
+    <string name="adaptive_charging_notify_des">Batteria completamente carica entro le ore %1$s. Ricarica lenta e costante per estendere la durata della batteria.</string>
+    <string name="adaptive_charging_notify_title">Ricarica adattiva attiva</string>
+    <string name="adaptive_charging_notify_turn_off_once">Disattiva una volta</string>
+    <string name="adaptive_charging_time_estimate">%1$s • Ricarica adattiva • Completa entro le ore %2$s</string>
+    <string name="assistant_scrim_label">In ascolto, tocca per annullare</string>
+    <string name="battery_health_notify_learn_more">Scopri di più</string>
+    <string name="battery_management_action">Visualizza numero di cicli</string>
+    <string name="battery_replacement_early_notify_des">La tua batteria ha 375 cicli di ricarica. A causa di un potenziale problema di surriscaldamento della batteria, quando la batteria raggiunge i 400 cicli di ricarica, la capacità della batteria e le prestazioni della ricarica vengono ridotte ed è consigliata la sostituzione della batteria. Sono disponibili opzioni di assistenza. Per saperne di più, visita la pagina &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
+    <string name="battery_replacement_notify_des">A causa di un potenziale problema di surriscaldamento della batteria, la capacità della batteria e le prestazioni della ricarica sono ridotte ed è consigliata la sostituzione della batteria. Sono disponibili opzioni di assistenza. Per saperne di più, visita la pagina &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
+    <string name="battery_replacement_notify_title">È consigliata la sostituzione della batteria</string>
+    <string name="charge_limit_discovery_notification_enable_button">Attiva subito</string>
+    <string name="charge_limit_discovery_notification_text">Prova ad attivare la funzionalità di limitazione all\'80% per proteggere la durata e l\'integrità della batteria. Puoi gestire questa opzione nelle impostazioni in qualsiasi momento</string>
+    <string name="charge_limit_discovery_notification_title">Proteggi la batteria durante la ricarica</string>
+    <string name="charging_reverse_text">Condivisione della batteria</string>
+    <string name="columbus_bouncer_message">Sblocca per eseguire un Tocco rapido</string>
+    <string name="columbus_target_request_dialog_allow">Consenti</string>
+    <string name="columbus_target_request_dialog_deny">Non consentire</string>
+    <string name="columbus_target_request_dialog_summary">Tocca due volte la parte posteriore del telefono per aprire l\'app %1$s. Puoi modificare questa preferenza in qualsiasi momento nelle Impostazioni.</string>
+    <string name="columbus_target_request_dialog_title">Vuoi consentire l\'apertura dell\'app %1$s con Tocco rapido?</string>
+    <string name="defender_notify_resume_charge">Ricarica comunque</string>
+    <string name="defender_notify_title">Protezione della batteria</string>
+    <string name="defender_post_notify_des">Per prolungare la durata della batteria, la ricarica è stata limitata dalle ore %1$s alle ore %2$s</string>
+    <string name="defender_post_notify_title">La ricarica è stata limitata per proteggere la batteria</string>
+    <string name="dock_a11y_action_show_photo_text">Mostra cornice digitale</string>
+    <string name="dock_defender_first_run_des">"Per prolungare la durata della batteria, la ricarica si interrompe al 90% mentre il tablet è agganciato alla base. Vai a Impostazioni in qualsiasi momento per eseguire l'override."</string>
+    <string name="dock_defender_first_run_settings">Impostazioni</string>
+    <string name="dock_defender_first_run_title">Ricarica in sospeso per proteggere la batteria</string>
+    <string name="dock_photo_preview_text">Avvio di Cornice digitale…</string>
+    <string name="dock_promo_text">Scorri verso sinistra per Cornice digitale</string>
+    <string name="dream_cast_complication_description">Nome trasmissione, %1$s</string>
+    <string name="dwell_defender_notify_title">Ricarica in sospeso per proteggere la batteria</string>
+    <string name="extreme_low_battery_notification_title">Batteria quasi esaurita</string>
+    <string name="face_reenroll_dialog_confirm">Configura</string>
+    <string name="handle_invocation_prompt">Scorri per parlare</string>
+    <string name="home_controls_tile_title">Home</string>
+    <string name="incompatible_charging_learn_more">Scopri di più</string>
+    <string name="incompatible_charging_notify_title">"Controlla l'accessorio di ricarica"</string>
+    <string name="keyguard_indication_charging_time_charge_limit">%2$s • Ricarica terminata entro le ore %1$s</string>
+    <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Tempo rimanente al completamento della ricarica: %1$s</string>
+    <string name="keyguard_indication_charging_time_dock_v2">%2$s • La batteria sarà completamente carica entro le ore %1$s</string>
+    <string name="keyguard_indication_charging_time_fast_v2">%2$s • Ricarica rapida • Completa entro le ore %1$s</string>
+    <string name="keyguard_indication_charging_time_reach_charge_limit">%1$s • Ricarica terminata</string>
+    <string name="keyguard_indication_charging_time_slowly_v2">%2$s • La batteria sarà completamente carica entro le ore %1$s</string>
+    <string name="keyguard_indication_charging_time_v2">%2$s • La batteria sarà completamente carica entro le ore %1$s</string>
+    <string name="keyguard_indication_charging_time_wireless_v2">%2$s • La batteria sarà completamente carica entro le ore %1$s</string>
+    <string name="keyguard_plugged_in_charging_fast_v2">%s • Ricarica rapida</string>
+    <string name="keyguard_plugged_in_charging_slowly_v2">%s • In carica</string>
+    <string name="keyguard_plugged_in_dock_v2">%s • In carica</string>
+    <string name="keyguard_plugged_in_v2">%s • In carica</string>
+    <string name="keyguard_plugged_in_wireless_v2">%s • In carica</string>
+    <string name="learnmore_action_sounddose">Scopri di più</string>
+    <string name="low_battery_label">Batteria in esaurimento</string>
+    <string name="low_battery_notification_text">Attiva il Risparmio energetico per prolungare la durata della batteria</string>
+    <string name="low_battery_notification_text_ebs">Attiva il Risparmio Energetico Estremo per prolungare la durata della batteria</string>
+    <string name="low_battery_notification_title">Batteria rimanente: %s</string>
+    <string name="now_playing_label">Now Playing</string>
+
+    <string name="post_shutdown_mode_dialog_description">"Lo smartphone si è raffreddato e ora funziona di nuovo normalmente.
+
+Lo smartphone può surriscaldarsi se:
+\t• Esegui attività che consumano molta batteria, come guardare video, giocare e usare il navigatore
+\t• Scarichi o carichi file di grandi dimensioni
+\t• È esposto alla luce diretta del sole"</string>
+
+    <string name="post_shutdown_mode_dialog_learn_more_button_text">Scopri di più</string>
+    <string name="post_shutdown_mode_dialog_title">Lo smartphone era in modalità a basso consumo a causa del calore</string>
+    <string name="pulsar_enabled_notification_text">Ora Pixel contribuisce a gestire l\'integrità e le prestazioni a lungo termine della batteria. Puoi disattivare questa opzione in Impostazioni.</string>
+    <string name="pulsar_enabled_notification_title">I consigli sulla batteria sono attivi</string>
+    <string name="pulsar_reminder_notification_text">Attiva i consigli sulla batteria per gestire l\'integrità e le prestazioni a lungo termine della batteria</string>
+    <string name="pulsar_reminder_notification_title">I consigli sulla batteria sono disattivati</string>
+    <string name="qs_desktop_effects_background_full_blur_option">Sfocatura completa</string>
+    <string name="qs_desktop_effects_background_label">Sfondo</string>
+    <string name="qs_desktop_effects_background_light_blur_option">Sfocatura leggera</string>
+    <string name="qs_desktop_effects_background_off_option">Off</string>
+    <string name="qs_desktop_effects_camera_framing_label">Inquadratura della fotocamera</string>
+    <string name="qs_desktop_effects_dialog_done_button">Fine</string>
+    <string name="qs_desktop_effects_dialog_title">Effetti per le videochiamate</string>
+    <string name="qs_desktop_effects_face_retouch_label">Ritocco del ritratto</string>
+    <string name="qs_desktop_effects_label">Videochiamata</string>
+    <string name="qs_desktop_effects_portrait_relight_label">Luce migliorata</string>
+    <string name="qs_desktop_effects_studio_mic_label">Microfono in stile studio</string>
+    <string name="reverse_charging_device_name_text">Altro Pixel</string>
+    <string name="reverse_charging_device_providing_charge_text">%1$s fornisce carica (%2$s)</string>
+    <string name="reverse_charging_on_notification_title">Condividi batteria attivo</string>
+    <string name="reverse_charging_title">Condividi batteria</string>
+    <string name="saver_confirmation_dialog_dismiss_text">Annulla</string>
+    <string name="saver_confirmation_dialog_subtitle">Seleziona la modalità da usare</string>
+    <string name="saver_confirmation_dialog_summary_extreme_mode">Include tutte le modifiche elencate sopra. Mette inoltre in pausa le app non essenziali e le relative notifiche.</string>
+    <string name="saver_confirmation_dialog_summary_standard_mode">Limita gli effetti visivi e l\'attività in background. Attiva il tema scuro, se non è già attivo.</string>
+    <string name="saver_confirmation_dialog_title">Ti diamo il benvenuto nel risparmio energetico</string>
+    <string name="saver_confirmation_dialog_title_extreme_mode">Risparmio Energetico Estremo</string>
+    <string name="saver_confirmation_dialog_title_standard_mode">Risparmio Energetico Standard</string>
+    <string name="screen_protector_absent_message">Disattivala per migliorare la sensibilità quando non usi una protezione per lo schermo.</string>
+    <string name="screen_protector_disable_notification">Disattiva notifica</string>
+    <string name="screen_protector_go_to_settings">Vai alle impostazioni</string>
+    <string name="screen_protector_got_it">Ok</string>
+    <string name="screen_protector_mode_title">Modalità protezione schermo</string>
+    <string name="screen_protector_present_message">Attivala per migliorare la sensibilità quando usi una protezione per lo schermo.</string>
+    <string name="screen_protector_v2_absent_message">In questo modo eviterai tocchi involontari, visto che non hai una protezione per lo schermo</string>
+    <string name="screen_protector_v2_absent_title">Disattivare la sensibilità aumentata?</string>
+    <string name="screen_protector_v2_present_message">Per garantire un\'esperienza migliore, ottimizza automaticamente la sensibilità al tocco quando usi una protezione per lo schermo</string>
+    <string name="screen_protector_v2_present_title">Attivare il tocco adattivo?</string>
+    <string name="screenshot_view_description">Visualizza screenshot</string>
+    <string name="severe_battery_notification_switch_text">Vuoi passare al Risparmio Energetico Estremo? \n\nLe app non essenziali e le relative notifiche verranno messe in pausa</string>
+    <string name="severe_battery_notification_text">Attiva il Risparmio Energetico Estremo. Le app non essenziali verranno messe in pausa</string>
+    <string name="severe_battery_notification_title">Batteria rimanente: %s</string>
+    <string name="severe_low_battery_dialog_switch_action_text">Attiva</string>
+    <string name="shutdown_confirmation_dialog_cancel">Annulla</string>
+    <string name="shutdown_confirmation_dialog_confirm">Spegni</string>
+    <string name="shutdown_confirmation_dialog_description">Una volta raffreddato, dovrai riaccenderlo.</string>
+    <string name="shutdown_confirmation_dialog_title">Spegnere lo smartphone?</string>
+    <string name="shutdown_mode_screen_description">"Lo smartphone è temporaneamente in modalità a basso consumo per raffreddarsi. Sarà di nuovo pronto all'uso quando si sarà raffreddato."</string>
+    <string name="shutdown_mode_screen_shutdown_button_text">Spegni</string>
+    <string name="shutdown_mode_screen_title">Il tuo smartphone è troppo caldo</string>
+    <string name="squeeze_invocation_prompt">Stringi per parlare</string>
+    <string name="stylus_charging_text_percentage">Batteria dello stilo: %s</string>
+    <string name="stylus_turn_on_bluetooth_notification_text">Per usare al meglio il tuo stilo, attiva il Bluetooth</string>
+    <string name="stylus_turn_on_bluetooth_notification_title">Connetti il tuo stilo</string>
+    <string name="temp_defender_notify_des">La batteria è rimasta calda per un periodo prolungato. La ricarica normale riprenderà quando la batteria si sarà raffreddata ulteriormente</string>
+    <string name="temp_defender_notify_title">La ricarica è limitata per proteggere la batteria</string>
+    <string name="thermometer_label">Termometro</string>
+    <string name="too_hot_label">Il telefono Pixel è troppo caldo</string>
+    <string name="undo_action_sounddose">Annulla</string>
+    <string name="volume_panel_clear_calling_title">Chiamata Nitida</string>
+    <string name="volume_panel_device_settings_title">Impostazioni del dispositivo</string>
+    <string name="wireless_charging_label">In carica, wireless</string>
+    <string name="wireless_charging_notification_text">La ricarica wireless potrebbe consumare più energia rispetto a quella con cavo. Per risparmiare elettricità e tempo, prova a passare a un caricabatterie con cavo.</string>
+    <string name="wireless_charging_notification_title">Ricarica wireless in corso…</string>
+</resources>

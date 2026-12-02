@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">この機能を使うと、スマートフォンが長時間充電されている状態のときに、バッテリーを長持ちさせることができます</string>
+    <string name="dwell_defender_notify_des" product="tablet">この機能を使うと、タブレットが長時間充電されている状態のときに、バッテリーを長持ちさせることができます</string>
+    <string name="extreme_low_battery_notification_text" product="default">すぐに充電しないとスマートフォンはシャットダウンします</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">すぐに充電しないとタブレットはシャットダウンします</string>
+    <string name="incompatible_charging_notify_des" product="default">スマートフォンのバッテリーが充電されていないか、充電に非常に時間がかかっています。充電をすばやく完了するには、推奨されるケーブルとアダプターを使用してください。</string>
+    <string name="incompatible_charging_notify_des" product="tablet">タブレットのバッテリーが充電されていないか、充電に非常に時間がかかっています。充電をすばやく完了するには、推奨されるケーブルとアダプターを使用してください。</string>
+</resources>

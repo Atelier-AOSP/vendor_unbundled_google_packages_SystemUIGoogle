@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="accessibility_action_expand">Uitvouwen</string>
+    <string name="accessibility_assistant_poodle">Gesproken zoekopdracht</string>
+    <string name="accessibility_next_alarm">Volgende wekker om %s</string>
+    <string name="accessibility_now_playing_container_recognition_result_content_description">Nummer herkend. %1$s, %2$s.</string>
+    <string name="accessibility_now_playing_container_song_searching_content_description">Nummer herkennen</string>
+    <string name="accessibility_now_playing_like_icon">Verwijderen uit favorieten</string>
+    <string name="accessibility_now_playing_play_icon">Afspelen op standaard muziekspeler</string>
+    <string name="accessibility_now_playing_unlike_icon">Toevoegen aan favorieten</string>
+    <string name="accessibility_settings_gear">Instellingen voor Pixel Stand</string>
+    <string name="adaptive_charging_notify_des">Batterij vol om %1$s. Er wordt geleidelijk opgeladen om de levensduur van de batterij te verlengen.</string>
+    <string name="adaptive_charging_notify_title">Aangepast opladen staat aan</string>
+    <string name="adaptive_charging_notify_turn_off_once">Eén keer uitzetten</string>
+    <string name="adaptive_charging_time_estimate">%1$s • Aangepast opladen • Vol om %2$s</string>
+    <string name="assistant_scrim_label">Luisteren, tik om te annuleren</string>
+    <string name="battery_health_notify_learn_more">Meer informatie</string>
+    <string name="battery_management_action">Aantal cycli bekijken</string>
+    <string name="battery_replacement_early_notify_des">Je batterij heeft 375 laadcycli gehad. Als je batterij 400 laadcycli heeft bereikt, worden de batterijcapaciteit en laadprestaties verminderd en wordt batterijvervanging aanbevolen vanwege een mogelijk probleem met oververhitting van de batterij. Er zijn supportopties beschikbaar. Ga naar &lt;u>g.co/pixel/6abattery&lt;/u> voor meer informatie.</string>
+    <string name="battery_replacement_notify_des">Vanwege een mogelijk probleem met oververhitting van de batterij zijn de batterijcapaciteit en laadprestaties verminderd en wordt batterijvervanging aanbevolen. Er zijn supportopties beschikbaar. Ga naar &lt;u>g.co/pixel/6abattery&lt;/u> voor meer informatie.</string>
+    <string name="battery_replacement_notify_title">Batterijvervanging aanbevolen</string>
+    <string name="charge_limit_discovery_notification_enable_button">Nu aanzetten</string>
+    <string name="charge_limit_discovery_notification_text">Probeer de functie voor begrenzing tot 80% aan te zetten om de batterijconditie en -levensduur te beschermen. Je kunt dit altijd beheren via de instellingen.</string>
+    <string name="charge_limit_discovery_notification_title">Bescherm je batterij tijdens het opladen</string>
+    <string name="charging_reverse_text">Batterij delen</string>
+    <string name="columbus_bouncer_message">Ontgrendel het apparaat om snel tikken af te ronden</string>
+    <string name="columbus_target_request_dialog_allow">Toestaan</string>
+    <string name="columbus_target_request_dialog_deny">Niet toestaan</string>
+    <string name="columbus_target_request_dialog_summary">Tik 2 keer op de achterkant van je telefoon om %1$s te openen. Je kunt dit op elk moment wijzigen in Instellingen.</string>
+    <string name="columbus_target_request_dialog_title">%1$s openen via Snel tikken?</string>
+    <string name="defender_notify_resume_charge">Toch opladen</string>
+    <string name="defender_notify_title">De batterij beschermen</string>
+    <string name="defender_post_notify_des">Opladen was beperkt van %1$s tot %2$s om de levensduur van de batterij te verlengen</string>
+    <string name="defender_post_notify_title">Opladen was beperkt om de batterij te beschermen</string>
+    <string name="dock_a11y_action_show_photo_text">Fotolijstje tonen</string>
+    <string name="dock_defender_first_run_des">Het opladen wordt bij 90% in de wacht gezet terwijl je tablet in het dock is geplaatst, om de levensduur van de batterij te verlengen. Dit kun je op elk gewenst moment in de instellingen overschrijven.</string>
+    <string name="dock_defender_first_run_settings">Instellingen</string>
+    <string name="dock_defender_first_run_title">Opladen is in de wacht gezet om de batterij te beschermen</string>
+    <string name="dock_photo_preview_text">Fotolijstje starten…</string>
+    <string name="dock_promo_text">Swipe naar links voor het fotolijstje</string>
+    <string name="dream_cast_complication_description">Cast-naam, %1$s</string>
+    <string name="dwell_defender_notify_title">Opladen is in de wacht gezet om de batterij te beschermen</string>
+    <string name="extreme_low_battery_notification_title">Batterij bijna leeg</string>
+    <string name="face_reenroll_dialog_confirm">Instellen</string>
+    <string name="handle_invocation_prompt">Swipe om te praten</string>
+    <string name="home_controls_tile_title">Home</string>
+    <string name="incompatible_charging_learn_more">Meer informatie</string>
+    <string name="incompatible_charging_notify_title">Oplaadaccessoire checken</string>
+    <string name="keyguard_indication_charging_time_charge_limit">%2$s • Opladen klaar om %1$s</string>
+    <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Opladen klaar over %1$s</string>
+    <string name="keyguard_indication_charging_time_dock_v2">%2$s • Volledig opgeladen om %1$s</string>
+    <string name="keyguard_indication_charging_time_fast_v2">%2$s • Snel opladen • Vol om %1$s</string>
+    <string name="keyguard_indication_charging_time_reach_charge_limit">%1$s • Helemaal opgeladen</string>
+    <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Volledig opgeladen om %1$s</string>
+    <string name="keyguard_indication_charging_time_v2">%2$s • Volledig opgeladen om %1$s</string>
+    <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Volledig opgeladen om %1$s</string>
+    <string name="keyguard_plugged_in_charging_fast_v2">%s • Snel opladen</string>
+    <string name="keyguard_plugged_in_charging_slowly_v2">%s • Opladen</string>
+    <string name="keyguard_plugged_in_dock_v2">%s • Opladen</string>
+    <string name="keyguard_plugged_in_v2">%s • Opladen</string>
+    <string name="keyguard_plugged_in_wireless_v2">%s • Opladen</string>
+    <string name="learnmore_action_sounddose">Meer informatie</string>
+    <string name="low_battery_label">De batterij is bijna leeg</string>
+    <string name="low_battery_notification_text">Zet Batterijbesparing aan om de batterijduur te verlengen</string>
+    <string name="low_battery_notification_text_ebs">Zet Extreme batterijbesparing aan om de batterijduur te verlengen</string>
+    <string name="low_battery_notification_title">Nog %s batterijlading over</string>
+    <string name="now_playing_label">Now Playing</string>
+
+    <string name="post_shutdown_mode_dialog_description">"Je telefoon is afgekoeld en werkt weer normaal.
+
+Je telefoon kan in de volgende gevallen te warm worden:
+\t• Je voert activiteiten uit die veel batterijlading verbruiken, zoals video's bekijken, games spelen en navigeren
+\t• Je downloadt of uploadt grote bestanden
+\t• In direct zonlicht"</string>
+
+    <string name="post_shutdown_mode_dialog_learn_more_button_text">Meer informatie</string>
+    <string name="post_shutdown_mode_dialog_title">Je telefoon stond in een energiebesparingsmodus vanwege de warmte</string>
+    <string name="pulsar_enabled_notification_text">De Pixel helpt nu om de conditie en prestaties van je batterij op de lange termijn te beheren. Je kunt dit uitzetten via Instellingen.</string>
+    <string name="pulsar_enabled_notification_title">Hulp bij batterijconditie staat aan</string>
+    <string name="pulsar_reminder_notification_text">Zet de functie Hulp bij batterijconditie aan om de conditie en prestaties van je batterij op de lange termijn te beheren</string>
+    <string name="pulsar_reminder_notification_title">Hulp bij batterijconditie staat uit</string>
+    <string name="qs_desktop_effects_background_full_blur_option">Volledige vervaging</string>
+    <string name="qs_desktop_effects_background_label">Achtergrond</string>
+    <string name="qs_desktop_effects_background_light_blur_option">Lichte vervaging</string>
+    <string name="qs_desktop_effects_background_off_option">Uit</string>
+    <string name="qs_desktop_effects_camera_framing_label">Cameraframing</string>
+    <string name="qs_desktop_effects_dialog_done_button">Klaar</string>
+    <string name="qs_desktop_effects_dialog_title">Videochateffecten</string>
+    <string name="qs_desktop_effects_face_retouch_label">Portret retoucheren</string>
+    <string name="qs_desktop_effects_label">Videochat</string>
+    <string name="qs_desktop_effects_portrait_relight_label">Belichting verbeteren</string>
+    <string name="qs_desktop_effects_studio_mic_label">Studiomicrofoon</string>
+    <string name="reverse_charging_device_name_text">Andere Pixel</string>
+    <string name="reverse_charging_device_providing_charge_text">%1$s levert voeding (%2$s)</string>
+    <string name="reverse_charging_on_notification_title">Batterij delen staat aan</string>
+    <string name="reverse_charging_title">Batterij delen</string>
+    <string name="saver_confirmation_dialog_dismiss_text">Annuleren</string>
+    <string name="saver_confirmation_dialog_subtitle">Kies de modus die je wilt gebruiken</string>
+    <string name="saver_confirmation_dialog_summary_extreme_mode">Bevat alle hierboven vermelde wijzigingen. Onderbreekt ook niet-essentiële apps en de meldingen daarvan.</string>
+    <string name="saver_confirmation_dialog_summary_standard_mode">Beperkt visuele effecten en activiteit op de achtergrond. Zet het donkere thema aan als dit nog niet actief is.</string>
+    <string name="saver_confirmation_dialog_title">Welkom bij Batterijbesparing</string>
+    <string name="saver_confirmation_dialog_title_extreme_mode">Extreme batterijbesparing</string>
+    <string name="saver_confirmation_dialog_title_standard_mode">Standaard batterijbesparing</string>
+    <string name="screen_protector_absent_message">Zet de modus voor de screenprotector uit voor een betere tikreactie als je geen screenprotector gebruikt.</string>
+    <string name="screen_protector_disable_notification">Melding uitzetten</string>
+    <string name="screen_protector_go_to_settings">Naar instellingen</string>
+    <string name="screen_protector_got_it">OK</string>
+    <string name="screen_protector_mode_title">Modus voor screenprotector</string>
+    <string name="screen_protector_present_message">Zet de modus voor de screenprotector aan voor een betere tikreactie met een screenprotector.</string>
+    <string name="screen_protector_v2_absent_message">Zo voorkom je dat je per ongeluk het scherm aanraakt nu je geen screenprotector meer hebt</string>
+    <string name="screen_protector_v2_absent_title">Verhoogde gevoeligheid uitzetten?</string>
+    <string name="screen_protector_v2_present_message">Laat de aanraakgevoeligheid automatisch optimaliseren als je een screenprotector gebruikt voor een betere gebruikerservaring</string>
+    <string name="screen_protector_v2_present_title">Aanpasbare aanraakgevoeligheid aanzetten?</string>
+    <string name="screenshot_view_description">Screenshot bekijken</string>
+    <string name="severe_battery_notification_switch_text">Overschakelen naar Extreme batterijbesparing? \n\nHiermee worden alle niet-essentiële apps en hun meldingen gepauzeerd.</string>
+    <string name="severe_battery_notification_text">Zet Extreme batterijbesparing aan. Hiermee worden alle niet-essentiële apps gepauzeerd.</string>
+    <string name="severe_battery_notification_title">Nog %s batterijlading over</string>
+    <string name="severe_low_battery_dialog_switch_action_text">Aanzetten</string>
+    <string name="shutdown_confirmation_dialog_cancel">Annuleren</string>
+    <string name="shutdown_confirmation_dialog_confirm">Uitzetten</string>
+    <string name="shutdown_confirmation_dialog_description">Als je telefoon is afgekoeld, moet je deze weer aanzetten.</string>
+    <string name="shutdown_confirmation_dialog_title">Telefoon uitzetten?</string>
+    <string name="shutdown_mode_screen_description">Je telefoon staat tijdelijk in de energiebesparingsmodus om af te koelen. Het apparaat is weer klaar voor gebruik als het voldoende is afgekoeld.</string>
+    <string name="shutdown_mode_screen_shutdown_button_text">Uitzetten</string>
+    <string name="shutdown_mode_screen_title">Je telefoon is te warm</string>
+    <string name="squeeze_invocation_prompt">Knijpen om te praten</string>
+    <string name="stylus_charging_text_percentage">Stylusbatterij %s</string>
+    <string name="stylus_turn_on_bluetooth_notification_text">Zet bluetooth aan om het maximale uit je stylus te halen</string>
+    <string name="stylus_turn_on_bluetooth_notification_title">Je stylus verbinden</string>
+    <string name="temp_defender_notify_des">Je batterij is langere tijd warm geweest. Normaal opladen wordt hervat als je batterij verder is afgekoeld</string>
+    <string name="temp_defender_notify_title">Opladen is beperkt om de batterij te beschermen</string>
+    <string name="thermometer_label">Thermometer</string>
+    <string name="too_hot_label">Pixel te heet</string>
+    <string name="undo_action_sounddose">Ongedaan maken</string>
+    <string name="volume_panel_clear_calling_title">Helder gespreksgeluid</string>
+    <string name="volume_panel_device_settings_title">Apparaatinstellingen</string>
+    <string name="wireless_charging_label">Draadloos opladen</string>
+    <string name="wireless_charging_notification_text">Draadloos opladen kan meer stroom verbruiken dan bedraad opladen. Stap over op opladen met een snoer om elektriciteit en tijd te besparen.</string>
+    <string name="wireless_charging_notification_title">Draadloos opladen</string>
+</resources>

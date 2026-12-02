@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="accessibility_action_expand">Zabaldu</string>
+    <string name="accessibility_assistant_poodle">Ahozko bilaketa</string>
+    <string name="accessibility_next_alarm">Hurrengo alarma: %s</string>
+    <string name="accessibility_now_playing_container_recognition_result_content_description">Identifikatu da abestia. %1$s, %2$s.</string>
+    <string name="accessibility_now_playing_container_song_searching_content_description">Abestia identifikatzen</string>
+    <string name="accessibility_now_playing_like_icon">Kendu gogokoetatik</string>
+    <string name="accessibility_now_playing_play_icon">Erreproduzitu musika-erreproduzigailu lehenetsian</string>
+    <string name="accessibility_now_playing_unlike_icon">Gehitu gogokoetan</string>
+    <string name="accessibility_settings_gear">Pixel Stand ezarpenak</string>
+    <string name="adaptive_charging_notify_des">Ordu honetan egongo da guztiz kargatuta bateria: %1$s. Apurka-apurka ari da kargatzen, haren balio-bizitza luzatzeko.</string>
+    <string name="adaptive_charging_notify_title">Karga egokitua aktibatuta dago</string>
+    <string name="adaptive_charging_notify_turn_off_once">Desaktibatu behin</string>
+    <string name="adaptive_charging_time_estimate">%1$s • Karga egokitua • Ordu honetan egongo da guztiz kargatuta: %2$s</string>
+    <string name="assistant_scrim_label">Entzuten. Sakatu uzteko.</string>
+    <string name="battery_health_notify_learn_more">Lortu informazio gehiago</string>
+    <string name="battery_management_action">Ikusi ziklo kopurua</string>
+    <string name="battery_replacement_early_notify_des">Bateriak 375 karga-ziklo izan ditu. Bateria gehiegi berotzeagatiko arazoak egongo direnez agian, 400 karga-ziklotara heltzen denean bateriaren ahalmena eta kargatzeko prozesuaren errendimendua txikiagotuko dira, eta bateria aldatzea gomendatzen da. Laguntza-aukerak daude. Informazio gehiago lortzeko, joan &lt;u>g.co/pixel/6abattery&lt;/u> helbidera.</string>
+    <string name="battery_replacement_notify_des">Bateria gehiegi berotzeagatiko arazoak egongo direnez agian, bateriaren ahalmena eta kargatzeko prozesuaren errendimendua txikiagotzen dira, eta bateria aldatzea gomendatzen da. Laguntza-aukerak daude. Informazio gehiago lortzeko, joan &lt;u>g.co/pixel/6abattery&lt;/u> helbidera.</string>
+    <string name="battery_replacement_notify_title">Bateria aldatzea gomendatzen da</string>
+    <string name="charge_limit_discovery_notification_enable_button">Gaitu</string>
+    <string name="charge_limit_discovery_notification_text">Aktibatu % 80ko mugaren eginbidea, bateriaren egoera eta balio-bizitza babesteko. Hori kudeatzeko, joan ezarpenetara.</string>
+    <string name="charge_limit_discovery_notification_title">Babestu bateria hura kargatu bitartean</string>
+    <string name="charging_reverse_text">Bateria partekatzen</string>
+    <string name="columbus_bouncer_message">Sakatze bizkorra osatzeko, desblokeatu</string>
+    <string name="columbus_target_request_dialog_allow">Eman baimena</string>
+    <string name="columbus_target_request_dialog_deny">Ez eman baimenik</string>
+    <string name="columbus_target_request_dialog_summary">Sakatu birritan telefonoaren atzealdea %1$s irekitzeko. Ezarpenetan alda dezakezu aukera hori.</string>
+    <string name="columbus_target_request_dialog_title">%1$s irekitzeko baimena eman nahi diozu Sakatze bizkorra keinuari?</string>
+    <string name="defender_notify_resume_charge">Kargatu halere</string>
+    <string name="defender_notify_title">Bateria babestea</string>
+    <string name="defender_post_notify_des">Bateriaren balio-bizitza luzatzeko, kargatzea mugatu egin da %1$s eta %2$s artean</string>
+    <string name="defender_post_notify_title">Kargatzea mugatu egin da bateria babesteko</string>
+    <string name="dock_a11y_action_show_photo_text">Erakutsi argazki-markoa</string>
+    <string name="dock_defender_first_run_des">Bateriaren balio-bizitza luzatzeko, kargatze-prozesua zain egongo da (% 90era iritsi baita) tableta oinarrian jarrita dagoen bitartean. Aukera hori aldatzeko, joan Ezarpenak atalera.</string>
+    <string name="dock_defender_first_run_settings">Ezarpenak</string>
+    <string name="dock_defender_first_run_title">Kargatze-prozesua zain dago bateria babesteko</string>
+    <string name="dock_photo_preview_text">Argazki-markoa abiarazten…</string>
+    <string name="dock_promo_text">Pasatu hatza ezkerretara argazki-markoa ager dadin</string>
+    <string name="dream_cast_complication_description">Igorri izena, %1$s</string>
+    <string name="dwell_defender_notify_title">Kargatze-prozesua zain dago bateria babesteko</string>
+    <string name="extreme_low_battery_notification_title">Bateria oso gutxi</string>
+    <string name="face_reenroll_dialog_confirm">Konfiguratu</string>
+    <string name="handle_invocation_prompt">Pasatu hatza hitz egiteko</string>
+    <string name="home_controls_tile_title">Home</string>
+    <string name="incompatible_charging_learn_more">Lortu informazio gehiago</string>
+    <string name="incompatible_charging_notify_title">Eman begiratu bat kargatzeko osagarriari</string>
+    <string name="keyguard_indication_charging_time_charge_limit">%2$s • Ordu honetan egongo da guztiz kargatuta: %1$s</string>
+    <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • %1$s barru amaituko da kargatzen</string>
+    <string name="keyguard_indication_charging_time_dock_v2">%2$s • Ordu honetan egongo da guztiz kargatuta: %1$s</string>
+    <string name="keyguard_indication_charging_time_fast_v2">%2$s • Kargatze bizkorra • Ordu honetan egongo da guztiz kargatuta: %1$s</string>
+    <string name="keyguard_indication_charging_time_reach_charge_limit">%1$s • Guztiz kargatu da</string>
+    <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Ordu honetan egongo da guztiz kargatuta: %1$s</string>
+    <string name="keyguard_indication_charging_time_v2">%2$s • Ordu honetan egongo da guztiz kargatuta: %1$s</string>
+    <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Ordu honetan egongo da guztiz kargatuta: %1$s</string>
+    <string name="keyguard_plugged_in_charging_fast_v2">%s • Kargatze bizkorra</string>
+    <string name="keyguard_plugged_in_charging_slowly_v2">%s • Kargatzen</string>
+    <string name="keyguard_plugged_in_dock_v2">%s • Kargatzen</string>
+    <string name="keyguard_plugged_in_v2">%s • Kargatzen</string>
+    <string name="keyguard_plugged_in_wireless_v2">%s • Kargatzen</string>
+    <string name="learnmore_action_sounddose">Lortu informazio gehiago</string>
+    <string name="low_battery_label">Bateria gutxi</string>
+    <string name="low_battery_notification_text">Aktibatu Bateria-aurreztailea bateriaren iraupena luzatzeko</string>
+    <string name="low_battery_notification_text_ebs">Aktibatu Muturreko bateria-aurreztailea bateriaren iraupena luzatzeko</string>
+    <string name="low_battery_notification_title">%s gelditzen zaio bateriari</string>
+    <string name="now_playing_label">Orain erreproduzitzen</string>
+
+    <string name="post_shutdown_mode_dialog_description">"Telefonoa hoztu da eta modu normalean dabil orain.
+
+Baliteke telefonoa gehiegi berotzea kasu hauetan:
+\t• Bateria asko erabiltzen duten jarduerak egitean (adibidez, bideoak ikustean, jokoetan aritzean eta nabigazioa erabiltzean).
+\t• Fitxategi handiak deskargatzean edo kargatzean.
+\t• Eguzkitan zuzenean egotean."</string>
+
+    <string name="post_shutdown_mode_dialog_learn_more_button_text">Informazio gehiago</string>
+    <string name="post_shutdown_mode_dialog_title">Telefonoa kontsumo txikiko moduan zegoen beroegi zegoelako</string>
+    <string name="pulsar_enabled_notification_text">Orain, Pixel-ek bateriaren epe luzeko egoera eta errendimendua kudeatzen laguntzen du. Aukera hori desaktibatzeko, joan Ezarpenak atalera.</string>
+    <string name="pulsar_enabled_notification_title">Bateriaren egoerari buruzko laguntza aktibatuta dago</string>
+    <string name="pulsar_reminder_notification_text">Aktibatu bateriaren egoerari buruzko laguntza epe luzeko egoera eta errendimendua kudeatzeko</string>
+    <string name="pulsar_reminder_notification_title">Bateriaren egoerari buruzko laguntza desaktibatuta dago</string>
+    <string name="qs_desktop_effects_background_full_blur_option">Erabateko lausotzea</string>
+    <string name="qs_desktop_effects_background_label">Atzeko planoa</string>
+    <string name="qs_desktop_effects_background_light_blur_option">Lausotze txikia</string>
+    <string name="qs_desktop_effects_background_off_option">Desaktibatuta</string>
+    <string name="qs_desktop_effects_camera_framing_label">Kamerako markoa</string>
+    <string name="qs_desktop_effects_dialog_done_button">Eginda</string>
+    <string name="qs_desktop_effects_dialog_title">Bideodeien efektuak</string>
+    <string name="qs_desktop_effects_face_retouch_label">Erretratu-ukituak</string>
+    <string name="qs_desktop_effects_label">Bideo-txata</string>
+    <string name="qs_desktop_effects_portrait_relight_label">Hobetu argiztapena</string>
+    <string name="qs_desktop_effects_studio_mic_label">Estudio-estiloko mikrofonoa</string>
+    <string name="reverse_charging_device_name_text">Beste Pixel gailu bat</string>
+    <string name="reverse_charging_device_providing_charge_text">%1$s bateria ematen ari da (%2$s)</string>
+    <string name="reverse_charging_on_notification_title">Bateria partekatzea aktibatuta dago</string>
+    <string name="reverse_charging_title">Bateria partekatzea</string>
+    <string name="saver_confirmation_dialog_dismiss_text">Utzi</string>
+    <string name="saver_confirmation_dialog_subtitle">Hautatu erabili nahi duzun modua</string>
+    <string name="saver_confirmation_dialog_summary_extreme_mode">Goiko aukeran aipatutakoa aplikatzen zaio. Horrez gain, ezinbestekoak ez diren aplikazioak eta haien jakinarazpenak pausatzen ditu.</string>
+    <string name="saver_confirmation_dialog_summary_standard_mode">Ikusizko efektuak eta atzeko planoko jarduerak mugatzen ditu. Halaber, gai iluna aktibatzen du, dagoeneko aktibatuta ez badago.</string>
+    <string name="saver_confirmation_dialog_title">Ongi etorri Bateria-aurreztailea eginbidera</string>
+    <string name="saver_confirmation_dialog_title_extreme_mode">Muturreko bateria-aurreztailea</string>
+    <string name="saver_confirmation_dialog_title_standard_mode">Bateria-aurreztaile estandarra</string>
+    <string name="screen_protector_absent_message">Pantaila babesteko osagarririk erabiltzen ari ez zarenean, ukipena hobetzen da pantaila babesteko osagarriaren modua desgaituz gero.</string>
+    <string name="screen_protector_disable_notification">Desgaitu jakinarazpena</string>
+    <string name="screen_protector_go_to_settings">Joan ezarpenetara</string>
+    <string name="screen_protector_got_it">Ados</string>
+    <string name="screen_protector_mode_title">Pantaila babesteko osagarriaren modua</string>
+    <string name="screen_protector_present_message">Pantaila babesteko osagarri bat erabiltzen ari bazara, ukipena hobetzen da pantaila babesteko osagarriaren modua gaituz gero.</string>
+    <string name="screen_protector_v2_absent_message">Horrela, nahi gabeko ukipenak saihestuko dira, pantaila babesteko osagarririk ez duzunez</string>
+    <string name="screen_protector_v2_absent_title">Sentikortasun handitua desaktibatu nahi duzu?</string>
+    <string name="screen_protector_v2_present_message">Optimizatu automatikoki ukipen-sentikortasuna pantaila babesteko osagarri bat erabiltzean, erabilera hobea izateko</string>
+    <string name="screen_protector_v2_present_title">Ukipen egokitua aktibatu nahi duzu?</string>
+    <string name="screenshot_view_description">Ikusi pantaila-argazkia</string>
+    <string name="severe_battery_notification_switch_text">Muturreko bateria-aurreztailera aldatu nahi duzu? \n\nEzinbestekoak ez diren aplikazioak eta haien jakinarazpenak pausatuko dira.</string>
+    <string name="severe_battery_notification_text">Aktibatu Muturreko bateria-aurreztailea. Ezinbestekoak ez diren aplikazioak pausatuko dira.</string>
+    <string name="severe_battery_notification_title">%s gelditzen zaio bateriari</string>
+    <string name="severe_low_battery_dialog_switch_action_text">Aldatu</string>
+    <string name="shutdown_confirmation_dialog_cancel">Utzi</string>
+    <string name="shutdown_confirmation_dialog_confirm">Itzali</string>
+    <string name="shutdown_confirmation_dialog_description">Hoztu ondoren, berriro piztu beharko duzu.</string>
+    <string name="shutdown_confirmation_dialog_title">Telefonoa itzali nahi duzu?</string>
+    <string name="shutdown_mode_screen_description">Telefonoa kontsumo txikiko moduan dago aldi baterako, hotz dadin. Hotzago dagoenean erabili ahalko duzu berriro.</string>
+    <string name="shutdown_mode_screen_shutdown_button_text">Itzali</string>
+    <string name="shutdown_mode_screen_title">Telefonoa beroegi dago</string>
+    <string name="squeeze_invocation_prompt">Estutu hitz egiteko</string>
+    <string name="stylus_charging_text_percentage">Arkatzaren bateria: %s</string>
+    <string name="stylus_turn_on_bluetooth_notification_text">Arkatzari etekin handiena ateratzeko, aktibatu Bluetootha</string>
+    <string name="stylus_turn_on_bluetooth_notification_title">Konektatu arkatza</string>
+    <string name="temp_defender_notify_des">Bateria bero egon da denbora luzez. Bateria hotzago dagoenean berrekingo zaio kargari.</string>
+    <string name="temp_defender_notify_title">Kargatzea mugatuta dago bateria babesteko</string>
+    <string name="thermometer_label">Termometroa</string>
+    <string name="too_hot_label">Pixel beroegi dago</string>
+    <string name="undo_action_sounddose">Desegin</string>
+    <string name="volume_panel_clear_calling_title">Dei garbiak</string>
+    <string name="volume_panel_device_settings_title">Gailuaren ezarpenak</string>
+    <string name="wireless_charging_label">Hari gabe kargatzen</string>
+    <string name="wireless_charging_notification_text">Baliteke hari gabe kargatzean energia gehiago kontsumitzea kable bidez kargatzean baino. Elektrizitatea eta denbora aurrezteko, aldatu kargagailu kabledun batera.</string>
+    <string name="wireless_charging_notification_title">Hari gabe kargatzen</string>
+</resources>

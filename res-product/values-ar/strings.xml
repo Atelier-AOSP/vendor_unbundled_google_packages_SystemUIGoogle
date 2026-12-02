@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">يساعد ذلك على إطالة عمر البطارية عندما يظل هاتفك متصلاً بالشاحن لفترة طويلة</string>
+    <string name="dwell_defender_notify_des" product="tablet">يساعد ذلك على إطالة عمر البطارية عندما يظل جهازك اللوحي متصلاً بالشاحن لفترة طويلة</string>
+    <string name="extreme_low_battery_notification_text" product="default">سيتم إيقاف تشغيل الهاتف إذا لم تشحنه قريبًا</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">سيتم إيقاف تشغيل جهازك اللوحي إذا لم تشحنه قريبًا</string>
+    <string name="incompatible_charging_notify_des" product="default">قد يتم شحن هاتفك ببطء أو لا يتم شحنه. لشحن أسرع، استخدِم كابل ومحوِّل طاقة يُنصح باستخدامهما.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">قد يتم شحن جهازك اللوحي ببطء أو لا يتم شحنه. لشحن أسرع، استخدِم كابل ومحوِّل طاقة يُنصح باستخدامهما.</string>
+</resources>

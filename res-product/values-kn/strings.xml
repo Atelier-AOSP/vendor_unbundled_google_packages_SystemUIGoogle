@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">ನಿಮ್ಮ ಫೋನ್ ಅನ್ನು ತುಂಬಾ ಸಮಯದವರೆಗೆ ಚಾರ್ಜ್ ಆಗಲು ಬಿಟ್ಟಾಗ ಇದು ಬ್ಯಾಟರಿ ಬಾಳಿಕೆಯನ್ನು ವಿಸ್ತರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ</string>
+    <string name="dwell_defender_notify_des" product="tablet">ನಿಮ್ಮ ಟ್ಯಾಬ್ಲೆಟ್‌‌ ಅನ್ನು ತುಂಬಾ ಸಮಯದವರೆಗೆ ಚಾರ್ಜ್ ಆಗಲು ಬಿಟ್ಟಾಗ ಇದು ಬ್ಯಾಟರಿ ಬಾಳಿಕೆಯನ್ನು ವಿಸ್ತರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ</string>
+    <string name="extreme_low_battery_notification_text" product="default">ನಿಮ್ಮ ಫೋನ್ ಅನ್ನು ಶೀಘ್ರದಲ್ಲೇ ಚಾರ್ಜ್ ಮಾಡದಿದ್ದರೆ ಅದು ಶಟ್ ಡೌನ್ ಆಗುತ್ತದೆ</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">ನಿಮ್ಮ ಟ್ಯಾಬ್ಲೆಟ್ ಅನ್ನು ಶೀಘ್ರದಲ್ಲೇ ಚಾರ್ಜ್ ಮಾಡದಿದ್ದರೆ ಅದು ಶಟ್ ಡೌನ್ ಆಗುತ್ತದೆ</string>
+    <string name="incompatible_charging_notify_des" product="default">ನಿಮ್ಮ ಫೋನ್ ನಿಧಾನವಾಗಿ ಚಾರ್ಜ್ ಆಗುತ್ತಿರಬಹುದು ಅಥವಾ ಚಾರ್ಜ್ ಆಗದೇ ಇರಬಹುದು. ವೇಗವಾಗಿ ಚಾರ್ಜ್ ಮಾಡಲು, ಶಿಫಾರಸು ಮಾಡಲಾದ ಕೇಬಲ್ ಮತ್ತು ಅಡಾಪ್ಟರ್ ಅನ್ನು ಬಳಸಿ.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">ನಿಮ್ಮ ಟ್ಯಾಬ್ಲೆಟ್ ನಿಧಾನವಾಗಿ ಚಾರ್ಜ್ ಆಗುತ್ತಿರಬಹುದು ಅಥವಾ ಚಾರ್ಜ್ ಆಗದೇ ಇರಬಹುದು. ವೇಗವಾಗಿ ಚಾರ್ಜ್ ಮಾಡಲು, ಶಿಫಾರಸು ಮಾಡಲಾದ ಕೇಬಲ್ ಮತ್ತು ಅಡಾಪ್ಟರ್ ಅನ್ನು ಬಳಸಿ.</string>
+</resources>

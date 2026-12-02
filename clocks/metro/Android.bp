@@ -1,0 +1,37 @@
+//
+// SPDX-FileCopyrightText: 2025 The Android Open Source Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_app {
+    name: "SystemUIClocks-Metro",
+
+    srcs: ["src/**/*.kt"],
+    resource_dirs: ["res"],
+    // Stock also ships assets/clocks/lotties/jsonModifier.py, a build helper that no code reads.
+    // Omitted.
+    asset_dirs: ["assets"],
+    use_resource_processor: true,
+
+    kotlincflags: ["-Xjvm-default=all"],
+
+    libs: [
+        "SystemUIPluginLib",
+    ],
+    static_libs: [
+        "SystemUIClocks-CoreLib",
+        "lottie",
+    ],
+
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    platform_apis: true,
+    min_sdk_version: "current",
+
+    optimize: {
+        enabled: true,
+        proguard_flags_files: ["proguard_metro.flags"],
+        included_proguard_flags_files: [":sysui_proguard_common_and_kotlin"],
+    },
+}

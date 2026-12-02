@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="accessibility_action_expand">Proširi</string>
+    <string name="accessibility_assistant_poodle">Glasovna pretraga</string>
+    <string name="accessibility_next_alarm">Sledeći alarm je u %s</string>
+    <string name="accessibility_now_playing_container_recognition_result_content_description">Pesma je identifikovana. %1$s, %2$s.</string>
+    <string name="accessibility_now_playing_container_song_searching_content_description">Pesma se identifikuje</string>
+    <string name="accessibility_now_playing_like_icon">Ukloni iz omiljenih</string>
+    <string name="accessibility_now_playing_play_icon">Pusti u podrazumevanom muzičkom plejeru</string>
+    <string name="accessibility_now_playing_unlike_icon">Dodaj u omiljene</string>
+    <string name="accessibility_settings_gear">Podešavanja za Pixel Stand</string>
+    <string name="adaptive_charging_notify_des">Baterija će se napuniti do %1$s. Puni se umerenom brzinom da bi se produžio vek trajanja baterije.</string>
+    <string name="adaptive_charging_notify_title">Prilagodljivo punjenje je uključeno</string>
+    <string name="adaptive_charging_notify_turn_off_once">Isključi jednom</string>
+    <string name="adaptive_charging_time_estimate">%1$s • Prilagodljivo punjenje • Napuniće se do %2$s</string>
+    <string name="assistant_scrim_label">Slušam, dodirnite da biste otkazali</string>
+    <string name="battery_health_notify_learn_more">Saznajte više</string>
+    <string name="battery_management_action">Prikaži broj ciklusa</string>
+    <string name="battery_replacement_early_notify_des">Baterija je na 375 ciklusa punjenja. Zbog potencijalnog problema sa pregrevanjem, kada baterija dostigne 400 ciklusa punjenja, njen kapacitet i učinak punjenja se smanjuju, pa preporučujemo da je zamenite. Dostupne su opcije podrške. Više informacija potražite na &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
+    <string name="battery_replacement_notify_des">Zbog potencijalnog problema sa pregrevanjem, kapacitet baterije i učinak punjenja su se smanjili, pa preporučujemo da je zamenite. Dostupne su opcije podrške. Više informacija potražite na &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
+    <string name="battery_replacement_notify_title">Preporučujemo zamenu baterije</string>
+    <string name="charge_limit_discovery_notification_enable_button">Omogući</string>
+    <string name="charge_limit_discovery_notification_text">Probajte da uključite funkciju ograničenja na 80% da biste očuvali bateriju u dobrom stanju i produžili joj radni vek. Ovim možete da upravljate u Podešavanjima</string>
+    <string name="charge_limit_discovery_notification_title">Zaštitite bateriju tokom punjenja</string>
+    <string name="charging_reverse_text">Baterija se deli</string>
+    <string name="columbus_bouncer_message">Otključajte da biste obavili brzi dodir</string>
+    <string name="columbus_target_request_dialog_allow">Dozvoli</string>
+    <string name="columbus_target_request_dialog_deny">Ne dozvoli</string>
+    <string name="columbus_target_request_dialog_summary">Dvaput dodirnite poleđinu telefona da biste otvorili: %1$s. Ovo možete da promenite u svakom trenutku u Podešavanjima.</string>
+    <string name="columbus_target_request_dialog_title">Želite da dozvolite da se brzim dodirom otvara %1$s?</string>
+    <string name="defender_notify_resume_charge">Ipak napuni</string>
+    <string name="defender_notify_title">Štiti se baterija</string>
+    <string name="defender_post_notify_des">Da bi se produžio vek trajanja baterije, punjenje je ograničeno sa %1$s na %2$s</string>
+    <string name="defender_post_notify_title">Punjenje je ograničeno da bi se zaštitila baterija</string>
+    <string name="dock_a11y_action_show_photo_text">Prikaži okvir za slike</string>
+    <string name="dock_defender_first_run_des">Da bi se produžio vek trajanja baterije, punjenje je na čekanju na 90% dok je tablet na baznoj stanici. Uvek možete da promenite ovo u Podešavanjima.</string>
+    <string name="dock_defender_first_run_settings">Podešavanja</string>
+    <string name="dock_defender_first_run_title">Punjenje je na čekanju da bi se zaštitila baterija</string>
+    <string name="dock_photo_preview_text">Pokreće se okvir za slike...</string>
+    <string name="dock_promo_text">Prevucite ulevo za okvir za slike</string>
+    <string name="dream_cast_complication_description">Naziv prebacivanja, %1$s</string>
+    <string name="dwell_defender_notify_title">Punjenje je na čekanju da bi se zaštitila baterija</string>
+    <string name="extreme_low_battery_notification_title">Baterija je na izmaku</string>
+    <string name="face_reenroll_dialog_confirm">Podesi</string>
+    <string name="handle_invocation_prompt">Prevucite da biste govorili</string>
+    <string name="home_controls_tile_title">Home</string>
+    <string name="incompatible_charging_learn_more">Saznajte više</string>
+    <string name="incompatible_charging_notify_title">Proverite dodatnu opremu za punjenje</string>
+    <string name="keyguard_indication_charging_time_charge_limit">%2$s • Punjenje se završava do %1$s</string>
+    <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Punjenje se završava za %1$s</string>
+    <string name="keyguard_indication_charging_time_dock_v2">%2$s • Potpuno će se napuniti do %1$s</string>
+    <string name="keyguard_indication_charging_time_fast_v2">%2$s • Brzo punjenje • Napuniće se do %1$s</string>
+    <string name="keyguard_indication_charging_time_reach_charge_limit">%1$s • Punjenje je završeno</string>
+    <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Potpuno će se napuniti do %1$s</string>
+    <string name="keyguard_indication_charging_time_v2">%2$s • Potpuno će se napuniti do %1$s</string>
+    <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Potpuno će se napuniti do %1$s</string>
+    <string name="keyguard_plugged_in_charging_fast_v2">%s • Brzo punjenje</string>
+    <string name="keyguard_plugged_in_charging_slowly_v2">%s • Puni se</string>
+    <string name="keyguard_plugged_in_dock_v2">%s • Puni se</string>
+    <string name="keyguard_plugged_in_v2">%s • Puni se</string>
+    <string name="keyguard_plugged_in_wireless_v2">%s • Puni se</string>
+    <string name="learnmore_action_sounddose">Saznajte više</string>
+    <string name="low_battery_label">Baterija je skoro prazna</string>
+    <string name="low_battery_notification_text">Uključite uštedu baterije da biste produžili trajanje baterije</string>
+    <string name="low_battery_notification_text_ebs">Uključite Ekstremnu uštedu baterije radi dužeg trajanja baterije</string>
+    <string name="low_battery_notification_title">Nivo baterije: %s</string>
+    <string name="now_playing_label">Trenutno svira</string>
+
+    <string name="post_shutdown_mode_dialog_description">"Telefon se ohladio i ponovo radi normalno.
+
+Telefon može da se pregreje:
+\t• kada obavljate radnje koje troše puno baterije, kao što su radnje u vezi sa videom, igrama i navigacijom
+\t• kada preuzimate ili otpremate velike fajlove
+\t• kada je izložen direktnoj sunčevoj svetlosti"</string>
+
+    <string name="post_shutdown_mode_dialog_learn_more_button_text">Saznajte više</string>
+    <string name="post_shutdown_mode_dialog_title">Telefon je bio u režimu smanjene potrošnje energije zbog pregrevanja</string>
+    <string name="pulsar_enabled_notification_text">Pixel sada pomaže u upravljanju dugoročnim stanjem i performansama baterije. To možete da isključite u Podešavanjima.</string>
+    <string name="pulsar_enabled_notification_title">Pomoć u vezi sa stanjem baterije je uključena</string>
+    <string name="pulsar_reminder_notification_text">Uključite pomoć u vezi sa stanjem baterije da biste lakše upravljali dugoročnim stanjem i performansama baterije</string>
+    <string name="pulsar_reminder_notification_title">Pomoć u vezi sa stanjem baterije je isključena</string>
+    <string name="qs_desktop_effects_background_full_blur_option">Potpuno zamagljivanje</string>
+    <string name="qs_desktop_effects_background_label">Pozadina</string>
+    <string name="qs_desktop_effects_background_light_blur_option">Blago zamagljivanje</string>
+    <string name="qs_desktop_effects_background_off_option">Isključeno</string>
+    <string name="qs_desktop_effects_camera_framing_label">Uokvirivanje kamere</string>
+    <string name="qs_desktop_effects_dialog_done_button">Gotovo</string>
+    <string name="qs_desktop_effects_dialog_title">Efekti za video čet</string>
+    <string name="qs_desktop_effects_face_retouch_label">Doterivanje portreta</string>
+    <string name="qs_desktop_effects_label">Video čet</string>
+    <string name="qs_desktop_effects_portrait_relight_label">Poboljšano osvetljenje</string>
+    <string name="qs_desktop_effects_studio_mic_label">Mikrofon u studijskom stilu</string>
+    <string name="reverse_charging_device_name_text">Drugi Pixel</string>
+    <string name="reverse_charging_device_providing_charge_text">%1$s omogućava punjenje (%2$s)</string>
+    <string name="reverse_charging_on_notification_title">Deljenje baterije je uključeno</string>
+    <string name="reverse_charging_title">Deljenje baterije</string>
+    <string name="saver_confirmation_dialog_dismiss_text">Otkaži</string>
+    <string name="saver_confirmation_dialog_subtitle">Izaberite režim za korišćenje</string>
+    <string name="saver_confirmation_dialog_summary_extreme_mode">Obuhvata sve promene navedene iznad. Takođe pauzira aplikacije koje nisu neophodne i njihova obaveštenja.</string>
+    <string name="saver_confirmation_dialog_summary_standard_mode">Ograničava vizuelne efekte i aktivnosti u pozadini. Uključuje tamnu temu ako nije već uključena.</string>
+    <string name="saver_confirmation_dialog_title">Dobro došli u Uštedu baterije</string>
+    <string name="saver_confirmation_dialog_title_extreme_mode">Ekstremna ušteda baterije</string>
+    <string name="saver_confirmation_dialog_title_standard_mode">Standardna ušteda baterije</string>
+    <string name="screen_protector_absent_message">Onemogućavanje režima zaštite za ekran poboljšava dodir kad se ne koristi zaštita.</string>
+    <string name="screen_protector_disable_notification">Onemogući obaveštenje</string>
+    <string name="screen_protector_go_to_settings">Otvori podešavanja</string>
+    <string name="screen_protector_got_it">Važi</string>
+    <string name="screen_protector_mode_title">Režim zaštite za ekran</string>
+    <string name="screen_protector_present_message">Omogućavanje režima zaštite za ekran poboljšava dodir kad se ta zaštita koristi.</string>
+    <string name="screen_protector_v2_absent_message">To će vam pomoći da izbegnete slučajne dodire sada kad nemate zaštitu za ekran</string>
+    <string name="screen_protector_v2_absent_title">Želite da isključite povećanu osetljivost?</string>
+    <string name="screen_protector_v2_present_message">Radi boljeg doživljaja, automatski optimizujte osetljivost na dodir kada koristite zaštitu za ekran</string>
+    <string name="screen_protector_v2_present_title">Želite da uključite prilagođavanje dodira?</string>
+    <string name="screenshot_view_description">Prikaži snimak ekrana</string>
+    <string name="severe_battery_notification_switch_text">Želite da pređete na ekstremnu uštedu baterije? \n\nTime se pauziraju sve aplikacije koje nisu neophodne i njihova obaveštenja</string>
+    <string name="severe_battery_notification_text">Uključite ekstremnu uštedu baterije. Time se pauziraju sve aplikacije koje nisu neophodne</string>
+    <string name="severe_battery_notification_title">Nivo baterije: %s</string>
+    <string name="severe_low_battery_dialog_switch_action_text">Prebaci</string>
+    <string name="shutdown_confirmation_dialog_cancel">Otkaži</string>
+    <string name="shutdown_confirmation_dialog_confirm">Ugasi</string>
+    <string name="shutdown_confirmation_dialog_description">Kada se ohladi, moraćete ponovo da ga uključite.</string>
+    <string name="shutdown_confirmation_dialog_title">Želite da ugasite telefon?</string>
+    <string name="shutdown_mode_screen_description">Telefon je privremeno u režimu smanjene potrošnje da bi se ohladio. Kada se ohladi, biće ponovo spreman za korišćenje.</string>
+    <string name="shutdown_mode_screen_shutdown_button_text">Ugasi</string>
+    <string name="shutdown_mode_screen_title">Telefon je pregrejan</string>
+    <string name="squeeze_invocation_prompt">Stisnite da biste pričali</string>
+    <string name="stylus_charging_text_percentage">Baterija pisaljke je na %s</string>
+    <string name="stylus_turn_on_bluetooth_notification_text">Da biste koristili pisaljku na najbolji način, uključite Bluetooth</string>
+    <string name="stylus_turn_on_bluetooth_notification_title">Povežite pisaljku</string>
+    <string name="temp_defender_notify_des">Baterija je bila topla duže vreme. Normalno punjenje će se nastaviti kada se baterija dodatno ohladi</string>
+    <string name="temp_defender_notify_title">Punjenje je ograničeno da bi se zaštitila baterija</string>
+    <string name="thermometer_label">Termometar</string>
+    <string name="too_hot_label">Pixel je previše zagrejan</string>
+    <string name="undo_action_sounddose">Opozovi</string>
+    <string name="volume_panel_clear_calling_title">Razgovetni pozivi</string>
+    <string name="volume_panel_device_settings_title">Podešavanja uređaja</string>
+    <string name="wireless_charging_label">Bežično punjenje</string>
+    <string name="wireless_charging_notification_text">Bežično punjenje može da troši više energije od žičanog punjenja. Da biste uštedeli vreme i struju, pređite na žičani punjač.</string>
+    <string name="wireless_charging_notification_title">Bežično punjenje</string>
+</resources>

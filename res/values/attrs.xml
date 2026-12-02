@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <declare-styleable name="WeatherSmartspaceView">
+        <attr name="drawableIconInsetSize"/>
+        <attr name="drawableIconSize"/>
+        <attr name="removeTextDescent"/>
+        <attr name="textDescentExtraPadding"/>
+    </declare-styleable>
+</resources>

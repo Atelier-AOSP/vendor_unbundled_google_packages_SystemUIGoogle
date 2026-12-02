@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">మీ ఫోన్‌ను ఛార్జింగ్ పెట్టి ఎక్కువ సమయం ఉంచినప్పుడు, బ్యాటరీ లైఫ్‌ను పెంచడంలో ఇది సహాయపడుతుంది</string>
+    <string name="dwell_defender_notify_des" product="tablet">మీ టాబ్లెట్‌ను ఛార్జింగ్ పెట్టి ఎక్కువ సమయం ఉంచినప్పుడు, బ్యాటరీ లైఫ్‌ను పెంచడంలో ఇది సహాయపడుతుంది</string>
+    <string name="extreme_low_battery_notification_text" product="default">మీ ఫోన్‌ను త్వరగా ఛార్జ్ చేయకపోతే షట్ డౌన్ అవుతుంది</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">మీ టాబ్లెట్‌ను త్వరగా ఛార్జ్ చేయకపోతే షట్ డౌన్ అవుతుంది</string>
+    <string name="incompatible_charging_notify_des" product="default">మీ ఫోన్ నెమ్మదిగా ఛార్జింగ్ అవుతూ ఉండవచ్చు లేదా అస్సలు ఛార్జింగ్ అవుతూ ఉండకపోవచ్చు. ఛార్జింగ్ మరింత వేగవంతంగా అవ్వడం కోసం, సిఫార్సు చేయబడిన కేబుల్‌ను, అడాప్టర్‌ను ఉపయోగించండి.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">మీ టాబ్లెట్ నెమ్మదిగా ఛార్జింగ్ అవుతూ ఉండవచ్చు లేదా అస్సలు ఛార్జింగ్ అవుతూ ఉండకపోవచ్చు. ఛార్జింగ్ మరింత వేగవంతంగా అవ్వడం కోసం, సిఫార్సు చేయబడిన కేబుల్‌ను, అడాప్టర్‌ను ఉపయోగించండి.</string>
+</resources>

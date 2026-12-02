@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <dimen name="clock_padding_start">28dp</dimen>
+    <dimen name="enhanced_smartspace_height">104dp</dimen>
+    <dimen name="weather_alarm_end_padding">18dp</dimen>
+    <dimen name="weather_clock_smartspace_bottom_margin">10dp</dimen>
+    <dimen name="weather_date_icon_padding">28dp</dimen>
+    <dimen name="weather_date_start_padding">14dp</dimen>
+    <dimen name="weather_temp_end_padding">18dp</dimen>
+    <dimen name="weather_time_start_padding">10dp</dimen>
+</resources>

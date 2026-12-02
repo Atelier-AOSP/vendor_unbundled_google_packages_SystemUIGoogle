@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="accessibility_action_expand">Abrir</string>
+    <string name="accessibility_assistant_poodle">Pesquisa por voz</string>
+    <string name="accessibility_next_alarm">Próximo alarme: %s</string>
+    <string name="accessibility_now_playing_container_recognition_result_content_description">Música identificada. %1$s, %2$s.</string>
+    <string name="accessibility_now_playing_container_song_searching_content_description">Identificando música</string>
+    <string name="accessibility_now_playing_like_icon">Remover dos favoritos</string>
+    <string name="accessibility_now_playing_play_icon">Tocar no player de música padrão</string>
+    <string name="accessibility_now_playing_unlike_icon">Adicionar aos favoritos</string>
+    <string name="accessibility_settings_gear">Configurações do Pixel Stand</string>
+    <string name="adaptive_charging_notify_des">Bateria cheia até %1$s. Carregando de forma estável para prolongar a vida útil da bateria.</string>
+    <string name="adaptive_charging_notify_title">O carregamento adaptável está ativado</string>
+    <string name="adaptive_charging_notify_turn_off_once">Desativar uma vez</string>
+    <string name="adaptive_charging_time_estimate">%1$s • Carregamento adaptável • Carregado até %2$s</string>
+    <string name="assistant_scrim_label">Ouvindo, toque para cancelar</string>
+    <string name="battery_health_notify_learn_more">Saiba mais</string>
+    <string name="battery_management_action">Ver contagem de ciclos</string>
+    <string name="battery_replacement_early_notify_des">Sua bateria atingiu 375 ciclos de carga. Devido ao risco de superaquecimento da bateria, quando ela atingir 400 ciclos de carga, a capacidade e o desempenho de carregamento serão reduzidos. Recomendamos trocar a bateria. Há opções de suporte disponíveis. Acesse &lt;u>g.co/pixel/6abattery&lt;/u> para mais informações.</string>
+    <string name="battery_replacement_notify_des">Devido a um possível problema de superaquecimento, a capacidade e o desempenho de carregamento serão reduzidos. Recomendamos trocar a bateria. Há opções de suporte disponíveis. Acesse &lt;u>g.co/pixel/6abattery&lt;/u> para mais informações.</string>
+    <string name="battery_replacement_notify_title">É recomendável trocar a bateria</string>
+    <string name="charge_limit_discovery_notification_enable_button">Ativar agora</string>
+    <string name="charge_limit_discovery_notification_text">Ative o limite de 80% para proteger a integridade e a vida útil da bateria. Você pode mudar isso nas configurações.</string>
+    <string name="charge_limit_discovery_notification_title">Proteger a bateria durante o carregamento</string>
+    <string name="charging_reverse_text">Compartilhando a bateria</string>
+    <string name="columbus_bouncer_message">Desbloqueie a tela para concluir o Toque Rápido</string>
+    <string name="columbus_target_request_dialog_allow">Permitir</string>
+    <string name="columbus_target_request_dialog_deny">Não permitir</string>
+    <string name="columbus_target_request_dialog_summary">Toque duas vezes na parte de trás do smartphone para abrir o app %1$s. É possível mudar isso a qualquer momento nas Configurações.</string>
+    <string name="columbus_target_request_dialog_title">Permitir que o Toque Rápido abra o app %1$s?</string>
+    <string name="defender_notify_resume_charge">Carregar mesmo assim</string>
+    <string name="defender_notify_title">Sua bateria está sendo protegida</string>
+    <string name="defender_post_notify_des">Para ajudar a prolongar a vida útil da bateria, o carregamento foi limitado de %1$s até %2$s.</string>
+    <string name="defender_post_notify_title">O carregamento foi limitado para proteger a bateria</string>
+    <string name="dock_a11y_action_show_photo_text">Mostrar Porta-retratos</string>
+    <string name="dock_defender_first_run_des">Para ajudar a prolongar a vida útil da bateria, o carregamento fica suspenso em 90% enquanto o tablet está na base. Acesse as Configurações para mudar essa preferência a qualquer momento.</string>
+    <string name="dock_defender_first_run_settings">Configurações</string>
+    <string name="dock_defender_first_run_title">Carregamento suspenso para proteger a bateria</string>
+    <string name="dock_photo_preview_text">Iniciando \"Porta-retratos\"…</string>
+    <string name="dock_promo_text">Deslize para a esquerda para ver o porta-retratos</string>
+    <string name="dream_cast_complication_description">Transmitir nome, %1$s</string>
+    <string name="dwell_defender_notify_title">Carregamento suspenso para proteger a bateria</string>
+    <string name="extreme_low_battery_notification_title">Bateria muito fraca</string>
+    <string name="face_reenroll_dialog_confirm">Configurar</string>
+    <string name="handle_invocation_prompt">Deslize para falar</string>
+    <string name="home_controls_tile_title">Home</string>
+    <string name="incompatible_charging_learn_more">Saiba mais</string>
+    <string name="incompatible_charging_notify_title">Verificar acessório de carregamento</string>
+    <string name="keyguard_indication_charging_time_charge_limit">%2$s • Carregamento concluído até %1$s</string>
+    <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Carga total em %1$s</string>
+    <string name="keyguard_indication_charging_time_dock_v2">%2$s • Totalmente carregado até %1$s</string>
+    <string name="keyguard_indication_charging_time_fast_v2">%2$s • Carregamento rápido • Carregado até %1$s</string>
+    <string name="keyguard_indication_charging_time_reach_charge_limit">%1$s • Carregamento concluído</string>
+    <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Totalmente carregado até %1$s</string>
+    <string name="keyguard_indication_charging_time_v2">%2$s • Totalmente carregado até %1$s</string>
+    <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Totalmente carregado até %1$s</string>
+    <string name="keyguard_plugged_in_charging_fast_v2">%s • Carregamento rápido</string>
+    <string name="keyguard_plugged_in_charging_slowly_v2">%s • Carregando</string>
+    <string name="keyguard_plugged_in_dock_v2">%s • Carregando</string>
+    <string name="keyguard_plugged_in_v2">%s • Carregando</string>
+    <string name="keyguard_plugged_in_wireless_v2">%s • Carregando</string>
+    <string name="learnmore_action_sounddose">Saiba mais</string>
+    <string name="low_battery_label">Bateria baixa</string>
+    <string name="low_battery_notification_text">Ativar a economia de bateria para prolongar a duração da carga</string>
+    <string name="low_battery_notification_text_ebs">Ativar a economia extrema de bateria para prolongar a duração da carga</string>
+    <string name="low_battery_notification_title">%s de bateria</string>
+    <string name="now_playing_label">Tocando Agora</string>
+
+    <string name="post_shutdown_mode_dialog_description">"Seu dispositivo esfriou e está funcionando normalmente de novo.
+
+Veja algumas possíveis razões para superaquecimento:
+\t• Realizar atividades que consomem muita bateria, como assistir vídeos, jogar e navegar na Internet
+\t• Baixar ou enviar arquivos grandes
+\t• Expor o aparelho à luz solar direta"</string>
+
+    <string name="post_shutdown_mode_dialog_learn_more_button_text">Saiba mais</string>
+    <string name="post_shutdown_mode_dialog_title">O smartphone estava no modo de economia de bateria devido ao calor</string>
+    <string name="pulsar_enabled_notification_text">Agora o Pixel ajuda a gerenciar o desempenho e a integridade de longo prazo da bateria. É possível desativar essa opção nas configurações.</string>
+    <string name="pulsar_enabled_notification_title">A assistência de integridade da bateria está ativada</string>
+    <string name="pulsar_reminder_notification_text">Ative a assistência de integridade da bateria para gerenciar o desempenho e a integridade de longo prazo da bateria</string>
+    <string name="pulsar_reminder_notification_title">A assistência de integridade da bateria está desativada</string>
+    <string name="qs_desktop_effects_background_full_blur_option">Desfoque total</string>
+    <string name="qs_desktop_effects_background_label">Contexto</string>
+    <string name="qs_desktop_effects_background_light_blur_option">Desfoque leve</string>
+    <string name="qs_desktop_effects_background_off_option">Desativado</string>
+    <string name="qs_desktop_effects_camera_framing_label">Enquadramento da câmera</string>
+    <string name="qs_desktop_effects_dialog_done_button">Concluído</string>
+    <string name="qs_desktop_effects_dialog_title">Efeitos de chat por vídeo</string>
+    <string name="qs_desktop_effects_face_retouch_label">Retoque de Retrato</string>
+    <string name="qs_desktop_effects_label">Chat por vídeo</string>
+    <string name="qs_desktop_effects_portrait_relight_label">Ajustar iluminação</string>
+    <string name="qs_desktop_effects_studio_mic_label">Microfone de estúdio</string>
+    <string name="reverse_charging_device_name_text">Outro Pixel</string>
+    <string name="reverse_charging_device_providing_charge_text">%1$s fornecendo carga (%2$s)</string>
+    <string name="reverse_charging_on_notification_title">\"Compartilhamento de bateria\" ativado</string>
+    <string name="reverse_charging_title">Compartilhamento de bateria</string>
+    <string name="saver_confirmation_dialog_dismiss_text">Cancelar</string>
+    <string name="saver_confirmation_dialog_subtitle">Selecione o modo para usar</string>
+    <string name="saver_confirmation_dialog_summary_extreme_mode">Inclui todas as mudanças listadas acima. Também pausa apps não essenciais e as notificações deles.</string>
+    <string name="saver_confirmation_dialog_summary_standard_mode">Limita os efeitos visuais e as atividades em segundo plano. Ativa o tema escuro, se ainda não estiver ativado.</string>
+    <string name="saver_confirmation_dialog_title">Esta é a economia de bateria</string>
+    <string name="saver_confirmation_dialog_title_extreme_mode">Economia extrema de bateria</string>
+    <string name="saver_confirmation_dialog_title_standard_mode">Economia padrão de bateria</string>
+    <string name="screen_protector_absent_message">Desativar esse modo melhora o uso do toque quando o dispositivo está sem película.</string>
+    <string name="screen_protector_disable_notification">Desativar notificação</string>
+    <string name="screen_protector_go_to_settings">Acessar as configurações</string>
+    <string name="screen_protector_got_it">Entendi</string>
+    <string name="screen_protector_mode_title">Modo película</string>
+    <string name="screen_protector_present_message">Ativar o modo película melhora o uso do toque quando o dispositivo tem essa proteção.</string>
+    <string name="screen_protector_v2_absent_message">Isso ajuda a evitar toques acidentais agora que você não tem uma película</string>
+    <string name="screen_protector_v2_absent_title">Desativar a sensibilidade aumentada?</string>
+    <string name="screen_protector_v2_present_message">Otimiza automaticamente a sensibilidade ao toque quando você usa uma película para melhorar a experiência</string>
+    <string name="screen_protector_v2_present_title">Ativar o toque adaptável?</string>
+    <string name="screenshot_view_description">Acessar captura de tela</string>
+    <string name="severe_battery_notification_switch_text">Mudar para a economia extrema de bateria? \n\nPausa todos os apps não essenciais e as notificações deles</string>
+    <string name="severe_battery_notification_text">Ativar a economia extrema de bateria. Pausa todos os apps não essenciais</string>
+    <string name="severe_battery_notification_title">%s de bateria</string>
+    <string name="severe_low_battery_dialog_switch_action_text">Mudar</string>
+    <string name="shutdown_confirmation_dialog_cancel">Cancelar</string>
+    <string name="shutdown_confirmation_dialog_confirm">Desligar</string>
+    <string name="shutdown_confirmation_dialog_description">Depois que o dispositivo esfriar, você vai precisar ligá-lo novamente.</string>
+    <string name="shutdown_confirmation_dialog_title">Desligar o smartphone?</string>
+    <string name="shutdown_mode_screen_description">O dispositivo está temporariamente no modo de economia de bateria para que esfrie. Ele poderá ser usado novamente quando estiver mais frio.</string>
+    <string name="shutdown_mode_screen_shutdown_button_text">Desligar</string>
+    <string name="shutdown_mode_screen_title">Seu smartphone está muito quente</string>
+    <string name="squeeze_invocation_prompt">Aperte para falar</string>
+    <string name="stylus_charging_text_percentage">Bateria da stylus em %s</string>
+    <string name="stylus_turn_on_bluetooth_notification_text">Para aproveitar a stylus ao máximo, ative o Bluetooth</string>
+    <string name="stylus_turn_on_bluetooth_notification_title">Conecte sua stylus</string>
+    <string name="temp_defender_notify_des">Sua bateria ficou quente por muito tempo. O carregamento normal será retomado quando a bateria esfriar mais.</string>
+    <string name="temp_defender_notify_title">O carregamento está limitado para proteger a bateria</string>
+    <string name="thermometer_label">Termômetro</string>
+    <string name="too_hot_label">O Pixel está muito quente</string>
+    <string name="undo_action_sounddose">Desfazer</string>
+    <string name="volume_panel_clear_calling_title">Chamadas Nítidas</string>
+    <string name="volume_panel_device_settings_title">Configurações do dispositivo</string>
+    <string name="wireless_charging_label">Carregando sem fio</string>
+    <string name="wireless_charging_notification_text">O carregamento sem fio pode usar mais energia do que o com fio. Para economizar eletricidade e tempo, tente usar um carregador com fio.</string>
+    <string name="wireless_charging_notification_title">Carregando sem fio</string>
+</resources>

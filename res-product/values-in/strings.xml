@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Pengoptimalan ini membantu memperpanjang masa pakai baterai saat ponsel diisi daya terlalu lama</string>
+    <string name="dwell_defender_notify_des" product="tablet">Pengoptimalan ini membantu memperpanjang masa pakai baterai saat tablet diisi daya terlalu lama</string>
+    <string name="extreme_low_battery_notification_text" product="default">Ponsel Anda akan mati jika tidak segera diisi daya</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Tablet Anda akan mati jika tidak segera diisi daya</string>
+    <string name="incompatible_charging_notify_des" product="default">Ponsel Anda mungkin mengisi daya lambat atau tidak mengisi daya. Untuk mengisi daya lebih cepat, gunakan kabel dan adaptor yang direkomendasikan.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Tablet Anda mungkin mengisi daya lambat atau tidak mengisi daya. Untuk mengisi daya lebih cepat, gunakan kabel dan adaptor yang direkomendasikan.</string>
+</resources>

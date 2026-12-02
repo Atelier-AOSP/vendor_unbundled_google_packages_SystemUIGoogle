@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="accessibility_action_expand">Genişlet</string>
+    <string name="accessibility_assistant_poodle">Sesli arama</string>
+    <string name="accessibility_next_alarm">Sonraki alarm saati: %s</string>
+    <string name="accessibility_now_playing_container_recognition_result_content_description">Şarkı tanımlandı. %1$s, %2$s.</string>
+    <string name="accessibility_now_playing_container_song_searching_content_description">Şarkı tanımlanıyor</string>
+    <string name="accessibility_now_playing_like_icon">Favorilerden kaldır</string>
+    <string name="accessibility_now_playing_play_icon">Varsayılan müzik çalarda oynat</string>
+    <string name="accessibility_now_playing_unlike_icon">Favorilere ekle</string>
+    <string name="accessibility_settings_gear">Pixel Stand ayarları</string>
+    <string name="adaptive_charging_notify_des">Pil, saat %1$s olduğunda dolacak. Pil kullanım ömrünü uzatmak için sürekli şarj oluyor.</string>
+    <string name="adaptive_charging_notify_title">Uyarlanabilir Şarj açık</string>
+    <string name="adaptive_charging_notify_turn_off_once">Bir kez kapat</string>
+    <string name="adaptive_charging_time_estimate">%1$s • Uyarlanabilir Şarj • Tam şarj zamanı: %2$s</string>
+    <string name="assistant_scrim_label">Dinliyorum, iptal etmek için dokunun.</string>
+    <string name="battery_health_notify_learn_more">Daha fazla bilgi</string>
+    <string name="battery_management_action">Şarj döngü sayısını göster</string>
+    <string name="battery_replacement_early_notify_des">Piliniz 375. şarj döngüsünde. Aşırı ısınma sorunu yaşama olasılığı nedeniyle piliniz 400. şarj döngüsüne ulaştığında kapasitesi ve şarj performansı azalır. Bu durumda pilin değiştirilmesi önerilir. Destek seçeneklerinden yararlanabilirsiniz. Daha fazla bilgi için &lt;u>g.co/pixel/6abattery&lt;/u> adresini ziyaret edin.</string>
+    <string name="battery_replacement_notify_des">Aşırı ısınma sorunu nedeniyle pil kapasitesi ve şarj performansı azaldı. Pilin değiştirilmesi önerilir. Destek seçeneklerinden yararlanabilirsiniz. Daha fazla bilgi için &lt;u>g.co/pixel/6abattery&lt;/u> adresini ziyaret edin.</string>
+    <string name="battery_replacement_notify_title">Pilin değiştirilmesi önerilir</string>
+    <string name="charge_limit_discovery_notification_enable_button">Hemen etkinleştirin</string>
+    <string name="charge_limit_discovery_notification_text">Pil sağlığını ve kullanım ömrünü korumak için %80 şarj sınırı özelliğini açmayı deneyin. Bu tercihi Ayarlar bölümünden yönetebilirsiniz.</string>
+    <string name="charge_limit_discovery_notification_title">Şarj işlemi sırasında pilinizi koruyun</string>
+    <string name="charging_reverse_text">Pil paylaşılıyor</string>
+    <string name="columbus_bouncer_message">Hızlı Dokun hareketini tamamlamak için kilidi açın</string>
+    <string name="columbus_target_request_dialog_allow">İzin ver</string>
+    <string name="columbus_target_request_dialog_deny">İzin verme</string>
+    <string name="columbus_target_request_dialog_summary">%1$s uygulamasını açmak için telefonunuzun arkasına iki kez dokunun. İstediğiniz zaman bunu Ayarlar\'dan değiştirebilirsiniz.</string>
+    <string name="columbus_target_request_dialog_title">Hızlı Dokun özelliğinin %1$s uygulamasını açmasına izin verilsin mi?</string>
+    <string name="defender_notify_resume_charge">Yine de şarj et</string>
+    <string name="defender_notify_title">Pilinizin korunması</string>
+    <string name="defender_post_notify_des">Pil kullanım ömrünü uzatmaya yardımcı olmak için şarj işlemi %1$s-%2$s saatleri arasında sınırlandı</string>
+    <string name="defender_post_notify_title">Şarj işlemi, pili korumak için sınırlandırıldı</string>
+    <string name="dock_a11y_action_show_photo_text">Fotoğraf çerçevesi göster</string>
+    <string name="dock_defender_first_run_des">"Tabletiniz yuvaya yerleştirilmiş durumdayken şarjı %90 dolduğunda pil kullanım ömrünü uzatmaya yardımcı olmak için şarj işlemi beklemeye alınır. Geçersiz kılmak için dilediğiniz zaman Ayarlar'a gidebilirsiniz."</string>
+    <string name="dock_defender_first_run_settings">Ayarlar</string>
+    <string name="dock_defender_first_run_title">Pili korumak için şarj beklemede</string>
+    <string name="dock_photo_preview_text">Fotoğraf çerçevesi başlıyor...</string>
+    <string name="dock_promo_text">Fotoğraf çerçevesi için sola kaydırın</string>
+    <string name="dream_cast_complication_description">Yayın adı, %1$s</string>
+    <string name="dwell_defender_notify_title">Pili korumak için şarj beklemede</string>
+    <string name="extreme_low_battery_notification_title">Pil düzeyi çok düşük</string>
+    <string name="face_reenroll_dialog_confirm">Kur</string>
+    <string name="handle_invocation_prompt">Konuşmak için kaydırın</string>
+    <string name="home_controls_tile_title">Home</string>
+    <string name="incompatible_charging_learn_more">Daha fazla bilgi</string>
+    <string name="incompatible_charging_notify_title">Şarj aksesuarını kontrol edin</string>
+    <string name="keyguard_indication_charging_time_charge_limit">%2$s • Saat %1$s olduğunda şarjı dolacak</string>
+    <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • %1$s içinde şarjı dolacak</string>
+    <string name="keyguard_indication_charging_time_dock_v2">%2$s • Tamamen şarj olacağı zaman: %1$s</string>
+    <string name="keyguard_indication_charging_time_fast_v2">%2$s • Hızlı şarj oluyor • Tamamen dolacağı zaman: %1$s</string>
+    <string name="keyguard_indication_charging_time_reach_charge_limit">%1$s • Şarj doldu</string>
+    <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Tamamen şarj olacağı zaman: %1$s</string>
+    <string name="keyguard_indication_charging_time_v2">%2$s • Tamamen şarj olacağı zaman: %1$s</string>
+    <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Tamamen şarj olacağı zaman: %1$s</string>
+    <string name="keyguard_plugged_in_charging_fast_v2">%s • Hızlı şarj oluyor</string>
+    <string name="keyguard_plugged_in_charging_slowly_v2">%s • Şarj oluyor</string>
+    <string name="keyguard_plugged_in_dock_v2">%s • Şarj oluyor</string>
+    <string name="keyguard_plugged_in_v2">%s • Şarj oluyor</string>
+    <string name="keyguard_plugged_in_wireless_v2">%s • Şarj oluyor</string>
+    <string name="learnmore_action_sounddose">Daha fazla bilgi</string>
+    <string name="low_battery_label">Pil seviyesi düşük</string>
+    <string name="low_battery_notification_text">Pil ömrünü uzatmak için Pil Tasarrufu özelliğini açın</string>
+    <string name="low_battery_notification_text_ebs">Pil ömrünü uzatmak için Ekstra Pil Tasarrufu\'nu aç</string>
+    <string name="low_battery_notification_title">%s pil kaldı</string>
+    <string name="now_playing_label">Ne Çalıyor?</string>
+
+    <string name="post_shutdown_mode_dialog_description">"Telefonunuz soğudu ve artık normal şekilde çalışıyor.
+
+Telefonunuz şu durumlarda aşırı ısınabilir:
+\t• Video, oyun ve navigasyon gibi pili fazla harcayan etkinlikleri kullanırken
+\t• Büyük dosyalar indirirken veya yüklerken
+\t• Doğrudan güneş ışığı altındayken"</string>
+
+    <string name="post_shutdown_mode_dialog_learn_more_button_text">Daha fazla bilgi</string>
+    <string name="post_shutdown_mode_dialog_title">Telefonunuz ısındığı için düşük güç modundaydı</string>
+    <string name="pulsar_enabled_notification_text">Pixel artık uzun vadeli pil sağlığını ve performansını yönetmenize yardımcı oluyor. Bu özelliği Ayarlar\'dan kapatabilirsiniz.</string>
+    <string name="pulsar_enabled_notification_title">Pil sağlığı yardımı açık</string>
+    <string name="pulsar_reminder_notification_text">Uzun vadeli pil sağlığını ve performansını yönetmenize yardımcı olması için pil sağlığı yardımını etkinleştirin</string>
+    <string name="pulsar_reminder_notification_title">Pil sağlığı yardımı devre dışı</string>
+    <string name="qs_desktop_effects_background_full_blur_option">Tam Bulanıklaştırma</string>
+    <string name="qs_desktop_effects_background_label">Arka plan</string>
+    <string name="qs_desktop_effects_background_light_blur_option">Hafif Bulanıklaştırma</string>
+    <string name="qs_desktop_effects_background_off_option">Kapalı</string>
+    <string name="qs_desktop_effects_camera_framing_label">Kamera çerçevelemesi</string>
+    <string name="qs_desktop_effects_dialog_done_button">Bitti</string>
+    <string name="qs_desktop_effects_dialog_title">Görüntülü sohbet efektleri</string>
+    <string name="qs_desktop_effects_face_retouch_label">Portre rötuşu</string>
+    <string name="qs_desktop_effects_label">Görüntülü sohbet</string>
+    <string name="qs_desktop_effects_portrait_relight_label">Gelişmiş Işık</string>
+    <string name="qs_desktop_effects_studio_mic_label">Stüdyo tipi mikrofon</string>
+    <string name="reverse_charging_device_name_text">Diğer Pixel</string>
+    <string name="reverse_charging_device_providing_charge_text">%1$s şarj sağlıyor (%2$s)</string>
+    <string name="reverse_charging_on_notification_title">Pil Paylaşımı açık</string>
+    <string name="reverse_charging_title">Pil Paylaşımı</string>
+    <string name="saver_confirmation_dialog_dismiss_text">İptal</string>
+    <string name="saver_confirmation_dialog_subtitle">Kullanılacak modu seçin</string>
+    <string name="saver_confirmation_dialog_summary_extreme_mode">Yukarıda listelenen tüm değişiklikleri içerir. Bunun yanı sıra, gerekli olmayan uygulamaları ve bildirimlerini duraklatır.</string>
+    <string name="saver_confirmation_dialog_summary_standard_mode">Görsel efektleri ve arka plan etkinliğini sınırlandırır. Açık değilse koyu temayı açar.</string>
+    <string name="saver_confirmation_dialog_title">Pil Tasarrufu\'na hoş geldiniz</string>
+    <string name="saver_confirmation_dialog_title_extreme_mode">Ekstra Pil Tasarrufu</string>
+    <string name="saver_confirmation_dialog_title_standard_mode">Standart Pil Tasarrufu</string>
+    <string name="screen_protector_absent_message">Bu modun devre dışı bırakılması, ekran koruyucu kullanılmadığında dokunma işlevini iyileştirir.</string>
+    <string name="screen_protector_disable_notification">Bildirimi devre dışı bırak</string>
+    <string name="screen_protector_go_to_settings">Ayarlara git</string>
+    <string name="screen_protector_got_it">Anladım</string>
+    <string name="screen_protector_mode_title">Ekran koruyucu modu</string>
+    <string name="screen_protector_present_message">Bu modun etkinleştirilmesi, ekran koruyucu kullanıldığında dokunma işlevini iyileştirir.</string>
+    <string name="screen_protector_v2_absent_message">Bu işlem, artık ekran koruyucunuz olmadığı için yanlışlıkla dokunmaları önlemeye yardımcı olur</string>
+    <string name="screen_protector_v2_absent_title">Daha yüksek hassasiyet ayarı devre dışı bırakılsın mı?</string>
+    <string name="screen_protector_v2_present_message">Daha iyi bir deneyim için ekran koruyucu kullanırken dokunma hassasiyetini otomatik olarak optimize edin</string>
+    <string name="screen_protector_v2_present_title">Uyarlanabilir dokunma özelliğini açın</string>
+    <string name="screenshot_view_description">Ekran görüntüsünü göster</string>
+    <string name="severe_battery_notification_switch_text">Ekstra Pil Tasarrufu\'na geçilsin mi? \n\nBu işlem, gerekli olmayan tüm uygulamaları ve bildirimlerini duraklatır</string>
+    <string name="severe_battery_notification_text">Ekstra Pil Tasarrufu\'nu etkinleştirin. Bu işlem, gerekli olmayan tüm uygulamaları duraklatır</string>
+    <string name="severe_battery_notification_title">%s pil kaldı</string>
+    <string name="severe_low_battery_dialog_switch_action_text">Geç</string>
+    <string name="shutdown_confirmation_dialog_cancel">İptal</string>
+    <string name="shutdown_confirmation_dialog_confirm">Kapat</string>
+    <string name="shutdown_confirmation_dialog_description">Soğuduktan sonra telefonu tekrar açmanız gerekir.</string>
+    <string name="shutdown_confirmation_dialog_title">Telefon kapatılsın mı?</string>
+    <string name="shutdown_mode_screen_description">Telefonunuz soğuması için geçici olarak düşük güç moduna alındı. Soğuduktan sonra tekrar kullanılabilir.</string>
+    <string name="shutdown_mode_screen_shutdown_button_text">Kapat</string>
+    <string name="shutdown_mode_screen_title">Telefonunuz çok sıcak</string>
+    <string name="squeeze_invocation_prompt">Konuşmak için sıkın</string>
+    <string name="stylus_charging_text_percentage">Ekran kalemi pili: %s</string>
+    <string name="stylus_turn_on_bluetooth_notification_text">"Ekran kaleminizden en iyi şekilde yararlanmak için Bluetooth'u açın"</string>
+    <string name="stylus_turn_on_bluetooth_notification_title">Ekran kaleminizi bağlayın</string>
+    <string name="temp_defender_notify_des">Piliniz uzun süre boyunca sıcak kaldı. Piliniz biraz daha soğuduktan sonra normal şarj işlemi devam edecek</string>
+    <string name="temp_defender_notify_title">Şarj işlemi, pili korumak için sınırlandırıldı</string>
+    <string name="thermometer_label">Termometre</string>
+    <string name="too_hot_label">Pixel çok sıcak</string>
+    <string name="undo_action_sounddose">Geri al</string>
+    <string name="volume_panel_clear_calling_title">Net Görüşme Sesi</string>
+    <string name="volume_panel_device_settings_title">Cihaz Ayarları</string>
+    <string name="wireless_charging_label">Kablosuz şarj oluyor</string>
+    <string name="wireless_charging_notification_text">Kablosuz şarj işlevi kablolu şarja göre daha fazla enerji harcayabilir. Elektrik ve zaman tasarrufu için kablolu şarj cihazına geçmeyi deneyin.</string>
+    <string name="wireless_charging_notification_title">Kablosuz şarj oluyor</string>
+</resources>

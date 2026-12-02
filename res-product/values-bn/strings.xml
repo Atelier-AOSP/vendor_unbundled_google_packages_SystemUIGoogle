@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">আপনার ফোন অনেকক্ষণ ধরে চার্জে দেওয়া থাকলে, এটি ব্যাটারির আয়ু বাড়াতে সাহায্য করে</string>
+    <string name="dwell_defender_notify_des" product="tablet">আপনার ট্যাবলেট অনেকক্ষণ ধরে চার্জে দেওয়া থাকলে, এটি ব্যাটারির আয়ু বাড়াতে সাহায্য করে</string>
+    <string name="extreme_low_battery_notification_text" product="default">শীঘ্রই চার্জ না দিলে আপনার ফোন বন্ধ হয়ে যাবে</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">শীঘ্রই চার্জ না দিলে আপনার ট্যাবলেট বন্ধ হয়ে যাবে</string>
+    <string name="incompatible_charging_notify_des" product="default">আপনার ফোন হয়ত ধীরে ধীরে চার্জ হচ্ছে বা চার্জ হচ্ছে না। আরও দ্রুত চার্জের জন্য, সাজেস্ট করা কেবেল ও অ্যাডাপ্টার ব্যবহার করুন।</string>
+    <string name="incompatible_charging_notify_des" product="tablet">আপনার ট্যাবলেট হয়ত ধীরে ধীরে চার্জ হচ্ছে বা চার্জ হচ্ছে না। আরও দ্রুত চার্জের জন্য, সাজেস্ট করা কেবেল ও অ্যাডাপ্টার ব্যবহার করুন।</string>
+</resources>

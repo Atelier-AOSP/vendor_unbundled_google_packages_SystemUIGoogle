@@ -1,0 +1,21 @@
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+package com.google.android.systemui.volume.panel.ui
+
+import com.android.internal.logging.UiEventLogger
+
+enum class VolumePanelGoogleUiEvent(private val metricId: Int) : UiEventLogger.UiEventEnum {
+    VOLUME_PANEL_MEDIA_ROUTED_TO_PIXEL_BUDS(1682),
+    VOLUME_PANEL_MEDIA_ROUTED_TO_3P_BLUETOOTH_DEVICE(1683),
+    VOLUME_PANEL_MEDIA_ROUTED_TO_PHONE_SPEAKER(1684),
+    VOLUME_PANEL_CLEAR_CALLING_TOGGLE_SHOWN(1655),
+    VOLUME_PANEL_CLEAR_CALLING_TOGGLE_GONE(1656),
+    VOLUME_PANEL_CLEAR_CALLING_TOGGLE_CLICKED(1657),
+    VOLUME_PANEL_DEVICE_SETTINGS_BUTTON_SHOWN(1658),
+    VOLUME_PANEL_DEVICE_SETTINGS_BUTTON_GONE(1659),
+    VOLUME_PANEL_DEVICE_SETTINGS_BUTTON_CLICKED(1660);
+
+    override fun getId() = metricId
+}

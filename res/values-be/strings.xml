@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="accessibility_action_expand">Разгарнуць</string>
+    <string name="accessibility_assistant_poodle">Галасавы пошук</string>
+    <string name="accessibility_next_alarm">Наступны будзільнік у %s</string>
+    <string name="accessibility_now_playing_container_recognition_result_content_description">Кампазіцыя распазнана. %1$s, %2$s.</string>
+    <string name="accessibility_now_playing_container_song_searching_content_description">Ідзе распазнаванне кампазіцыі</string>
+    <string name="accessibility_now_playing_like_icon">Выдаліць з абраных</string>
+    <string name="accessibility_now_playing_play_icon">Прайграць на стандартным прайгравальніку музыкі</string>
+    <string name="accessibility_now_playing_unlike_icon">Дадаць у абраныя</string>
+    <string name="accessibility_settings_gear">Налады падстаўкі Pixel Stand</string>
+    <string name="adaptive_charging_notify_des">Акумулятар поўнасцю зарадзіцца да %1$s. Каб павялічыць тэрмін службы акумулятара, зарадка адбываецца паступова.</string>
+    <string name="adaptive_charging_notify_title">Адаптыўная зарадка ўключана</string>
+    <string name="adaptive_charging_notify_turn_off_once">Выключыць адзін раз</string>
+    <string name="adaptive_charging_time_estimate">%1$s • Адаптыўная зарадка • Поўнасцю зарадзіцца да %2$s</string>
+    <string name="assistant_scrim_label">Слухаецца. Націсніце, каб скасаваць</string>
+    <string name="battery_health_notify_learn_more">Даведацца больш</string>
+    <string name="battery_management_action">Паглядзець колькасць цыклаў</string>
+    <string name="battery_replacement_early_notify_des">На акумулятары адбываецца 375 цыкл зарадкі. Калі колькасць цыклаў зарадкі дасягне 400, яго ёмістасць і прадукцыйнасць зарадкі знізяцца – для ўстаранення патэнцыяльнай праблемы перагрэву акумулятара. Рэкамендуем замяніць акумулятар. Вам даступныя пэўныя варыянты падтрымкі – дадатковую інфармацыю глядзіце на старонцы &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
+    <string name="battery_replacement_notify_des">Ёмістасць і прадукцыйнасць зарадкі зніжаны – для ўстаранення патэнцыяльнай праблемы перагрэву акумулятара. Рэкамендуем замяніць акумулятар. Вам даступныя пэўныя варыянты падтрымкі – дадатковую інфармацыю глядзіце на старонцы &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
+    <string name="battery_replacement_notify_title">Рэкамендуецца замяніць акумулятар</string>
+    <string name="charge_limit_discovery_notification_enable_button">Уключыць</string>
+    <string name="charge_limit_discovery_notification_text">Абмяжуйце зарад акумулятара да 80%, каб абараніць яго стан і прадоўжыць тэрмін службы. Кіраваць гэтай функцыяй можна ў наладах.</string>
+    <string name="charge_limit_discovery_notification_title">Абараніце акумулятар падчас зарадкі</string>
+    <string name="charging_reverse_text">Абагульваецца зарад акумулятара</string>
+    <string name="columbus_bouncer_message">Разблакіруйце, каб выканаць хуткі дотык</string>
+    <string name="columbus_target_request_dialog_allow">Дазволіць</string>
+    <string name="columbus_target_request_dialog_deny">Не дазваляць</string>
+    <string name="columbus_target_request_dialog_summary">Двойчы дакрануцца да задняй панэлі тэлефона, каб адкрыць праграму \"%1$s\". Вы можаце змяніць гэта ў любы час у Наладах.</string>
+    <string name="columbus_target_request_dialog_title">Дазволіць хуткі дотык для адкрыцця праграмы \"%1$s\"?</string>
+    <string name="defender_notify_resume_charge">Усё роўна зарадзіць</string>
+    <string name="defender_notify_title">Зберажэнне акумулятара</string>
+    <string name="defender_post_notify_des">У мэтах падаўжэння тэрміну службы акумулятара зарадка была абмежавана з %1$s да %2$s</string>
+    <string name="defender_post_notify_title">Зарадка была абмежавана, каб абараніць акумулятар</string>
+    <string name="dock_a11y_action_show_photo_text">Паказаць фотарамку</string>
+    <string name="dock_defender_first_run_des">У мэтах падаўжэння тэрміну службы акумулятара зарадка прыпыняецца на ўзроўні 90%, пакуль планшэт падключаны да док-станцыі. Каб перавызначыць гэты параметр, перайдзіце ў налады.</string>
+    <string name="dock_defender_first_run_settings">Налады</string>
+    <string name="dock_defender_first_run_title">Зарадка прыпынена, каб абараніць акумулятар</string>
+    <string name="dock_photo_preview_text">Запускаецца фотарамка…</string>
+    <string name="dock_promo_text">Правядзіце пальцам улева, каб уключыць рэжым фотарамкі</string>
+    <string name="dream_cast_complication_description">Назва трансляцыі, %1$s</string>
+    <string name="dwell_defender_notify_title">Зарадка прыпынена, каб абараніць акумулятар</string>
+    <string name="extreme_low_battery_notification_title">Вельмі нізкі зарад акумулятара</string>
+    <string name="face_reenroll_dialog_confirm">Наладзіць</string>
+    <string name="handle_invocation_prompt">Правядзіце пальцам, каб гаварыць</string>
+    <string name="home_controls_tile_title">Home</string>
+    <string name="incompatible_charging_learn_more">Даведацца больш</string>
+    <string name="incompatible_charging_notify_title">Праверце зарадную прыладу</string>
+    <string name="keyguard_indication_charging_time_charge_limit">%2$s • Зарадка будзе завершана да %1$s</string>
+    <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Зарадка будзе завершана праз %1$s</string>
+    <string name="keyguard_indication_charging_time_dock_v2">%2$s • Прылада зарадзіцца поўнасцю да %1$s</string>
+    <string name="keyguard_indication_charging_time_fast_v2">%2$s • Хуткая зарадка • Поўнасцю зарадзіцца да %1$s</string>
+    <string name="keyguard_indication_charging_time_reach_charge_limit">%1$s • Зарадка завершана</string>
+    <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Прылада зарадзіцца поўнасцю да %1$s</string>
+    <string name="keyguard_indication_charging_time_v2">%2$s • Прылада зарадзіцца поўнасцю да %1$s</string>
+    <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Прылада зарадзіцца поўнасцю да %1$s</string>
+    <string name="keyguard_plugged_in_charging_fast_v2">%s • Ідзе хуткая зарадка</string>
+    <string name="keyguard_plugged_in_charging_slowly_v2">%s • Ідзе зарадка</string>
+    <string name="keyguard_plugged_in_dock_v2">%s • Ідзе зарадка</string>
+    <string name="keyguard_plugged_in_v2">%s • Ідзе зарадка</string>
+    <string name="keyguard_plugged_in_wireless_v2">%s • Ідзе зарадка</string>
+    <string name="learnmore_action_sounddose">Даведацца больш</string>
+    <string name="low_battery_label">Нізкі зарад акумулятара</string>
+    <string name="low_battery_notification_text">Уключыце рэжым энергазберажэння, каб павялічыць час працы ад акумулятара</string>
+    <string name="low_battery_notification_text_ebs">Уключыце рэжым экстрэмальнага энергазберажэння, каб павялічыць час працы ад акумулятара</string>
+    <string name="low_battery_notification_title">Засталося %s зараду акумулятара</string>
+    <string name="now_playing_label">Зараз іграе</string>
+
+    <string name="post_shutdown_mode_dialog_description">"Тэлефон астыў і цяпер працуе ў звычайным рэжыме.
+
+Тэлефон можа перагравацца ў наступных выпадках:
+\t• падчас выканання дзеянняў, якія хутка расходуюць зарад акумулятара, такіх як прагляд відэа, гульні і выкарыстанне праграм навігацыі;
+\t• пры спампоўванні або запампоўванні файлаў вялікага памеру;
+\t• калі на тэлефон уздзейнічаюць прамыя сонечныя прамяні."</string>
+
+    <string name="post_shutdown_mode_dialog_learn_more_button_text">Даведацца больш</string>
+    <string name="post_shutdown_mode_dialog_title">Тэлефон перагрэўся і знаходзіўся ў рэжыме эканоміі зараду</string>
+    <string name="pulsar_enabled_notification_text">Цяпер тэлефон Pixel дапамагае кіраваць станам і прадукцыйнасцю акумулятара ў доўгатэрміновай перспектыве. Гэту функцыю можна адключыць у наладах.</string>
+    <string name="pulsar_enabled_notification_title">Дапамога па стане акумулятара ўключана</string>
+    <string name="pulsar_reminder_notification_text">Уключыце дапамогу па стане акумулятара, каб забяспечыць аптымальны стан і прадукцыйнасць акумулятара ў доўгатэрміновай перспектыве.</string>
+    <string name="pulsar_reminder_notification_title">Дапамога па стане акумулятара выключана</string>
+    <string name="qs_desktop_effects_background_full_blur_option">Поўная размытасць</string>
+    <string name="qs_desktop_effects_background_label">Фон</string>
+    <string name="qs_desktop_effects_background_light_blur_option">Лёгкая размытасць</string>
+    <string name="qs_desktop_effects_background_off_option">Выключана</string>
+    <string name="qs_desktop_effects_camera_framing_label">Кадраванне</string>
+    <string name="qs_desktop_effects_dialog_done_button">Гатова</string>
+    <string name="qs_desktop_effects_dialog_title">Эфекты відэачата</string>
+    <string name="qs_desktop_effects_face_retouch_label">Партрэтная рэтуш</string>
+    <string name="qs_desktop_effects_label">Відэачат</string>
+    <string name="qs_desktop_effects_portrait_relight_label">Паляпшэнне асвятлення</string>
+    <string name="qs_desktop_effects_studio_mic_label">Мікрафон студыйнага класа</string>
+    <string name="reverse_charging_device_name_text">Іншая прылада Pixel</string>
+    <string name="reverse_charging_device_providing_charge_text">%1$s зараджае (%2$s)</string>
+    <string name="reverse_charging_on_notification_title">Перадача зараду акумулятара ўключана</string>
+    <string name="reverse_charging_title">Перадача зараду акумулятара</string>
+    <string name="saver_confirmation_dialog_dismiss_text">Скасаваць</string>
+    <string name="saver_confirmation_dialog_subtitle">Выберыце рэжым для выкарыстання</string>
+    <string name="saver_confirmation_dialog_summary_extreme_mode">Уключае ўсе змяненні, пералічаныя вышэй, і прыпыняе другарадныя праграмы і іх апавяшчэнні.</string>
+    <string name="saver_confirmation_dialog_summary_standard_mode">Абмяжоўвае візуальныя эфекты і фонавыя працэсы, а таксама ўключае цёмную тэму.</string>
+    <string name="saver_confirmation_dialog_title">Прадстаўляем рэжым энергазберажэння</string>
+    <string name="saver_confirmation_dialog_title_extreme_mode">Рэжым экстрэмальнага энергазберажэння</string>
+    <string name="saver_confirmation_dialog_title_standard_mode">Стандартны рэжым энергазберажэння</string>
+    <string name="screen_protector_absent_message">Адключэнне рэжыму ахаванага экрана павышае адчувальнасць да дотыкаў, калі ахоўная плёнка не выкарыстоўваецца.</string>
+    <string name="screen_protector_disable_notification">Выключыць апавяшчэнне</string>
+    <string name="screen_protector_go_to_settings">Перайсці ў налады</string>
+    <string name="screen_protector_got_it">OK</string>
+    <string name="screen_protector_mode_title">Рэжым ахаванага экрана</string>
+    <string name="screen_protector_present_message">Уключэнне рэжыму ахаванага экрана павышае адчувальнасць да дотыкаў, калі ахоўная плёнка выкарыстоўваецца.</string>
+    <string name="screen_protector_v2_absent_message">Гэта дапаможа прадухіляць выпадковыя націсканні без ахоўнай плёнкі</string>
+    <string name="screen_protector_v2_absent_title">Выключыць павышаную адчувальнасць?</string>
+    <string name="screen_protector_v2_present_message">Для зручнасці выкарыстання пры наяўнасці ахоўнай плёнкі адчувальнасць сэнсарнага экрана будзе аўтаматычна аптымізавацца</string>
+    <string name="screen_protector_v2_present_title">Уключыць адаптыўны сэнсарны ўвод?</string>
+    <string name="screenshot_view_description">Прагледзець здымак экрана</string>
+    <string name="severe_battery_notification_switch_text">Пераключыцца ў рэжым экстрэмальнага энергазберажэння? \n\nУсе другарадныя праграмы і іх апавяшчэнні будуць прыпынены.</string>
+    <string name="severe_battery_notification_text">Уключыце рэжым экстрэмальнага энергазберажэння. Усе другарадныя праграмы будуць прыпынены.</string>
+    <string name="severe_battery_notification_title">Застаецца %s зараду акумулятара</string>
+    <string name="severe_low_battery_dialog_switch_action_text">Пераключыцца</string>
+    <string name="shutdown_confirmation_dialog_cancel">Скасаваць</string>
+    <string name="shutdown_confirmation_dialog_confirm">Выключыць</string>
+    <string name="shutdown_confirmation_dialog_description">Калі тэлефон астыне, яго трэба будзе ўключыць зноў.</string>
+    <string name="shutdown_confirmation_dialog_title">Выключыць тэлефон?</string>
+    <string name="shutdown_mode_screen_description">Каб тэлефон мог астыць, ён часова пераведзены ў рэжым эканоміі зараду. Тэлефон будзе гатовы для выкарыстання, калі крыху астыне.</string>
+    <string name="shutdown_mode_screen_shutdown_button_text">Выключыць</string>
+    <string name="shutdown_mode_screen_title">Тэлефон моцна нагрэўся</string>
+    <string name="squeeze_invocation_prompt">Сцісніце, каб гаварыць</string>
+    <string name="stylus_charging_text_percentage">Зарад акумулятара пяра – %s</string>
+    <string name="stylus_turn_on_bluetooth_notification_text">Каб выкарыстоўваць усе магчымасці пяра, уключыце Bluetooth</string>
+    <string name="stylus_turn_on_bluetooth_notification_title">Падключыце пяро</string>
+    <string name="temp_defender_notify_des">Акумулятар заставаўся нагрэтым працяглы перыяд часу. Зарадка прадоўжыцца ў звычайным рэжыме, калі акумулятар астыне.</string>
+    <string name="temp_defender_notify_title">Зарадка абмежавана, каб абараніць акумулятар</string>
+    <string name="thermometer_label">Тэрмометр</string>
+    <string name="too_hot_label">Прылада Pixel перагрэлася</string>
+    <string name="undo_action_sounddose">Адрабіць</string>
+    <string name="volume_panel_clear_calling_title">Паляпшэнне якасці гуку</string>
+    <string name="volume_panel_device_settings_title">Налады прылады</string>
+    <string name="wireless_charging_label">Бесправадная зарадка</string>
+    <string name="wireless_charging_notification_text">Пры бесправадной зарадцы можа расходавацца больш электраэнергіі, чым пры правадной. Каб сэканоміць электрычнасць і час, паспрабуйце выкарыстаць правадную зарадную прыладу.</string>
+    <string name="wireless_charging_notification_title">Ідзе бесправадная зарадка</string>
+</resources>

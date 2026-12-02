@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">ଆପଣଙ୍କ ଫୋନକୁ ଅଧିକ ସମୟ ପାଇଁ ଚାର୍ଜ ହେବାକୁ ଛାଡ଼ି ଦିଆଯାଇଥିବା ସମୟରେ ଏହା ବେଟେରୀର ଲାଇଫସ୍ପାନ ବଢ଼ାଇବାରେ ସାହାଯ୍ୟ କରେ</string>
+    <string name="dwell_defender_notify_des" product="tablet">ଆପଣଙ୍କ ଟାବଲେଟକୁ ଅଧିକ ସମୟ ପାଇଁ ଚାର୍ଜ ହେବାକୁ ଛାଡ଼ି ଦିଆଯାଇଥିବା ସମୟରେ ଏହା ବେଟେରୀର ଲାଇଫସ୍ପାନ ବଢ଼ାଇବାରେ ସାହାଯ୍ୟ କରେ</string>
+    <string name="extreme_low_battery_notification_text" product="default">ଯଦି ଆପଣଙ୍କ ଫୋନକୁ ଶୀଘ୍ର ଚାର୍ଜ କରାନଯାଏ ତେବେ ଏହା ବନ୍ଦ ହୋଇଯିବ</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">ଯଦି ଆପଣଙ୍କ ଟାବଲେଟକୁ ଶୀଘ୍ର ଚାର୍ଜ କରାନଯାଏ ତେବେ ଏହା ବନ୍ଦ ହୋଇଯିବ</string>
+    <string name="incompatible_charging_notify_des" product="default">ଆପଣଙ୍କ ଫୋନ ଧୀରେ ଚାର୍ଜ ହେଉଥାଇପାରେ କିମ୍ବା ଚାର୍ଜ ହେଉନଥାଇପାରେ। ଆହୁରି ଶୀଘ୍ର ଚାର୍ଜ କରିବା ପାଇଁ ସୁପାରିଶ କରାଯାଇଥିବା ଏକ କେବୁଲ ଓ ଆଡାପ୍ଟର ବ୍ୟବହାର କରନ୍ତୁ।</string>
+    <string name="incompatible_charging_notify_des" product="tablet">ଆପଣଙ୍କ ଟାବଲେଟ ଧୀରେ ଚାର୍ଜ ହେଉଥାଇପାରେ କିମ୍ବା ଚାର୍ଜ ହେଉନଥାଇପାରେ। ଆହୁରି ଶୀଘ୍ର ଚାର୍ଜ କରିବା ପାଇଁ ସୁପାରିଶ କରାଯାଇଥିବା ଏକ କେବୁଲ ଓ ଆଡାପ୍ଟର ବ୍ୟବହାର କରନ୍ତୁ।</string>
+</resources>

@@ -1,0 +1,7 @@
+# SPDX-FileCopyrightText: 2025 The Android Open Source Project
+# SPDX-License-Identifier: Apache-2.0
+
+-include ../../../../../../frameworks/base/packages/SystemUI/proguard_kotlin.flags
+
+-keepattributes Signature
+-keepclassmembers class com.android.systemui.clocks.inflate.R$* { public static <fields>; }

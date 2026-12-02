@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2025 The Android Open Source Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="digital_clock_calligraphy_name">കാലിഗ്രഫി ഡിജിറ്റൽ</string>
+    <string name="digital_clock_calligraphy_description">ഡിജിറ്റൽ കാലിഗ്രാഫി</string>
+</resources>

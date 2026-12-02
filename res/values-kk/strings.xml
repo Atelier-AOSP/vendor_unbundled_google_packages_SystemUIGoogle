@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="accessibility_action_expand">Жаю</string>
+    <string name="accessibility_assistant_poodle">Дауыспен іздеу</string>
+    <string name="accessibility_next_alarm">Келесі оятқыш уақыты: %s</string>
+    <string name="accessibility_now_playing_container_recognition_result_content_description">Ән анықталды. %1$s, %2$s.</string>
+    <string name="accessibility_now_playing_container_song_searching_content_description">Ән анықталып жатыр.</string>
+    <string name="accessibility_now_playing_like_icon">Таңдаулылардан өшіру</string>
+    <string name="accessibility_now_playing_play_icon">Әдепкі музыка ойнатқышта ойнату</string>
+    <string name="accessibility_now_playing_unlike_icon">Таңдаулыларға қосу</string>
+    <string name="accessibility_settings_gear">Pixel Stand параметрлері</string>
+    <string name="adaptive_charging_notify_des">Батарея толатын уақыт: %1$s. Тұрақты түрде зарядтау арқылы батареяның қызмет мерзімі ұзартылып жатыр.</string>
+    <string name="adaptive_charging_notify_title">Бейімдеп зарядтау функциясы қосулы</string>
+    <string name="adaptive_charging_notify_turn_off_once">Бір рет өшіру</string>
+    <string name="adaptive_charging_time_estimate">%1$s • Бейімдеп зарядтау • Толық зарядталу уақыты: %2$s</string>
+    <string name="assistant_scrim_label">Тыңдап тұр. Бас тарту үшін түртіңіз.</string>
+    <string name="battery_health_notify_learn_more">Толық ақпарат</string>
+    <string name="battery_management_action">Цикл санын көру</string>
+    <string name="battery_replacement_early_notify_des">Батарея 375 заряд цикліне жетті. Батареяның қызып кетуі мүмкін болғандықтан, батарея 400 заряд цикліне жеткен кезде, батарея сыйымдылығы мен зарядтау өнімділігі азайтылады. Бұл жағдайда батареяны ауыстырған жөн. Қолдау опциялары қолжетімді. Қосымша ақпарат алу үшін &lt;u>g.co/pixel/6abattery&lt;/u> бетіне өтіңіз.</string>
+    <string name="battery_replacement_notify_des">Батареяның қызып кетуі мүмкін болғандықтан, батарея сыйымдылығы мен зарядтау өнімділігі азайтылады. Бұл жағдайда батареяны ауыстырған жөн. Қолдау опциялары қолжетімді. Қосымша ақпарат алу үшін &lt;u>g.co/pixel/6abattery&lt;/u> бетіне өтіңіз.</string>
+    <string name="battery_replacement_notify_title">Батареяны ауыстырған дұрыс</string>
+    <string name="charge_limit_discovery_notification_enable_button">Қазір қосу</string>
+    <string name="charge_limit_discovery_notification_text">80%-ға шектеу функциясын қосып көрсеңіз, батареяның күйі мен қызмет мерзімін қорғай аласыз. Мұны кез келген уақытта параметрлерден басқаруға болады.</string>
+    <string name="charge_limit_discovery_notification_title">Зарядтау барысында батареяны қорғаңыз</string>
+    <string name="charging_reverse_text">Батарея қуатын бөлісу</string>
+    <string name="columbus_bouncer_message">Жылдам түрту қимылын орындау үшін құлыпты ашыңыз.</string>
+    <string name="columbus_target_request_dialog_allow">Рұқсат ету</string>
+    <string name="columbus_target_request_dialog_deny">Рұқсат бермеу</string>
+    <string name="columbus_target_request_dialog_summary">%1$s қолданбасын ашу үшін телефонның артын екі рет түртіңіз. Мұны кез келген уақытта \"Параметрлер\" бөлімінен өзгертуге болады.</string>
+    <string name="columbus_target_request_dialog_title">\"Жылдам түрту\" қимылына %1$s қолданбасын ашуға рұқсат берілсін бе?</string>
+    <string name="defender_notify_resume_charge">Бәрібір зарядтау</string>
+    <string name="defender_notify_title">Батареяны қорғау</string>
+    <string name="defender_post_notify_des">Батареяның қызмет мерзімін ұзарту үшін зарядтау %1$s – %2$s уақыт аралығымен шектелді.</string>
+    <string name="defender_post_notify_title">Батареяны қорғау үшін зарядтауға шектеу қойылды</string>
+    <string name="dock_a11y_action_show_photo_text">Сурет жақтауын көрсету</string>
+    <string name="dock_defender_first_run_des">Батареяның қызмет мерзімін созу үшін планшет қондыру станциясында тұрғанда, зарядтау 90% деңгейінде кідіртіледі. Қайта анықтау үшін кез келген уақытта параметрлерге өтіңіз.</string>
+    <string name="dock_defender_first_run_settings">Параметрлер</string>
+    <string name="dock_defender_first_run_title">Батареяны қорғау үшін зарядтау кідіртілді</string>
+    <string name="dock_photo_preview_text">Сурет жақтауын іске қосу...</string>
+    <string name="dock_promo_text">Сурет жақтауы үшін солға сырғытыңыз</string>
+    <string name="dream_cast_complication_description">Трансляциялау құрылғысының атауы: %1$s</string>
+    <string name="dwell_defender_notify_title">Батареяны қорғау үшін зарядтау кідіртілді</string>
+    <string name="extreme_low_battery_notification_title">Батарея өте аз</string>
+    <string name="face_reenroll_dialog_confirm">Реттеу</string>
+    <string name="handle_invocation_prompt">Сөйлеу үшін сырғытыңыз.</string>
+    <string name="home_controls_tile_title">Home</string>
+    <string name="incompatible_charging_learn_more">Толық ақпарат</string>
+    <string name="incompatible_charging_notify_title">Зарядтау құрылғысын тексеріңіз</string>
+    <string name="keyguard_indication_charging_time_charge_limit">%2$s • %1$s шамасында зарядталып болады.</string>
+    <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Зарядталып болатын уақыт: %1$s</string>
+    <string name="keyguard_indication_charging_time_dock_v2">%2$s • Толық зарядталу уақыты: %1$s</string>
+    <string name="keyguard_indication_charging_time_fast_v2">%2$s • Жылдам зарядтау • Толық зарядталу уақыты: %1$s</string>
+    <string name="keyguard_indication_charging_time_reach_charge_limit">%1$s • зарядталып болды.</string>
+    <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Толық зарядталу уақыты: %1$s</string>
+    <string name="keyguard_indication_charging_time_v2">%2$s • Толық зарядталу уақыты: %1$s</string>
+    <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Толық зарядталу уақыты: %1$s</string>
+    <string name="keyguard_plugged_in_charging_fast_v2">%s • Жылдам зарядтау</string>
+    <string name="keyguard_plugged_in_charging_slowly_v2">%s • Зарядталып жатыр.</string>
+    <string name="keyguard_plugged_in_dock_v2">%s • Зарядталып жатыр.</string>
+    <string name="keyguard_plugged_in_v2">%s • Зарядталып жатыр.</string>
+    <string name="keyguard_plugged_in_wireless_v2">%s • Зарядталып жатыр.</string>
+    <string name="learnmore_action_sounddose">Толық ақпарат</string>
+    <string name="low_battery_label">Батарея заряды аз қалды.</string>
+    <string name="low_battery_notification_text">Батарея жұмысының ұзақтығын арттыру үшін батареяны үнемдеу режимін қосыңыз.</string>
+    <string name="low_battery_notification_text_ebs">Батарея жұмысының ұзақтығын арттыру үшін батареяны барынша үнемдеу режимін қосыңыз.</string>
+    <string name="low_battery_notification_title">Батарея қуаты — %s.</string>
+    <string name="now_playing_label">Now Playing</string>
+
+    <string name="post_shutdown_mode_dialog_description">"Телефоныңыз салқындады, қазір қайтадан бірқалыпты істеп тұр.
+
+Телефоныңызды қыздыруы мүмкін жағдайлар:
+\t• бейне көру, ойын ойнау және навигация кезінде батареяның қарқынды пайдаланылуы;
+\t• көлемі үлкен файлдарды жүктеп алу не жүктеп салу;
+\t• күн сәулесі түсетін жерге қою."</string>
+
+    <string name="post_shutdown_mode_dialog_learn_more_button_text">Толық ақпарат</string>
+    <string name="post_shutdown_mode_dialog_title">Телефоныңыз қызып кеткендіктен аз қуат тұтыну режимінде болды</string>
+    <string name="pulsar_enabled_notification_text">Pixel енді батареяның ұзақ мерзімді күйі мен өнімділігін басқаруға көмектеседі. Мұны параметрлерден өшіруге болады.</string>
+    <string name="pulsar_enabled_notification_title">Батарея күйін қадағалау функциясы қосулы</string>
+    <string name="pulsar_reminder_notification_text">Батареяның қызмет мерзімін және өнімділігін арттыру үшін батарея күйін қадағалау функциясын қосыңыз.</string>
+    <string name="pulsar_reminder_notification_title">Батарея күйін қадағалау функциясы өшірулі</string>
+    <string name="qs_desktop_effects_background_full_blur_option">Тұтас бұлдыр</string>
+    <string name="qs_desktop_effects_background_label">Фон</string>
+    <string name="qs_desktop_effects_background_light_blur_option">Сәл бұлдыр</string>
+    <string name="qs_desktop_effects_background_off_option">Өшірулі</string>
+    <string name="qs_desktop_effects_camera_framing_label">Камерамен кадрлау</string>
+    <string name="qs_desktop_effects_dialog_done_button">Дайын</string>
+    <string name="qs_desktop_effects_dialog_title">Бейнечат әсерлері</string>
+    <string name="qs_desktop_effects_face_retouch_label">Портретті жақсарту</string>
+    <string name="qs_desktop_effects_label">Бейнечат</string>
+    <string name="qs_desktop_effects_portrait_relight_label">Жарықты жақсарту</string>
+    <string name="qs_desktop_effects_studio_mic_label">Студия стиліндегі микрофон</string>
+    <string name="reverse_charging_device_name_text">Басқа Pixel құрылғысы</string>
+    <string name="reverse_charging_device_providing_charge_text">%1$s құрылғысы батарея зарядын беріп жатыр (%2$s).</string>
+    <string name="reverse_charging_on_notification_title">Батареяны бөлісу функциясы қосулы</string>
+    <string name="reverse_charging_title">Батареяны бөлісу</string>
+    <string name="saver_confirmation_dialog_dismiss_text">Бас тарту</string>
+    <string name="saver_confirmation_dialog_subtitle">Пайдаланатын режимді таңдаңыз.</string>
+    <string name="saver_confirmation_dialog_summary_extreme_mode">Жоғарыда берілген барлық өзгерісті қамтиды. Сондай-ақ маңызды емес қолданбалар мен олардың хабарландыруларын кідіртіп қояды.</string>
+    <string name="saver_confirmation_dialog_summary_standard_mode">Визуалдық әсерлер мен фондық әрекет жұмысын шектейді. Қараңғы режим әлі қосылмаған болса, оны қосып қояды.</string>
+    <string name="saver_confirmation_dialog_title">Батареяны үнемдеу режиміне қош келдіңіз!</string>
+    <string name="saver_confirmation_dialog_title_extreme_mode">Батареяны барынша үнемдеу режимі</string>
+    <string name="saver_confirmation_dialog_title_standard_mode">Батареяны стандартты үнемдеу режимі</string>
+    <string name="screen_protector_absent_message">Экран қорғанышы пайдаланылмаған кезде, экран қорғанышы режимін өшіру түрту сезгіштігін арттырады.</string>
+    <string name="screen_protector_disable_notification">Хабарландыруды өшіру</string>
+    <string name="screen_protector_go_to_settings">Параметрлерге өту</string>
+    <string name="screen_protector_got_it">Түсінікті</string>
+    <string name="screen_protector_mode_title">Экран қорғанышы режимі</string>
+    <string name="screen_protector_present_message">Экран қорғанышы пайдаланылған кезде, экран қорғанышы режимін қосу түрту сезгіштігін арттырады.</string>
+    <string name="screen_protector_v2_absent_message">Бұл енді экран қорғанышы жоқ кезде кездейсоқ түртіп алудың алдын алуға көмектеседі.</string>
+    <string name="screen_protector_v2_absent_title">Жоғары сезгіштікті өшіру керек пе?</string>
+    <string name="screen_protector_v2_present_message">Мүмкіндіктерді қолдану мүмкіндігін жақсарту үшін экран қорғанышын пайдаланған кезде, экран сезгіштігі автоматты түрде оңтайландырылады.</string>
+    <string name="screen_protector_v2_present_title">Сезгіштікті бейімдеу мүмкіндігін қосу керек пе?</string>
+    <string name="screenshot_view_description">Скриншотты көрсетеді.</string>
+    <string name="severe_battery_notification_switch_text">Батареяны барынша үнемдеу режиміне ауысу керек пе? \n\nБарлық маңызды емес қолданбаның жұмысы және хабарландырулары кідіртіледі.</string>
+    <string name="severe_battery_notification_text">Батареяны барынша үнемдеу режимін қосыңыз. Барлық маңызды емес қолданбаның жұмысы кідіртіледі.</string>
+    <string name="severe_battery_notification_title">Қалған батарея қуаты: %s</string>
+    <string name="severe_low_battery_dialog_switch_action_text">Ауысу</string>
+    <string name="shutdown_confirmation_dialog_cancel">Бас тарту</string>
+    <string name="shutdown_confirmation_dialog_confirm">Өшіру</string>
+    <string name="shutdown_confirmation_dialog_description">Телефон суығаннан кейін, оны қайта қосуыңыз керек.</string>
+    <string name="shutdown_confirmation_dialog_title">Телефонды өшіру керек пе?</string>
+    <string name="shutdown_mode_screen_description">Телефон салқындау үшін уақытша аз қуат тұтыну режимінде тұр. Ол салқындағаннан кейін, пайдалануға дайын болады.</string>
+    <string name="shutdown_mode_screen_shutdown_button_text">Өшіру</string>
+    <string name="shutdown_mode_screen_title">Телефоныңыз тым ыстық</string>
+    <string name="squeeze_invocation_prompt">Сөйлеу үшін қысып ұстаңыз.</string>
+    <string name="stylus_charging_text_percentage">Стилус батареясы: %s</string>
+    <string name="stylus_turn_on_bluetooth_notification_text">Стилусты барынша тиімді пайдалану үшін Bluetooth байланысын қосыңыз.</string>
+    <string name="stylus_turn_on_bluetooth_notification_title">Стилусты қосыңыз</string>
+    <string name="temp_defender_notify_des">Батарея ұзақ уақыт бойы қызып тұрды. Суығаннан кейін, зарядтау әдеттегідей жалғасады.</string>
+    <string name="temp_defender_notify_title">Батареяны қорғау үшін зарядтауға шектеу қойылды</string>
+    <string name="thermometer_label">Термометр</string>
+    <string name="too_hot_label">Pixel қызып кетті</string>
+    <string name="undo_action_sounddose">Қайтару</string>
+    <string name="volume_panel_clear_calling_title">Таза дауыс</string>
+    <string name="volume_panel_device_settings_title">Құрылғы параметрлері</string>
+    <string name="wireless_charging_label">Сымсыз зарядтау</string>
+    <string name="wireless_charging_notification_text">Сымды зарядтауға қарағанда сымсыз зарядтауға көп қуат кетуі мүмкін. Электр энергиясы мен уақытты үнемдеу үшін сымды зарядтағышқа ауысып көріңіз.</string>
+    <string name="wireless_charging_notification_title">Сымсыз зарядтау</string>
+</resources>

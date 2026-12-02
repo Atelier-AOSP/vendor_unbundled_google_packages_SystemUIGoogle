@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="accessibility_action_expand">बड़ा करें</string>
+    <string name="accessibility_assistant_poodle">बोलकर खोजें</string>
+    <string name="accessibility_next_alarm">अगला अलार्म %s बजे का सेट है</string>
+    <string name="accessibility_now_playing_container_recognition_result_content_description">पहचाना गया गाना. %1$s, %2$s.</string>
+    <string name="accessibility_now_playing_container_song_searching_content_description">गाने की पहचान की जा रही है</string>
+    <string name="accessibility_now_playing_like_icon">"'पसंदीदा' से हटाएं"</string>
+    <string name="accessibility_now_playing_play_icon">डिफ़ॉल्ट म्यूज़िक प्लेयर पर चलाएं</string>
+    <string name="accessibility_now_playing_unlike_icon">"'पसंदीदा' में जोड़ें"</string>
+    <string name="accessibility_settings_gear">Pixel Stand की सेटिंग</string>
+    <string name="adaptive_charging_notify_des">%1$s तक, बैटरी पूरी चार्ज हो जाएगी. बैटरी की लाइफ़ बढ़ाने के लिए, चार्जिंग की स्पीड कम की गई है.</string>
+    <string name="adaptive_charging_notify_title">अडैप्टिव चार्जिंग की सुविधा चालू है</string>
+    <string name="adaptive_charging_notify_turn_off_once">एक बार बंद करें</string>
+    <string name="adaptive_charging_time_estimate">%1$s • बैटरी अडैप्टिव मोड में चार्ज हो रही है • %2$s तक पूरी चार्ज हो जाएगी</string>
+    <string name="assistant_scrim_label">Assistant आपकी बात सुन रही है, रोकने के लिए टैप करें</string>
+    <string name="battery_health_notify_learn_more">ज़्यादा जानें</string>
+    <string name="battery_management_action">बैटरी के चार्ज साइकल की संख्या देखें</string>
+    <string name="battery_replacement_early_notify_des">आपके डिवाइस की बैटरी के चार्ज साइकल की संख्या 375 हो गई है. बैटरी ज़्यादा गर्म होने की संभावित समस्या की वजह से, बैटरी के 400 चार्ज साइकल पूरे होने पर उसकी क्षमता और चार्जिंग परफ़ॉर्मेंस में गिरावट आ जाएगी. ऐसे में, हमारा सुझाव है कि आप बैटरी बदल लें. सहायता के विकल्प उपलब्ध हैं. ज़्यादा जानकारी के लिए, &lt;u>g.co/pixel/6abattery&lt;/u> पर जाएं.</string>
+    <string name="battery_replacement_notify_des">बैटरी ज़्यादा गर्म होने की संभावित समस्या की वजह से, बैटरी की क्षमता और चार्जिंग परफ़ॉर्मेंस में गिरावट आ जाएगी. ऐसे में, हमारा सुझाव है कि आप बैटरी बदल लें. सहायता के विकल्प उपलब्ध हैं. ज़्यादा जानकारी के लिए, &lt;u>g.co/pixel/6abattery&lt;/u> पर जाएं.</string>
+    <string name="battery_replacement_notify_title">बैटरी बदलने की ज़रूरत है</string>
+    <string name="charge_limit_discovery_notification_enable_button">अभी चालू करें</string>
+    <string name="charge_limit_discovery_notification_text">बैटरी की लाइफ़ बढ़ाने और बेहतर परफ़ॉर्मेंस के लिए, 80% तक चार्ज होने की सीमा तय करने वाली सुविधा चालू करें. इसे सेटिंग में जाकर कभी भी मैनेज किया जा सकता है</string>
+    <string name="charge_limit_discovery_notification_title">चार्ज करने के दौरान अपनी बैटरी को सुरक्षित रखें</string>
+    <string name="charging_reverse_text">बैटरी शेयर की जा रही है</string>
+    <string name="columbus_bouncer_message">क्विक टैप पूरा करने के लिए अनलॉक करें</string>
+    <string name="columbus_target_request_dialog_allow">अनुमति दें</string>
+    <string name="columbus_target_request_dialog_deny">अनुमति न दें</string>
+    <string name="columbus_target_request_dialog_summary">%1$s खोलने के लिए, अपने फ़ोन के पीछे वाले हिस्से पर दो बार टैप करें. सेटिंग में जाकर, इस विकल्प को कभी भी बदला जा सकता है.</string>
+    <string name="columbus_target_request_dialog_title">क्या आप क्विक टैप को %1$s खोलने की अनुमति देना चाहते हैं?</string>
+    <string name="defender_notify_resume_charge">चार्ज करना जारी रखें</string>
+    <string name="defender_notify_title">बैटरी को नुकसान से बचाया जा रहा है</string>
+    <string name="defender_post_notify_des">बैटरी लाइफ़ बढ़ाने के लिए, %1$s से %2$s के बीच चार्जिंग बंद कर दी गई थी</string>
+    <string name="defender_post_notify_title">बैटरी को सुरक्षित रखने के लिए, चार्जिंग बंद कर दी गई थी</string>
+    <string name="dock_a11y_action_show_photo_text">फ़ोटो फ़्रेम दिखाएं</string>
+    <string name="dock_defender_first_run_des">बैटरी लाइफ़ बढ़ाने के लिए, डॉक से जुड़े होने के दौरान आपके टैबलेट की बैटरी 90% होने पर उसे चार्ज होने से रोक दिया जाता है. इसमें बदलाव करने के लिए, सेटिंग पर जाएं.</string>
+    <string name="dock_defender_first_run_settings">सेटिंग</string>
+    <string name="dock_defender_first_run_title">बैटरी को सुरक्षित रखने के लिए, फ़ोन को चार्ज होने से रोक दिया गया है</string>
+    <string name="dock_photo_preview_text">फ़ोटो फ़्रेम शुरू हो रहा है...</string>
+    <string name="dock_promo_text">फ़ोटो फ़्रेम के लिए बाईं ओर स्वाइप करें</string>
+    <string name="dream_cast_complication_description">कास्ट करने वाले डिवाइस का नाम, %1$s</string>
+    <string name="dwell_defender_notify_title">बैटरी को सुरक्षित रखने के लिए, फ़ोन को चार्ज होने से रोक दिया गया है</string>
+    <string name="extreme_low_battery_notification_title">बैटरी बहुत कम है</string>
+    <string name="face_reenroll_dialog_confirm">सेट अप करें</string>
+    <string name="handle_invocation_prompt">बात करने के लिए स्वाइप करें</string>
+    <string name="home_controls_tile_title">Home</string>
+    <string name="incompatible_charging_learn_more">ज़्यादा जानें</string>
+    <string name="incompatible_charging_notify_title">चार्जिंग ऐक्सेसरी की जांच करें</string>
+    <string name="keyguard_indication_charging_time_charge_limit">%2$s • %1$s तक बैटरी चार्ज हो जाएगी</string>
+    <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • %1$s में बैटरी चार्ज हो जाएगी</string>
+    <string name="keyguard_indication_charging_time_dock_v2">%2$s • %1$s तक बैटरी पूरी चार्ज हो जाएगी</string>
+    <string name="keyguard_indication_charging_time_fast_v2">%2$s • बैटरी तेज़ी से चार्ज हो रही है • %1$s तक, बैटरी पूरी चार्ज हो जाएगी</string>
+    <string name="keyguard_indication_charging_time_reach_charge_limit">%1$s • बैटरी चार्ज हो गई है</string>
+    <string name="keyguard_indication_charging_time_slowly_v2">%2$s • %1$s तक बैटरी पूरी चार्ज हो जाएगी</string>
+    <string name="keyguard_indication_charging_time_v2">%2$s • %1$s तक बैटरी पूरी चार्ज हो जाएगी</string>
+    <string name="keyguard_indication_charging_time_wireless_v2">%2$s • %1$s तक बैटरी पूरी चार्ज हो जाएगी</string>
+    <string name="keyguard_plugged_in_charging_fast_v2">%s • बैटरी तेज़ी से चार्ज हो रही है</string>
+    <string name="keyguard_plugged_in_charging_slowly_v2">%s • बैटरी चार्ज हो रही है</string>
+    <string name="keyguard_plugged_in_dock_v2">%s • बैटरी चार्ज हो रही है</string>
+    <string name="keyguard_plugged_in_v2">%s • बैटरी चार्ज हो रही है</string>
+    <string name="keyguard_plugged_in_wireless_v2">%s • बैटरी चार्ज हो रही है</string>
+    <string name="learnmore_action_sounddose">ज़्यादा जानें</string>
+    <string name="low_battery_label">बैटरी कम है</string>
+    <string name="low_battery_notification_text">बैटरी लाइफ़ बढ़ाने के लिए, बैटरी सेवर की सुविधा को चालू करें</string>
+    <string name="low_battery_notification_text_ebs">बैटरी लाइफ़ बढ़ाने के लिए, एक्स्ट्रीम बैटरी सेवर चालू करें</string>
+    <string name="low_battery_notification_title">बैटरी %s बची है</string>
+    <string name="now_playing_label">आस-पास चल रहा संगीत</string>
+
+    <string name="post_shutdown_mode_dialog_description">"आपका फ़ोन ठंडा हो गया है और फिर से सामान्य तरीके से काम कर रहा है.
+
+आपका फ़ोन इन स्थितियों में बहुत गर्म हो सकता है:
+\t• बैटरी ज़्यादा खर्च करने वाली गतिविधियां करने पर, जैसे कि वीडियो देखना, गेम खेलना, और नेविगेशन करना
+\t• बड़ी फ़ाइलें डाउनलोड या अपलोड करना
+\t• उसे सीधी धूप में रखना"</string>
+
+    <string name="post_shutdown_mode_dialog_learn_more_button_text">ज़्यादा जानें</string>
+    <string name="post_shutdown_mode_dialog_title">गर्म होने की वजह से, आपका फ़ोन कम पावर वाले मोड में था</string>
+    <string name="pulsar_enabled_notification_text">Pixel से अब अपने डिवाइस की बैटरी की परफ़ॉर्मेंस और लाइफ़ को लंबे समय तक बेहतर रखा जा सकता है. इस सुविधा को सेटिंग में जाकर बंद किया जा सकता है.</string>
+    <string name="pulsar_enabled_notification_title">बैटरी की परफ़ॉर्मेंस को बेहतर बनाने की सुविधा चालू है</string>
+    <string name="pulsar_reminder_notification_text">बैटरी की परफ़ॉर्मेंस बेहतर करने की सुविधा चालू करें, ताकि बैटरी की परफ़ॉर्मेंस को लंबे समय तक बेहतर किया जा सके</string>
+    <string name="pulsar_reminder_notification_title">बैटरी की परफ़ॉर्मेंस को बेहतर करने की सुविधा बंद है</string>
+    <string name="qs_desktop_effects_background_full_blur_option">पूरा धुंधला</string>
+    <string name="qs_desktop_effects_background_label">बैकग्राउंड</string>
+    <string name="qs_desktop_effects_background_light_blur_option">हल्का धुंधला</string>
+    <string name="qs_desktop_effects_background_off_option">बंद है</string>
+    <string name="qs_desktop_effects_camera_framing_label">कैमरे में सब्जेक्ट की पोज़िशन ठीक करें</string>
+    <string name="qs_desktop_effects_dialog_done_button">हो गया</string>
+    <string name="qs_desktop_effects_dialog_title">वीडियो चैट के इफ़ेक्ट</string>
+    <string name="qs_desktop_effects_face_retouch_label">पोर्ट्रेट मोड को बेहतर बनाएं</string>
+    <string name="qs_desktop_effects_label">वीडियो चैट</string>
+    <string name="qs_desktop_effects_portrait_relight_label">रोशनी बढ़ाएं</string>
+    <string name="qs_desktop_effects_studio_mic_label">स्टूडियो-स्टाइल वाला माइक</string>
+    <string name="reverse_charging_device_name_text">दूसरा Pixel डिवाइस</string>
+    <string name="reverse_charging_device_providing_charge_text">%1$s का इस्तेमाल बैटरी को चार्ज करने के लिए किया जा रहा है (%2$s)</string>
+    <string name="reverse_charging_on_notification_title">बैटरी शेयर करने की सुविधा चालू है</string>
+    <string name="reverse_charging_title">बैटरी शेयर करने की सुविधा</string>
+    <string name="saver_confirmation_dialog_dismiss_text">अभी नहीं</string>
+    <string name="saver_confirmation_dialog_subtitle">बैटरी सेवर मोड चुनें</string>
+    <string name="saver_confirmation_dialog_summary_extreme_mode">इसमें ऊपर बताए गए सभी बदलाव शामिल हैं. इसके अलावा, यह ग़ैर-ज़रूरी ऐप्लिकेशन की गतिविधियों और उनसे मिलने वाली सूचनाओं को रोक देता है.</string>
+    <string name="saver_confirmation_dialog_summary_standard_mode">यह मोड, विज़ुअल इफ़ेक्ट के इस्तेमाल और बैकग्राउंड में होने वाली गतिविधि को कम करता है. अगर गहरे रंग वाली थीम पहले से चालू नहीं है, तो उसे भी चालू करता है.</string>
+    <string name="saver_confirmation_dialog_title">बैटरी सेवर मोड में आपका स्वागत है</string>
+    <string name="saver_confirmation_dialog_title_extreme_mode">एक्स्ट्रीम बैटरी सेवर</string>
+    <string name="saver_confirmation_dialog_title_standard_mode">स्टैंडर्ड बैटरी सेवर</string>
+    <string name="screen_protector_absent_message">स्क्रीन प्राेटेक्टर मोड बंद हो, तो स्क्रीन प्राेटेक्टर का इस्तेमाल न करने पर टच बेहतर काम करता है.</string>
+    <string name="screen_protector_disable_notification">सूचना बंद करें</string>
+    <string name="screen_protector_go_to_settings">सेटिंग पर जाएं</string>
+    <string name="screen_protector_got_it">ठीक है</string>
+    <string name="screen_protector_mode_title">स्क्रीन प्राेटेक्टर मोड</string>
+    <string name="screen_protector_present_message">स्क्रीन प्राेटेक्टर मोड चालू हो, तो स्क्रीन प्राेटेक्टर का इस्तेमाल किए जाने पर टच बेहतर काम करता है.</string>
+    <string name="screen_protector_v2_absent_message">आपके फ़ोन पर स्क्रीन प्रोटेक्टर नहीं लगा है. इसलिए इस सुविधा को बंद करने से, अनजाने में टच होने पर स्क्रीन चालू होने की संभावना कम हो जाएगी</string>
+    <string name="screen_protector_v2_absent_title">क्या आपको सेंसिटिविटी बढ़ाने की सुविधा बंद करनी है?</string>
+    <string name="screen_protector_v2_present_message">स्क्रीन प्रोटेक्टर का इस्तेमाल करने पर, टच सेंसिटिविटी अपने-आप ऑप्टिमाइज़ हो जाएगी, ताकि आपको बेहतर अनुभव मिल सके</string>
+    <string name="screen_protector_v2_present_title">क्या अडैप्टिव टच की सुविधा चालू करनी है?</string>
+    <string name="screenshot_view_description">स्क्रीनशॉट देखें</string>
+    <string name="severe_battery_notification_switch_text">क्या आपको एक्स्ट्रीम बैटरी सेवर मोड पर स्विच करना है? \n\nयह सभी गै़र-ज़रूरी ऐप्लिकेशन और उनकी सूचनाओं को रोक देगा</string>
+    <string name="severe_battery_notification_text">एक्स्ट्रीम बैटरी सेवर मोड चालू करें. यह सभी गै़र-ज़रूरी ऐप्लिकेशन की गतिविधियों को रोक देगा</string>
+    <string name="severe_battery_notification_title">%s बैटरी बची है</string>
+    <string name="severe_low_battery_dialog_switch_action_text">स्विच करें</string>
+    <string name="shutdown_confirmation_dialog_cancel">अभी नहीं</string>
+    <string name="shutdown_confirmation_dialog_confirm">बंद करें</string>
+    <string name="shutdown_confirmation_dialog_description">ठंडा होने के बाद, फ़ोन को फिर से चालू करना होगा.</string>
+    <string name="shutdown_confirmation_dialog_title">क्या आपको फ़ोन बंद करना है?</string>
+    <string name="shutdown_mode_screen_description">कुछ देर के लिए, फ़ोन को कम पावर वाले मोड में रखा गया है, ताकि यह ठंडा हो पाए. ठंडा होने पर, इसे फिर से इस्तेमाल किया जा सकेगा.</string>
+    <string name="shutdown_mode_screen_shutdown_button_text">बंद करें</string>
+    <string name="shutdown_mode_screen_title">आपका फ़ोन बहुत ज़्यादा गर्म हो गया है</string>
+    <string name="squeeze_invocation_prompt">बात करने के लिए किनारे दबाएं</string>
+    <string name="stylus_charging_text_percentage">स्टाइलस की बैटरी %s है</string>
+    <string name="stylus_turn_on_bluetooth_notification_text">अपने स्टाइलस का भरपूर इस्तेमाल करने के लिए, ब्लूटूथ चालू करें</string>
+    <string name="stylus_turn_on_bluetooth_notification_title">स्टाइलस कनेक्ट करें</string>
+    <string name="temp_defender_notify_des">आपके डिवाइस की बैटरी लंबे समय तक गर्म थी. बैटरी का तापमान कम होने पर, चार्जिंग सामान्य तरीके से फिर चालू हो जाएगी</string>
+    <string name="temp_defender_notify_title">बैटरी को सुरक्षित रखने के लिए, चार्जिंग बंद कर दी गई है</string>
+    <string name="thermometer_label">Thermometer</string>
+    <string name="too_hot_label">Pixel फ़ोन बहुत गर्म हो गया है</string>
+    <string name="undo_action_sounddose">पहले जैसा करें</string>
+    <string name="volume_panel_clear_calling_title">बैकग्राउंड का शोर कम करने वाली सुविधा</string>
+    <string name="volume_panel_device_settings_title">डिवाइस की सेटिंग</string>
+    <string name="wireless_charging_label">वायरलेस तरीके से चार्ज किया जा रहा है</string>
+    <string name="wireless_charging_notification_text">तार वाले चार्जर की तुलना में, तार के बिना चार्ज करने (वायरलेस चार्जिंग) से बिजली ज़्यादा खर्च हो सकती है. बिजली और अपना समय बचाने के लिए, तार वाला चार्जर इस्तेमाल करें.</string>
+    <string name="wireless_charging_notification_title">वायरलेस तरीके से चार्ज हो रहा है</string>
+</resources>

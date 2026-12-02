@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="accessibility_action_expand">ขยาย</string>
+    <string name="accessibility_assistant_poodle">ค้นหาด้วยเสียง</string>
+    <string name="accessibility_next_alarm">ปลุกครั้งต่อไปเวลา %s</string>
+    <string name="accessibility_now_playing_container_recognition_result_content_description">ระบุเพลงแล้ว %1$s, %2$s</string>
+    <string name="accessibility_now_playing_container_song_searching_content_description">กำลังระบุเพลง</string>
+    <string name="accessibility_now_playing_like_icon">นำออกจากรายการโปรด</string>
+    <string name="accessibility_now_playing_play_icon">เล่นในมิวสิกเพลเยอร์เริ่มต้น</string>
+    <string name="accessibility_now_playing_unlike_icon">เพิ่มในรายการโปรด</string>
+    <string name="accessibility_settings_gear">การตั้งค่า Pixel Stand</string>
+    <string name="adaptive_charging_notify_des">แบตเตอรี่จะเต็มภายในเวลา %1$s กำลังชาร์จอย่างต่อเนื่องเพื่อยืดอายุการใช้งานแบตเตอรี่</string>
+    <string name="adaptive_charging_notify_title">การชาร์จแบบปรับอัตโนมัติเปิดอยู่</string>
+    <string name="adaptive_charging_notify_turn_off_once">ปิดเฉพาะครั้งนี้</string>
+    <string name="adaptive_charging_time_estimate">%1$s • กำลังชาร์จแบบปรับอัตโนมัติ • จะเต็มภายใน %2$s</string>
+    <string name="assistant_scrim_label">กำลังฟังอยู่ แตะเพื่อยกเลิก</string>
+    <string name="battery_health_notify_learn_more">ดูข้อมูลเพิ่มเติม</string>
+    <string name="battery_management_action">ดูจำนวนรอบ</string>
+    <string name="battery_replacement_early_notify_des">แบตเตอรี่ของคุณมีรอบการชาร์จ 375 รอบ เมื่อแบตเตอรี่มีรอบการชาร์จถึง 400 รอบแล้ว ความจุแบตเตอรี่และประสิทธิภาพการชาร์จจะลดลงเนื่องจากอาจเกิดปัญหาความร้อนของแบตเตอรี่เกินระดับปกติ จึงขอแนะนำให้เปลี่ยนแบตเตอรี่ ตัวเลือกการสนับสนุนพร้อมให้บริการแล้ว โปรดดูข้อมูลเพิ่มเติมที่ &lt;u>g.co/pixel/6abattery&lt;/u></string>
+    <string name="battery_replacement_notify_des">ความจุแบตเตอรี่และประสิทธิภาพการชาร์จจะลดลงเนื่องจากอาจเกิดปัญหาความร้อนของแบตเตอรี่เกินระดับปกติ จึงขอแนะนำให้เปลี่ยนแบตเตอรี่ ตัวเลือกการสนับสนุนพร้อมให้บริการแล้ว โปรดดูข้อมูลเพิ่มเติมที่ &lt;u>g.co/pixel/6abattery&lt;/u></string>
+    <string name="battery_replacement_notify_title">แนะนำให้เปลี่ยนแบตเตอรี่</string>
+    <string name="charge_limit_discovery_notification_enable_button">เปิดใช้เลย</string>
+    <string name="charge_limit_discovery_notification_text">ลองเปิดฟีเจอร์จำกัดการชาร์จที่ 80% เพื่อปกป้องประสิทธิภาพแบตเตอรี่และยืดอายุการใช้งาน คุณจัดการฟีเจอร์นี้ได้ทุกเมื่อในการตั้งค่า</string>
+    <string name="charge_limit_discovery_notification_title">ปกป้องแบตเตอรี่ในระหว่างการชาร์จ</string>
+    <string name="charging_reverse_text">กำลังแชร์แบตเตอรี่</string>
+    <string name="columbus_bouncer_message">ปลดล็อกเพื่อดำเนินการแตะด่วนให้เสร็จสมบูรณ์</string>
+    <string name="columbus_target_request_dialog_allow">อนุญาต</string>
+    <string name="columbus_target_request_dialog_deny">ไม่อนุญาต</string>
+    <string name="columbus_target_request_dialog_summary">แตะด้านหลังโทรศัพท์ 2 ครั้งเพื่อเปิด %1$s คุณเปลี่ยนการตั้งค่านี้ได้ทุกเมื่อในการตั้งค่า</string>
+    <string name="columbus_target_request_dialog_title">อนุญาตให้การแตะด่วนเปิด %1$s ใช่ไหม</string>
+    <string name="defender_notify_resume_charge">ชาร์จเลย</string>
+    <string name="defender_notify_title">การถนอมแบตเตอรี่</string>
+    <string name="defender_post_notify_des">จำกัดการชาร์จตั้งแต่ %1$s ถึง %2$s เพื่อช่วยยืดอายุการใช้งานแบตเตอรี่</string>
+    <string name="defender_post_notify_title">จำกัดการชาร์จเพื่อปกป้องแบตเตอรี่</string>
+    <string name="dock_a11y_action_show_photo_text">แสดงกรอบรูป</string>
+    <string name="dock_defender_first_run_des">การชาร์จหยุดชั่วคราวที่ 90% ขณะวางแท็บเล็ตบนแท่นชาร์จเพื่อช่วยยืดอายุการใช้งานแบตเตอรี่ ไปที่การตั้งค่าได้ทุกเมื่อเพื่อลบล้างลักษณะการทำงานนี้</string>
+    <string name="dock_defender_first_run_settings">การตั้งค่า</string>
+    <string name="dock_defender_first_run_title">หยุดการชาร์จชั่วคราวเพื่อถนอมแบตเตอรี่</string>
+    <string name="dock_photo_preview_text">กรอบรูปกำลังเริ่ม...</string>
+    <string name="dock_promo_text">เลื่อนไปทางซ้ายเพื่อดูกรอบรูป</string>
+    <string name="dream_cast_complication_description">ชื่อการแคสต์ %1$s</string>
+    <string name="dwell_defender_notify_title">หยุดการชาร์จชั่วคราวเพื่อถนอมแบตเตอรี่</string>
+    <string name="extreme_low_battery_notification_title">แบตเตอรี่เหลือน้อยมาก</string>
+    <string name="face_reenroll_dialog_confirm">ตั้งค่า</string>
+    <string name="handle_invocation_prompt">เลื่อนเพื่อพูด</string>
+    <string name="home_controls_tile_title">Home</string>
+    <string name="incompatible_charging_learn_more">ดูข้อมูลเพิ่มเติม</string>
+    <string name="incompatible_charging_notify_title">ตรวจสอบอุปกรณ์เสริมสำหรับการชาร์จ</string>
+    <string name="keyguard_indication_charging_time_charge_limit">%2$s • ชาร์จเสร็จภายใน %1$s</string>
+    <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • ชาร์จเสร็จภายใน %1$s</string>
+    <string name="keyguard_indication_charging_time_dock_v2">%2$s • จะชาร์จเต็มภายใน %1$s</string>
+    <string name="keyguard_indication_charging_time_fast_v2">%2$s • กำลังชาร์จเร็ว • จะเต็มภายใน %1$s</string>
+    <string name="keyguard_indication_charging_time_reach_charge_limit">%1$s • ชาร์จแล้ว</string>
+    <string name="keyguard_indication_charging_time_slowly_v2">%2$s • จะชาร์จเต็มภายใน %1$s</string>
+    <string name="keyguard_indication_charging_time_v2">%2$s • จะชาร์จเต็มภายใน %1$s</string>
+    <string name="keyguard_indication_charging_time_wireless_v2">%2$s • จะชาร์จเต็มภายใน %1$s</string>
+    <string name="keyguard_plugged_in_charging_fast_v2">%s • กำลังชาร์จเร็ว</string>
+    <string name="keyguard_plugged_in_charging_slowly_v2">%s • กำลังชาร์จ</string>
+    <string name="keyguard_plugged_in_dock_v2">%s • กำลังชาร์จ</string>
+    <string name="keyguard_plugged_in_v2">%s • กำลังชาร์จ</string>
+    <string name="keyguard_plugged_in_wireless_v2">%s • กำลังชาร์จ</string>
+    <string name="learnmore_action_sounddose">ดูข้อมูลเพิ่มเติม</string>
+    <string name="low_battery_label">แบตเตอรี่อ่อน</string>
+    <string name="low_battery_notification_text">เปิดโหมดประหยัดแบตเตอรี่เพื่อยืดอายุการใช้งานแบตเตอรี่</string>
+    <string name="low_battery_notification_text_ebs">เปิดโหมดประหยัดแบตเตอรี่สูงสุดเพื่อยืดอายุการใช้งานแบตเตอรี่</string>
+    <string name="low_battery_notification_title">แบตเตอรี่เหลืออยู่ %s</string>
+    <string name="now_playing_label">กำลังเล่น</string>
+
+    <string name="post_shutdown_mode_dialog_description">"ตอนนี้โทรศัพท์ได้เย็นลงและทำงานตามปกติอีกครั้งแล้ว
+
+โทรศัพท์อาจร้อนเกินไปเมื่อทำสิ่งต่อไปนี้
+\t• ใช้งานกิจกรรมที่ใช้แบตเตอรี่สูง เช่น ดูวิดีโอ เล่นเกม และการนำทาง
+\t• ดาวน์โหลดหรืออัปโหลดไฟล์ขนาดใหญ่
+\t• โดนแสงแดดโดยตรง"</string>
+
+    <string name="post_shutdown_mode_dialog_learn_more_button_text">ดูข้อมูลเพิ่มเติม</string>
+    <string name="post_shutdown_mode_dialog_title">เมื่อสักครู่โทรศัพท์ของคุณอยู่ในโหมดใช้พลังงานต่ำเนื่องจากความร้อน</string>
+    <string name="pulsar_enabled_notification_text">ตอนนี้ Pixel จะช่วยจัดการสุขภาพและประสิทธิภาพของแบตเตอรี่ในระยะยาว คุณปิดโหมดนี้ได้ในการตั้งค่า</string>
+    <string name="pulsar_enabled_notification_title">ความช่วยเหลือด้านประสิทธิภาพแบตเตอรี่เปิดอยู่</string>
+    <string name="pulsar_reminder_notification_text">เปิดความช่วยเหลือด้านประสิทธิภาพแบตเตอรี่เพื่อช่วยจัดการสุขภาพและประสิทธิภาพของแบตเตอรี่ในระยะยาว</string>
+    <string name="pulsar_reminder_notification_title">ความช่วยเหลือด้านประสิทธิภาพแบตเตอรี่ปิดอยู่</string>
+    <string name="qs_desktop_effects_background_full_blur_option">เบลอมาก</string>
+    <string name="qs_desktop_effects_background_label">ฉากหลัง</string>
+    <string name="qs_desktop_effects_background_light_blur_option">เบลอเล็กน้อย</string>
+    <string name="qs_desktop_effects_background_off_option">ปิด</string>
+    <string name="qs_desktop_effects_camera_framing_label">การจัดเฟรมกล้อง</string>
+    <string name="qs_desktop_effects_dialog_done_button">เสร็จสิ้น</string>
+    <string name="qs_desktop_effects_dialog_title">เอฟเฟกต์วิดีโอแชท</string>
+    <string name="qs_desktop_effects_face_retouch_label">ปรับแต่งภาพบุคคล</string>
+    <string name="qs_desktop_effects_label">วิดีโอแชท</string>
+    <string name="qs_desktop_effects_portrait_relight_label">ปรับแสง</string>
+    <string name="qs_desktop_effects_studio_mic_label">ไมค์สไตล์สตูดิโอ</string>
+    <string name="reverse_charging_device_name_text">Pixel เครื่องอื่น</string>
+    <string name="reverse_charging_device_providing_charge_text">กำลังจากชาร์จจากแบตเตอรี่ของ %1$s (%2$s)</string>
+    <string name="reverse_charging_on_notification_title">การแชร์แบตเตอรี่เปิดอยู่</string>
+    <string name="reverse_charging_title">การแชร์แบตเตอรี่</string>
+    <string name="saver_confirmation_dialog_dismiss_text">ยกเลิก</string>
+    <string name="saver_confirmation_dialog_subtitle">เลือกโหมดที่จะใช้</string>
+    <string name="saver_confirmation_dialog_summary_extreme_mode">ประกอบด้วยการเปลี่ยนแปลงทั้งหมดที่ระบุไว้ด้านบน รวมถึงการหยุดแอปที่ไม่จำเป็นและการแจ้งเตือนของแอปไว้ชั่วคราว</string>
+    <string name="saver_confirmation_dialog_summary_standard_mode">จำกัดเอฟเฟกต์ภาพและกิจกรรมในเบื้องหลัง เปิดธีมมืดหากยังไม่ได้เปิด</string>
+    <string name="saver_confirmation_dialog_title">ยินดีต้อนรับสู่โหมดประหยัดแบตเตอรี่</string>
+    <string name="saver_confirmation_dialog_title_extreme_mode">โหมดประหยัดแบตเตอรี่สูงสุด</string>
+    <string name="saver_confirmation_dialog_title_standard_mode">โหมดประหยัดแบตเตอรี่แบบมาตรฐาน</string>
+    <string name="screen_protector_absent_message">การปิดโหมดแผ่นปกป้องหน้าจอจะช่วยปรับปรุงการสัมผัสเมื่อไม่ได้ใช้แผ่นปกป้องหน้าจอ</string>
+    <string name="screen_protector_disable_notification">ปิดใช้งานการแจ้งเตือน</string>
+    <string name="screen_protector_go_to_settings">ไปที่การตั้งค่า</string>
+    <string name="screen_protector_got_it">รับทราบ</string>
+    <string name="screen_protector_mode_title">โหมดแผ่นปกป้องหน้าจอ</string>
+    <string name="screen_protector_present_message">การเปิดโหมดแผ่นปกป้องหน้าจอจะช่วยปรับปรุงการสัมผัสเมื่อใช้แผ่นปกป้องหน้าจอ</string>
+    <string name="screen_protector_v2_absent_message">การดำเนินการนี้จะช่วยหลีกเลี่ยงการแตะโดยไม่ตั้งใจเนื่องจากคุณไม่มีแผ่นปกป้องหน้าจอ</string>
+    <string name="screen_protector_v2_absent_title">ปิดการเพิ่มความไวไหม</string>
+    <string name="screen_protector_v2_present_message">เพิ่มประสิทธิภาพความไวต่อการสัมผัสโดยอัตโนมัติเมื่อใช้แผ่นปกป้องหน้าจอเพื่อประสบการณ์การใช้งานที่ดียิ่งขึ้น</string>
+    <string name="screen_protector_v2_present_title">เปิดการสัมผัสแบบปรับอัตโนมัติไหม</string>
+    <string name="screenshot_view_description">ดูภาพหน้าจอ</string>
+    <string name="severe_battery_notification_switch_text">เปลี่ยนไปใช้โหมดประหยัดแบตเตอรี่สูงสุดไหม \n\nระบบจะหยุดแอปที่ไม่จำเป็นทั้งหมดและการแจ้งเตือนของแอปเหล่านั้นไว้ชั่วคราว</string>
+    <string name="severe_battery_notification_text">เปิดโหมดประหยัดแบตเตอรี่สูงสุด ระบบจะหยุดแอปที่ไม่จำเป็นทั้งหมดไว้ชั่วคราว</string>
+    <string name="severe_battery_notification_title">แบตเตอรี่เหลืออยู่ %s</string>
+    <string name="severe_low_battery_dialog_switch_action_text">เปลี่ยน</string>
+    <string name="shutdown_confirmation_dialog_cancel">ยกเลิก</string>
+    <string name="shutdown_confirmation_dialog_confirm">ปิดเครื่อง</string>
+    <string name="shutdown_confirmation_dialog_description">เมื่อโทรศัพท์เย็นลงแล้ว คุณจะต้องเปิดเครื่องอีกครั้ง</string>
+    <string name="shutdown_confirmation_dialog_title">ปิดเครื่องไหม</string>
+    <string name="shutdown_mode_screen_description">โทรศัพท์ของคุณอยู่ในโหมดใช้พลังงานต่ำชั่วคราวเพื่อลดอุณหภูมิ อุปกรณ์จะพร้อมใช้งานอีกครั้งเมื่อเย็นลง</string>
+    <string name="shutdown_mode_screen_shutdown_button_text">ปิดเครื่อง</string>
+    <string name="shutdown_mode_screen_title">โทรศัพท์ของคุณร้อนเกินไป</string>
+    <string name="squeeze_invocation_prompt">บีบเพื่อพูด</string>
+    <string name="stylus_charging_text_percentage">แบตเตอรี่สไตลัส %s</string>
+    <string name="stylus_turn_on_bluetooth_notification_text">เปิดบลูทูธเพื่อใช้สไตลัสให้เกิดประโยชน์สูงสุด</string>
+    <string name="stylus_turn_on_bluetooth_notification_title">เชื่อมต่อสไตลัส</string>
+    <string name="temp_defender_notify_des">แบตเตอรี่ของคุณร้อนเป็นเวลานาน การชาร์จตามปกติจะกลับมาทำงานอีกครั้งเมื่อแบตเตอรี่เย็นลง</string>
+    <string name="temp_defender_notify_title">จำกัดการชาร์จเพื่อปกป้องแบตเตอรี่</string>
+    <string name="thermometer_label">เทอร์โมมิเตอร์</string>
+    <string name="too_hot_label">Pixel ร้อนเกินไป</string>
+    <string name="undo_action_sounddose">เลิกทำ</string>
+    <string name="volume_panel_clear_calling_title">การโทรเสียงคมชัด</string>
+    <string name="volume_panel_device_settings_title">การตั้งค่าอุปกรณ์</string>
+    <string name="wireless_charging_label">กำลังชาร์จแบบไร้สาย</string>
+    <string name="wireless_charging_notification_text">การชาร์จแบบไร้สายอาจใช้พลังงานมากกว่าการชาร์จด้วยสาย ลองเปลี่ยนไปใช้ที่ชาร์จแบบมีสายเพื่อประหยัดไฟฟ้าและเวลา</string>
+    <string name="wireless_charging_notification_title">กำลังชาร์จแบบไร้สาย</string>
+</resources>

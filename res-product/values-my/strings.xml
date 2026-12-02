@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">သင့်ဖုန်းကို အချိန်အတန်ကြာ အားသွင်းထားသည့်အခါ ၎င်းက ဘက်ထရီသက်တမ်းကို ရှည်စေသည်</string>
+    <string name="dwell_defender_notify_des" product="tablet">သင့်တက်ဘလက်ကို အချိန်အတန်ကြာ အားသွင်းထားသည့်အခါ ၎င်းက ဘက်ထရီသက်တမ်းကို ရှည်စေသည်</string>
+    <string name="extreme_low_battery_notification_text" product="default">သင့်ဖုန်းကို မကြာမီ အားမသွင်းပါက စက်ပိတ်သွားပါမည်</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">သင့်တက်ဘလက်ကို မကြာမီ အားမသွင်းပါက စက်ပိတ်သွားပါမည်</string>
+    <string name="incompatible_charging_notify_des" product="default">သင့်ဖုန်းသည် နှေးကွေးစွာ အားသွင်းနေသည် (သို့) ၎င်းကို အားသွင်းမနေပါ။ အမြန်အားသွင်းခြင်းအတွက် အကြံပြုထားသော ကြိုးနှင့် အဒက်တာ သုံးပါ။</string>
+    <string name="incompatible_charging_notify_des" product="tablet">သင့်တက်ဘလက်သည် နှေးကွေးစွာ အားသွင်းနေသည် (သို့) ၎င်းကို အားသွင်းမနေပါ။ အမြန်အားသွင်းခြင်းအတွက် အကြံပြုထားသော ကြိုးနှင့် အဒက်တာ သုံးပါ။</string>
+</resources>
