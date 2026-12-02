@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">手機充電時間太長時，此功能可協助延長電池壽命</string>
+    <string name="dwell_defender_notify_des" product="tablet">平板電腦充電時間太長時，此功能可協助延長電池壽命</string>
+    <string name="extreme_low_battery_notification_text" product="default">請盡快充電，否則手機將會關機</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">請盡快充電，否則平板電腦將會關機</string>
+    <string name="incompatible_charging_notify_des" product="default">手機可能充電速度緩慢或未充電。如要快速充電，請使用建議的連接線和電源適配器。</string>
+    <string name="incompatible_charging_notify_des" product="tablet">平板電腦可能充電速度緩慢或未充電。如要快速充電，請使用建議的連接線和電源適配器。</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Astfel, se va prelungi durata de viață a bateriei când lași telefonul la încărcat prea mult</string>
+    <string name="dwell_defender_notify_des" product="tablet">Astfel, se va prelungi durata de viață a bateriei când lași tableta la încărcat prea mult</string>
+    <string name="extreme_low_battery_notification_text" product="default">Telefonul se va închide dacă nu este încărcat în curând</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Tableta se va închide dacă nu este încărcată în curând</string>
+    <string name="incompatible_charging_notify_des" product="default">Este posibil ca telefonul tău să se încarce lent sau deloc. Pentru încărcare mai rapidă, folosește un cablu și un adaptor recomandat.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Este posibil ca tableta ta să se încarce lent sau deloc. Pentru încărcare mai rapidă, folosește un cablu și un adaptor recomandat.</string>
+</resources>

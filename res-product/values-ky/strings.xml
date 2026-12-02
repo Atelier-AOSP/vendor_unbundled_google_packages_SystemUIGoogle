@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Бул нерсе телефонуңуз өтө көпкө кубатталганда батареяны пайдалануу мөөнөтүн узартууга жардам берет</string>
+    <string name="dwell_defender_notify_des" product="tablet">Бул нерсе планшетиңиз өтө көпкө кубатталганда батареяны пайдалануу мөөнөтүн узартууга жардам берет</string>
+    <string name="extreme_low_battery_notification_text" product="default">Телефонду кубаттабасаңыз, ал бир аздан кийин өчүп калат</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Планшетти кубаттабасаңыз, ал бир аздан кийин өчүп калат</string>
+    <string name="incompatible_charging_notify_des" product="default">Телефонуңуз жай кубатталып же такыр кубатталбай жаткан болушу мүмкүн. Тезирээк кубаттоо үчүн сунушталган кабелди жана адаптерди колдонуңуз.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Планшетиңиз жай кубатталып же такыр кубатталбай жаткан болушу мүмкүн. Тезирээк кубаттоо үчүн сунушталган кабелди жана адаптерди колдонуңуз.</string>
+</resources>

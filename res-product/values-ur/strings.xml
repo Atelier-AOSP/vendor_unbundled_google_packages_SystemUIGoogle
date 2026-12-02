@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">جب آپ کے فون کو کافی عرصے تک چارج کرنے کیلئے چھوڑ دیا جاتا ہے تو یہ بیٹری کی عمر بڑھانے میں مدد کرتا ہے</string>
+    <string name="dwell_defender_notify_des" product="tablet">جب آپ کے ٹیبلیٹ کو کافی عرصے تک چارج کرنے کیلئے چھوڑ دیا جاتا ہے تو یہ بیٹری کی عمر بڑھانے میں مدد کرتا ہے</string>
+    <string name="extreme_low_battery_notification_text" product="default">اگر اسے جلد ہی چارج نہیں کیا گیا تو آپ کا فون شٹ ڈاؤن ہو جائے گا</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">اگر اسے جلد ہی چارج نہیں کیا گیا تو آپ کا ٹیبلیٹ شٹ ڈاؤن ہو جائے گا</string>
+    <string name="incompatible_charging_notify_des" product="default">ہو سکتا ہے کہ آپ کا فون آہستہ چارج ہو رہا ہو یا چارج نہ ہو رہا ہو۔ فاسٹ چارجنگ کے لیے، تجویز کردہ کیبل اور ایڈاپٹر استعمال کریں۔</string>
+    <string name="incompatible_charging_notify_des" product="tablet">ہو سکتا ہے کہ آپ کا ٹیبلیٹ آہستہ چارج ہو رہا ہو یا چارج نہ ہو رہا ہو۔ فاسٹ چارجنگ کے لیے، تجویز کردہ کیبل اور ایڈاپٹر استعمال کریں۔</string>
+</resources>

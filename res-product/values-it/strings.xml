@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Ciò aiuta a prolungare la durata della batteria quando lo smartphone viene lasciato in carica per troppo tempo</string>
+    <string name="dwell_defender_notify_des" product="tablet">Ciò aiuta a prolungare la durata della batteria quando il tablet viene lasciato in carica per troppo tempo</string>
+    <string name="extreme_low_battery_notification_text" product="default">Il tuo telefono si spegnerà se non verrà ricaricato a breve</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Il tuo tablet si spegnerà se non verrà ricaricato a breve</string>
+    <string name="incompatible_charging_notify_des" product="default">Lo smartphone potrebbe ricaricarsi lentamente o non ricaricarsi affatto. Per velocizzare la ricarica, usa un cavo e un alimentatore consigliati.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Il tablet potrebbe ricaricarsi lentamente o non ricaricarsi affatto. Per velocizzare la ricarica, usa un cavo e un alimentatore consigliati.</string>
+</resources>

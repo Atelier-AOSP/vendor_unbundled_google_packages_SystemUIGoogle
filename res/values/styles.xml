@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <style name="DateWeatherText" parent="@style/EnhancedSmartspaceTextTitle">
+        <item name="android:textSize">@dimen/enhanced_smartspace_text_size_medium</item>
+    </style>
+
+    <style name="DotStyle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_centerHorizontal">true</item>
+        <item name="android:layout_centerVertical">true</item>
+        <item name="android:alpha">0</item>
+    </style>
+
+    <style name="LockscreenDotStyle" parent="@style/DotStyle">
+        <item name="android:alpha">0</item>
+        <item name="android:scaleX">0.8</item>
+        <item name="android:scaleY">0.8</item>
+    </style>
+
+    <style name="ScreenProtectorNotification"/>
+
+    <style name="ScreenProtectorNotification.UserAction" parent="@style/ScreenProtectorNotification">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/materialColorOnSurface</item>
+        <item name="android:background">?android:selectableItemBackground</item>
+        <item name="android:paddingLeft">16dp</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingRight">24dp</item>
+        <item name="android:paddingBottom">16dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:fontFamily">roboto-regular</item>
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+
+    <style name="WeatherDreamOverlayComplication" parent="@style/EnhancedSmartspaceTextTitle">
+        <item name="android:textSize">@dimen/weather_dream_overlay_complication_text_size</item>
+        <item name="android:fontFamily">google-sans-flex</item>
+        <item name="android:lineHeight">@dimen/weather_dream_overlay_complication_line_height</item>
+    </style>
+</resources>

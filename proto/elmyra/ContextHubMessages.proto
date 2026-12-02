@@ -1,0 +1,30 @@
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+syntax = "proto2";
+
+package elmyra;
+
+option java_package = "com.google.android.systemui.elmyra.proto";
+option java_outer_classname = "ContextHubMessages";
+
+// Messages exchanged with the Elmyra CHRE nanoapp.
+
+message RecognizerStart {
+  optional float progress_report_threshold = 1;
+  optional float sensitivity = 2;
+}
+
+message SensitivityUpdate {
+  optional float sensitivity = 1;
+}
+
+message GestureProgress {
+  optional float progress = 1;
+}
+
+message GestureDetected {
+  optional bool haptic_consumed = 1;
+  optional bool host_suspended = 2;
+}

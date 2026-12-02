@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">මෙය ඔබේ දුරකථනය දිගු කාලයක් ආරෝපණය කිරීමට ඉතිරිව ඇති විට බැටරි ආයු කාලය දීර්ඝ කිරීමට උදවු වේ</string>
+    <string name="dwell_defender_notify_des" product="tablet">මෙය ඔබේ ටැබ්ලටය දිගු කාලයක් ආරෝපණය කිරීමට ඉතිරිව ඇති විට බැටරි ආයු කාලය දීර්ඝ කිරීමට උදවු වේ</string>
+    <string name="extreme_low_battery_notification_text" product="default">ඔබේ දුරකථනය එය ඉක්මනින් ආරෝපණය නොකරන්නේ නම් වසා දමනු ඇත</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">ඔබේ ටැබ්ලටය එය ඉක්මනින් ආරෝපණය නොකරන්නේ නම් වසා දමනු ඇත</string>
+    <string name="incompatible_charging_notify_des" product="default">ඔබේ දුරකථනය සෙමින් ආරෝපණය වෙමින් හෝ ආරෝපණය නොවීමට ඉඩ ඇත. වේගවත් ආරෝපණය සඳහා, නිර්දේශිත කේබලයක් සහ ඇඩප්ටරයක් භාවිතා කරන්න.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">ඔබේ ටැබ්ලටය සෙමින් ආරෝපණය වෙමින් හෝ ආරෝපණය නොවීමට ඉඩ ඇත. වේගවත් ආරෝපණය සඳහා, නිර්දේශිත කේබලයක් සහ ඇඩප්ටරයක් භාවිතා කරන්න.</string>
+</resources>

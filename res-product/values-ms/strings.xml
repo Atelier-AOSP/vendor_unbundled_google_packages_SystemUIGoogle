@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Tindakan ini membantu untuk melanjutkan jangka hayat bateri apabila telefon anda dibiarkan untuk dicas terlalu lama</string>
+    <string name="dwell_defender_notify_des" product="tablet">Tindakan ini membantu untuk melanjutkan jangka hayat bateri apabila tablet anda dibiarkan untuk dicas terlalu lama</string>
+    <string name="extreme_low_battery_notification_text" product="default">Telefon anda akan dimatikan jika tidak dicas segera</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Tablet anda akan dimatikan jika tidak dicas segera</string>
+    <string name="incompatible_charging_notify_des" product="default">Telefon anda mungkin mengecas dengan perlahan atau tidak mengecas. Untuk pengecasan yang lebih pantas, gunakan kabel dan penyesuai yang disyorkan.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Tablet anda mungkin mengecas dengan perlahan atau tidak mengecas. Untuk pengecasan yang lebih pantas, gunakan kabel dan penyesuai yang disyorkan.</string>
+</resources>

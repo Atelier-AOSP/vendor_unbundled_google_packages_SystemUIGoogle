@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Detta hjälper till att förlänga batteriets livslängd när telefonen laddas för länge</string>
+    <string name="dwell_defender_notify_des" product="tablet">Detta hjälper till att förlänga batteriets livslängd när surfplattan laddas för länge</string>
+    <string name="extreme_low_battery_notification_text" product="default">Telefonen stängs av om den inte laddas snart</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Surfplattan stängs av om den inte laddas snart</string>
+    <string name="incompatible_charging_notify_des" product="default">Telefonen kanske laddas långsamt eller inte laddas alls. Använd en rekommenderad kabel och nätadapter för snabbare laddning.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Surfplattan kanske laddas långsamt eller inte laddas alls. Använd en rekommenderad kabel och nätadapter för snabbare laddning.</string>
+</resources>

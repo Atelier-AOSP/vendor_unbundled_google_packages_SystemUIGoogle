@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Isto ajuda a prolongar a vida útil da bateria quando o telemóvel é deixado a carregar durante demasiado tempo</string>
+    <string name="dwell_defender_notify_des" product="tablet">Isto ajuda a prolongar a vida útil da bateria quando o tablet é deixado a carregar durante demasiado tempo</string>
+    <string name="extreme_low_battery_notification_text" product="default">O telemóvel vai ser encerrado se não for carregado brevemente</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">O tablet vai ser encerrado se não for carregado brevemente</string>
+    <string name="incompatible_charging_notify_des" product="default">O telemóvel pode estar a carregar lentamente ou não estar a carregar. Para um carregamento mais rápido, use um cabo e um transformador recomendados.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">O tablet pode estar a carregar lentamente ou não estar a carregar. Para um carregamento mais rápido, use um cabo e um transformador recomendados.</string>
+</resources>

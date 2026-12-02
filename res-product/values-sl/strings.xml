@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">To pomaga podaljšati življenjsko dobo baterije, kadar predolgo pustite, da se telefon polni</string>
+    <string name="dwell_defender_notify_des" product="tablet">To pomaga podaljšati življenjsko dobo baterije, kadar predolgo pustite, da se tablični računalnik polni</string>
+    <string name="extreme_low_battery_notification_text" product="default">Telefon se bo izklopil, če ne boste kmalu napolnili baterije</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Tablični računalnik se bo izklopil, če ne boste kmalu napolnili baterije</string>
+    <string name="incompatible_charging_notify_des" product="default">Baterija telefona se morda polni počasi ali se sploh ne polni. Za hitrejše polnjenje uporabite priporočena kabel in napajalnik.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Baterija tabličnega računalnika se morda polni počasi ali se sploh ne polni. Za hitrejše polnjenje uporabite priporočena kabel in napajalnik.</string>
+</resources>

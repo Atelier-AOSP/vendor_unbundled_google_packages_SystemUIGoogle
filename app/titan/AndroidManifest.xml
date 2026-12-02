@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- Everything shared with SystemUIGoogle is in the top-level AndroidManifest.xml. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.android.systemui"
+    coreApp="true"
+    android:sharedUserId="android.uid.systemui">
+
+    <application
+        android:appComponentFactory="com.google.android.systemui.titan.SystemUITitanAppComponentFactory"
+        tools:replace="android:appComponentFactory"/>
+</manifest>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <color name="dock_photo_text">#ffffff</color>
+    <color name="dream_cast_name_color">#ffffff</color>
+    <color name="edge_light_blue">#4185f4</color>
+    <color name="edge_light_green">#3aa853</color>
+    <color name="edge_light_red">#ea4234</color>
+    <color name="edge_light_yellow">#fbbc06</color>
+    <color name="shutdown_mode_thermometer_icon_color">#f55e57</color>
+    <color name="transcription_text_dark">#ffffff</color>
+    <color name="transcription_text_light">#de000000</color>
+</resources>

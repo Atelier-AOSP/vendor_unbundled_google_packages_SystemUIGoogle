@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Dette bidrar til å forlenge brukstiden for batteriet når telefonen lades for lenge</string>
+    <string name="dwell_defender_notify_des" product="tablet">Dette bidrar til å forlenge brukstiden for batteriet når nettbrettet lades for lenge</string>
+    <string name="extreme_low_battery_notification_text" product="default">Telefonen din slås av hvis den ikke lades snart</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Nettbrettet ditt slås av hvis det ikke lades snart</string>
+    <string name="incompatible_charging_notify_des" product="default">Det kan hende at telefonen din lader tregt eller ikke i det hele tatt. For å lade den raskere bør du bruke en anbefalt kabel og adapter.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Det kan hende at nettbrettet ditt lader tregt eller ikke i det hele tatt. For å lade det raskere bør du bruke en anbefalt kabel og adapter.</string>
+</resources>

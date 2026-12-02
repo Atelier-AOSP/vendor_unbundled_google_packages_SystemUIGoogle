@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Pomaga wydłużyć żywotność baterii, gdy telefon jest zbyt długo ładowany</string>
+    <string name="dwell_defender_notify_des" product="tablet">Pomaga wydłużyć żywotność baterii, gdy tablet jest zbyt długo ładowany</string>
+    <string name="extreme_low_battery_notification_text" product="default">Telefon się wyłączy, jeśli nie zostanie wkrótce naładowany</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Tablet się wyłączy, jeśli nie zostanie wkrótce naładowany</string>
+    <string name="incompatible_charging_notify_des" product="default">Telefon może ładować się powoli lub w ogóle się nie ładować. Aby ładować szybciej, użyj zalecanego kabla i ładowarki.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Tablet może ładować się powoli lub w ogóle się nie ładować. Aby ładować szybciej, użyj zalecanego kabla i ładowarki.</string>
+</resources>

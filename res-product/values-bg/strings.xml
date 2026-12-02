@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Това удължава живота на батерията, когато телефонът ви се зарежда твърде дълго</string>
+    <string name="dwell_defender_notify_des" product="tablet">Това удължава живота на батерията, когато таблетът ви се зарежда твърде дълго</string>
+    <string name="extreme_low_battery_notification_text" product="default">Телефонът ви ще се изключи, ако не бъде зареден скоро</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Таблетът ви ще се изключи, ако не бъде зареден скоро</string>
+    <string name="incompatible_charging_notify_des" product="default">Възможно е телефонът ви да се зарежда бавно или да не се зарежда. За по-бързо зареждане използвайте препоръчителните кабел и адаптер.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Възможно е таблетът ви да се зарежда бавно или да не се зарежда. За по-бързо зареждане използвайте препоръчителните кабел и адаптер.</string>
+</resources>

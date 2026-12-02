@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Սա օգնում է երկարացնել մարտկոցի աշխատաժամանակը հեռախոսը չափազանց երկար լիցքավորելու դեպքում</string>
+    <string name="dwell_defender_notify_des" product="tablet">Սա օգնում է երկարացնել մարտկոցի աշխատաժամանակը պլանշետը չափազանց երկար լիցքավորելու դեպքում</string>
+    <string name="extreme_low_battery_notification_text" product="default">Ձեր հեռախոսը շուտով կանջատվի, եթե չլիցքավորեք մարտկոցը</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Ձեր պլանշետը շուտով կանջատվի, եթե չլիցքավորեք մարտկոցը</string>
+    <string name="incompatible_charging_notify_des" product="default">Ձեր հեռախոսը կարող է դանդաղ լիցքավորվել կամ ընդհանրապես չլիցքավորվել։ Արագ լիցքավորման համար օգտագործեք խորհուրդ տրվող մալուխը և ադապտերը։</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Ձեր պլանշետը կարող է դանդաղ լիցքավորվել կամ ընդհանրապես չլիցքավորվել։ Արագ լիցքավորման համար օգտագործեք խորհուրդ տրվող մալուխը և ադապտերը։</string>
+</resources>

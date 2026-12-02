@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">То продужава век трајања батерије када се телефон предуго пуни</string>
+    <string name="dwell_defender_notify_des" product="tablet">То продужава век трајања батерије када се таблет предуго пуни</string>
+    <string name="extreme_low_battery_notification_text" product="default">Телефон ће се искључити ако ускоро не почнете да га пуните</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Таблет ће се искључити ако ускоро не почнете да га пуните</string>
+    <string name="incompatible_charging_notify_des" product="default">Телефон се можда споро пуни или се уопште не пуни. Ако желите брже пуњење, користите препоручени кабл и адаптер.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Таблет се можда споро пуни или се уопште не пуни. Ако желите брже пуњење, користите препоручени кабл и адаптер.</string>
+</resources>

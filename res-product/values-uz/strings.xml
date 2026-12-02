@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Bu telefoningiz juda uzoq vaqt quvvatlanganda batareyaning ishlash muddatini uzaytirishga yordam beradi</string>
+    <string name="dwell_defender_notify_des" product="tablet">Bu planshetingiz juda uzoq vaqt quvvatlanganda batareyaning ishlash muddatini uzaytirishga yordam beradi</string>
+    <string name="extreme_low_battery_notification_text" product="default">Tez orada quvvatlanmasa, telefon oʻchadi</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Tez orada quvvatlanmasa, planshet oʻchadi</string>
+    <string name="incompatible_charging_notify_des" product="default">Telefoningiz sekin quvvat olyapti yoki umuman olmayapti. Tezroq quvvatlash uchun tavsiya etiladigan quvvat kabel va adapterdan foydalaning.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Planshetingiz sekin quvvat olyapti yoki umuman olmayapti. Tezroq quvvatlash uchun tavsiya etiladigan quvvat kabel va adapterdan foydalaning.</string>
+</resources>

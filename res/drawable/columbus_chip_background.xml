@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/columbus_chip_background_raw"
+    android:insetBottom="@dimen/columbus_target_request_dialog_button_background_vertical_insets"
+    android:insetTop="@dimen/columbus_target_request_dialog_button_background_vertical_insets"/>

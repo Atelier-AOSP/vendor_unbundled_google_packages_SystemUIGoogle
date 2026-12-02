@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Ez a funkció segít meghosszabbítani az akkumulátor élettartamát, amikor túl sokáig hagyja töltőn a telefont.</string>
+    <string name="dwell_defender_notify_des" product="tablet">Ez a funkció segít meghosszabbítani az akkumulátor élettartamát, amikor túl sokáig hagyja töltőn a táblagépet.</string>
+    <string name="extreme_low_battery_notification_text" product="default">Telefonja hamarosan kikapcsol, ha nem tölti fel</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Táblagépe hamarosan kikapcsol, ha nem tölti fel</string>
+    <string name="incompatible_charging_notify_des" product="default">Előfordulhat, hogy telefonja lassan vagy egyáltalán nem tölt. A gyorsabb töltéshez használjon ajánlott kábelt és adaptert.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Előfordulhat, hogy táblagépe lassan vagy egyáltalán nem tölt. A gyorsabb töltéshez használjon ajánlott kábelt és adaptert.</string>
+</resources>

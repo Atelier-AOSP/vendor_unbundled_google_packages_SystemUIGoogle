@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">உங்கள் மொபைல் நீண்ட நேரம் சார்ஜில் இருக்கும்போது பேட்டரி ஆயுட்காலத்தை நீட்டிக்க இது உதவுகிறது</string>
+    <string name="dwell_defender_notify_des" product="tablet">உங்கள் டேப்லெட் நீண்ட நேரம் சார்ஜில் இருக்கும்போது பேட்டரி ஆயுட்காலத்தை நீட்டிக்க இது உதவுகிறது</string>
+    <string name="extreme_low_battery_notification_text" product="default">உங்கள் மொபைலை விரைவில் சார்ஜ் செய்யவில்லை எனில் அது ஷட் டவுன் ஆகிவிடும்</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">உங்கள் டேப்லெட்டை விரைவில் சார்ஜ் செய்யவில்லை எனில் அது ஷட் டவுன் ஆகிவிடும்</string>
+    <string name="incompatible_charging_notify_des" product="default">உங்கள் மொபைல் மெதுவாகச் சார்ஜ் ஆகலாம் அல்லது சார்ஜ் ஆகாமல் இருக்கலாம். விரைவாகச் சார்ஜ் ஆவதற்கு, பரிந்துரைக்கப்படும் கேபிளையும் அடாப்டரையும் பயன்படுத்துங்கள்.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">உங்கள் டேப்லெட் மெதுவாகச் சார்ஜ் ஆகலாம் அல்லது சார்ஜ் ஆகாமல் இருக்கலாம். விரைவாகச் சார்ஜ் ஆவதற்கு, பரிந்துரைக்கப்படும் கேபிளையும் அடாப்டரையும் பயன்படுத்துங்கள்.</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">તમારો ફોન ખૂબ લાંબા સમય સુધી ચાર્જમાં મૂકવામાં આવ્યો હોય, ત્યારે આનાથી બૅટરીની આવરદા વધારવામાં સહાય મળે છે</string>
+    <string name="dwell_defender_notify_des" product="tablet">તમારું ટૅબ્લેટ ખૂબ લાંબા સમય સુધી ચાર્જમાં મૂકવામાં આવ્યું હોય, ત્યારે આનાથી બૅટરીની આવરદા વધારવામાં સહાય મળે છે</string>
+    <string name="extreme_low_battery_notification_text" product="default">જો તમારા ફોનને જલ્દી ચાર્જ કરવામાં નહીં આવે તો તે શટ ડાઉન થઈ જશે</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">જો તમારા ટૅબ્લેટને જલ્દી ચાર્જ કરવામાં નહીં આવે તો તે શટ ડાઉન થઈ જશે</string>
+    <string name="incompatible_charging_notify_des" product="default">તમારો ફોન ધીમે ચાર્જ થઈ રહ્યો હોય અથવા ચાર્જ ન થઈ રહ્યો હોય એવું બની શકે છે. વધુ ઝડપી ચાર્જિંગ માટે, સુઝાવ આપેલા કેબલ અને અડૅપ્ટરનો ઉપયોગ કરો.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">તમારું ટૅબ્લેટ ધીમે ચાર્જ થઈ રહ્યું હોય અથવા ચાર્જ ન થઈ રહ્યું હોય એવું બની શકે છે. વધુ ઝડપી ચાર્જિંગ માટે, સુઝાવ આપેલા કેબલ અને અડૅપ્ટરનો ઉપયોગ કરો.</string>
+</resources>

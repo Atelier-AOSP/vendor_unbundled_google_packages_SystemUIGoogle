@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Dit helpt de levensduur van de batterij te verlengen als je telefoon te lang wordt opgeladen</string>
+    <string name="dwell_defender_notify_des" product="tablet">Dit helpt de levensduur van de batterij te verlengen als je tablet te lang wordt opgeladen</string>
+    <string name="extreme_low_battery_notification_text" product="default">Je telefoon gaat uit als deze niet snel wordt opgeladen</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Je tablet gaat uit als deze niet snel wordt opgeladen</string>
+    <string name="incompatible_charging_notify_des" product="default">Je telefoon laadt misschien langzaam of helemaal niet op. Gebruik een aanbevolen kabel en adapter om sneller op te laden.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Je tablet laadt misschien langzaam of helemaal niet op. Gebruik een aanbevolen kabel en adapter om sneller op te laden.</string>
+</resources>

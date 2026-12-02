@@ -1,0 +1,54 @@
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+syntax = "proto2";
+
+package elmyra;
+
+import "elmyra/ChassisProtos.proto";
+
+option java_package = "com.google.android.systemui.elmyra.proto";
+option java_outer_classname = "SnapshotProtos";
+
+// Sensor snapshots the CHRE nanoapp records around a gesture.
+
+message SnapshotHeader {
+  // Only the values are known; R8 removed the generated constants. The names are
+  // reconstructed from how the code uses them. // ???
+  enum GestureType {
+    UNKNOWN_GESTURE_TYPE = 0;
+    COMPLETE = 1;
+    INCOMPLETE = 2;
+    MISSED = 3;
+    WESTWORLD = 4;
+  }
+
+  // Only the values are known; the names are reconstructed. // ???
+  enum Feedback {
+    NONE = 0;
+    POSITIVE = 1;
+    NEGATIVE = 2;
+  }
+
+  optional int64 identifier = 1;
+  optional GestureType gesture_type = 2;
+  optional Feedback feedback = 3;
+}
+
+message Event {
+  oneof types {
+    SensorEvent sensor_event = 1;
+    uint32 gesture_stage = 2;
+  }
+}
+
+message Snapshot {
+  optional SnapshotHeader header = 1;
+  repeated Event events = 2;
+  optional float sensitivity_setting = 3;
+}
+
+message Snapshots {
+  repeated Snapshot snapshots = 1;
+}

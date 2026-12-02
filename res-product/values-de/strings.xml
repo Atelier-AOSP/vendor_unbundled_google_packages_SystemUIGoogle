@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Dies hilft, die Lebensdauer des Akkus zu verlängern, wenn das Smartphone zu lange geladen wird</string>
+    <string name="dwell_defender_notify_des" product="tablet">Dies hilft, die Lebensdauer des Akkus zu verlängern, wenn das Tablet zu lange geladen wird</string>
+    <string name="extreme_low_battery_notification_text" product="default">Dein Smartphone wird heruntergefahren, wenn es nicht bald geladen wird</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Dein Tablet wird heruntergefahren, wenn es nicht bald geladen wird</string>
+    <string name="incompatible_charging_notify_des" product="default">Dein Smartphone lädt möglicherweise langsamer oder gar nicht. Damit es schneller lädt, solltest du ein empfohlenes Kabel und Netzteil verwenden.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Dein Tablet lädt möglicherweise langsamer oder gar nicht. Damit es schneller lädt, solltest du ein empfohlenes Kabel und Netzteil verwenden.</string>
+</resources>

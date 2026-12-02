@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Cela permet de prolonger la durée de vie de la pile lorsque votre téléphone est laissé en recharge trop longtemps</string>
+    <string name="dwell_defender_notify_des" product="tablet">Cela permet de prolonger la durée de vie de la pile lorsque votre tablette est laissée en recharge trop longtemps</string>
+    <string name="extreme_low_battery_notification_text" product="default">Votre téléphone s\'éteindra s\'il n\'est pas bientôt rechargé</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Votre tablette s\'éteindra si elle n\'est pas bientôt rechargée</string>
+    <string name="incompatible_charging_notify_des" product="default">Votre téléphone pourrait se recharger lentement ou ne pas se recharger. Pour une recharge plus rapide, utilisez un adaptateur et un câble recommandés.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Votre tablette pourrait se recharger lentement ou ne pas se recharger. Pour une recharge plus rapide, utilisez un adaptateur et un câble recommandés.</string>
+</resources>

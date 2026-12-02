@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Whether to show the Adaptive Charging notification -->
+    <bool name="config_adaptive_charging_warning_enabled">true</bool>
+
+    <!-- Whether touch sensitivity follows the screen protector detector -->
+    <bool name="config_adaptive_touch_sensitivity_enabled">false</bool>
+
+    <!-- Whether to show the battery defender notifications -->
+    <bool name="config_battery_defender_warning_enabled">true</bool>
+
+    <!-- Whether to refresh the battery health index once a day -->
+    <bool name="config_battery_health_periodic_update_enabled">false</bool>
+
+    <!-- Whether the battery health index service is enabled -->
+    <bool name="config_battery_index_enabled">false</bool>
+
+    <!-- Whether to show the charge limit discovery notification on EU devices -->
+    <bool name="config_charge_limit_discovery_enabled">false</bool>
+
+    <!-- Whether to show the incompatible charger notification -->
+    <bool name="config_incompatible_charging_warning_enabled">true</bool>
+
+    <bool name="config_nfc_conflict_with_usb_audio">false</bool>
+    <bool name="config_nfc_conflict_with_wlc">false</bool>
+
+    <!-- Whether the Pixel VPN network and package monitors run -->
+    <bool name="config_pixel_vpn_enabled">false</bool>
+
+    <!-- Whether to request the max refresh rate while fingerprint auth is possible on keyguard -->
+    <bool name="config_request_pre_auth_refresh_rate">false</bool>
+
+    <!-- Whether to notify when a screen protector is attached or removed -->
+    <bool name="config_screen_protector_notification_enabled">false</bool>
+    <bool name="config_screen_protector_notification_v2">false</bool>
+    <bool name="config_screen_protector_notification_v2_1">false</bool>
+
+    <!-- Whether to show extreme battery saver reminder -->
+    <bool name="config_show_extreme_battery_saver_reminder">true</bool>
+
+    <!-- Whether to show the low light clock when docked -->
+    <bool name="config_show_low_light_clock_when_docked">false</bool>
+
+    <!-- Whether the device is a tablet, which enables dock defend -->
+    <bool name="config_tablet_device">false</bool>
+
+    <!-- Whether to send the touch HAL the touch context (rotation, audio, IME) -->
+    <bool name="config_touch_context_enabled">false</bool>
+
+    <!-- Whether to show the wireless charging notification on EU devices -->
+    <bool name="config_wireless_charging_warning_enabled">false</bool>
+
+    <bool name="config_wlc_support_enabled">false</bool>
+</resources>

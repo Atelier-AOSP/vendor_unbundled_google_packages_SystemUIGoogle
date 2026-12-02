@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Tai padeda prailginti akumuliatoriaus veikimo laiką, kai telefonas paliekamas krautis per ilgai</string>
+    <string name="dwell_defender_notify_des" product="tablet">Tai padeda prailginti akumuliatoriaus veikimo laiką, kai planšetinis kompiuteris paliekamas krautis per ilgai</string>
+    <string name="extreme_low_battery_notification_text" product="default">Telefonas bus išjungtas, jei netrukus nebus įkrautas</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Planšetinis kompiuteris bus išjungtas, jei netrukus nebus įkrautas</string>
+    <string name="incompatible_charging_notify_des" product="default">Telefonas gali būti įkraunamas lėtai arba neįkraunamas. Kad greičiau įkrautumėte, naudokite rekomenduojamą laidą ir adapterį.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Planšetinis kompiuteris gali būti įkraunamas lėtai arba neįkraunamas. Kad greičiau įkrautumėte, naudokite rekomenduojamą laidą ir adapterį.</string>
+</resources>

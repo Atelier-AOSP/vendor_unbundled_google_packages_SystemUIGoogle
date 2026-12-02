@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Þetta hjálpar til við að lengja endingartíma rafhlöðunnar þegar síminn er skilinn eftir í hleðslu of lengi</string>
+    <string name="dwell_defender_notify_des" product="tablet">Þetta hjálpar til við að lengja endingartíma rafhlöðunnar þegar spjaldtölvan er skilin eftir í hleðslu of lengi</string>
+    <string name="extreme_low_battery_notification_text" product="default">Ef síminn er ekki hlaðinn fljótlega mun slokkna á honum</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Ef spjaldtölvan er ekki hlaðin fljótlega mun slokkna á henni</string>
+    <string name="incompatible_charging_notify_des" product="default">Síminn þinn hleðst hugsanlega hægt eða hleðst ekki. Notaðu straumbreyti og snúru sem mælt er með til að hlaða hraðar.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Spjaldtölvan þín hleðst hugsanlega hægt eða hleðst ekki. Notaðu straumbreyti og snúru sem mælt er með til að hlaða hraðar.</string>
+</resources>

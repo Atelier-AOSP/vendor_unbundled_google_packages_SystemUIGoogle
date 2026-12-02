@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">ਇਸ ਨਾਲ ਤੁਹਾਨੂੰ ਉਦੋਂ ਆਪਣੇ ਫ਼ੋਨ ਦੀ ਬੈਟਰੀ ਦੀ ਮਿਆਦ ਨੂੰ ਵਧਾਉਣ ਵਿੱਚ ਮਦਦ ਮਿਲੇਗੀ, ਜਦੋਂ ਉਹ ਲੰਬੇ ਸਮੇਂ ਤੋਂ ਚਾਰਜ ਹੋ ਰਿਹਾ ਹੋਵੇ</string>
+    <string name="dwell_defender_notify_des" product="tablet">ਇਸ ਨਾਲ ਤੁਹਾਨੂੰ ਉਦੋਂ ਆਪਣੇ ਟੈਬਲੈੱਟ ਫ਼ੋਨ ਦੀ ਬੈਟਰੀ ਦੀ ਮਿਆਦ ਨੂੰ ਵਧਾਉਣ ਵਿੱਚ ਮਦਦ ਮਿਲੇਗੀ, ਜਦੋਂ ਉਹ ਲੰਬੇ ਸਮੇਂ ਤੋਂ ਚਾਰਜ ਹੋ ਰਿਹਾ ਹੋਵੇ</string>
+    <string name="extreme_low_battery_notification_text" product="default">ਜੇ ਤੁਹਾਡੇ ਫ਼ੋਨ ਨੂੰ ਜਲਦੀ ਚਾਰਜ ਨਹੀਂ ਕੀਤਾ ਜਾਂਦਾ, ਤਾਂ ਉਹ ਬੰਦ ਹੋ ਜਾਵੇਗਾ</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">ਜੇ ਤੁਹਾਡੇ ਟੈਬਲੈੱਟ ਨੂੰ ਜਲਦੀ ਚਾਰਜ ਨਹੀਂ ਕੀਤਾ ਜਾਂਦਾ, ਤਾਂ ਉਹ ਬੰਦ ਹੋ ਜਾਵੇਗਾ</string>
+    <string name="incompatible_charging_notify_des" product="default">ਸ਼ਾਇਦ ਤੁਹਾਡਾ ਫ਼ੋਨ ਹੌਲੀ-ਹੌਲੀ ਚਾਰਜ ਹੋ ਰਿਹਾ ਹੈ ਜਾਂ ਚਾਰਜ ਨਹੀਂ ਹੋ ਰਿਹਾ। ਤੇਜ਼ੀ ਨਾਲ ਚਾਰਜ ਕਰਨ ਲਈ, ਸਿਫ਼ਾਰਸ਼ ਕੀਤੀ ਕੇਬਲ ਅਤੇ ਅਡਾਪਟਰ ਦੀ ਵਰਤੋਂ ਕਰੋ।</string>
+    <string name="incompatible_charging_notify_des" product="tablet">ਸ਼ਾਇਦ ਤੁਹਾਡਾ ਟੈਬਲੈੱਟ ਹੌਲੀ-ਹੌਲੀ ਚਾਰਜ ਹੋ ਰਿਹਾ ਹੈ ਜਾਂ ਚਾਰਜ ਨਹੀਂ ਹੋ ਰਿਹਾ। ਤੇਜ਼ੀ ਨਾਲ ਚਾਰਜ ਕਰਨ ਲਈ, ਸਿਫ਼ਾਰਸ਼ ਕੀਤੀ ਕੇਬਲ ਅਤੇ ਅਡਾਪਟਰ ਦੀ ਵਰਤੋਂ ਕਰੋ।</string>
+</resources>

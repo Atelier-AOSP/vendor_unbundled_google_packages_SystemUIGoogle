@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Це допомагає продовжити строк служби акумулятора, коли ви залишаєте телефон заряджатися на дуже довгий час</string>
+    <string name="dwell_defender_notify_des" product="tablet">Це допомагає продовжити строк служби акумулятора, коли ви залишаєте планшет заряджатися на дуже довгий час</string>
+    <string name="extreme_low_battery_notification_text" product="default">Телефон вимкнеться, якщо його найближчим часом не зарядити</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Планшет вимкнеться, якщо його найближчим часом не зарядити</string>
+    <string name="incompatible_charging_notify_des" product="default">Можливо, телефон заряджається повільно або взагалі не заряджається. Щоб він заряджався швидше, використовуйте рекомендований кабель і адаптер.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Можливо, планшет заряджається повільно або взагалі не заряджається. Щоб він заряджався швидше, використовуйте рекомендований кабель і адаптер.</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Tas palīdz paildzināt akumulatora darbmūžu, ja tālrunis tiek uzlādēts pārāk ilgu laiku.</string>
+    <string name="dwell_defender_notify_des" product="tablet">Tas palīdz paildzināt akumulatora darbmūžu, ja planšetdators tiek uzlādēts pārāk ilgu laiku.</string>
+    <string name="extreme_low_battery_notification_text" product="default">Ja drīz neuzlādēsiet tālruni, tas tiks izslēgts.</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Ja drīz neuzlādēsiet planšetdatoru, tas tiks izslēgts.</string>
+    <string name="incompatible_charging_notify_des" product="default">Iespējams, tālruņa uzlāde notiek lēni vai nenotiek nemaz. Lai paātrinātu uzlādi, izmantojiet kādu no ieteiktajiem vadiem un adapteriem.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Iespējams, planšetdatora uzlāde notiek lēni vai nenotiek nemaz. Lai paātrinātu uzlādi, izmantojiet kādu no ieteiktajiem vadiem un adapteriem.</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">"Kjo ndihmon për të zgjatur jetëgjatësinë e baterisë kur telefoni lihet për t'u karikuar për një kohë të gjatë"</string>
+    <string name="dwell_defender_notify_des" product="tablet">Kjo ndihmon për të zgjatur jetëgjatësinë e baterisë kur tableti lihet për t\'u karikuar për një kohë të gjatë</string>
+    <string name="extreme_low_battery_notification_text" product="default">Telefoni do të fiket nëse nuk karikohet së shpejti</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Tableti do të fiket nëse nuk karikohet së shpejti</string>
+    <string name="incompatible_charging_notify_des" product="default">Telefoni yt mund të jetë duke u karikuar ngadalë ose nuk po karikohet. Për karikim më të shpejtë, përdor një kabllo dhe përshtatës të rekomanduar.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Tableti yt mund të jetë duke u karikuar ngadalë ose nuk po karikohet. Për karikim më të shpejtë, përdor një kabllo dhe përshtatës të rekomanduar.</string>
+</resources>

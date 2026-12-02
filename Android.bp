@@ -1,0 +1,123 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_library {
+    name: "sysuig_monolith",
+    // Links the latest com.google.hardware.pixel.display Java library.
+    defaults: ["//hardware/google/interfaces:com.google.hardware.pixel.display-java_shared"],
+    srcs: [
+        "src/**/*.kt",
+        "src/**/*.java",
+        "src/**/*.aidl",
+    ],
+    use_resource_processor: true,
+    resource_dirs: [
+        "res",
+        "res-product",
+    ],
+    manifest: "AndroidManifest-res.xml",
+    libs: [
+        "keepanno-annotations",
+    ],
+    kotlincflags: [
+        "-Xjvm-default=all",
+        "-opt-in=kotlinx.coroutines.ExperimentalCoroutinesApi",
+        "-P plugin:androidx.compose.compiler.plugins.kotlin:sourceInformation=true",
+    ],
+    plugins: [
+        "androidx.room_room-compiler-plugin",
+        "dagger2-compiler",
+    ],
+    static_libs: [
+        "SettingsGoogleLib",
+        "SystemUI-core",
+        "bcsmartspace",
+        "ScreenRecordCameraLib",
+        "PearlLib",
+        "aiai-ui",
+        "android.frameworks.stats-V2-java",
+        "androidx.compose.runtime_runtime",
+        "autorotate-proto-java",
+        "capo-proto-lite-java",
+        "columbus-lib",
+        "columbus-proto-java",
+        "com.google.input-V8-java",
+        "elmyra-proto-java",
+        "googlebattery-lib",
+        "pixelatoms-proto-lite-java",
+        "reversecharging-lib",
+        "smartspace-proto-java",
+        "smartspace-proto-lite-java",
+        "tensorflowlite_java",
+    ],
+    enable_ksp: true,
+}
+
+// Properties shared by the phone and tablet SystemUI apps.
+java_defaults {
+    name: "SystemUIGoogle_app_defaults",
+    defaults: [
+        "platform_app_defaults",
+        "SystemUI_optimized_defaults",
+        "wmshell_defaults",
+    ],
+    jni_libs: ["libtensorflowlite_jni"],
+    use_embedded_native_libs: true,
+    resource_dirs: [],
+    additional_manifests: ["AndroidManifest.xml"],
+    asset_dirs: ["assets"],
+    // Stock stores these uncompressed; it compresses .vocab.
+    aaptflags: [
+        "-0 .tflite",
+        "-0 .ttf",
+    ],
+    enable_ksp: true,
+
+    use_resource_processor: true,
+    platform_apis: true,
+    system_ext_specific: true,
+    certificate: "platform",
+    privileged: true,
+
+    kotlincflags: ["-Xjvm-default=all"],
+
+    dxflags: ["--multi-dex"],
+    optimize: {
+        proguard_flags_files: ["proguard.flags"],
+        included_proguard_flags_files: [
+            ":sysui_proguard_common_and_kotlin",
+        ],
+    },
+    required: [
+        "privapp_whitelist_com.android.systemui",
+    ],
+
+    overrides: [
+        "SystemUI",
+    ],
+}
+
+android_app {
+    name: "SystemUIGoogle",
+    defaults: ["SystemUIGoogle_app_defaults"],
+    manifest: "app/phone/AndroidManifest.xml",
+    static_libs: [
+        "sysuig_phone",
+    ],
+}
+
+// Tablet SystemUI (tangorpro). Devices pick either this or SystemUIGoogle.
+android_app {
+    name: "SystemUITitan",
+    defaults: ["SystemUIGoogle_app_defaults"],
+    manifest: "app/titan/AndroidManifest.xml",
+    // Tablet-only values, overlaid on the shared res.
+    resource_dirs: ["app/titan/res"],
+    static_libs: [
+        "sysuig_titan",
+    ],
+    overrides: [
+        "SystemUIGoogle",
+    ],
+}

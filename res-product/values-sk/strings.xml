@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Týmto pomôžete zvýšiť životnosť batérie, keď sa telefón nabíja príliš dlho</string>
+    <string name="dwell_defender_notify_des" product="tablet">Týmto pomôžete zvýšiť životnosť batérie, keď sa tablet nabíja príliš dlho</string>
+    <string name="extreme_low_battery_notification_text" product="default">Ak si telefón čo najskôr nenabijete, vypne sa</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Ak si tablet čo najskôr nenabijete, vypne sa</string>
+    <string name="incompatible_charging_notify_des" product="default">Váš telefón sa zrejme nabíja pomaly alebo sa nenabíja vôbec. Ak chcete, aby sa nabíjalo rýchlejšie, použite odporúčaný kábel a nabíjačku.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Váš tablet sa zrejme nabíja pomaly alebo sa nenabíja vôbec. Ak chcete, aby sa nabíjalo rýchlejšie, použite odporúčaný kábel a nabíjačku.</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Lokhu kusiza ekwandiseni ukuphila kwebhethri uma ifoni yakho ishiywe ishajwa isikhathi eside</string>
+    <string name="dwell_defender_notify_des" product="tablet">Lokhu kusiza ekwandiseni ukuphila kwebhethri uma ithebhulethi yakho ishiywe ishajwa isikhathi eside</string>
+    <string name="extreme_low_battery_notification_text" product="default">Ifoni yakho izocisha uma ingashajwa maduze</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Ithebulethi yakho izocisha uma ingashajwa maduze</string>
+    <string name="incompatible_charging_notify_des" product="default">Ifoni yakho kungenzeka ishaja kancane noma ayishaji. Ukuze ushaje ngokushesha, sebenzisa ikhebula ne-adaptha enconyiwe.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Ithebulethi yakho kungenzeka ishaja kancane noma ayishaji. Ukuze ushaje ngokushesha, sebenzisa ikhebula ne-adaptha enconyiwe.</string>
+</resources>

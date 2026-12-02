@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">तपाईंको फोन निकै लामो समयसम्म चार्जमा छोड्दा यसले ब्याट्रीको आयु बढाउन मद्दत गर्छ</string>
+    <string name="dwell_defender_notify_des" product="tablet">तपाईंको ट्याब्लेट निकै लामो समयसम्म चार्जमा छोड्दा यसले ब्याट्रीको आयु बढाउन मद्दत गर्छ</string>
+    <string name="extreme_low_battery_notification_text" product="default">तपाईंले आफ्नो फोन चाँडै चार्ज गर्नुभएन भने सो फोन अफ हुने छ</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">तपाईंले आफ्नो ट्याब्लेट चाँडै चार्ज गर्नुभएन भने सो ट्याब्लेट अफ हुने छ</string>
+    <string name="incompatible_charging_notify_des" product="default">तपाईंको फोन बिस्तारै चार्ज भइरहेको वा चार्ज नै नभइरहेको हुन सक्छ। अझ छिटो चार्ज गर्न सिफारिस गरिएको केबल र एडाप्टर प्रयोग गर्नुहोस्।</string>
+    <string name="incompatible_charging_notify_des" product="tablet">तपाईंको ट्याब्लेट बिस्तारै चार्ज भइरहेको वा चार्ज नै नभइरहेको हुन सक्छ। अझ छिटो चार्ज गर्न सिफारिस गरिएको केबल र एडाप्टर प्रयोग गर्नुहोस्।</string>
+</resources>

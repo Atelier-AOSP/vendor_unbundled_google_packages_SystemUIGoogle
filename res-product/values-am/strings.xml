@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">ይህ ስልክዎ ለረጅም ጊዜ ኃይል እንዲሞላ ሲደረግ የባትሪ የዕድሜ ዘመን ለማራዘም ያግዛል</string>
+    <string name="dwell_defender_notify_des" product="tablet">ይህ ጡባዊዎ ለረጅም ጊዜ ኃይል እንዲሞላ ሲደረግ የባትሪ የዕድሜ ዘመን ለማራዘም ያግዛል</string>
+    <string name="extreme_low_battery_notification_text" product="default">ስልክዎ በቅርቡ ኃይል ካልተሞላበት ይዘጋል</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">ጡባዊዎ በቅርቡ ኃይል ካልተሞላበት ይዘጋል</string>
+    <string name="incompatible_charging_notify_des" product="default">ስልክዎ በዝግታ ኃይል እየሞላ ሊሆን ወይም ኃይል እየሞላ ላይሆን ይችላል። ይበልጥ ፈጣን ለሆነ ኃይል መሙላት የሚመከር ገመድ እና የኃይል አስማሚ ይጠቀሙ።</string>
+    <string name="incompatible_charging_notify_des" product="tablet">ጡባዊዎ በዝግታ ኃይል እየሞላ ሊሆን ወይም ኃይል እየሞላ ላይሆን ይችላል። ይበልጥ ፈጣን ለሆነ ኃይል መሙላት የሚመከር ገመድ እና የኃይል አስማሚ ይጠቀሙ።</string>
+</resources>

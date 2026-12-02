@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Tumutulong itong patagalin ang tagal ng baterya kapag naiwanang naka-charge nang masyadong matagal ang telepono mo</string>
+    <string name="dwell_defender_notify_des" product="tablet">Tumutulong itong patagalin ang tagal ng baterya kapag naiwanang naka-charge nang masyadong matagal ang tablet mo</string>
+    <string name="extreme_low_battery_notification_text" product="default">Magsa-shut down ang iyong telepono kung hindi ito icha-charge sa lalong madaling panahon</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Magsa-shut down ang iyong tablet kung hindi ito icha-charge sa lalong madaling panahon</string>
+    <string name="incompatible_charging_notify_des" product="default">Posibleng mabagal ang pag-charge o hindi nag-charge ang iyong telepono. Para sa mas mabilis na pag-charge, gumamit ng inirerekomendang cable at adapter.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Posibleng mabagal ang pag-charge o hindi nag-charge ang iyong tablet. Para sa mas mabilis na pag-charge, gumamit ng inirerekomendang cable at adapter.</string>
+</resources>

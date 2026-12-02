@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- Shared by SystemUIGoogle and SystemUITitan through additional_manifests.
+     Each app's app/<app>/AndroidManifest.xml holds the <manifest>
+     attributes, which are only taken from the main manifest, and the app
+     component factory, the only part stock differs in. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.android.systemui">
+
+    <original-package android:name="com.android.systemui"/>
+
+    <!-- Smartspace -->
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY"/>
+    <protected-broadcast android:name="com.google.android.systemui.smartspace.CLICK_EVENT"/>
+    <protected-broadcast android:name="com.google.android.systemui.smartspace.EXPIRE_EVENT"/>
+
+    <!-- Ambient Indication -->
+    <permission
+        android:name="com.google.android.ambientindication.permission.AMBIENT_INDICATION"
+        android:protectionLevel="signature|privileged"
+        android:permissionFlags="allowedInPrivateComputeCore"/>
+    <uses-permission android:name="com.google.android.ambientindication.permission.AMBIENT_INDICATION"/>
+
+    <!-- Quick Tap -->
+    <uses-permission android:name="android.permission.ACCESS_CONTEXT_HUB"/>
+    <permission
+        android:name="com.android.systemui.permission.SEND_ALERT_BROADCASTS"
+        android:protectionLevel="preinstalled|signature"/>
+    <uses-permission android:name="com.google.android.deskclock.permission.RECEIVE_ALERT_BROADCASTS"/>
+    <permission
+        android:name="com.google.android.columbus.permission.CONFIGURE_COLUMBUS_GESTURE"
+        android:protectionLevel="preinstalled|signature"/>
+    <uses-permission android:name="com.google.android.columbus.permission.CONFIGURE_COLUMBUS_GESTURE"/>
+
+    <!-- Active Edge (Elmyra) -->
+    <permission
+        android:name="com.google.sensor.elmyra.permission.USE_RAW_SENSOR"
+        android:protectionLevel="preinstalled|signature"/>
+    <uses-permission android:name="com.google.sensor.elmyra.permission.USE_RAW_SENSOR"/>
+    <permission
+        android:name="com.google.android.elmyra.permission.CONFIGURE_ASSIST_GESTURE"
+        android:protectionLevel="preinstalled|signature"/>
+    <uses-permission android:name="com.google.android.elmyra.permission.CONFIGURE_ASSIST_GESTURE"/>
+
+    <!-- Battery Defender -->
+    <protected-broadcast android:name="PNW.defenderResumeCharging.settings"/>
+
+    <!-- Battery info broadcasts -->
+    <protected-broadcast android:name="com.android.settings.battery.action.ACTION_BATTERY_PLUGGING"/>
+    <protected-broadcast android:name="com.android.settings.battery.action.ACTION_BATTERY_UNPLUGGING"/>
+    <protected-broadcast android:name="PNW.batteryStatusChanged"/>
+    <protected-broadcast android:name="PNW.bluetoothStatusChanged"/>
+
+    <!-- Battery Events -->
+    <protected-broadcast android:name="com.google.android.battery_event.BATTERY_EVENTS_UPDATE"/>
+
+    <!-- Shutdown Mode -->
+    <protected-broadcast android:name="com.google.android.apps.turbo.CHECK_SHUTDOWN_MODE_STATE"/>
+
+    <!-- Pixel Stand / Dreamliner -->
+    <protected-broadcast android:name="com.google.android.apps.dreamliner.SETTINGS"/>
+    <protected-broadcast android:name="com.google.android.systemui.dreamliner.ALIGNMENT_CHANGE"/>
+    <protected-broadcast android:name="com.google.android.systemui.dreamliner.TOUCH_EVENT"/>
+    <protected-broadcast android:name="com.google.android.systemui.dreamliner.FLING_EVENT"/>
+    <protected-broadcast android:name="com.google.android.systemui.dreamliner.ASSISTANT_POODLE"/>
+    <protected-broadcast android:name="com.google.android.systemui.dreamliner.ACTION_UPDATE_FAN_LEVEL"/>
+    <protected-broadcast android:name="com.google.android.systemui.dreamliner.PHOTO_EVENT"/>
+    <permission
+        android:name="com.google.android.systemui.permission.WIRELESS_CHARGER_STATUS"
+        android:protectionLevel="signature|privileged"/>
+    <uses-permission android:name="com.google.android.apps.dreamliner.permission.DREAMLINER_SERVICE"/>
+
+    <!-- Contextual tips -->
+    <uses-permission android:name="com.google.android.setupwizard.READ_DEVICE_ORIGIN_FIRST_PARTY"/>
+    <uses-permission android:name="com.google.android.apps.tips.permission.LAUNCH_CONTEXTUAL_UI"/>
+    <!-- Extreme Battery Saver (Flipendo) mode changes, in stock order -->
+    <uses-permission android:name="com.google.android.flipendo.START_SAVER_CONFIRMATION"/>
+    <uses-permission android:name="com.google.android.apps.tips.permission.SEND_CONTEXTUAL_UI_DISMISS_SIGNAL"/>
+    <permission
+        android:name="com.google.android.systemui.permission.RECEIVE_CONTEXTUAL_UI_DISMISS_SIGNAL"
+        android:protectionLevel="signature|preinstalled"/>
+
+    <!-- Screen Protector. As stock, this declares no permission (protectionLevel is ignored
+         on uses-permission); only SystemUI itself starts the activity. -->
+    <uses-permission
+        android:name="com.google.android.systemui.permission.SCREEN_PROTECTOR_NOTIFICATION"
+        android:protectionLevel="signature|privileged"/>
+
+    <!-- Pixel VPN -->
+    <protected-broadcast android:name="com.google.android.apps.privacy.wildlife.WIFI_STATE_CHANGED"/>
+    <uses-permission android:name="com.google.android.wildlife.permission.VPN_APP_EXCLUSION_LAUNCH"/>
+    <uses-permission android:name="com.google.android.wildlife.permission.UPDATE_PACKAGE_MONITOR"/>
+    <!-- Pearl screenshot actions, in stock order -->
+    <uses-permission android:name="com.google.android.apps.pixel.pearl.suggestion.PERMISSION_SUGGEST_ACTIONS"/>
+    <uses-permission android:name="com.google.android.wildlife.permission.UPDATE_NETWORK_MONITOR"/>
+
+    <!-- Live wallpaper notifications -->
+    <protected-broadcast android:name="com.breel.wallpapers.NOTIFICATION_RECEIVED"/>
+    <permission android:name="com.breel.wallpapers.notifications"/>
+    <uses-permission android:name="com.breel.wallpapers.notifications"/>
+
+    <!-- Active Edge (Elmyra) always-on haptics, in stock order -->
+    <uses-permission android:name="android.permission.VIBRATE_ALWAYS_ON"/>
+
+    <!-- Pulled atoms. AOSP NotificationMemoryLogger and CommunalMetricsStartable register
+         pull callbacks too, but only the stock Google manifest requests the permission. -->
+    <uses-permission android:name="android.permission.REGISTER_STATS_PULL_ATOM"/>
+
+    <!-- Cross-device unlock -->
+    <permission
+        android:name="com.google.android.systemui.crossdeviceunlock.CROSS_DEVICE_UNLOCK_BIND_MSG_SERVICE"
+        android:protectionLevel="signature|preinstalled"/>
+
+    <!-- Communal dock -->
+    <uses-permission android:name="com.google.android.settings.setup.dock.RUN_DOCK_SETUP"/>
+    <uses-permission android:name="com.google.android.apps.nest.DOCK_MANAGER_SERVICE"/>
+
+    <!-- Stock requests these too, but no CP2A code uses them -->
+    <protected-broadcast android:name="com.android.systemui.growth.action.DEVICE_ENTERED_DIRECTLY"/>
+    <uses-permission android:name="android.permission.SET_WALLPAPER_COMPONENT"/>
+    <uses-permission android:name="android.permission.USE_COLORIZED_NOTIFICATIONS"/>
+    <uses-permission android:name="com.google.restricted_assist_gesture.permission.RESTRICTED_ASSIST_GESTURE_PROVIDER"/>
+    <uses-permission android:name="com.google.android.apps.nexuslauncher.permission.QSB"/>
+    <uses-permission android:name="com.android.systemui.permission.PLUGIN"/>
+    <uses-permission android:name="android.permission.MANAGE_GAME_MODE"/>
+    <uses-permission android:name="android.permission.ACCESS_FPS_COUNTER"/>
+    <uses-permission android:name="android.permission.FORCE_STOP_PACKAGES"/>
+    <uses-permission android:name="com.google.android.desktop.growth.permission.SEND_BROADCAST"/>
+
+    <application
+        android:backupAgent="com.google.android.systemui.backup.BackupHelperGoogle"
+        tools:replace="android:backupAgent">
+        <profileable android:shell="true"/>
+
+        <!-- Cross-device unlock -->
+        <service
+            android:name="com.google.android.systemui.crossdeviceunlock.CrossDeviceUnlockMessageService"
+            android:permission="com.google.android.systemui.crossdeviceunlock.CROSS_DEVICE_UNLOCK_BIND_MSG_SERVICE"
+            android:exported="true"/>
+
+        <!-- Active Edge (Elmyra) -->
+        <service
+            android:name="com.google.android.systemui.elmyra.ElmyraServiceProxy"
+            android:permission="com.google.android.elmyra.permission.CONFIGURE_ASSIST_GESTURE"
+            android:exported="true"/>
+
+        <!-- Quick Tap -->
+        <service
+            android:name="com.google.android.systemui.columbus.ColumbusServiceProxy"
+            android:permission="com.google.android.columbus.permission.CONFIGURE_COLUMBUS_GESTURE"
+            android:exported="true"/>
+        <service
+            android:name="com.google.android.systemui.columbus.legacy.ColumbusTargetRequestService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.systemui.QUICK_TAP_TARGET_REQUEST"/>
+            </intent-filter>
+        </service>
+
+        <!-- Battery Events -->
+        <service
+            android:name="com.google.android.systemui.power.batteryevent.domain.BatteryEventService"
+            android:exported="true"
+            android:singleUser="true"/>
+
+        <!-- Battery Health -->
+        <service
+            android:name="com.google.android.systemui.power.batteryhealth.HealthService"
+            android:exported="true"/>
+        <receiver
+            android:name="com.google.android.systemui.power.batteryhealth.HealthUpdateReceiver"
+            android:exported="true"/>
+
+        <!-- Launcher QS tiles -->
+        <service
+            android:name="com.google.android.systemui.qs.launcher.LauncherTileService"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="com.google.android.systemui.qs.launcher.LauncherTileService"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </service>
+
+        <!-- Screen Protector -->
+        <activity
+            android:name="com.google.android.systemui.screenprotector.ScreenProtectorNotificationActivity"
+            android:permission="com.google.android.systemui.permission.SCREEN_PROTECTOR_NOTIFICATION"
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true"/>
+
+        <!-- MinMode -->
+        <provider
+            android:name="com.google.android.systemui.minmode.MinModeProvider"
+            android:authorities="@string/minmode_provider_authority"
+            android:exported="true"/>
+    </application>
+</manifest>

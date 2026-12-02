@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Телефон тым ұзақ зарядталса, батареяның қызмет мерзімін ұзартуға көмектеседі.</string>
+    <string name="dwell_defender_notify_des" product="tablet">Планшет тым ұзақ зарядталса, батареяның қызмет мерзімін ұзартуға көмектеседі.</string>
+    <string name="extreme_low_battery_notification_text" product="default">Жақын арада зарядталмаса, телефоныңыз өшеді.</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Жақын арада зарядталмаса, планшетіңіз өшеді.</string>
+    <string name="incompatible_charging_notify_des" product="default">Телефоныңыз баяу зарядталуы немесе мүлдем зарядталмауы мүмкін. Жылдамырақ зарядтау үшін, ұсынылған кабель мен адаптерді пайдаланыңыз.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Планшетіңіз баяу зарядталуы немесе мүлдем зарядталмауы мүмкін. Жылдамырақ зарядтау үшін, ұсынылған кабель мен адаптерді пайдаланыңыз.</string>
+</resources>
