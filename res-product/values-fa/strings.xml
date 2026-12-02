@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">این ویژگی وقتی تلفنتان برای مدت طولانی در شارژ باقی می‌ماند به افزایش طول عمر باتری کمک می‌کند</string>
+    <string name="dwell_defender_notify_des" product="tablet">این ویژگی وقتی رایانه لوحی‌تان برای مدت طولانی در شارژ باقی می‌ماند به افزایش طول عمر باتری کمک می‌کند</string>
+    <string name="extreme_low_battery_notification_text" product="default">اگر تلفنتان را فوراً شارژ نکنید خاموش می‌شود</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">اگر رایانه لوحی‌تان را فوراً شارژ نکنید خاموش می‌شود</string>
+    <string name="incompatible_charging_notify_des" product="default">ممکن است تلفن شارژ نشود یا سرعت شارژ کم باشد. برای شارژ سریع‌تر، از کابل و آداپتور توصیه‌شده استفاده کنید.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">ممکن است رایانه لوحی شارژ نشود یا سرعت شارژ کم باشد. برای شارژ سریع‌تر، از کابل و آداپتور توصیه‌شده استفاده کنید.</string>
+</resources>

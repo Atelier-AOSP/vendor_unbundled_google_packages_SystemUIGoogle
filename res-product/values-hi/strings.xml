@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">इससे आपको तब अपने फ़ोन की बैटरी लाइफ़ बढ़ाने में मदद मिलेगी, जब वह लंबे समय से चार्ज हो रहा हो</string>
+    <string name="dwell_defender_notify_des" product="tablet">इससे आपको तब अपने टैबलेट की बैटरी लाइफ़ बढ़ाने में मदद मिलेगी, जब वह लंबे समय से चार्ज हो रहा हो</string>
+    <string name="extreme_low_battery_notification_text" product="default">फ़ोन को जल्दी चार्ज करें, नहीं तो यह बंद हो जाएगा</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">टैबलेट को जल्दी चार्ज करें, नहीं तो यह बंद हो जाएगा</string>
+    <string name="incompatible_charging_notify_des" product="default">ऐसा हो सकता है कि आपका फ़ोन धीरे चार्ज हो रहा हो या चार्ज न हो रहा हो. इसे तेज़ी से चार्ज करने के लिए, सुझाए गए अडैप्टर और केबल का इस्तेमाल करें.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">ऐसा हो सकता है कि आपका टैबलेट धीरे चार्ज हो रहा हो या चार्ज न हो रहा हो. इसे तेज़ी से चार्ज करने के लिए, सुझाए गए अडैप्टर और केबल का इस्तेमाल करें.</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Isto axuda a prolongar a vida útil da batería cando se deixa o teléfono cargando demasiado tempo</string>
+    <string name="dwell_defender_notify_des" product="tablet">Isto axuda a prolongar a vida útil da batería cando se deixa a tableta cargando demasiado tempo</string>
+    <string name="extreme_low_battery_notification_text" product="default">O teu teléfono apagarase se non se carga pronto</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">A túa tableta apagarase se non se carga pronto</string>
+    <string name="incompatible_charging_notify_des" product="default">É posible que o teu teléfono estea cargando lentamente ou non cargue. Para acelerar a carga, usa un adaptador e un cable recomendados.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">É posible que a túa tableta estea cargando lentamente ou non cargue. Para acelerar a carga, usa un adaptador e un cable recomendados.</string>
+</resources>

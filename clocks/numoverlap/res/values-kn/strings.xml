@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2025 The Android Open Source Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="digital_clock_numberoverlap_name">ನಂಬರ್ ಓವರ್‌ಲ್ಯಾಪ್ ಡಿಜಿಟಲ್</string>
+    <string name="digital_clock_numberoverlap_description">ಡಿಜಿಟಲ್ ಓವರ್‌ಲ್ಯಾಪಿಂಗ್ ಸಂಖ್ಯೆಗಳು</string>
+</resources>

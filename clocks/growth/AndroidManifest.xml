@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2025 The Android Open Source Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.android.systemui.clocks.growth">
+
+    <uses-sdk android:minSdkVersion="28"/>
+
+    <uses-permission android:name="com.android.systemui.permission.PLUGIN"/>
+
+    <application
+        android:usesNonSdkApi="true"
+        android:supportsRtl="true">
+        <service
+            android:name="com.android.systemui.clocks.growth.GrowthClockProvider"
+            android:directBootAware="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.android.systemui.action.PLUGIN_CLOCK_PROVIDER"/>
+            </intent-filter>
+        </service>
+    </application>
+</manifest>

@@ -1,0 +1,46 @@
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+// Vendor Pixel atom enums, reconstructed from the stock protobuf-lite classes
+// (android.hardware.google.pixel.vendor.PixelAtoms$*). R8 kept only the enums SystemUIGoogle
+// uses; the atom fields are not recoverable, so the messages hold just those enums.
+syntax = "proto2";
+
+package android.hardware.google.pixel.vendor;
+
+option java_package = "android.hardware.google.pixel.vendor";
+option java_outer_classname = "PixelAtoms";
+
+message DoubleTapNanoappEventReported {
+  enum Type {
+    UNKNOWN = 0;
+    GATE_START = 1;
+    GATE_STOP = 2;
+    HIGH_IMU_ODR_START = 3;
+    HIGH_IMU_ODR_STOP = 4;
+    ML_PREDICTION_START = 5;
+    ML_PREDICTION_STOP = 6;
+    SINGLE_TAP = 7;
+    DOUBLE_TAP = 8;
+  }
+}
+
+message BiometricDeviceEntryUnlockLatencyReported {
+  enum FpsSensorType {
+    UNKNOWN = 0;
+    REAR = 1;
+    UDFPS_ULTRASONIC = 2;
+    UDFPS_OPTICAL = 3;
+    POWER_BUTTON = 4;
+    HOME_BUTTON = 5;
+  }
+
+  enum UnlockAnimType {
+    NONE = 0;
+    WAKE_TO_LAUNCHER = 1;
+    WAKE_TO_APP = 2;
+    UNLOCK_TO_LAUNCHER = 3;
+    UNLOCK_TO_APP = 4;
+  }
+}

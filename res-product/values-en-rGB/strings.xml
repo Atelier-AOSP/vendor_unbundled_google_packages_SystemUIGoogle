@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">This helps extend battery lifespan when your phone is left to charge for too long</string>
+    <string name="dwell_defender_notify_des" product="tablet">This helps extend battery lifespan when your tablet is left to charge for too long</string>
+    <string name="extreme_low_battery_notification_text" product="default">Your phone will shut down if it’s not charged soon</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Your tablet will shut down if it’s not charged soon</string>
+    <string name="incompatible_charging_notify_des" product="default">Your phone may be charging slowly or not charging. For faster charging, use a recommended cable and adapter.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Your tablet may be charging slowly or not charging. For faster charging, use a recommended cable and adapter.</string>
+</resources>

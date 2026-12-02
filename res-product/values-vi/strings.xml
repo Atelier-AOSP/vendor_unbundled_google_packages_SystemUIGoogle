@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Tính năng này giúp kéo dài thời lượng pin khi bạn sạc điện thoại quá lâu</string>
+    <string name="dwell_defender_notify_des" product="tablet">Tính năng này giúp kéo dài thời lượng pin khi bạn sạc máy tính bảng quá lâu</string>
+    <string name="extreme_low_battery_notification_text" product="default">Điện thoại của bạn sẽ tắt nếu không được sạc sớm</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Máy tính bảng của bạn sẽ tắt nếu không được sạc sớm</string>
+    <string name="incompatible_charging_notify_des" product="default">Điện thoại của bạn có thể sạc chậm hoặc không sạc được. Để sạc nhanh hơn, hãy dùng bộ sạc và cáp sạc được đề xuất.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Máy tính bảng của bạn có thể sạc chậm hoặc không sạc được. Để sạc nhanh hơn, hãy dùng bộ sạc và cáp sạc được đề xuất.</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Dit help om die batteryleeftyd te verleng wanneer jou foon te lank gelaat word om te laai</string>
+    <string name="dwell_defender_notify_des" product="tablet">Dit help om die batteryleeftyd te verleng wanneer jou tablet te lank gelaat word om te laai</string>
+    <string name="extreme_low_battery_notification_text" product="default">Jou foon sal afskakel as dit nie binnekort gelaai word nie</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Jou tablet sal afskakel as dit nie binnekort gelaai word nie</string>
+    <string name="incompatible_charging_notify_des" product="default">Jou foon laai dalk stadig of laai glad nie. Gebruik ’n aanbeveelde kabel en aansluitprop om vinniger te laai.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Jou tablet laai dalk stadig of laai glad nie. Gebruik ’n aanbeveelde kabel en aansluitprop om vinniger te laai.</string>
+</resources>

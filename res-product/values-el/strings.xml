@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Αυτό συμβάλλει στην επέκταση της διάρκειας ζωής μπαταρίας, όταν αφήνετε το τηλέφωνο να φορτίζει για υπερβολικά πολύ χρόνο</string>
+    <string name="dwell_defender_notify_des" product="tablet">Αυτό συμβάλλει στην επέκταση της διάρκειας ζωής μπαταρίας, όταν αφήνετε το tablet να φορτίζει για υπερβολικά πολύ χρόνο</string>
+    <string name="extreme_low_battery_notification_text" product="default">Η λειτουργία του τηλεφώνου θα τερματιστεί, αν δεν το φορτίσετε σύντομα</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Η λειτουργία του tablet θα τερματιστεί, αν δεν το φορτίσετε σύντομα</string>
+    <string name="incompatible_charging_notify_des" product="default">Το τηλέφωνό σας μπορεί να φορτίζει αργά ή να μην φορτίζει. Για πιο γρήγορη φόρτιση, χρησιμοποιήστε ένα προτεινόμενο καλώδιο και μετασχηματιστή.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Το tablet σας μπορεί να φορτίζει αργά ή να μην φορτίζει. Για πιο γρήγορη φόρτιση, χρησιμοποιήστε ένα προτεινόμενο καλώδιο και μετασχηματιστή.</string>
+</resources>

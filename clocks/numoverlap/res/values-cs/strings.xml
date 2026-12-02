@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2025 The Android Open Source Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="digital_clock_numberoverlap_name">Digitální s překrývajícími se číslicemi</string>
+    <string name="digital_clock_numberoverlap_description">Digitální s překrývajícími se číslicemi</string>
+</resources>

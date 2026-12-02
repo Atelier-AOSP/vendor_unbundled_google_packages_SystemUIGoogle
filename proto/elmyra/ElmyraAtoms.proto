@@ -1,0 +1,20 @@
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+syntax = "proto2";
+
+package elmyra;
+
+import "elmyra/ChassisProtos.proto";
+import "elmyra/SnapshotProtos.proto";
+
+option java_package = "com.google.android.systemui.elmyra.proto";
+option java_outer_classname = "ElmyraAtoms";
+
+// Payload of the pulled Elmyra snapshot atom.
+
+message ElmyraSnapshot {
+  optional Snapshot snapshot = 1;
+  optional Chassis chassis = 2;
+}

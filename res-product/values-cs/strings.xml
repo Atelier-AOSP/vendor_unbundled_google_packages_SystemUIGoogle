@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Prodlužuje se tím životnost baterie, když se telefon nabíjí moc dlouho</string>
+    <string name="dwell_defender_notify_des" product="tablet">Prodlužuje se tím životnost baterie, když se tablet nabíjí moc dlouho</string>
+    <string name="extreme_low_battery_notification_text" product="default">Pokud telefon brzy nenabijete, vypne se</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Tablet se vypne, pokud jej brzy nenabijete</string>
+    <string name="incompatible_charging_notify_des" product="default">Telefon se nabíjí pomalu nebo se nenabíjí vůbec. K rychlejšímu nabíjení použijte doporučený kabel a adaptér.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Tablet se nabíjí pomalu nebo se nenabíjí vůbec. K rychlejšímu nabíjení použijte doporučený kabel a adaptér.</string>
+</resources>

@@ -1,0 +1,36 @@
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+syntax = "proto2";
+
+package AutorotateProto;
+
+option java_package = "com.google.android.systemui.autorotate.proto";
+option java_outer_classname = "AutorotateProto";
+
+// Sensor snapshot logged as the DeviceRotatedData atom. Mirrors DeviceRotatedSensorData in
+// frameworks/proto_logging/stats/atoms.proto.
+
+message DeviceRotatedSensorData {
+  optional DeviceRotatedSensorHeader header = 1;
+  repeated DeviceRotatedSensorSample sample = 2;
+}
+
+message DeviceRotatedSensorHeader {
+  optional int64 timestamp_base = 1;
+}
+
+message DeviceRotatedSensorSample {
+  enum SensorType {
+    UNKNOWN = 0;
+    ACCEL = 1;
+    GYRO = 2;
+  }
+
+  optional int32 timestamp_offset = 1;
+  optional SensorType sensor_type = 2;
+  optional float x_value = 3;
+  optional float y_value = 4;
+  optional float z_value = 5;
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<com.google.android.systemui.assist.uihints.AssistUIView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include
+        android:id="@+id/scrim"
+        layout="@layout/scrim_view"/>
+    <include
+        android:id="@+id/invocation_lights"
+        layout="@layout/invocation_lights"/>
+    <include
+        android:id="@+id/prompt"
+        layout="@layout/assist_prompt"/>
+</com.google.android.systemui.assist.uihints.AssistUIView>

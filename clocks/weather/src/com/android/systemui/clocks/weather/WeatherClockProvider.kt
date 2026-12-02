@@ -1,0 +1,60 @@
+/*
+ * SPDX-FileCopyrightText: 2025 The Android Open Source Project
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+package com.android.systemui.clocks.weather
+
+import android.view.View
+import com.android.systemui.clocks.BaseClockProvider
+import com.android.systemui.clocks.ClockFace
+import com.android.systemui.clocks.ComposedDigitalHandLayer
+import com.android.systemui.clocks.CustomClockContext
+import com.android.systemui.clocks.FontSpec
+import com.android.systemui.clocks.view.CustomDigitalTextView
+import com.android.systemui.clocks.view.DigitalFaceViewGroup
+import com.android.systemui.clocks.weather.view.WeatherChildView
+import com.android.systemui.clocks.weather.view.WeatherClockFaceLayoutLarge
+import com.android.systemui.clocks.weather.view.WeatherClockLargeViewGroup
+import com.android.systemui.clocks.weather.view.WeatherClockSmallViewGroup
+import com.android.systemui.customization.clocks.AnimationState
+import com.android.systemui.plugins.annotations.Requires
+import com.android.systemui.plugins.keyguard.ui.clocks.ClockFaceLayout
+import com.android.systemui.plugins.keyguard.ui.clocks.ClockProviderPlugin
+
+@Requires(target = ClockProviderPlugin::class, version = ClockProviderPlugin.VERSION)
+class WeatherClockProvider : BaseClockProvider(listOf(WeatherDesign)) {
+    override val factory = TypeFactory()
+
+    class TypeFactory : BaseTypeFactory() {
+        override fun createComposedView(
+            clockCtx: CustomClockContext,
+            layer: ComposedDigitalHandLayer,
+            dozeState: AnimationState,
+        ): DigitalFaceViewGroup<*> {
+            return when (layer.customizedView) {
+                "WeatherClock" -> WeatherClockLargeViewGroup(clockCtx)
+                "WeatherClockSmall" -> WeatherClockSmallViewGroup(clockCtx)
+                else -> super.createComposedView(clockCtx, layer, dozeState)
+            }
+        }
+
+        override fun createTextView(
+            clockCtx: CustomClockContext,
+            font: FontSpec,
+        ): CustomDigitalTextView {
+            return WeatherChildView(clockCtx, font)
+        }
+
+        override fun createLayout(
+            clockCtx: CustomClockContext,
+            face: ClockFace,
+            view: View,
+        ): ClockFaceLayout {
+            if (view is WeatherClockLargeViewGroup) {
+                return WeatherClockFaceLayoutLarge(clockCtx, view)
+            }
+            return super.createLayout(clockCtx, face, view)
+        }
+    }
+}

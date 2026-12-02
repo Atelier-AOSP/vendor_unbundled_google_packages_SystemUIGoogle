@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- When the lock screen is showing and the phone plugged in with incompatible charger. -->
+    <string name="keyguard_plugged_in_incompatible_charger">%s • Проверете го полначот</string>
+
+    <!-- Message shown when Trust Agent is disabled.  [CHAR LIMIT=70] -->
+    <string name="kg_trust_agent_disabled">Не е достапно „Продолжено отклучување“</string>
+</resources>

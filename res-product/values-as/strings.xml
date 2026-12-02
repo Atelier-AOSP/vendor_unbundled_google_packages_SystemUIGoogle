@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">আপোনাৰ ফ’নটো দীঘলীয়া সময়ৰ বাবে চাৰ্জত লগাই থ’লে ই বেটাৰীৰ জীৱনকাল বৃদ্ধি কৰাত সহায় কৰে</string>
+    <string name="dwell_defender_notify_des" product="tablet">আপোনাৰ টেবলেটটো দীঘলীয়া সময়ৰ বাবে চাৰ্জত লগাই থ’লে ই বেটাৰীৰ জীৱনকাল বৃদ্ধি কৰাত সহায় কৰে</string>
+    <string name="extreme_low_battery_notification_text" product="default">আপোনাৰ ফ’নটো সোনকালে চাৰ্জ নকৰিলে সেইটো শ্বাট ডাউন হৈ যাব</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">আপোনাৰ টেবলেটটো সোনকালে চাৰ্জ নকৰিলে সেইটো শ্বাট ডাউন হৈ যাব</string>
+    <string name="incompatible_charging_notify_des" product="default">আপোনাৰ ফ’নটো হয়তো লাহে লাহে চাৰ্জ হৈ আছে অথবা চাৰ্জ হোৱা নাই। দ্ৰুত চাৰ্জিঙৰ বাবে, চুপাৰিছ কৰা কে’বল আৰু এডাপ্টাৰ ব্যৱহাৰ কৰক।</string>
+    <string name="incompatible_charging_notify_des" product="tablet">আপোনাৰ টেবলেটটো হয়তো লাহে লাহে চাৰ্জ হৈ আছে অথবা চাৰ্জ হোৱা নাই। দ্ৰুত চাৰ্জিঙৰ বাবে, চুপাৰিছ কৰা কে’বল আৰু এডাপ্টাৰ ব্যৱহাৰ কৰক।</string>
+</resources>

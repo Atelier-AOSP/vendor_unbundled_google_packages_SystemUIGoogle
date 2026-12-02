@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">手机插电时间过长时，这么做有助于延长电池寿命</string>
+    <string name="dwell_defender_notify_des" product="tablet">平板电脑插电时间过长时，这么做有助于延长电池寿命</string>
+    <string name="extreme_low_battery_notification_text" product="default">如果不立即充电，手机将关机</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">如果不立即充电，平板电脑将关机</string>
+    <string name="incompatible_charging_notify_des" product="default">您的手机可能充电缓慢或未在充电。为了更快充电，请使用推荐的数据线和适配器。</string>
+    <string name="incompatible_charging_notify_des" product="tablet">您的平板电脑可能充电缓慢或未在充电。为了更快充电，请使用推荐的数据线和适配器。</string>
+</resources>

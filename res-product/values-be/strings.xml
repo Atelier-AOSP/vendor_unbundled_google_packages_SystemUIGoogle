@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">Гэта дапамагае падоўжыць тэрмін службы акумулятара, калі тэлефон застаецца на зарадцы занадта доўга</string>
+    <string name="dwell_defender_notify_des" product="tablet">Гэта дапамагае падоўжыць тэрмін службы акумулятара, калі планшэт застаецца на зарадцы занадта доўга</string>
+    <string name="extreme_low_battery_notification_text" product="default">Калі тэлефон не зарадзіць, ён хутка выключыцца</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">Калі планшэт не зарадзіць, ён хутка выключыцца</string>
+    <string name="incompatible_charging_notify_des" product="default">Магчыма, ваш тэлефон не зараджаецца або зараджаецца павольна. Каб паскорыць зарадку, выкарыстоўвайце рэкамендаваныя кабель і адаптар.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Магчыма, ваш планшэт не зараджаецца або зараджаецца павольна. Каб паскорыць зарадку, выкарыстоўвайце рэкамендаваныя кабель і адаптар.</string>
+</resources>

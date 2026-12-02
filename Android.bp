@@ -1,0 +1,136 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Stock enables these com.google.android.systemui flags and R8 folds the checks, so src/
+// uses the enabled paths without declaring the flags:
+// - assistant_session_combo_chip_promoted
+// - enable_whiskey
+// - now_playing_lockscreen_extended_interaction
+// - now_playing_lockscreen_shortcut
+android_library {
+    name: "sysuig_monolith",
+    // Links the latest com.google.hardware.pixel.display Java library.
+    defaults: ["//hardware/google/interfaces:com.google.hardware.pixel.display-java_shared"],
+    srcs: [
+        "src/**/*.kt",
+        "src/**/*.java",
+        "src/**/*.aidl",
+    ],
+    exclude_srcs: [
+        "src/com/google/android/systemui/qs/launcher/*.aidl",
+        "src/com/google/android/systemui/qs/launcher/TileState.java",
+    ],
+    use_resource_processor: true,
+    resource_dirs: [
+        "res",
+        "res-product",
+    ],
+    manifest: "AndroidManifest-res.xml",
+    libs: [
+        "keepanno-annotations",
+    ],
+    kotlincflags: [
+        "-Xjvm-default=all",
+        "-opt-in=kotlinx.coroutines.ExperimentalCoroutinesApi",
+        "-P plugin:androidx.compose.compiler.plugins.kotlin:sourceInformation=true",
+    ],
+    plugins: ["dagger2-compiler"],
+    static_libs: [
+        "PearlLib",
+        "ScreenRecordCameraLib",
+        "SettingsGoogleLib",
+        "SystemUI-core",
+        "SystemUIGoogle-launchertile",
+        "aiai-ui",
+        "android.frameworks.stats-V2-java",
+        "androidx.compose.runtime_runtime",
+        "autorotate-proto-java",
+        "bcsmartspace",
+        "capo-proto-lite-java",
+        "columbus-lib",
+        "columbus-proto-java",
+        "com.google.input-V4-java",
+        "elmyra-proto-java",
+        "googlebattery-lib",
+        "pixelatoms-proto-lite-java",
+        "reversecharging-lib",
+        "tensorflowlite_java",
+    ],
+    enable_ksp: true,
+}
+
+// Stock compiled the launcher tile AIDL with transaction names, unlike the other Google
+// stubs in sysuig_monolith, so it gets its own module.
+java_library {
+    name: "SystemUIGoogle-launchertile",
+    srcs: [
+        "src/com/google/android/systemui/qs/launcher/*.aidl",
+        "src/com/google/android/systemui/qs/launcher/TileState.java",
+    ],
+    aidl: {
+        local_include_dirs: ["src"],
+        generate_get_transaction_name: true,
+    },
+}
+
+// Properties shared by the phone and tablet SystemUI apps.
+java_defaults {
+    name: "SystemUIGoogle_app_defaults",
+    defaults: [
+        "platform_app_defaults",
+        "SystemUI_optimized_defaults",
+        "wmshell_defaults",
+    ],
+    jni_libs: ["libtensorflowlite_jni"],
+    use_embedded_native_libs: true,
+    additional_manifests: ["AndroidManifest.xml"],
+    resource_dirs: [],
+    use_resource_processor: true,
+    // Stock stores these uncompressed; it compresses .vocab.
+    aaptflags: [
+        "-0 .tflite",
+        "-0 .ttf",
+    ],
+    platform_apis: true,
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    dxflags: ["--multi-dex"],
+    optimize: {
+        proguard_flags_files: [
+            ":sysui_proguard_common_and_kotlin",
+            "proguard.flags",
+        ],
+    },
+    required: [
+        "privapp_whitelist_com.android.systemui",
+    ],
+    overrides: [
+        "SystemUI",
+    ],
+}
+
+android_app {
+    name: "SystemUIGoogle",
+    defaults: ["SystemUIGoogle_app_defaults"],
+    manifest: "app/phone/AndroidManifest.xml",
+    static_libs: [
+        "sysuig_phone",
+    ],
+}
+
+// Tablet SystemUI (tangorpro). Devices pick either this or SystemUIGoogle.
+android_app {
+    name: "SystemUITitan",
+    defaults: ["SystemUIGoogle_app_defaults"],
+    manifest: "app/titan/AndroidManifest.xml",
+    // Tablet-only values, overlaid on the shared res.
+    resource_dirs: ["app/titan/res"],
+    static_libs: [
+        "sysuig_titan",
+    ],
+    overrides: [
+        "SystemUIGoogle",
+    ],
+}

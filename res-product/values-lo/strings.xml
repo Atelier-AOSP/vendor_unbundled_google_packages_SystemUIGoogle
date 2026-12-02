@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="dwell_defender_notify_des" product="default">ການດຳເນີນການນີ້ຊ່ວຍຍືດອາຍຸການນຳໃຊ້ແບັດເຕີຣີເມື່ອສາກໂທລະສັບຂອງທ່ານປະໄວ້ດົນເກີນໄປ</string>
+    <string name="dwell_defender_notify_des" product="tablet">ການດຳເນີນການນີ້ຊ່ວຍຍືດອາຍຸການນຳໃຊ້ແບັດເຕີຣີເມື່ອສາກແທັບເລັດຂອງທ່ານປະໄວ້ດົນເກີນໄປ</string>
+    <string name="extreme_low_battery_notification_text" product="default">ໂທລະສັບຂອງທ່ານຈະປິດເຄື່ອງຫາກບໍ່ໄດ້ສາກໃນໄວໆນີ້</string>
+    <string name="extreme_low_battery_notification_text" product="tablet">ແທັບເລັດຂອງທ່ານຈະປິດເຄື່ອງຫາກບໍ່ໄດ້ສາກໃນໄວໆນີ້</string>
+    <string name="incompatible_charging_notify_des" product="default">ໂທລະສັບຂອງທ່ານອາດສາກຢ່າງຊ້າໆ ຫຼື ບໍ່ສາກ. ເພື່ອການສາກທີ່ໄວຂຶ້ນ, ໃຫ້ໃຊ້ສາຍ ແລະ ຫົວສາກທີ່ແນະນຳໃຫ້.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">ແທັບເລັດຂອງທ່ານອາດສາກຢ່າງຊ້າໆ ຫຼື ບໍ່ສາກ. ເພື່ອການສາກທີ່ໄວຂຶ້ນ, ໃຫ້ໃຊ້ສາຍ ແລະ ຫົວສາກທີ່ແນະນຳໃຫ້.</string>
+</resources>
