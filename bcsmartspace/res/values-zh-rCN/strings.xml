@@ -3,6 +3,8 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <string name="accessibility_next_page">下一页</string>
+    <string name="accessibility_prev_page">上一页</string>
     <string name="accessibility_smartspace_page">第 %1$d 页，共 %2$d 页</string>
     <string name="generic_smartspace_concatenated_desc">%1$s，%2$s</string>
     <string name="smartspace_content_desc">资讯一览</string>

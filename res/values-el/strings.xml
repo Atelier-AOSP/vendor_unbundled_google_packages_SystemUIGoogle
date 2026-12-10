@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Απενεργοποίηση μία φορά</string>
     <string name="adaptive_charging_time_estimate">%1$s • Προσαρμοστική φόρτιση • Πλήρης φόρτιση έως τις %2$s</string>
     <string name="assistant_scrim_label">Ακρόαση, πατήστε για ακύρωση</string>
+    <string name="battery_charging_intro_dialog_cancel">Όχι, ευχαριστώ</string>
+    <string name="battery_charging_intro_dialog_confirm">Ενεργοποίηση</string>
+    <string name="battery_charging_intro_dialog_description">Για καλύτερα αποτελέσματα, χρησιμοποιήστε έναν προσαρμογέα 30 W ή μεγαλύτερης ισχύος. Το τηλέφωνό σας θα διαχειρίζεται αυτόματα τυχόν αλλαγές θερμοκρασίας και θα διατηρεί την μπαταρία σας εντός του κανονικού εύρους.</string>
+    <string name="battery_charging_intro_dialog_header">Η Υπερταχεία φόρτιση θέτει προσωρινά σε παύση τη δραστηριότητα στο παρασκήνιο, όπως τις ενημερώσεις εφαρμογών, για πιο γρήγορη φόρτιση. Θα εξακολουθείτε να λαμβάνετε κλήσεις, μηνύματα κειμένου και ειδοποιήσεις.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Μάθετε περισσότερα σχετικά με τη λειτουργία Υπερταχείας φόρτισης</string>
+    <string name="battery_charging_intro_dialog_title">"Αξιοποιήστε τη λειτουργία ταχύτερης φόρτισης
+όταν δεν έχετε χρόνο"</string>
+    <string name="battery_charging_label">Χρήση Υπερταχείας φόρτισης</string>
     <string name="battery_health_notify_learn_more">Μάθετε περισσότερα</string>
     <string name="battery_management_action">Εμφάνιση πλήθους κύκλων</string>
     <string name="battery_replacement_early_notify_des">Η μπαταρία σας έχει 375 κύκλους φόρτισης. Λόγω πιθανού προβλήματος υπερθέρμανσης της μπαταρίας, όταν η μπαταρία συμπληρώσει 400 κύκλους φόρτισης, η χωρητικότητα μπαταρίας και η απόδοση φόρτισης θα μειωθούν και συνιστάται η αντικατάστασή της. Υπάρχουν διαθέσιμες επιλογές υποστήριξης. Επισκεφτείτε τη διεύθυνση &lt;u>g.co/pixel/6abattery&lt;/u> για περισσότερες πληροφορίες.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Μάθετε περισσότερα</string>
     <string name="incompatible_charging_notify_title">Έλεγχος αξεσουάρ φόρτισης</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Υπερταχεία φόρτιση • Πλήρης φόρτιση έως τις %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Η φόρτιση θα ολοκληρωθεί έως τις %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Η φόρτιση θα ολοκληρωθεί σε %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Πλήρης φόρτιση έως τις %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Πλήρης φόρτιση έως τις %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Πλήρης φόρτιση έως τις %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Πλήρης φόρτιση έως τις %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Υπερταχεία φόρτιση</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Γρήγορη φόρτιση σε εξέλιξη</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Φόρτιση σε εξέλιξη</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Φόρτιση σε εξέλιξη</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">Η υποστήριξη για την υγεία μπαταρίας είναι ενεργή</string>
     <string name="pulsar_reminder_notification_text">Ενεργοποιήστε την υποστήριξη για την υγεία μπαταρίας, για να διαχειριστείτε την υγεία και την απόδοση της μπαταρίας μακροπρόθεσμα</string>
     <string name="pulsar_reminder_notification_title">Η υποστήριξη για την υγεία μπαταρίας είναι απενεργοποιημένη</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Πλήρες θάμπωμα</string>
-    <string name="qs_desktop_effects_background_label">Φόντο</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Ελαφρύ θάμπωμα</string>
-    <string name="qs_desktop_effects_background_off_option">Ανενεργό</string>
-    <string name="qs_desktop_effects_camera_framing_label">Πλαισίωση κάμερας</string>
-    <string name="qs_desktop_effects_dialog_done_button">Τέλος</string>
-    <string name="qs_desktop_effects_dialog_title">Εφέ συνομιλίας μέσω βίντεο</string>
-    <string name="qs_desktop_effects_face_retouch_label">Ρετουσάρισμα πορτρέτου</string>
-    <string name="qs_desktop_effects_label">Συνομιλία μέσω βίντεο</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Βελτίωση φωτισμού</string>
-    <string name="qs_desktop_effects_studio_mic_label">Μικρόφωνο τύπου στούντιο</string>
+    <string name="qs_battery_charging_tile_label">Υπερταχεία φόρτιση</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Μη διαθέσιμο</string>
     <string name="reverse_charging_device_name_text">Άλλο Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">Η συσκευή %1$s παρέχει φόρτιση (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Η Κοινή χρήση μπαταρίας είναι ενεργή</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">Απενεργοποίηση αυξημένης ευαισθησίας;</string>
     <string name="screen_protector_v2_present_message">Αυτόματη βελτιστοποίηση της ευαισθησίας αφής, όταν χρησιμοποιείτε ένα προστατευτικό οθόνης για καλύτερη εμπειρία</string>
     <string name="screen_protector_v2_present_title">Ενεργοποίηση προσαρμοστικού αγγίγματος;</string>
+    <string name="screenshot_remember_description">Απομνημόνευση</string>
+    <string name="screenshot_remember_failed">Σφάλμα κατά την έναρξη του Gemini</string>
+    <string name="screenshot_remember_label">Διατήρηση</string>
     <string name="screenshot_view_description">Προβολή στιγμιότυπου οθόνης</string>
     <string name="severe_battery_notification_switch_text">Εναλλαγή σε Μέγιστη εξοικονόμηση μπαταρίας; \n\nΑυτή η επιλογή θα θέσει σε παύση όλες τις μη βασικές εφαρμογές και τις ειδοποιήσεις τους</string>
     <string name="severe_battery_notification_text">Ενεργοποίηση Μέγιστης εξοικονόμησης μπαταρίας. Αυτή η επιλογή θα θέσει σε παύση όλες τις μη βασικές εφαρμογές</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">Το τηλέφωνό σας βρίσκεται προσωρινά σε κατάσταση χαμηλής ισχύος, για να κρυώσει. Θα είναι έτοιμο ξανά για χρήση, όταν η θερμοκρασία μειωθεί.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Απενεργοποίηση</string>
     <string name="shutdown_mode_screen_title">Η θερμοκρασία του τηλεφώνου είναι πολύ υψηλή</string>
-    <string name="squeeze_invocation_prompt">Πιέστε για να μιλήσετε</string>
     <string name="stylus_charging_text_percentage">Μπαταρία γραφίδας %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Για να αξιοποιήσετε πλήρως τη γραφίδα σας, ενεργοποιήστε το Bluetooth.</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Σύνδεση της γραφίδας</string>

@@ -11,7 +11,6 @@ import android.util.Log
 import com.android.systemui.dagger.SysUISingleton
 import com.android.systemui.flags.FeatureFlags
 import com.android.systemui.flags.Flags
-import com.google.android.systemui.columbus.actions.ActionCompat
 import com.google.android.systemui.columbus.gates.ChargingStateGate
 import com.google.android.systemui.columbus.gates.DeviceNotInteractiveGate
 import com.google.android.systemui.columbus.gates.GateCompat
@@ -23,6 +22,7 @@ import com.google.android.systemui.columbus.gates.ScreenTouchGate
 import com.google.android.systemui.columbus.gates.SystemKeyPressGate
 import com.google.android.systemui.columbus.gates.TelephonyOffHookGate
 import com.google.android.systemui.columbus.gates.UsbStateChangeGate
+import com.google.android.systemui.columbus.legacy.actions.Action
 import com.google.android.systemui.columbus.legacy.actions.DismissTimer
 import com.google.android.systemui.columbus.legacy.actions.LaunchApp
 import com.google.android.systemui.columbus.legacy.actions.LaunchOpa
@@ -35,7 +35,6 @@ import com.google.android.systemui.columbus.legacy.actions.SnoozeAlarm
 import com.google.android.systemui.columbus.legacy.actions.TakeScreenshot
 import com.google.android.systemui.columbus.legacy.actions.ToggleFlashlight
 import com.google.android.systemui.columbus.legacy.actions.UnpinNotifications
-import com.google.android.systemui.columbus.legacy.actions.UserAction
 import com.google.android.systemui.columbus.legacy.actions.UserSelectedAction
 import com.google.android.systemui.columbus.legacy.feedback.FeedbackEffect
 import com.google.android.systemui.columbus.legacy.feedback.HapticClick
@@ -55,7 +54,10 @@ import dagger.multibindings.ClassKey
 import dagger.multibindings.IntoMap
 import javax.inject.Named
 
-@Module(includes = [GateModule::class])
+@Module(
+    includes =
+        [GateModule::class, com.google.android.systemui.columbus.dagger.ColumbusModule::class]
+)
 abstract class ColumbusModule {
     @Binds
     @IntoMap
@@ -83,14 +85,14 @@ abstract class ColumbusModule {
             snoozeAlarm: SnoozeAlarm,
             silenceCall: SilenceCall,
             settingsAction: SettingsAction,
-        ): List<@JvmSuppressWildcards ActionCompat> =
+        ): List<@JvmSuppressWildcards Action> =
             listOf(dismissTimer, snoozeAlarm, silenceCall, settingsAction)
 
         @Provides
         @Named(SETUP_WIZARD_EXCEPTIONS)
         fun provideSetupWizardExceptions(
             settingsAction: SettingsAction
-        ): Set<@JvmSuppressWildcards ActionCompat> = setOf(settingsAction)
+        ): Set<@JvmSuppressWildcards Action> = setOf(settingsAction)
 
         @Provides
         @Named(USER_SELECTABLE_ACTIONS)
@@ -102,7 +104,7 @@ abstract class ColumbusModule {
             openNotificationShade: OpenNotificationShade,
             launchApp: LaunchApp,
             toggleFlashlight: ToggleFlashlight,
-        ): Map<String, @JvmSuppressWildcards UserAction> =
+        ): Map<String, @JvmSuppressWildcards Action> =
             mapOf(
                 "assistant" to launchOpa,
                 "media" to manageMedia,
@@ -116,10 +118,10 @@ abstract class ColumbusModule {
         @Provides
         @Named(COLUMBUS_ACTIONS)
         fun provideColumbusActions(
-            @Named(FULLSCREEN_ACTIONS) fullscreenActions: List<@JvmSuppressWildcards ActionCompat>,
+            @Named(FULLSCREEN_ACTIONS) fullscreenActions: List<@JvmSuppressWildcards Action>,
             unpinNotifications: UnpinNotifications,
             userSelectedAction: UserSelectedAction,
-        ): List<@JvmSuppressWildcards ActionCompat> =
+        ): List<@JvmSuppressWildcards Action> =
             fullscreenActions + unpinNotifications + userSelectedAction
 
         @Provides

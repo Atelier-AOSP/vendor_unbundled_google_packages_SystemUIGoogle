@@ -14,8 +14,11 @@ import android.os.UserHandle
 import android.os.UserManager
 import android.util.Log
 import com.android.systemui.broadcast.BroadcastDispatcher
+import com.android.systemui.dagger.SysUISingleton
+import com.android.systemui.dagger.qualifiers.Background
 import com.android.systemui.settings.UserTracker
 import java.util.concurrent.Executor
+import javax.inject.Inject
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Job
@@ -25,12 +28,15 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.yield
 
-class KittFeatureStateRepository(
+@SysUISingleton
+class KittFeatureStateRepository
+@Inject
+constructor(
     private val userTracker: UserTracker,
     private val userManager: UserManager,
-    private val backgroundScope: CoroutineScope,
-    backgroundExecutor: Executor,
-    broadcastDispatcher: BroadcastDispatcher,
+    private val broadcastDispatcher: BroadcastDispatcher,
+    @Background private val backgroundScope: CoroutineScope,
+    @Background private val backgroundExecutor: Executor,
 ) : UserTracker.Callback {
     private val _enabledState = MutableStateFlow(false)
     val enabledState: StateFlow<Boolean> = _enabledState.asStateFlow()
@@ -40,11 +46,12 @@ class KittFeatureStateRepository(
     private val userPackageManager: PackageManager
         get() = userTracker.createCurrentUserContext(userTracker.userContext).packageManager
 
-    init {
+    // ??? Name: stock inlines this into DockObserver.
+    fun start() {
         updateState()
         userTracker.addCallback(this, backgroundExecutor)
-        registerFeatureChangedReceiver(broadcastDispatcher)
-        registerUserUnlockedReceiver(broadcastDispatcher)
+        registerFeatureChangedReceiver()
+        registerUserUnlockedReceiver()
     }
 
     override fun onUserChanged(newUser: Int, userContext: Context) {
@@ -52,7 +59,7 @@ class KittFeatureStateRepository(
         updateState()
     }
 
-    private fun registerFeatureChangedReceiver(broadcastDispatcher: BroadcastDispatcher) {
+    private fun registerFeatureChangedReceiver() {
         val receiver =
             object : BroadcastReceiver() {
                 override fun onReceive(context: Context, intent: Intent) {
@@ -68,7 +75,7 @@ class KittFeatureStateRepository(
         )
     }
 
-    private fun registerUserUnlockedReceiver(broadcastDispatcher: BroadcastDispatcher) {
+    private fun registerUserUnlockedReceiver() {
         val receiver =
             object : BroadcastReceiver() {
                 override fun onReceive(context: Context, intent: Intent) {

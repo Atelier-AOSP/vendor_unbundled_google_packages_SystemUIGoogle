@@ -29,7 +29,8 @@ enum class BatteryEventType(val typeName: String) : Parcelable {
     CHARGING_LIMIT("charging_limit"),
     SCREEN_ON("screen_on"),
     AIRPLANE_ON("airplane_on"),
-    DND_ON("dnd_on");
+    DND_ON("dnd_on"),
+    BATTERY_CHARGING("battery_charging");
 
     override fun describeContents(): Int = 0
 

@@ -55,7 +55,6 @@ public class NgaUiController
             new PathInterpolator(.83f, 0, .84f, 1);
 
     private static final float GESTURE_PROGRESS_SCALE = 0.8f;
-    private static final float SQUEEZE_PROGRESS_SCALE = 0.95f;
     private static final float PROMPT_MAX_ENABLE_PROGRESS = 0.9f;
     private static final long PROMPT_ENABLE_DELAY_MS = 200;
     private static final long WAKE_LOCK_TIMEOUT_MS = 2000;
@@ -151,10 +150,7 @@ public class NgaUiController
             }
             setProgress(
                     type,
-                    type == AssistManager.INVOCATION_TYPE_OTHER
-                            ? SQUEEZE_PROGRESS_SCALE * progress
-                            : mProgressInterpolator.getInterpolation(
-                                    GESTURE_PROGRESS_SCALE * progress));
+                    mProgressInterpolator.getInterpolation(GESTURE_PROGRESS_SCALE * progress));
         }
         logInvocationProgressMetrics(type, progress, invocationWasInProgress);
     }

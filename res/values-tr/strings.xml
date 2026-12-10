@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Bir kez kapat</string>
     <string name="adaptive_charging_time_estimate">%1$s • Uyarlanabilir Şarj • Tam şarj zamanı: %2$s</string>
     <string name="assistant_scrim_label">Dinliyorum, iptal etmek için dokunun.</string>
+    <string name="battery_charging_intro_dialog_cancel">Hayır, teşekkürler</string>
+    <string name="battery_charging_intro_dialog_confirm">Etkinleştir</string>
+    <string name="battery_charging_intro_dialog_description">En iyi sonuçlar için 30 W ve üzeri bir adaptör kullanın. Telefonunuz, sıcaklık değişikliklerini otomatik olarak yönetir ve pilinizi normal aralıkta tutar.</string>
+    <string name="battery_charging_intro_dialog_header">Turbo Şarj, uygulama güncellemeleri gibi arka plan etkinliklerini geçici olarak duraklatarak daha hızlı şarj sağlar. Arama, mesaj ve bildirim almaya devam edersiniz.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Turbo Şarj Modu hakkında daha fazla bilgi</string>
+    <string name="battery_charging_intro_dialog_title">"Zamanınız kısıtlı olduğunda
+daha hızlı şarj edin"</string>
+    <string name="battery_charging_label">Turbo Şarj özelliğini kullanın</string>
     <string name="battery_health_notify_learn_more">Daha fazla bilgi</string>
     <string name="battery_management_action">Şarj döngü sayısını göster</string>
     <string name="battery_replacement_early_notify_des">Piliniz 375. şarj döngüsünde. Aşırı ısınma sorunu yaşama olasılığı nedeniyle piliniz 400. şarj döngüsüne ulaştığında kapasitesi ve şarj performansı azalır. Bu durumda pilin değiştirilmesi önerilir. Destek seçeneklerinden yararlanabilirsiniz. Daha fazla bilgi için &lt;u>g.co/pixel/6abattery&lt;/u> adresini ziyaret edin.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Daha fazla bilgi</string>
     <string name="incompatible_charging_notify_title">Şarj aksesuarını kontrol edin</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Turbo Şarj • Tamamen dolacağı saat: %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Saat %1$s olduğunda şarjı dolacak</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • %1$s içinde şarjı dolacak</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Tamamen şarj olacağı zaman: %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Tamamen şarj olacağı zaman: %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Tamamen şarj olacağı zaman: %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Tamamen şarj olacağı zaman: %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s - Turbo Şarj</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Hızlı şarj oluyor</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Şarj oluyor</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Şarj oluyor</string>
@@ -82,17 +92,8 @@ Telefonunuz şu durumlarda aşırı ısınabilir:
     <string name="pulsar_enabled_notification_title">Pil sağlığı yardımı açık</string>
     <string name="pulsar_reminder_notification_text">Uzun vadeli pil sağlığını ve performansını yönetmenize yardımcı olması için pil sağlığı yardımını etkinleştirin</string>
     <string name="pulsar_reminder_notification_title">Pil sağlığı yardımı devre dışı</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Tam Bulanıklaştırma</string>
-    <string name="qs_desktop_effects_background_label">Arka plan</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Hafif Bulanıklaştırma</string>
-    <string name="qs_desktop_effects_background_off_option">Kapalı</string>
-    <string name="qs_desktop_effects_camera_framing_label">Kamera çerçevelemesi</string>
-    <string name="qs_desktop_effects_dialog_done_button">Bitti</string>
-    <string name="qs_desktop_effects_dialog_title">Görüntülü sohbet efektleri</string>
-    <string name="qs_desktop_effects_face_retouch_label">Portre rötuşu</string>
-    <string name="qs_desktop_effects_label">Görüntülü sohbet</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Gelişmiş Işık</string>
-    <string name="qs_desktop_effects_studio_mic_label">Stüdyo tipi mikrofon</string>
+    <string name="qs_battery_charging_tile_label">Turbo Şarj</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Kullanılamıyor</string>
     <string name="reverse_charging_device_name_text">Diğer Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s şarj sağlıyor (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Pil Paylaşımı açık</string>
@@ -114,6 +115,9 @@ Telefonunuz şu durumlarda aşırı ısınabilir:
     <string name="screen_protector_v2_absent_title">Daha yüksek hassasiyet ayarı devre dışı bırakılsın mı?</string>
     <string name="screen_protector_v2_present_message">Daha iyi bir deneyim için ekran koruyucu kullanırken dokunma hassasiyetini otomatik olarak optimize edin</string>
     <string name="screen_protector_v2_present_title">Uyarlanabilir dokunma özelliğini açın</string>
+    <string name="screenshot_remember_description">Bunu hatırla</string>
+    <string name="screenshot_remember_failed">Gemini başlatılırken hata oluştu</string>
+    <string name="screenshot_remember_label">Hatırlatma</string>
     <string name="screenshot_view_description">Ekran görüntüsünü göster</string>
     <string name="severe_battery_notification_switch_text">Ekstra Pil Tasarrufu\'na geçilsin mi? \n\nBu işlem, gerekli olmayan tüm uygulamaları ve bildirimlerini duraklatır</string>
     <string name="severe_battery_notification_text">Ekstra Pil Tasarrufu\'nu etkinleştirin. Bu işlem, gerekli olmayan tüm uygulamaları duraklatır</string>
@@ -126,7 +130,6 @@ Telefonunuz şu durumlarda aşırı ısınabilir:
     <string name="shutdown_mode_screen_description">Telefonunuz soğuması için geçici olarak düşük güç moduna alındı. Soğuduktan sonra tekrar kullanılabilir.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Kapat</string>
     <string name="shutdown_mode_screen_title">Telefonunuz çok sıcak</string>
-    <string name="squeeze_invocation_prompt">Konuşmak için sıkın</string>
     <string name="stylus_charging_text_percentage">Ekran kalemi pili: %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">"Ekran kaleminizden en iyi şekilde yararlanmak için Bluetooth'u açın"</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Ekran kaleminizi bağlayın</string>

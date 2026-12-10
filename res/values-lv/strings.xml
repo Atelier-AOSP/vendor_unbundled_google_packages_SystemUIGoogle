@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Izslēgt vienreiz</string>
     <string name="adaptive_charging_time_estimate">%1$s • Adaptīvā uzlāde • Tiks pabeigta līdz plkst. %2$s</string>
     <string name="assistant_scrim_label">Notiek klausīšanās. Pieskarieties, lai atceltu.</string>
+    <string name="battery_charging_intro_dialog_cancel">Nē, paldies</string>
+    <string name="battery_charging_intro_dialog_confirm">Ieslēgt</string>
+    <string name="battery_charging_intro_dialog_description">Lai iegūtu vislabākos rezultātus, izmantojiet adapteri ar jaudu vismaz 30 W. Tālrunī automātiski tiks pārvaldītas temperatūras izmaiņas un akumulatora temperatūra tiks uzturēta normālā diapazonā.</string>
+    <string name="battery_charging_intro_dialog_header">Ekstrēmās uzlādes režīmā uz laiku tiek pārtrauktas darbības fonā, piemēram, lietotņu atjaunināšana, lai paātrinātu uzlādi. Jūs joprojām saņemsiet zvanus, īsziņas un paziņojumus.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Uzzināt vairāk par ekstrēmās uzlādes režīmu</string>
+    <string name="battery_charging_intro_dialog_title">"Ja jums nav daudz laika,
+izmantojiet ātrāku uzlādi"</string>
+    <string name="battery_charging_label">Izmantot ekstrēmo uzlādi</string>
     <string name="battery_health_notify_learn_more">Uzzināt vairāk</string>
     <string name="battery_management_action">Skatīt ciklu skaitu</string>
     <string name="battery_replacement_early_notify_des">Jūsu akumulatoram ir veikti 375 uzlādes cikli. Iespējamas akumulatora pārkaršanas problēmas dēļ, kad akumulators sasniegs 400 uzlādes ciklus, akumulatora ietilpība un uzlādes veiktspēja samazināsies un būs ieteicams nomainīt akumulatoru. Ir pieejamas atbalsta iespējas. Lai iegūtu plašāku informāciju, apmeklējiet vietni &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Uzzināt vairāk</string>
     <string name="incompatible_charging_notify_title">Pārbaudiet uzlādes piederumu</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Ekstrēmā uzlāde • Tiks pabeigta līdz plkst. %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Uzlāde tiks pabeigta līdz plkst. %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Uzlāde tiks pabeigta pēc šāda laika: %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Tiks pilnībā uzlādēta līdz plkst. %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Tiks pilnībā uzlādēta līdz plkst. %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Tiks pilnībā uzlādēta līdz plkst. %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Tiks pilnībā uzlādēta līdz plkst. %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Ekstrēmā uzlāde</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Ātrā uzlāde</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Notiek uzlāde</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Notiek uzlāde</string>
@@ -82,17 +92,8 @@ Tālrunis var pārkarst, ja:
     <string name="pulsar_enabled_notification_title">Akumulatora stāvokļa palīdzības funkcija ir ieslēgta</string>
     <string name="pulsar_reminder_notification_text">Ieslēdziet akumulatora stāvokļa palīdzības funkciju, lai pārvaldītu akumulatora stāvokli un veiktspēju ilgtermiņā.</string>
     <string name="pulsar_reminder_notification_title">Akumulatora stāvokļa palīdzības funkcija ir izslēgta</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Pilnīgs aizmiglojums</string>
-    <string name="qs_desktop_effects_background_label">Fons</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Viegls aizmiglojums</string>
-    <string name="qs_desktop_effects_background_off_option">Izslēgts</string>
-    <string name="qs_desktop_effects_camera_framing_label">Kadrēšana</string>
-    <string name="qs_desktop_effects_dialog_done_button">Gatavs</string>
-    <string name="qs_desktop_effects_dialog_title">Video tērzēšanas efekti</string>
-    <string name="qs_desktop_effects_face_retouch_label">Portreta retušēšana</string>
-    <string name="qs_desktop_effects_label">Video tērzēšana</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Apgaismojuma uzlabošana</string>
-    <string name="qs_desktop_effects_studio_mic_label">Studijas stila mikrofons</string>
+    <string name="qs_battery_charging_tile_label">Ekstrēmā uzlāde</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Nav pieejams</string>
     <string name="reverse_charging_device_name_text">Cita Pixel ierīce</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s nodrošina uzlādi (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Akumulatora dalīšana ieslēgta</string>
@@ -114,6 +115,9 @@ Tālrunis var pārkarst, ja:
     <string name="screen_protector_v2_absent_title">Vai izslēgt paaugstinātu jutību?</string>
     <string name="screen_protector_v2_present_message">Automātiski optimizējiet skārienjutību, kad tiek izmantota ekrāna aizsargplēve, lai uzlabotu lietošanas pieredzi.</string>
     <string name="screen_protector_v2_present_title">Vai ieslēgt adaptīvo skārienjutību?</string>
+    <string name="screenshot_remember_description">Atcerēties šo</string>
+    <string name="screenshot_remember_failed">Palaižot Gemini, radās kļūda</string>
+    <string name="screenshot_remember_label">Atcerieties!</string>
     <string name="screenshot_view_description">Skatīt ekrānuzņēmumu</string>
     <string name="severe_battery_notification_switch_text">Vai pārslēgt uz akumulatora enerģijas maksimālas taupīšanas režīmu? \n\nTādējādi tiks pārtraukta visu nesvarīgo lietotņu darbība un to paziņojumi.</string>
     <string name="severe_battery_notification_text">Ieslēdziet akumulatora enerģijas maksimālas taupīšanas režīmu. Tādējādi tiks pārtraukta visu nesvarīgo lietotņu darbība.</string>
@@ -126,7 +130,6 @@ Tālrunis var pārkarst, ja:
     <string name="shutdown_mode_screen_description">Lai atdzistu, tālrunis īslaicīgi darbojas enerģijas taupīšanas režīmā. Kad tas būs atdzisis, atkal varēsiet to izmantot.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Izslēgt</string>
     <string name="shutdown_mode_screen_title">Jūsu tālrunis ir pārāk silts</string>
-    <string name="squeeze_invocation_prompt">Lai runātu, saspiediet ierīci</string>
     <string name="stylus_charging_text_percentage">Skārienekrāna pildspalvas akumulatora uzlādes līmenis: %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Lai varētu izmantot visas skārienekrāna pildspalvas iespējas, ieslēdziet Bluetooth savienojumu</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Izveidojiet savienojumu ar savu skārienekrāna pildspalvu</string>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:drawable="@drawable/ai_summary_lines_start">
+    <target android:name="top_line">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                <objectAnimator
+                    android:duration="0"
+                    android:startOffset="1600"
+                    android:valueFrom="0"
+                    android:valueTo="1"
+                    android:valueType="floatType"
+                    android:propertyName="strokeAlpha"/>
+                <objectAnimator
+                    android:interpolator="@anim/ai_summary_emphasized"
+                    android:duration="867"
+                    android:startOffset="1533"
+                    android:valueFrom="0"
+                    android:valueTo="1"
+                    android:valueType="floatType"
+                    android:propertyName="trimPathEnd"/>
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="bottom_line">
+        <aapt:attr name="android:animation">
+            <set android:ordering="sequentially">
+                <objectAnimator
+                    android:duration="1400"
+                    android:valueFrom="0"
+                    android:valueTo="0"
+                    android:propertyName="strokeAlpha"/>
+                <objectAnimator
+                    android:duration="316"
+                    android:valueFrom="0"
+                    android:valueTo="0"
+                    android:propertyName="strokeAlpha"/>
+                <set android:ordering="together">
+                    <objectAnimator
+                        android:duration="0"
+                        android:valueFrom="0"
+                        android:valueTo="1"
+                        android:propertyName="strokeAlpha"/>
+                    <objectAnimator
+                        android:interpolator="@anim/ai_summary_emphasized_decelerate"
+                        android:duration="700"
+                        android:valueFrom="0"
+                        android:valueTo="1"
+                        android:propertyName="trimPathEnd"/>
+                </set>
+            </set>
+        </aapt:attr>
+    </target>
+</animated-vector>

@@ -8,7 +8,7 @@ import kotlin.reflect.KProperty
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 
-/** Backs [ActionCompat.state] for legacy actions, which only know whether they are available. */
+/** Backs the state of legacy actions, which only know whether they are available. */
 class ActionCompatState {
     val state = MutableStateFlow<Action.State>(Action.State.Available())
 

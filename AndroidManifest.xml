@@ -35,16 +35,6 @@
         android:protectionLevel="preinstalled|signature"/>
     <uses-permission android:name="com.google.android.columbus.permission.CONFIGURE_COLUMBUS_GESTURE"/>
 
-    <!-- Active Edge (Elmyra) -->
-    <permission
-        android:name="com.google.sensor.elmyra.permission.USE_RAW_SENSOR"
-        android:protectionLevel="preinstalled|signature"/>
-    <uses-permission android:name="com.google.sensor.elmyra.permission.USE_RAW_SENSOR"/>
-    <permission
-        android:name="com.google.android.elmyra.permission.CONFIGURE_ASSIST_GESTURE"
-        android:protectionLevel="preinstalled|signature"/>
-    <uses-permission android:name="com.google.android.elmyra.permission.CONFIGURE_ASSIST_GESTURE"/>
-
     <!-- Battery Defender -->
     <protected-broadcast android:name="PNW.defenderResumeCharging.settings"/>
 
@@ -102,12 +92,18 @@
     <permission android:name="com.breel.wallpapers.notifications"/>
     <uses-permission android:name="com.breel.wallpapers.notifications"/>
 
-    <!-- Active Edge (Elmyra) always-on haptics, in stock order -->
+    <!-- Always-on haptics. Its Active Edge user is gone, but stock still requests it; in stock
+         order -->
     <uses-permission android:name="android.permission.VIBRATE_ALWAYS_ON"/>
 
     <!-- Pulled atoms. AOSP NotificationMemoryLogger and CommunalMetricsStartable register
          pull callbacks too, but only the stock Google manifest requests the permission. -->
     <uses-permission android:name="android.permission.REGISTER_STATS_PULL_ATOM"/>
+
+    <!-- Contextual cursor -->
+    <permission
+        android:name="com.google.android.systemui.contextualcursor.BIND_STATUS_SERVICE"
+        android:protectionLevel="signature|preinstalled"/>
 
     <!-- Cross-device unlock -->
     <permission
@@ -129,22 +125,24 @@
     <uses-permission android:name="android.permission.ACCESS_FPS_COUNTER"/>
     <uses-permission android:name="android.permission.FORCE_STOP_PACKAGES"/>
     <uses-permission android:name="com.google.android.desktop.growth.permission.SEND_BROADCAST"/>
+    <uses-permission android:name="com.google.android.apps.pixel.sphyrnidae.permission.SEND_SCREENSHOT_TRIGGER"/>
 
     <application
         android:backupAgent="com.google.android.systemui.backup.BackupHelperGoogle"
         tools:replace="android:backupAgent">
         <profileable android:shell="true"/>
 
+        <!-- Contextual cursor -->
+        <service
+            android:name="com.google.android.systemui.contextualcursor.ui.app.ContextualCursorService"
+            android:permission="com.google.android.systemui.contextualcursor.BIND_STATUS_SERVICE"
+            android:exported="true"
+            android:singleUser="true"/>
+
         <!-- Cross-device unlock -->
         <service
             android:name="com.google.android.systemui.crossdeviceunlock.CrossDeviceUnlockMessageService"
             android:permission="com.google.android.systemui.crossdeviceunlock.CROSS_DEVICE_UNLOCK_BIND_MSG_SERVICE"
-            android:exported="true"/>
-
-        <!-- Active Edge (Elmyra) -->
-        <service
-            android:name="com.google.android.systemui.elmyra.ElmyraServiceProxy"
-            android:permission="com.google.android.elmyra.permission.CONFIGURE_ASSIST_GESTURE"
             android:exported="true"/>
 
         <!-- Quick Tap -->

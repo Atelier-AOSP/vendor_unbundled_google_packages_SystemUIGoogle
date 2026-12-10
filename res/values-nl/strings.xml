@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Eén keer uitzetten</string>
     <string name="adaptive_charging_time_estimate">%1$s • Aangepast opladen • Vol om %2$s</string>
     <string name="assistant_scrim_label">Luisteren, tik om te annuleren</string>
+    <string name="battery_charging_intro_dialog_cancel">Nee, bedankt</string>
+    <string name="battery_charging_intro_dialog_confirm">Aanzetten</string>
+    <string name="battery_charging_intro_dialog_description">Gebruik voor de beste resultaten een adapter van 30 W+. Je telefoon beheert temperatuurveranderingen automatisch en houdt je batterij binnen het normale bereik.</string>
+    <string name="battery_charging_intro_dialog_header">In de extreme oplaadmodus wordt achtergrondactiviteit (zoals app-updates) tijdelijk onderbroken, zodat de batterij sneller wordt opgeladen. Je blijft gesprekken, tekstberichten en meldingen krijgen.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Meer informatie over de extreme oplaadmodus</string>
+    <string name="battery_charging_intro_dialog_title">"Laad de batterij sneller op
+als je weinig tijd hebt"</string>
+    <string name="battery_charging_label">Extreem opladen gebruiken</string>
     <string name="battery_health_notify_learn_more">Meer informatie</string>
     <string name="battery_management_action">Aantal cycli bekijken</string>
     <string name="battery_replacement_early_notify_des">Je batterij heeft 375 laadcycli gehad. Als je batterij 400 laadcycli heeft bereikt, worden de batterijcapaciteit en laadprestaties verminderd en wordt batterijvervanging aanbevolen vanwege een mogelijk probleem met oververhitting van de batterij. Er zijn supportopties beschikbaar. Ga naar &lt;u>g.co/pixel/6abattery&lt;/u> voor meer informatie.</string>
@@ -48,7 +56,8 @@
     <string name="handle_invocation_prompt">Swipe om te praten</string>
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Meer informatie</string>
-    <string name="incompatible_charging_notify_title">Oplaadaccessoire checken</string>
+    <string name="incompatible_charging_notify_title">Controleer je oplaadaccessoire</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Extreem opladen • Vol om %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Opladen klaar om %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Opladen klaar over %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Volledig opgeladen om %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Volledig opgeladen om %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Volledig opgeladen om %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Volledig opgeladen om %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Extreem opladen</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Snel opladen</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Opladen</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Opladen</string>
@@ -82,17 +92,8 @@ Je telefoon kan in de volgende gevallen te warm worden:
     <string name="pulsar_enabled_notification_title">Hulp bij batterijconditie staat aan</string>
     <string name="pulsar_reminder_notification_text">Zet de functie Hulp bij batterijconditie aan om de conditie en prestaties van je batterij op de lange termijn te beheren</string>
     <string name="pulsar_reminder_notification_title">Hulp bij batterijconditie staat uit</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Volledige vervaging</string>
-    <string name="qs_desktop_effects_background_label">Achtergrond</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Lichte vervaging</string>
-    <string name="qs_desktop_effects_background_off_option">Uit</string>
-    <string name="qs_desktop_effects_camera_framing_label">Cameraframing</string>
-    <string name="qs_desktop_effects_dialog_done_button">Klaar</string>
-    <string name="qs_desktop_effects_dialog_title">Videochateffecten</string>
-    <string name="qs_desktop_effects_face_retouch_label">Portret retoucheren</string>
-    <string name="qs_desktop_effects_label">Videochat</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Belichting verbeteren</string>
-    <string name="qs_desktop_effects_studio_mic_label">Studiomicrofoon</string>
+    <string name="qs_battery_charging_tile_label">Extreem opladen</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Niet beschikbaar</string>
     <string name="reverse_charging_device_name_text">Andere Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s levert voeding (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Batterij delen staat aan</string>
@@ -114,6 +115,9 @@ Je telefoon kan in de volgende gevallen te warm worden:
     <string name="screen_protector_v2_absent_title">Verhoogde gevoeligheid uitzetten?</string>
     <string name="screen_protector_v2_present_message">Laat de aanraakgevoeligheid automatisch optimaliseren als je een screenprotector gebruikt voor een betere gebruikerservaring</string>
     <string name="screen_protector_v2_present_title">Aanpasbare aanraakgevoeligheid aanzetten?</string>
+    <string name="screenshot_remember_description">Onthoud dit</string>
+    <string name="screenshot_remember_failed">Fout bij het starten van Gemini</string>
+    <string name="screenshot_remember_label">Onthouden</string>
     <string name="screenshot_view_description">Screenshot bekijken</string>
     <string name="severe_battery_notification_switch_text">Overschakelen naar Extreme batterijbesparing? \n\nHiermee worden alle niet-essentiële apps en hun meldingen gepauzeerd.</string>
     <string name="severe_battery_notification_text">Zet Extreme batterijbesparing aan. Hiermee worden alle niet-essentiële apps gepauzeerd.</string>
@@ -126,7 +130,6 @@ Je telefoon kan in de volgende gevallen te warm worden:
     <string name="shutdown_mode_screen_description">Je telefoon staat tijdelijk in de energiebesparingsmodus om af te koelen. Het apparaat is weer klaar voor gebruik als het voldoende is afgekoeld.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Uitzetten</string>
     <string name="shutdown_mode_screen_title">Je telefoon is te warm</string>
-    <string name="squeeze_invocation_prompt">Knijpen om te praten</string>
     <string name="stylus_charging_text_percentage">Stylusbatterij %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Zet bluetooth aan om het maximale uit je stylus te halen</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Je stylus verbinden</string>

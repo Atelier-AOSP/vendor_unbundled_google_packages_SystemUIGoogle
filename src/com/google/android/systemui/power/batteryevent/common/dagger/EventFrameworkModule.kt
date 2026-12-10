@@ -5,15 +5,17 @@
 package com.google.android.systemui.power.batteryevent.common.dagger
 
 import android.app.Service
+import android.content.Context
 import com.android.systemui.broadcast.BroadcastDispatcher
 import com.android.systemui.dagger.SysUISingleton
 import com.android.systemui.dagger.qualifiers.Application
 import com.android.systemui.dagger.qualifiers.Background
+import com.android.systemui.util.settings.GlobalSettings
 import com.google.android.systemui.power.batteryevent.domain.BatteryEventService
 import com.google.android.systemui.power.batteryevent.repository.BatteryTimePredictionRepository
+import com.google.android.systemui.power.batteryevent.repository.BatteryTimePredictionRepositoryImpl
 import com.google.android.systemui.power.batteryevent.repository.FrameworkDataSource
 import com.google.android.systemui.power.batteryevent.repository.HalDataSource
-import com.google.android.systemui.power.batteryevent.repository.NoOpBatteryTimePredictionRepository
 import com.google.android.systemui.power.batteryevent.repository.SettingsDataSource
 import com.google.android.systemui.power.batteryevent.repository.SystemEventDataSource
 import dagger.Binds
@@ -33,7 +35,7 @@ interface EventFrameworkModule {
 
     @Binds
     fun bindBatteryTimePredictionRepository(
-        repository: NoOpBatteryTimePredictionRepository
+        repository: BatteryTimePredictionRepositoryImpl
     ): BatteryTimePredictionRepository
 
     companion object {
@@ -42,20 +44,24 @@ interface EventFrameworkModule {
         @Provides
         @SysUISingleton
         fun provideSystemEventDataSource(
+            @Application context: Context,
             halDataSource: HalDataSource,
             settingsDataSource: SettingsDataSource,
             frameworkDataSource: FrameworkDataSource,
             broadcastDispatcher: BroadcastDispatcher,
             @Background backgroundDispatcher: CoroutineDispatcher,
             @Application applicationScope: CoroutineScope,
+            globalSettings: GlobalSettings,
         ): SystemEventDataSource =
             SystemEventDataSource(
+                context,
                 halDataSource,
                 settingsDataSource,
                 frameworkDataSource,
                 broadcastDispatcher,
                 backgroundDispatcher,
                 applicationScope,
+                globalSettings,
             )
     }
 }

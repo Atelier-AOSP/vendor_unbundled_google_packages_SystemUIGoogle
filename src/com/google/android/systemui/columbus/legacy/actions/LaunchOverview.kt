@@ -22,7 +22,7 @@ constructor(
     private val recents: Recents,
     private val uiEventLogger: UiEventLogger,
     @Main executor: Executor,
-) : UserAction(context, executor) {
+) : Action(context, executor) {
     override val tag = "Columbus/LaunchOverview"
 
     init {

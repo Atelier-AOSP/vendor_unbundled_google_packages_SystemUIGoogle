@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Skakel een keer af</string>
     <string name="adaptive_charging_time_estimate">%1$s • Aanpasbare laaiproses • Vol teen %2$s</string>
     <string name="assistant_scrim_label">Luister tans; tik om te kanselleer</string>
+    <string name="battery_charging_intro_dialog_cancel">Nee, dankie</string>
+    <string name="battery_charging_intro_dialog_confirm">Skakel aan</string>
+    <string name="battery_charging_intro_dialog_description">Gebruik ’n 30W+-passtuk vir die beste resultate. Jou foon sal enige temperatuurveranderinge outomaties bestuur en jou battery binne die normale reeks hou.</string>
+    <string name="battery_charging_intro_dialog_header">Prioriteitlaai-modus onderbreek tydelik agtergrondaktiwiteit, soos appopdaterings, om vinniger te laai. Jy sal steeds oproepe, teksboodskappe en kennisgewings ontvang.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Kry meer inligting oor Prioriteitlaai-modus</string>
+    <string name="battery_charging_intro_dialog_title">"Laat jou battery vinniger laai
+wanneer jou tyd min is"</string>
+    <string name="battery_charging_label">Gebruik Prioriteitlaai</string>
     <string name="battery_health_notify_learn_more">Meer inligting</string>
     <string name="battery_management_action">Sien siklustelling</string>
     <string name="battery_replacement_early_notify_des">Jou battery is op 375 laaisiklusse. As gevolg van ’n probleem met moontlike oorverhitting van die battery, sal die batterykapasiteit en -laaiprestasie verminder word wanneer jou battery 400 laaisiklusse bereik en word batteryvervanging aanbeveel. Steundienste-opsies is beskikbaar. Besoek &lt;u>g.co/pixel/6abattery&lt;/u> vir meer inligting.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Kom meer te wete</string>
     <string name="incompatible_charging_notify_title">Kontroleer die laaibykomstigheid</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Prioriteitlaai • Volgelaai teen %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Sal teen %1$s klaar gelaai wees</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Sal oor %1$s klaar gelaai wees</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Volgelaai teen %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Volgelaai teen %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Volgelaai teen %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Volgelaai teen %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Prioriteitlaai</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Vinniglaai</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Laai tans</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Laai tans</string>
@@ -82,17 +92,8 @@ Jou foon kan te warm raak wanneer:
     <string name="pulsar_enabled_notification_title">Hulp Met Batterygesondheid is aan</string>
     <string name="pulsar_reminder_notification_text">Skakel batterygesondheidbystand aan om jou battery se langtermyngesondheid en werkverrigting te help bestuur</string>
     <string name="pulsar_reminder_notification_title">Batterygesondheidbystand is af</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Volle wasigheid</string>
-    <string name="qs_desktop_effects_background_label">Agtergrond</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Ligte wasigheid</string>
-    <string name="qs_desktop_effects_background_off_option">Af</string>
-    <string name="qs_desktop_effects_camera_framing_label">Kameraomraming</string>
-    <string name="qs_desktop_effects_dialog_done_button">Klaar</string>
-    <string name="qs_desktop_effects_dialog_title">Videokletseffekte</string>
-    <string name="qs_desktop_effects_face_retouch_label">Portretopknapping</string>
-    <string name="qs_desktop_effects_label">Videoklets</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Verbeter Beligting</string>
-    <string name="qs_desktop_effects_studio_mic_label">Ateljeestylmikrofoon</string>
+    <string name="qs_battery_charging_tile_label">Prioriteitlaai</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Onbeskikbaar</string>
     <string name="reverse_charging_device_name_text">Ander Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s bied tans batterykrag (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Batterydeling is aan</string>
@@ -114,6 +115,9 @@ Jou foon kan te warm raak wanneer:
     <string name="screen_protector_v2_absent_title">Wil jy verhoogde sensitiwiteit afskakel?</string>
     <string name="screen_protector_v2_present_message">Optimeer outomaties raaksensitiwiteit vir ’n beter ervaring wanneer jy ’n skermbeskermer gebruik</string>
     <string name="screen_protector_v2_present_title">Wil jy aanpasbare raak aanskakel?</string>
+    <string name="screenshot_remember_description">Onthou dit</string>
+    <string name="screenshot_remember_failed">Kon nie Gemini begin nie</string>
+    <string name="screenshot_remember_label">Onthou</string>
     <string name="screenshot_view_description">Bekyk skermskoot</string>
     <string name="severe_battery_notification_switch_text">Wil jy na Superbatterybespaarder oorskakel? \n\nDit sal alle nienoodsaaklike apps en hul kennisgewings onderbreek</string>
     <string name="severe_battery_notification_text">Wil jy Superbatterybespaarder aanskakel? Dit sal alle nienoodsaaklike apps onderbreek</string>
@@ -126,7 +130,6 @@ Jou foon kan te warm raak wanneer:
     <string name="shutdown_mode_screen_description">Jou foon is tydelik in laekragmodus om af te koel. Sodra dit koeler is, sal dit reg wees om weer te gebruik.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Skakel af</string>
     <string name="shutdown_mode_screen_title">Jou foon is te warm</string>
-    <string name="squeeze_invocation_prompt">Druk om te praat</string>
     <string name="stylus_charging_text_percentage">Stilusbattery %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Skakel Bluetooth aan om jou stilus ten beste te benut</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Koppel jou stilus</string>

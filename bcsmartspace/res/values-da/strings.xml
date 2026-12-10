@@ -3,6 +3,8 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <string name="accessibility_next_page">Næste side</string>
+    <string name="accessibility_prev_page">Forrige side</string>
     <string name="accessibility_smartspace_page">Side %1$d af %2$d</string>
     <string name="generic_smartspace_concatenated_desc">%1$s, %2$s</string>
     <string name="smartspace_content_desc">Overblik</string>

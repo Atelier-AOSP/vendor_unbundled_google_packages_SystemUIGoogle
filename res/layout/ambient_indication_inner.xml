@@ -19,7 +19,8 @@
             android:layout_gravity="center"
             android:id="@+id/ambient_indication_wrapper_container"
             android:layout_width="match_parent"
-            android:layout_height="80dp"
+            android:layout_height="wrap_content"
+            android:minHeight="80dp"
             android:importantForAccessibility="no"
             android:layout_marginHorizontal="16dp">
             <ImageView

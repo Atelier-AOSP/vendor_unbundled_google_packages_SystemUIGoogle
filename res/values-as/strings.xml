@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">এবাৰ অফ কৰক</string>
     <string name="adaptive_charging_time_estimate">%1$s • অভিযোজিত চাৰ্জিং • %2$sৰ ভিতৰত সম্পূৰ্ণ হ’ব</string>
     <string name="assistant_scrim_label">শুনি আছে, বাতিল কৰিবলৈ টিপক</string>
+    <string name="battery_charging_intro_dialog_cancel">নালাগে, ধন্যবাদ</string>
+    <string name="battery_charging_intro_dialog_confirm">অন কৰক</string>
+    <string name="battery_charging_intro_dialog_description">শ্ৰেষ্ঠ ফলাফলৰ বাবে, ৩০ ৱাট+ এডাপ্টাৰ ব্যৱহাৰ কৰক। আপোনাৰ ফ’নটোৱে যিকোনো তাপমানৰ সালসলনি স্বয়ংক্ৰিয়ভাৱে পৰিচালনা কৰিব আৰু আপোনাৰ বেটাৰীটো স্বাভাৱিক পৰিসৰৰ ভিতৰত ৰাখিব।</string>
+    <string name="battery_charging_intro_dialog_header">অতি দ্ৰুত চাৰ্জিঙৰ ম’ডটোৱে ক্ষিপ্ৰতাৰে চাৰ্জ কৰিবলৈ এপৰ আপডে’টৰ দৰে নেপথ্যৰ কাৰ্যকলাপ সাময়িকভাৱে পজ কৰে। আপুনি তথাপি কল, পাঠ বাৰ্তা আৰু জাননী লাভ কৰিব।</string>
+    <string name="battery_charging_intro_dialog_learn_more">অতি দ্ৰুত চাৰ্জিং ম’ডৰ বিষয়ে অধিক জানক</string>
+    <string name="battery_charging_intro_dialog_title">"আপোনাৰ হাতত সময় কম থাকিলে
+দ্ৰুত চাৰ্জিং পাওক"</string>
+    <string name="battery_charging_label">অতি দ্ৰুত চাৰ্জিং ব্যৱহাৰ কৰক</string>
     <string name="battery_health_notify_learn_more">অধিক জানক</string>
     <string name="battery_management_action">চক্ৰৰ গণনা চাওক</string>
     <string name="battery_replacement_early_notify_des">আপোনাৰ বেটাৰীটো চাৰ্জৰ চক্ৰ ৩৭৫ত আছে। বেটাৰী অধিক গৰম হোৱাৰ এটা সম্ভাৱ্য সমস্যাৰ বাবে, আপোনাৰ বেটাৰীটো চাৰ্জৰ চক্ৰ ৪০০ত উপনীত হ’লে বেটাৰীৰ বহনক্ষমতা আৰু চাৰ্জিঙৰ কাৰ্যদক্ষতা হ্ৰাস পাব আৰু বেটাৰী সলনি কৰিবলৈ চুপাৰিছ কৰা হৈছে। সহায়ক বিকল্পসমূহ উপলব্ধ, অধিক তথ্যৰ বাবে ইয়ালৈ যাওক - &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">অধিক জানক</string>
     <string name="incompatible_charging_notify_title">চাৰ্জিঙৰ সৈতে জড়িত আনুষংগিক সামগ্ৰী পৰীক্ষা কৰক</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • অতি দ্ৰুত চাৰ্জিং • %1$sৰ ভিতৰত সম্পূৰ্ণ হ’ব</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • %1$sলৈকে চাৰ্জিং সম্পূৰ্ণ হ’ব</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • %1$sত চার্জিং সম্পূর্ণ হৈছে</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • %1$sৰ ভিতৰত সম্পূৰ্ণৰূপে চাৰ্জ হ’ব</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • %1$sৰ ভিতৰত সম্পূৰ্ণৰূপে চাৰ্জ হ’ব</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • %1$sৰ ভিতৰত সম্পূৰ্ণৰূপে চাৰ্জ হ’ব</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • %1$sৰ ভিতৰত সম্পূৰ্ণৰূপে চাৰ্জ হ’ব</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • অতি দ্ৰুত চাৰ্জিং</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • দ্ৰুত চাৰ্জিং</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • চাৰ্জ কৰি থকা হৈছে</string>
     <string name="keyguard_plugged_in_dock_v2">%s • চাৰ্জ কৰি থকা হৈছে</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">বেটাৰীৰ স্বাস্থ্য সম্পৰ্কীয় সহায়ক অন আছে</string>
     <string name="pulsar_reminder_notification_text">আপোনাৰ বেটাৰীৰ দীঘলীয়া সময়ৰ বেটাৰীৰ স্বাস্থ্য আৰু কাৰ্যদক্ষতা পৰিচালনা কৰাত সহায় কৰিবলৈ বেটাৰীৰ স্বাস্থ্য সম্পৰ্কীয় সহায় অন কৰক।</string>
     <string name="pulsar_reminder_notification_title">বেটাৰীৰ স্বাস্থ্য সম্পৰ্কীয় সহায় অফ আছে</string>
-    <string name="qs_desktop_effects_background_full_blur_option">সম্পূৰ্ণ অস্পষ্ট</string>
-    <string name="qs_desktop_effects_background_label">পটভূমি</string>
-    <string name="qs_desktop_effects_background_light_blur_option">কম অস্পষ্ট</string>
-    <string name="qs_desktop_effects_background_off_option">অফ আছে</string>
-    <string name="qs_desktop_effects_camera_framing_label">কেমেৰা ফ্ৰে’মিং</string>
-    <string name="qs_desktop_effects_dialog_done_button">কৰা হ’ল</string>
-    <string name="qs_desktop_effects_dialog_title">ভিডিঅ’ চাটৰ প্ৰভাৱ</string>
-    <string name="qs_desktop_effects_face_retouch_label">প’ৰ্ট্ৰেইট সম্পাদনা কৰা</string>
-    <string name="qs_desktop_effects_label">ভিডিঅ’ চাট</string>
-    <string name="qs_desktop_effects_portrait_relight_label">উন্নত উজ্জ্বলতা</string>
-    <string name="qs_desktop_effects_studio_mic_label">ষ্টুডিঅ’-ষ্টাইল মাইক</string>
+    <string name="qs_battery_charging_tile_label">অতি দ্ৰুত চাৰ্জিং</string>
+    <string name="qs_battery_charging_tile_state_unavailable">উপলব্ধ নহয়</string>
     <string name="reverse_charging_device_name_text">অন্য Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$sএ চাৰ্জ প্ৰদান কৰি আছে (%2$s)</string>
     <string name="reverse_charging_on_notification_title">বেটাৰী শ্বেয়াৰ কৰাৰ সুবিধাটো অন আছে</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">বৃদ্ধি পোৱা সংবেদনশীলতা অফ কৰিবনে?</string>
     <string name="screen_protector_v2_present_message">উন্নত অভিজ্ঞতাৰ বাবে কোনো স্ক্ৰীনৰ সুৰক্ষা প্ৰদানকাৰী ব্যৱহাৰ কৰোঁতে স্পৰ্শৰ সংবেদনশীলতা স্বয়ংক্ৰিয়ভাৱে অপ্টিমাইজ কৰক</string>
     <string name="screen_protector_v2_present_title">অভিযোজিত স্পৰ্শ অন কৰিবনে?</string>
+    <string name="screenshot_remember_description">এইটো মনত ৰাখক</string>
+    <string name="screenshot_remember_failed">Gemini আৰম্ভ কৰোঁতে আসোঁৱাহ হৈছে</string>
+    <string name="screenshot_remember_label">মনত ৰাখিব</string>
     <string name="screenshot_view_description">স্ক্ৰীনশ্বট চাওক</string>
     <string name="severe_battery_notification_switch_text">চৰম বেটাৰী সঞ্চয়কাৰীলৈ সলনি কৰিবনে? \n\nএইটোৱে অত্যাৱশ্যকীয় নোহোৱা আটাইবোৰ এপ্‌ আৰু সেইবোৰৰ জাননী পজ কৰিব</string>
     <string name="severe_battery_notification_text">চৰম বেটাৰী সঞ্চয়কাৰী অন কৰক। এইটোৱে অত্যাৱশ্যকীয় নোহোৱা আটাইবোৰ এপ্‌ পজ কৰিব</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">আপোনাৰ ফ’নটো ঠাণ্ডা হ’বলৈ সাময়িকভাৱে কম শক্তি খৰচ হোৱা ম’ডত আছে। এইটো ঠাণ্ডা হোৱাৰ পাছত ব্যৱহাৰ কৰিবলৈ পুনৰ সাজু হ’ব।</string>
     <string name="shutdown_mode_screen_shutdown_button_text">পাৱাৰ অফ কৰক</string>
     <string name="shutdown_mode_screen_title">আপোনাৰ ফ’নটো বহুত গৰম হৈছে</string>
-    <string name="squeeze_invocation_prompt">কথা পাতিবলৈ দুয়োকাষত হেঁচা দিয়ক</string>
     <string name="stylus_charging_text_percentage">ষ্টাইলাছৰ বেটাৰী %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">আপোনাৰ ষ্টাইলাছৰ পাৰ্যমানে উপকৃত হ’বলৈ, ব্লুটুথ অন কৰক</string>
     <string name="stylus_turn_on_bluetooth_notification_title">আপোনাৰ ষ্টাইলাছ সংযোগ কৰক</string>

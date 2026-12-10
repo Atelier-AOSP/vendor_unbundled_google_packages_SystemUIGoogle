@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">એક વાર બંધ કરો</string>
     <string name="adaptive_charging_time_estimate">%1$s • અડૅપ્ટિવ ચાર્જિંગ • %2$s સુધીમાં પૂરું ચાર્જિંગ થઈ જશે</string>
     <string name="assistant_scrim_label">સાંભળી રહ્યાં છીએ, રદ કરવા માટે ટૅપ કરો</string>
+    <string name="battery_charging_intro_dialog_cancel">ના, આભાર</string>
+    <string name="battery_charging_intro_dialog_confirm">ચાલુ કરો</string>
+    <string name="battery_charging_intro_dialog_description">શ્રેષ્ઠ પરિણામો માટે, 30W+ અડૅપ્ટરનો ઉપયોગ કરો. તમારો ફોન તાપમાનમાં થતા કોઈપણ ફેરફારોને ઑટોમૅટિક રીતે મેનેજ કરશે અને તમારી બૅટરીને સામાન્ય રેંજમાં રાખશે.</string>
+    <string name="battery_charging_intro_dialog_header">અતિ ઝડપી ચાર્જિંગ મોડ, વધુ ઝડપી ચાર્જિંગ માટે ઍપ અપડેટ જેવી બૅકગ્રાઉન્ડ ઍક્ટિવિટીને હંગામી રીતે થોભાવે છે. તમને હજી પણ કૉલ, ટેક્સ્ટ અને નોટિફિકેશન મળશે.</string>
+    <string name="battery_charging_intro_dialog_learn_more">અતિ ઝડપી ચાર્જિંગ મોડ વિશે વધુ જાણો</string>
+    <string name="battery_charging_intro_dialog_title">"જ્યારે તમારી પાસે સમય ઓછો હોય
+ત્યારે વધુ ઝડપી ચાર્જિંગ મેળવો"</string>
+    <string name="battery_charging_label">અતિ ઝડપી ચાર્જિંગનો ઉપયોગ કરો</string>
     <string name="battery_health_notify_learn_more">વધુ જાણો</string>
     <string name="battery_management_action">સાઇકલની સંખ્યા જુઓ</string>
     <string name="battery_replacement_early_notify_des">તમારી બૅટરી 375 ચાર્જ સાઇકલ પર છે. બૅટરી ઓવરહીટિંગની સંભવિત સમસ્યાને કારણે, જ્યારે તમારી બૅટરી 400 ચાર્જ સાઇકલ પર પહોંચે, ત્યારે બૅટરીની ક્ષમતા અને ચાર્જિંગનું પર્ફોર્મન્સ ઘટશે અને બૅટરી બદલવાનો સુઝાવ આપવામાં આવે છે. સપોર્ટના વિકલ્પો ઉપલબ્ધ છે, વધુ માહિતી માટે &lt;u>g.co/pixel/6abattery&lt;/u>ની મુલાકાત લો.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">વધુ જાણો</string>
     <string name="incompatible_charging_notify_title">ચાર્જિંગ ઍક્સેસરી ચેક કરો</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • ઝડપી ચાર્જિંગ • %1$s સુધીમાં સંપૂર્ણ ચાર્જ થઈ જશે</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s - %1$s સુધીમાં પૂરું ચાર્જિંગ થઈ જશે</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • %1$sમાં સંપૂર્ણ ચાર્જ થઈ જશે</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • %1$s સુધીમાં પૂર્ણ ચાર્જ થઈ જશે</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • %1$s સુધીમાં પૂર્ણ ચાર્જ થઈ જશે</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • %1$s સુધીમાં પૂર્ણ ચાર્જ થઈ જશે</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • %1$s સુધીમાં પૂર્ણ ચાર્જ થઈ જશે</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • અતિ ઝડપી ચાર્જિંગ</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • ઝડપી ચાર્જિંગ</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • ચાર્જિંગ</string>
     <string name="keyguard_plugged_in_dock_v2">%s • ચાર્જિંગ</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">બૅટરીની ક્ષમતા સંબંધિત સહાયક ચાલુ છે</string>
     <string name="pulsar_reminder_notification_text">તમારી બૅટરીની લાંબા ગાળાની ક્ષમતા અને પર્ફોર્મન્સને મેનેજ કરવામાં સહાય કરવા માટે બૅટરીની ક્ષમતા માટેની સહાય ચાલુ કરો</string>
     <string name="pulsar_reminder_notification_title">બૅટરીની ક્ષમતા માટેની સહાય બંધ છે</string>
-    <string name="qs_desktop_effects_background_full_blur_option">સંપૂર્ણ બ્લર કરો</string>
-    <string name="qs_desktop_effects_background_label">બૅકગ્રાઉન્ડ</string>
-    <string name="qs_desktop_effects_background_light_blur_option">ઓછું બ્લર કરો</string>
-    <string name="qs_desktop_effects_background_off_option">બંધ</string>
-    <string name="qs_desktop_effects_camera_framing_label">કૅમેરા ફ્રેમિંગ</string>
-    <string name="qs_desktop_effects_dialog_done_button">થઈ ગયું</string>
-    <string name="qs_desktop_effects_dialog_title">વીડિયો ચૅટ ઇફેક્ટ</string>
-    <string name="qs_desktop_effects_face_retouch_label">પોર્ટ્રેટ ટચ-અપ કરવાની સુવિધા</string>
-    <string name="qs_desktop_effects_label">વીડિયો ચૅટ</string>
-    <string name="qs_desktop_effects_portrait_relight_label">લાઇટિંગમાં સુધારો</string>
-    <string name="qs_desktop_effects_studio_mic_label">સ્ટુડિયો-શૈલીનું માઇક</string>
+    <string name="qs_battery_charging_tile_label">અતિ ઝડપી ચાર્જિંગ</string>
+    <string name="qs_battery_charging_tile_state_unavailable">ઉપલબ્ધ નથી</string>
     <string name="reverse_charging_device_name_text">અન્ય Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s ડિવાઇસ ચાર્જ કરી રહ્યું છે (%2$s)</string>
     <string name="reverse_charging_on_notification_title">બૅટરી શેર કરવાનું ચાલુ છે</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">વધારેલી સંવેદિતા બંધ કરીએ?</string>
     <string name="screen_protector_v2_present_message">બહેતર અનુભવ માટે સ્ક્રીનગાર્ડનો ઉપયોગ કરતી વખતે ટચની સંવેદિતાને ઑટોમૅટિક રીતે ઑપ્ટિમાઇઝ કરો</string>
     <string name="screen_protector_v2_present_title">અડૅપ્ટિવ ટચ ચાલુ કરીએ?</string>
+    <string name="screenshot_remember_description">આને યાદ રાખો</string>
+    <string name="screenshot_remember_failed">Geminiને શરૂ કરવામાં ભૂલ આવી</string>
+    <string name="screenshot_remember_label">યાદ રાખો</string>
     <string name="screenshot_view_description">સ્ક્રીનશૉટ જુઓ</string>
     <string name="severe_battery_notification_switch_text">એક્સ્ટ્રીમ બૅટરી સેવર મોડ પર સ્વિચ કરીએ? \n\nઆમ કરવાથી તમામ અનાવશ્યક ઍપ અને તેમના નોટિફિકેશન થોભી જશે</string>
     <string name="severe_battery_notification_text">એક્સ્ટ્રીમ બૅટરી સેવર મોડ ચાલુ કરો. આમ કરવાથી તમામ અનાવશ્યક ઍપ થોભી જશે</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">તમારા ફોનને ઠંડો કરવા માટે, હંગામી રીતે ઓછા પાવરના મોડમાં રાખવામાં આવ્યો છે. એકવાર તે ઠંડો થઈ જાય, તે પછી તે ફરીથી ઉપયોગ માટે તૈયાર થઈ જશે.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">પાવર બંધ કરો</string>
     <string name="shutdown_mode_screen_title">તમારો ફોન ખૂબ જ ગરમ છે</string>
-    <string name="squeeze_invocation_prompt">વાત કરવા માટે દબાવો</string>
     <string name="stylus_charging_text_percentage">સ્ટાઇલસની બૅટરી %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">તમારા સ્ટાઇલસનો સૌથી વધુ લાભ લેવા માટે, બ્લૂટૂથ ચાલુ કરો</string>
     <string name="stylus_turn_on_bluetooth_notification_title">તમારા સ્ટાઇલસને કનેક્ટ કરો</string>

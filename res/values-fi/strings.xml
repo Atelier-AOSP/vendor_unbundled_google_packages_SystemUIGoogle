@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Laita kerran pois päältä</string>
     <string name="adaptive_charging_time_estimate">%1$s • Mukautuva lataus • Täynnä klo %2$s mennessä</string>
     <string name="assistant_scrim_label">Kuuntelee, peru koskettamalla</string>
+    <string name="battery_charging_intro_dialog_cancel">Ei kiitos</string>
+    <string name="battery_charging_intro_dialog_confirm">Laita päälle</string>
+    <string name="battery_charging_intro_dialog_description">Saat parhaat tulokset käyttämällä vähintään 30 W:n adapteria. Puhelin hallinnoi lämpötilan muutoksia automaattisesti ja pitää akun normaalilla tasolla.</string>
+    <string name="battery_charging_intro_dialog_header">Teholataustila keskeyttää tilapäisesti taustatoiminnan, kuten sovelluspäivitykset, jotta lataus olisi nopeampaa. Saat edelleen puheluita, tekstiviestejä ja ilmoituksia.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Lue lisää teholataustilasta</string>
+    <string name="battery_charging_intro_dialog_title">"Lataa nopeammin,
+kun aika on kortilla"</string>
+    <string name="battery_charging_label">Käytä teholatausta</string>
     <string name="battery_health_notify_learn_more">Lue lisää</string>
     <string name="battery_management_action">Katso syklien määrä</string>
     <string name="battery_replacement_early_notify_des">Akulla on nyt 375 lataussykliä. Akun mahdollisen ylikuumenemisen vuoksi akun kapasiteetti ja latausteho heikkenevät, kun akku saavuttaa 400 lataussykliä, ja akun vaihtamista suositellaan. Löydät tukivaihtoehdot ja lisätietoa osoitteesta &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Lue lisää</string>
     <string name="incompatible_charging_notify_title">Tarkista latauslisävaruste</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Teholataus • Täynnä klo %1$s mennessä</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Lataus valmis klo %1$s mennessä</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Latausaikaa jäljellä %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Ladattu täyteen klo %1$s mennessä</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Ladattu täyteen klo %1$s mennessä</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Ladattu täyteen klo %1$s mennessä</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Ladattu täyteen klo %1$s mennessä</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Teholataus</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Nopea lataus</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Ladataan</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Ladataan</string>
@@ -82,17 +92,8 @@ Puhelin voi lämmetä liikaa, jos
     <string name="pulsar_enabled_notification_title">Akun kunnon parannus on päällä</string>
     <string name="pulsar_reminder_notification_text">Laita akun kunnon parannus päälle, niin voit ylläpitää akun kuntoa ja suorituskykyä pitkällä aikavälillä.</string>
     <string name="pulsar_reminder_notification_title">Akun kunnon parannus on poissa päältä</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Täysi sumennus</string>
-    <string name="qs_desktop_effects_background_label">Tausta</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Kevyt sumennus</string>
-    <string name="qs_desktop_effects_background_off_option">Pois päältä</string>
-    <string name="qs_desktop_effects_camera_framing_label">Kamerakehystys</string>
-    <string name="qs_desktop_effects_dialog_done_button">Valmis</string>
-    <string name="qs_desktop_effects_dialog_title">Videopuhelutehosteet</string>
-    <string name="qs_desktop_effects_face_retouch_label">Kuvan parannus</string>
-    <string name="qs_desktop_effects_label">Videopuhelu</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Paranna valaistusta</string>
-    <string name="qs_desktop_effects_studio_mic_label">Studiotyylinen mikrofoni</string>
+    <string name="qs_battery_charging_tile_label">Teholataus</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Ei käytettävissä</string>
     <string name="reverse_charging_device_name_text">Muu Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s toimii virtalähteenä (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Akunjako on päällä</string>
@@ -114,6 +115,9 @@ Puhelin voi lämmetä liikaa, jos
     <string name="screen_protector_v2_absent_title">Laitetaanko suurempi herkkyys pois päältä?</string>
     <string name="screen_protector_v2_present_message">Optimoi kosketusherkkyys automaattisesti, kun näytönsuojus on käytössä, jotta käyttökokemus olisi parempi</string>
     <string name="screen_protector_v2_present_title">Laitetaanko mukautuva kosketus päälle?</string>
+    <string name="screenshot_remember_description">Muista tämä</string>
+    <string name="screenshot_remember_failed">Virhe käynnistettäessä Geminiä</string>
+    <string name="screenshot_remember_label">Muista</string>
     <string name="screenshot_view_description">Katso kuvakaappaus</string>
     <string name="severe_battery_notification_switch_text">Vaihdetaanko akun tehosäästöön? \n\nTämä keskeyttää toissijaiset sovellukset ja niiden ilmoitukset</string>
     <string name="severe_battery_notification_text">Laita akun tehosäästö päälle Tämä keskeyttää kaikki paitsi tärkeät sovellukset</string>
@@ -126,7 +130,6 @@ Puhelin voi lämmetä liikaa, jos
     <string name="shutdown_mode_screen_description">Puhelin on väliaikaisesti virransäästötilassa jäähtyäkseen. Kun se on jäähtynyt, se on taas valmis käyttöön.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Sammuta</string>
     <string name="shutdown_mode_screen_title">Puhelin on liian lämmin</string>
-    <string name="squeeze_invocation_prompt">Purista, niin voit puhua</string>
     <string name="stylus_charging_text_percentage">Näyttökynän akku %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Saat parhaan hyödyn näyttökynästä, kun laitat Bluetoothin päälle</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Yhdistä näyttökynä</string>

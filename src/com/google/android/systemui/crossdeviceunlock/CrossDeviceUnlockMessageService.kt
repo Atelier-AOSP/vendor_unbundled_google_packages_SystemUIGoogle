@@ -35,7 +35,6 @@ class CrossDeviceUnlockMessageService
 constructor(private val context: Context, private val chipbarCoordinator: ChipbarCoordinator) :
     LifecycleService() {
 
-    // As in stock, onBind never hands out this binder.
     private val binder =
         object : ICrossDeviceUnlockMessageService.Stub() {
             override fun onTransact(code: Int, data: Parcel, reply: Parcel?, flags: Int): Boolean {
@@ -52,8 +51,8 @@ constructor(private val context: Context, private val chipbarCoordinator: Chipba
         }
 
     override fun onBind(intent: Intent): IBinder? {
-        Log.w(TAG, "onBind: reject, service disabled!")
-        return null
+        super.onBind(intent)
+        return binder
     }
 
     private fun updateCrossDeviceUnlockChipBar(message: CrossDeviceUnlockMessage) {
@@ -79,6 +78,7 @@ constructor(private val context: Context, private val chipbarCoordinator: Chipba
                     ),
                 text = Text.Loaded(title.toString()),
                 endItem = getEndButton(message.action, message.actionIntent),
+                allowSwipeToDismiss = true,
                 windowTitle = WINDOW_TITLE,
                 wakeReason = WAKE_REASON,
                 timeoutMs = timeout,

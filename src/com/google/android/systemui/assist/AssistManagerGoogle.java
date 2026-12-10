@@ -12,7 +12,6 @@ import android.metrics.LogMaker;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.RemoteException;
-import android.provider.Settings;
 import android.util.Log;
 import android.view.IWindowManager;
 import android.view.WindowManager;
@@ -82,7 +81,6 @@ public class AssistManagerGoogle extends AssistManager {
     private boolean mGoogleIsAssistant;
     private boolean mNgaIsAssistant;
     private boolean mCheckAssistantStatus = true;
-    private boolean mSqueezeSetUp;
 
     // DisplayTracker and DefaultUiController only feed AssistManager's constructor.
     @Inject
@@ -143,7 +141,7 @@ public class AssistManagerGoogle extends AssistManager {
                 new KeyguardUpdateMonitorCallback() {
                     @Override
                     public void onUserSwitching(int userId) {
-                        mOpaEnabledReceiver.onUserSwitching(userId);
+                        mOpaEnabledReceiver.onUserSwitching();
                     }
                 });
         mNgaUiController = ngaUiController;
@@ -221,22 +219,12 @@ public class AssistManagerGoogle extends AssistManager {
     public void onInvocationProgress(int type, float progress) {
         if (progress == 0 || progress == 1) {
             mCheckAssistantStatus = true;
-            if (type == INVOCATION_TYPE_OTHER) {
-                mSqueezeSetUp =
-                        Settings.Secure.getInt(
-                                        mContext.getContentResolver(),
-                                        Settings.Secure.ASSIST_GESTURE_SETUP_COMPLETE,
-                                        0)
-                                == 1;
-            }
         }
         if (mCheckAssistantStatus) {
             mAssistantPresenceHandler.requestAssistantPresenceUpdate();
             mCheckAssistantStatus = false;
         }
-        if (type != INVOCATION_TYPE_OTHER || mSqueezeSetUp) {
-            mUiController.onInvocationProgress(type, progress);
-        }
+        mUiController.onInvocationProgress(type, progress);
     }
 
     @Override
@@ -258,7 +246,7 @@ public class AssistManagerGoogle extends AssistManager {
     }
 
     /** Adds a listener for the Opa enabled state and sends it the current state. */
-    public void addOpaEnabledListener(OpaEnabledListener listener) {
+    public void addOpaEnabledListener(OpaEnabledDispatcher listener) {
         mOpaEnabledReceiver.addOpaEnabledListener(listener);
     }
 

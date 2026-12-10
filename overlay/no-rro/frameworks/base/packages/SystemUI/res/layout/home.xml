@@ -12,30 +12,6 @@
     android:layout_weight="0"
     android:paddingStart="@dimen/navigation_key_padding"
     android:paddingEnd="@dimen/navigation_key_padding">
-    <RelativeLayout
-        android:layout_width="match_parent"
-        android:layout_height="match_parent">
-        <ImageView
-            android:id="@+id/red"
-            android:src="@drawable/ic_sysbar_opa_red"
-            android:importantForAccessibility="no"
-            style="@style/DotStyle"/>
-        <ImageView
-            android:id="@+id/blue"
-            android:src="@drawable/ic_sysbar_opa_blue"
-            android:importantForAccessibility="no"
-            style="@style/DotStyle"/>
-        <ImageView
-            android:id="@+id/green"
-            android:src="@drawable/ic_sysbar_opa_green"
-            android:importantForAccessibility="no"
-            style="@style/DotStyle"/>
-        <ImageView
-            android:id="@+id/yellow"
-            android:src="@drawable/ic_sysbar_opa_yellow"
-            android:importantForAccessibility="no"
-            style="@style/DotStyle"/>
-    </RelativeLayout>
     <ImageView
         android:layout_gravity="center"
         android:id="@+id/halo"

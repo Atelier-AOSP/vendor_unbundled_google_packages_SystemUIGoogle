@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">الإيقاف مرة واحدة</string>
     <string name="adaptive_charging_time_estimate">‏‫‎%1$s • جارٍ الشحن الذكي • يكتمل الشحن في الساعة %2$s</string>
     <string name="assistant_scrim_label">يجري الاستماع، انقر للإلغاء</string>
+    <string name="battery_charging_intro_dialog_cancel">لا، شكرًا</string>
+    <string name="battery_charging_intro_dialog_confirm">تفعيل</string>
+    <string name="battery_charging_intro_dialog_description">للحصول على أفضل النتائج، يمكنك استخدام محوِّل طاقة بقدرة 30 واط أو أكثر، وسيتعامل هاتفك تلقائيًا مع أي تغييرات في درجة الحرارة وسيحافظ على مستوى البطارية ضمن المعدّل الطبيعي.</string>
+    <string name="battery_charging_intro_dialog_header">يؤدي تفعيل \"وضع الشحن الفائق السرعة\" إلى إيقاف النشاط في الخلفية مؤقتًا، مثل تحديثات التطبيقات، لشحن الجهاز بشكل أسرع، ولكن سيظلّ بإمكانك تلقّي المكالمات والرسائل النصية والإشعارات.</string>
+    <string name="battery_charging_intro_dialog_learn_more">مزيد من المعلومات حول \"وضع الشحن الفائق السرعة\"</string>
+    <string name="battery_charging_intro_dialog_title">"إليك طريقة لشحن الجهاز بشكل أسرع
+عندما لا يكون لديك وقت كافٍ"</string>
+    <string name="battery_charging_label">استخدام \"الشحن الفائق السرعة\"</string>
     <string name="battery_health_notify_learn_more">مزيد من المعلومات</string>
     <string name="battery_management_action">الاطّلاع على عدد دورات الشحن</string>
     <string name="battery_replacement_early_notify_des">‏لقد وصل عدد دورات شحن بطاريتك إلى 375. ومن المحتمل أن تسخن البطارية عندما تصل إلى 400 دورة شحن، لذا، سيتم خفض سعتها وأداء الشحن، ويُنصح باستبدالها. خيارات الدعم متوفّرة، ويمكنك الانتقال إلى &lt;u>g.co/pixel/6abattery&lt;/u> لمعرفة المزيد من المعلومات.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">المنزل</string>
     <string name="incompatible_charging_learn_more">مزيد من المعلومات</string>
     <string name="incompatible_charging_notify_title">يجب فحص ملحق الشحن</string>
+    <string name="keyguard_indication_charging_time_battery_charging">‏‫‎%2$s • جارٍ الشحن بسرعة فائقة • سيكتمل بحلول الساعة %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">‏‫‎%2$s • اكتمل الشحن في الساعة %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">‫%2$s • سيكتمل الشحن خلال %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">‏‫‎%2$s • سيكتمل الشحن في الساعة %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">‏‫‎%2$s • سيكتمل الشحن في الساعة %1$s</string>
     <string name="keyguard_indication_charging_time_v2">‏‫‎%2$s • سيكتمل الشحن في الساعة %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">‏‫‎%2$s • سيكتمل الشحن في الساعة %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">‏‫‎%1$s • شحن فائق السرعة</string>
     <string name="keyguard_plugged_in_charging_fast_v2">‏‫‎%s • جارٍ الشحن السريع</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">‏‫‎%s • جارٍ الشحن</string>
     <string name="keyguard_plugged_in_dock_v2">‏‫‎%s • جارٍ الشحن</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">ميزة \"مساعدة بشأن حالة البطارية\" مفعَّلة</string>
     <string name="pulsar_reminder_notification_text">يمكنك تفعيل ميزة \"مساعدة بشأن حالة البطارية\" لتسهيل إدارة حالة البطارية وأدائها على المدى الطويل</string>
     <string name="pulsar_reminder_notification_title">ميزة \"مساعدة بشأن حالة البطارية\" غير مفعّلة</string>
-    <string name="qs_desktop_effects_background_full_blur_option">تمويه كامل</string>
-    <string name="qs_desktop_effects_background_label">الخلفية</string>
-    <string name="qs_desktop_effects_background_light_blur_option">تمويه خفيف</string>
-    <string name="qs_desktop_effects_background_off_option">غير مفعَّلة</string>
-    <string name="qs_desktop_effects_camera_framing_label">ضبط إطارات الكاميرا</string>
-    <string name="qs_desktop_effects_dialog_done_button">تم</string>
-    <string name="qs_desktop_effects_dialog_title">تأثيرات محادثة الفيديو</string>
-    <string name="qs_desktop_effects_face_retouch_label">تحسين صورة الوجه</string>
-    <string name="qs_desktop_effects_label">محادثة فيديو</string>
-    <string name="qs_desktop_effects_portrait_relight_label">تحسين الإضاءة</string>
-    <string name="qs_desktop_effects_studio_mic_label">ميكروفون بنمط الاستوديو</string>
+    <string name="qs_battery_charging_tile_label">الشحن الفائق السرعة</string>
+    <string name="qs_battery_charging_tile_state_unavailable">غير متوفّرة</string>
     <string name="reverse_charging_device_name_text">‏هاتف Pixel الآخر</string>
     <string name="reverse_charging_device_providing_charge_text">يقدّم جهاز %1$s الشحن (%2$s)</string>
     <string name="reverse_charging_on_notification_title">ميزة \"مشاركة البطارية\" مفعَّلة</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">هل تريد إيقاف \"الحساسية المُحسَّنة\"؟</string>
     <string name="screen_protector_v2_present_message">يساهم ذلك في تحسين حساسية اللمس تلقائيًا عند استخدام واقي شاشة للحصول على تجربة أفضل</string>
     <string name="screen_protector_v2_present_title">هل المطلوب تفعيل ميزة \"اللمس التكيُّفي\"؟</string>
+    <string name="screenshot_remember_description">تذكر هذا</string>
+    <string name="screenshot_remember_failed">‏حدث خطأ أثناء بدء Gemini</string>
+    <string name="screenshot_remember_label">تذكُّر</string>
     <string name="screenshot_view_description">عرض لقطة الشاشة</string>
     <string name="severe_battery_notification_switch_text">هل تريد التبديل إلى وضع \"توفير البطارية العالي\"؟ \n\nسيؤدي هذا إلى إيقاف جميع التطبيقات غير الأساسية وإشعاراتها.</string>
     <string name="severe_battery_notification_text">فعِّل وضع \"توفير البطارية العالي\"، ما سيؤدي إلى إيقاف جميع التطبيقات غير الأساسية</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">يعمل هاتفك مؤقتًا في وضع الطاقة المنخفضة لتبريده. وسيكون جاهزًا للاستخدام مرة أخرى بعد أن يبرد.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">إطفاء</string>
     <string name="shutdown_mode_screen_title">درجة حرارة هاتفك مرتفعة جدًا</string>
-    <string name="squeeze_invocation_prompt">يمكنك الضغط للتحدث</string>
     <string name="stylus_charging_text_percentage">مستوى شحن بطارية قلم الشاشة %s.</string>
     <string name="stylus_turn_on_bluetooth_notification_text">عليك تفعيل البلوتوث للاستفادة من قلم الشاشة إلى أقصى حد.</string>
     <string name="stylus_turn_on_bluetooth_notification_title">ربط قلم الشاشة</string>

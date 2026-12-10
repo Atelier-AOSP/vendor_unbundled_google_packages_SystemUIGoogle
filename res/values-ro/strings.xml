@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Dezactivează o dată</string>
     <string name="adaptive_charging_time_estimate">%1$s • Încărcare adaptabilă • Timp rămas %2$s</string>
     <string name="assistant_scrim_label">Se ascultă, atinge pentru a anula</string>
+    <string name="battery_charging_intro_dialog_cancel">Nu, mulțumesc</string>
+    <string name="battery_charging_intro_dialog_confirm">Activează</string>
+    <string name="battery_charging_intro_dialog_description">Pentru rezultate optime, folosește un adaptor de cel puțin 30 W. Telefonul va gestiona automat schimbările de temperatură și va menține bateria în intervalul normal.</string>
+    <string name="battery_charging_intro_dialog_header">Modul Încărcare extremă întrerupe temporar activitatea din fundal, cum ar fi actualizările de aplicații, pentru o încărcare mai rapidă. Vei primi în continuare apeluri, mesaje text și notificări.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Află mai multe despre modul de încărcare extremă</string>
+    <string name="battery_charging_intro_dialog_title">"Încarcă mai repede
+când nu ai mult timp"</string>
+    <string name="battery_charging_label">Folosește Încărcarea extremă</string>
     <string name="battery_health_notify_learn_more">Află mai multe</string>
     <string name="battery_management_action">Vezi numărul de cicluri</string>
     <string name="battery_replacement_early_notify_des">Bateria a ajuns la 375 de cicluri de încărcare. Din cauza unei posibile probleme de supraîncălzire a bateriei, când bateria ajunge la 400 de cicluri de încărcare, capacitatea bateriei și performanța de încărcare vor scădea și se recomandă înlocuirea bateriei. Sunt disponibile opțiuni de asistență. Accesează &lt;u>g.co/pixel/6abattery&lt;/u> pentru mai multe informații.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Află mai multe</string>
     <string name="incompatible_charging_notify_title">Verifică accesoriul de încărcare</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Încărcare extremă • Complet încărcat la %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Încărcarea se încheie la %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Încărcarea se încheie în %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Complet încărcat la %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Complet încărcat la %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Complet încărcat la %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Complet încărcat la %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Încărcare extremă</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Încărcare rapidă</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Se încarcă</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Se încarcă</string>
@@ -82,17 +92,8 @@ Telefonul se poate încălzi prea mult atunci când:
     <string name="pulsar_enabled_notification_title">Asistența pentru starea bateriei este activată</string>
     <string name="pulsar_reminder_notification_text">Activează asistența pentru starea bateriei pentru a gestiona starea și performanța pe termen lung ale bateriei.</string>
     <string name="pulsar_reminder_notification_title">Asistența pentru starea bateriei este dezactivată</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Încețoșare completă</string>
-    <string name="qs_desktop_effects_background_label">Fundal</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Încețoșare redusă</string>
-    <string name="qs_desktop_effects_background_off_option">Dezactivat</string>
-    <string name="qs_desktop_effects_camera_framing_label">Încadrare cu camera</string>
-    <string name="qs_desktop_effects_dialog_done_button">Gata</string>
-    <string name="qs_desktop_effects_dialog_title">Efecte de chat video</string>
-    <string name="qs_desktop_effects_face_retouch_label">Retușarea portretului</string>
-    <string name="qs_desktop_effects_label">Chat video</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Îmbunătățește iluminarea</string>
-    <string name="qs_desktop_effects_studio_mic_label">Microfon de studio</string>
+    <string name="qs_battery_charging_tile_label">Încărcare extremă</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Indisponibilă</string>
     <string name="reverse_charging_device_name_text">Alt dispozitiv Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s încarcă (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Încărcarea în comun a fost activată</string>
@@ -114,6 +115,9 @@ Telefonul se poate încălzi prea mult atunci când:
     <string name="screen_protector_v2_absent_title">Dezactivezi sensibilitatea crescută?</string>
     <string name="screen_protector_v2_present_message">Optimizează automat sensibilitatea la atingere când folosești o protecție pentru ecran pentru o experiență mai bună</string>
     <string name="screen_protector_v2_present_title">Activezi atingerea adaptivă?</string>
+    <string name="screenshot_remember_description">Doresc să fie memorate aceste modificări</string>
+    <string name="screenshot_remember_failed">Eroare la pornirea serviciului Gemini</string>
+    <string name="screenshot_remember_label">Reține</string>
     <string name="screenshot_view_description">Vezi captura de ecran</string>
     <string name="severe_battery_notification_switch_text">Treci la Economisirea extremă a bateriei? \n\nAstfel, toate aplicațiile neesențiale și notificările asociate vor fi întrerupte.</string>
     <string name="severe_battery_notification_text">Activează Economisirea extremă a bateriei. Astfel, toate aplicațiile neesențiale vor fi întrerupte.</string>
@@ -126,7 +130,6 @@ Telefonul se poate încălzi prea mult atunci când:
     <string name="shutdown_mode_screen_description">Telefonul este temporar în modul de consum redus de energie pentru a se răci. Va fi gata să fie folosit din nou când îi scade temperatura.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Oprește</string>
     <string name="shutdown_mode_screen_title">Telefonul este prea cald</string>
-    <string name="squeeze_invocation_prompt">Strânge telefonul pentru a vorbi</string>
     <string name="stylus_charging_text_percentage">Bateria creionului: %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Pentru a profita din plin de creion, activează Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Conectează creionul</string>

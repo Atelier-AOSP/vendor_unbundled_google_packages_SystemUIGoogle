@@ -6,10 +6,13 @@ package com.google.android.systemui.power.batteryevent.common.module
 
 import android.content.Context
 import com.android.systemui.dagger.SysUISingleton
+import com.android.systemui.util.settings.GlobalSettings
 import javax.inject.Inject
 
 @SysUISingleton
-class BatteryEventModuleProvider @Inject constructor(context: Context) {
+class BatteryEventModuleProvider
+@Inject
+constructor(context: Context, globalSettings: GlobalSettings) {
     val eventModuleList: List<BaseBatteryEventModule> =
         listOf(
             ChargingLimitEventModule(),
@@ -28,5 +31,6 @@ class BatteryEventModuleProvider @Inject constructor(context: Context) {
             SlowChargingEventModule(context),
             FastChargingEventModule(context),
             WiredIncompatibleChargingEventModule(context, WiredIncompatibleChargingUtilImpl()),
+            BatteryChargingModule(BatteryChargingUtilsImpl(globalSettings)),
         )
 }

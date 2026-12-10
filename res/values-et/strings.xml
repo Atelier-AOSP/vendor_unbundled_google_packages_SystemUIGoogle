@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Lülita üheks korraks välja</string>
     <string name="adaptive_charging_time_estimate">%1$s • Adaptiivne laadimine • Täielikult laetud kell %2$s</string>
     <string name="assistant_scrim_label">Kuulamine, tühistamiseks puudutage</string>
+    <string name="battery_charging_intro_dialog_cancel">Tänan, ei</string>
+    <string name="battery_charging_intro_dialog_confirm">Lülita sisse</string>
+    <string name="battery_charging_intro_dialog_description">Parimate tulemuste saavutamiseks kasutage vähemalt 30 W adapterit. Telefon haldab automaatselt temperatuurimuutusi ja tagab aku tavapärase temperatuurivahemiku.</string>
+    <string name="battery_charging_intro_dialog_header">Ekstreemlaadimisrežiim peatab ajutiselt taustategevused (nt rakenduste värskendamine), et laadimine oleks kiirem. Saate endiselt kõnesid, sõnumeid ja märguandeid.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Lisateave ekstreemlaadimisrežiimi kohta</string>
+    <string name="battery_charging_intro_dialog_title">"Laadige kiiremini,
+kui teil on vähe aega"</string>
+    <string name="battery_charging_label">Ekstreemlaadimise kasutamine</string>
     <string name="battery_health_notify_learn_more">Lisateave</string>
     <string name="battery_management_action">Vaadake tsüklite arvu</string>
     <string name="battery_replacement_early_notify_des">Teie aku on läbinud 375 laadimistsüklit. Aku võimaliku ülekuumenemise tõttu väheneb pärast 400 laadimistsüklit aku mahtuvus ja laadimisvõimsus ning on soovitatav aku välja vahetada. Saadaval on toevalikud, lisateavet leiate saidilt &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Lisateave</string>
     <string name="incompatible_charging_notify_title">Kontrollige laadimistarvikut</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Ekstreemlaadimine • Täielikult laetud %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Laadimine lõpeb kell %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Laadimine lõpeb %1$s pärast</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Täielikult laetud kell %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Täielikult laetud kell %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Täielikult laetud kell %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Täielikult laetud kell %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Ekstreemlaadimine</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Kiirlaadimine</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Laadimine</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Laadimine</string>
@@ -82,17 +92,8 @@ Telefon võib soojeneda järgmistel põhjustel.
     <string name="pulsar_enabled_notification_title">Aku seisukorra abi on sisse lülitatud</string>
     <string name="pulsar_reminder_notification_text">Lülitage sisse aku seisukorra abi, et aidata aku pikka kasutusiga ja toimivust tagada</string>
     <string name="pulsar_reminder_notification_title">Aku seisukorra abi on välja lülitatud</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Täielikult hägustatud</string>
-    <string name="qs_desktop_effects_background_label">Taust</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Kergelt hägustatud</string>
-    <string name="qs_desktop_effects_background_off_option">Väljas</string>
-    <string name="qs_desktop_effects_camera_framing_label">Kaamera kadreerimine</string>
-    <string name="qs_desktop_effects_dialog_done_button">Valmis</string>
-    <string name="qs_desktop_effects_dialog_title">Videovestluse efektid</string>
-    <string name="qs_desktop_effects_face_retouch_label">Portree viimistlus</string>
-    <string name="qs_desktop_effects_label">Videovestlus</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Valgustuse parandamine</string>
-    <string name="qs_desktop_effects_studio_mic_label">Stuudiostiilis mikrofon</string>
+    <string name="qs_battery_charging_tile_label">Ekstreemlaadimine</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Pole saadaval</string>
     <string name="reverse_charging_device_name_text">Muu Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s annab toidet (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Aku jagamine on sees</string>
@@ -114,6 +115,9 @@ Telefon võib soojeneda järgmistel põhjustel.
     <string name="screen_protector_v2_absent_title">Kas lülitada suurendatud tundlikkus välja?</string>
     <string name="screen_protector_v2_present_message">Parema kogemuse huvides saate ekraanikaitse kasutamise ajal puutetundlikkust optimeerida automaatselt.</string>
     <string name="screen_protector_v2_present_title">Kas lülitada kohanduv puudutus sisse?</string>
+    <string name="screenshot_remember_description">Jäta see meelde</string>
+    <string name="screenshot_remember_failed">Viga Gemini käivitamisel</string>
+    <string name="screenshot_remember_label">Jäta meelde</string>
     <string name="screenshot_view_description">Ekraanipildi kuvamine</string>
     <string name="severe_battery_notification_switch_text">Kas lülituda ekstreemsele akusäästjale? \n\nSee peatab kõik mitteolulised rakendused ja nende märguanded</string>
     <string name="severe_battery_notification_text">Lülitage sisse ekstreemne akusäästja. See peatab kõik mitteolulised rakendused</string>
@@ -126,7 +130,6 @@ Telefon võib soojeneda järgmistel põhjustel.
     <string name="shutdown_mode_screen_description">Teie telefon on ajutiselt energiasäästurežiimis, et jahtuda. Kui see on jahtunud, saab seda jälle kasutada.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Lülita välja</string>
     <string name="shutdown_mode_screen_title">Teie telefon on liiga soe</string>
-    <string name="squeeze_invocation_prompt">Rääkimiseks pigistage</string>
     <string name="stylus_charging_text_percentage">Elektronpliiatsi aku %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Oma elektronpliiatsi kasutamiseks parimal moel lülitage sisse Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Elektronpliiatsi ühendamine</string>

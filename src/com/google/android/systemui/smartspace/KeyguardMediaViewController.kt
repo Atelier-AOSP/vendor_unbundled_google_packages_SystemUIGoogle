@@ -14,6 +14,7 @@ import android.text.TextUtils
 import com.android.systemui.broadcast.BroadcastDispatcher
 import com.android.systemui.dagger.qualifiers.Main
 import com.android.systemui.media.NotificationMediaManager
+import com.android.systemui.media.remedia.data.model.MediaDataUtils
 import com.android.systemui.res.R
 import com.android.systemui.settings.UserTracker
 import com.android.systemui.statusbar.lockscreen.LockscreenSmartspaceController
@@ -51,7 +52,7 @@ constructor(
     }
 
     private fun updateMediaInfo(metadata: MediaMetadata?, state: Int) {
-        if (!NotificationMediaManager.isPlayingState(state)) {
+        if (!MediaDataUtils.isPlayingState(state)) {
             title = null
             artist = null
             smartspaceController.setMediaTarget(null)

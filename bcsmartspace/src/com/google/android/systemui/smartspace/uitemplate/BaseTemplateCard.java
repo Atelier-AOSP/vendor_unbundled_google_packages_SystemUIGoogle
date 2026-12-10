@@ -280,10 +280,9 @@ public class BaseTemplateCard extends ConstraintLayout implements SmartspaceCard
     }
 
     @Override
-    public final AccessibilityNodeInfo createAccessibilityNodeInfo() {
-        AccessibilityNodeInfo info = super.createAccessibilityNodeInfo();
-        AccessibilityNodeInfoCompat.wrap(info).setRoleDescription(" ");
-        return info;
+    public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo info) {
+        super.onInitializeAccessibilityNodeInfo(info);
+        AccessibilityNodeInfoCompat.wrap(info).setRoleDescription("\u200b");
     }
 
     @Override
@@ -614,7 +613,6 @@ public class BaseTemplateCard extends ConstraintLayout implements SmartspaceCard
         mTouchDelegateComposite = new TouchDelegateComposite(new Rect(), this);
         mTouchDelegateIsDirty = false;
         context.getTheme().applyStyle(R.style.Smartspace, false);
-        setDefaultFocusHighlightEnabled(false);
     }
 
     @Override

@@ -12,7 +12,6 @@ import android.bluetooth.BluetoothHearingAid;
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
-import android.content.IntentFilter;
 import android.content.SharedPreferences;
 import android.database.ContentObserver;
 import android.net.Uri;
@@ -22,6 +21,7 @@ import android.os.UserHandle;
 import android.provider.Settings;
 import android.util.Log;
 
+import com.android.app.tracing.TraceUtils;
 import com.android.settingslib.fuelgauge.BatteryStatus;
 import com.android.settingslib.fuelgauge.Estimate;
 import com.android.systemui.broadcast.BroadcastSender;
@@ -29,7 +29,6 @@ import com.android.systemui.power.EnhancedEstimates;
 import com.android.systemui.settings.UserTracker;
 
 import java.io.PrintWriter;
-import java.util.Optional;
 import java.util.concurrent.Executor;
 
 /** Pushes phone and Bluetooth battery state to the Settings Intelligence battery widget. */
@@ -88,8 +87,15 @@ public final class BatteryInfoBroadcast {
                 @Override
                 public void onChange(boolean selfChange) {
                     if (!selfChange) {
-                        sendBatteryChangeIntent(
-                                createIntentForSI(ACTION_BATTERY_STATUS_CHANGED), false, true);
+                        TraceUtils.trace(
+                                "onTimeToFullChange#sendBatteryChangeIntent",
+                                () -> {
+                                    sendBatteryChangeIntent(
+                                            createIntentForSI(ACTION_BATTERY_STATUS_CHANGED),
+                                            false,
+                                            true);
+                                    return null;
+                                });
                     }
                 }
             };
@@ -108,7 +114,13 @@ public final class BatteryInfoBroadcast {
                 @Override
                 public void onChange(boolean selfChange) {
                     Log.d(TAG, "mRemainingTimeObserver: " + selfChange);
-                    sendBatteryChangeIntent(new Intent(ACTION_BATTERY_STATUS_CHANGED), true, false);
+                    TraceUtils.trace(
+                            "onRemainintTimeChange#sendBatteryChangeIntent",
+                            () -> {
+                                sendBatteryChangeIntent(
+                                        new Intent(ACTION_BATTERY_STATUS_CHANGED), true, false);
+                                return null;
+                            });
                 }
             };
 
@@ -256,17 +268,21 @@ public final class BatteryInfoBroadcast {
             siIntent.putExtra("time_to_full", mTimeToFullMillis);
         } else if (mEnhancedEstimates != null) {
             Estimate estimate = mEnhancedEstimates.getEstimate();
-            long remainingTime = estimate.getEstimateMillis();
-            if (ignoreSameRemainingTime && mRemainingTimeMillis == remainingTime) {
-                Log.w(TAG, "sendBatteryIntent() ignore from the same remaining time");
-                return;
-            }
-            mRemainingTimeMillis = remainingTime;
-            siIntent.putExtra("remaining_time", remainingTime);
-            Settings.Global.putLong(
-                    mContext.getContentResolver(), KEY_REMAINING_TIME_MILLIS, mRemainingTimeMillis);
-            if (remainingTime > 0) {
-                Estimate.storeCachedEstimate(mContext, estimate);
+            if (estimate != null) {
+                long remainingTime = estimate.getEstimateMillis();
+                if (ignoreSameRemainingTime && mRemainingTimeMillis == remainingTime) {
+                    Log.w(TAG, "sendBatteryIntent() ignore from the same remaining time");
+                    return;
+                }
+                mRemainingTimeMillis = remainingTime;
+                siIntent.putExtra("remaining_time", remainingTime);
+                Settings.Global.putLong(
+                        mContext.getContentResolver(),
+                        KEY_REMAINING_TIME_MILLIS,
+                        mRemainingTimeMillis);
+                if (remainingTime > 0) {
+                    Estimate.storeCachedEstimate(mContext, estimate);
+                }
             }
         }
         Log.d(
@@ -297,11 +313,7 @@ public final class BatteryInfoBroadcast {
         if (pluggedIn) {
             return;
         }
-        Intent batteryChanged =
-                Optional.ofNullable(
-                                mContext.registerReceiver(
-                                        null, new IntentFilter(Intent.ACTION_BATTERY_CHANGED)))
-                        .orElse(new Intent());
+        Intent batteryChanged = PowerUtils.getBatteryIntent(mContext).orElse(new Intent());
         int status =
                 batteryChanged.getIntExtra(
                         BatteryManager.EXTRA_STATUS, BatteryManager.BATTERY_STATUS_UNKNOWN);

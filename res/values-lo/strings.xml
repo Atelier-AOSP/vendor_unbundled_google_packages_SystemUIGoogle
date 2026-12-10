@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">ປິດເທື່ອດຽວ</string>
     <string name="adaptive_charging_time_estimate">%1$s • ກຳລັງສາກໄຟແບບປັບອັດຕະໂນມັດ • ຈະເຕັມພາຍໃນ %2$s</string>
     <string name="assistant_scrim_label">ກຳລັງຟັງ, ແຕະເພື່ອຍົກເລີກ</string>
+    <string name="battery_charging_intro_dialog_cancel">ບໍ່, ຂອບໃຈ</string>
+    <string name="battery_charging_intro_dialog_confirm">ເປີດ</string>
+    <string name="battery_charging_intro_dialog_description">ເພື່ອໃຫ້ໄດ້ຜົນຮັບທີ່ດີທີ່ສຸດ, ກະລຸນາໃຊ້ຕົວແປງໄຟຟ້າ 30W ຂຶ້ນໄປ. ໂທລະສັບຂອງທ່ານຈະຈັດການການປ່ຽນແປງອຸນຫະພູມໃດໆໂດຍອັດຕະໂນມັດ ແລະ ຮັກສາແບັດເຕີຣີຂອງທ່ານໃຫ້ຢູ່ໃນຊ່ວງອຸນຫະພູມປົກກະຕິ.</string>
+    <string name="battery_charging_intro_dialog_header">ໂໝດການສາກແບບໄວສຸດຂີດຈະຢຸດການເຄື່ອນໄຫວໃນພື້ນຫຼັງໄວ້ຊົ່ວຄາວ ເຊັ່ນ: ການອັບເດດແອັບ ເພື່ອໃຫ້ສາກໄຟໄດ້ໄວຂຶ້ນ. ທ່ານຈະຍັງຄົງຮັບສາຍ, ຂໍ້ຄວາມ ແລະ ການແຈ້ງເຕືອນໄດ້.</string>
+    <string name="battery_charging_intro_dialog_learn_more">ສຶກສາເພີ່ມເຕີມກ່ຽວກັບໂໝດການສາກແບບໄວສຸດຂີດ</string>
+    <string name="battery_charging_intro_dialog_title">"ສາກໃຫ້ໄວຂຶ້ນ
+ເມື່ອທ່ານມີເວລາໜ້ອຍ"</string>
+    <string name="battery_charging_label">ໃຊ້ການສາກແບບໄວສຸດຂີດ</string>
     <string name="battery_health_notify_learn_more">ສຶກສາເພີ່ມເຕີມ</string>
     <string name="battery_management_action">ເບິ່ງຈຳນວນຮອບ</string>
     <string name="battery_replacement_early_notify_des">ແບັດເຕີຣີຂອງທ່ານມີຮອບການສາກໄຟ 375 ຮອບ. ເນື່ອງຈາກບັນຫາຄວາມຮ້ອນເກີນຂອງແບັດເຕີຣີ, ເມື່ອແບັດເຕີຣີຂອງທ່ານຮອດ 400 ຮອບການສາກໄຟ, ຄວາມຈຸແບັດເຕີຣີ ແລະ ປະສິດທິພາບການສາກໄຟຈະຫຼຸດລົງ ແລະ ແນະນຳໃຫ້ປ່ຽນແບັດເຕີຣີໃໝ່. ມີຕົວເລືອກການສະໜັບສະໜູນໃຫ້, ເຂົ້າເບິ່ງ &lt;u>g.co/pixel/6abattery&lt;/u> ສຳລັບຂໍ້ມູນເພີ່ມເຕີມ.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">ສຶກສາເພີ່ມເຕີມ</string>
     <string name="incompatible_charging_notify_title">ກວດເບິ່ງອຸປະກອນການສາກ</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • ກຳລັງສາກແບບໄວສຸດຂີດ • ຈະເຕັມພາຍໃນ %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • ສາກສຳເລັດພາຍໃນ %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • ສາກສຳເລັດພາຍໃນ %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • ຈະສາກເຕັມພາຍໃນ %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • ຈະສາກເຕັມພາຍໃນ %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • ຈະສາກເຕັມພາຍໃນ %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • ຈະສາກເຕັມພາຍໃນ %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • ກຳລັງສາກແບບໄວສຸດຂີດ</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • ກຳລັງສາກໄວ</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • ກຳລັງສາກ</string>
     <string name="keyguard_plugged_in_dock_v2">%s • ກຳລັງສາກ</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">ຄວາມຊ່ວຍເຫຼືອດ້ານສຸຂະພາບແບັດເຕີຣີເປີດຢູ່</string>
     <string name="pulsar_reminder_notification_text">ເປີດໃຊ້ການຊ່ວຍເຫຼືອດ້ານສຸຂະພາບແບັດເຕີຣີເພື່ອຊ່ວຍຈັດການສຸຂະພາບ ແລະ ປະສິດທິພາບຂອງແບັດເຕີຣີຂອງທ່ານໃນໄລຍະຍາວ</string>
     <string name="pulsar_reminder_notification_title">ການຊ່ວຍເຫຼືອດ້ານສຸຂະພາບແບັດເຕີຣີປິດຢູ່</string>
-    <string name="qs_desktop_effects_background_full_blur_option">ມົວຫຼາຍ</string>
-    <string name="qs_desktop_effects_background_label">ພາບພື້ນຫຼັງ</string>
-    <string name="qs_desktop_effects_background_light_blur_option">ມົວໜ້ອຍ</string>
-    <string name="qs_desktop_effects_background_off_option">ປິດ</string>
-    <string name="qs_desktop_effects_camera_framing_label">ການວາງເຟຣມກ້ອງ</string>
-    <string name="qs_desktop_effects_dialog_done_button">ແລ້ວໆ</string>
-    <string name="qs_desktop_effects_dialog_title">ເອັບເຟັກການສົນທະນາວິດີໂອ</string>
-    <string name="qs_desktop_effects_face_retouch_label">ປັບແຕ່ງພາບບຸກຄົນ</string>
-    <string name="qs_desktop_effects_label">ການສົນທະນາວິດີໂອ</string>
-    <string name="qs_desktop_effects_portrait_relight_label">ປັບປຸງແສງ</string>
-    <string name="qs_desktop_effects_studio_mic_label">ໄມຮູບແບບສະຕູດິໂອ</string>
+    <string name="qs_battery_charging_tile_label">ການສາກແບບໄວສຸດຂີດ</string>
+    <string name="qs_battery_charging_tile_state_unavailable">ບໍ່ພ້ອມໃຫ້ນຳໃຊ້</string>
     <string name="reverse_charging_device_name_text">Pixel ອື່ນ</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s ກຳລັງຈ່າຍໄຟ (%2$s)</string>
     <string name="reverse_charging_on_notification_title">ເປີດໃຊ້ການແບ່ງປັນແບັດເຕີຣີແລ້ວ</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">ປິດຄວາມໄວທີ່ເພີ່ມຂຶ້ນບໍ?</string>
     <string name="screen_protector_v2_present_message">ເພີ່ມປະສິດທິພາບຄວາມໄວການສຳຜັດເມື່ອໃຊ້ຕົວປົກປ້ອງໜ້າຈໍສຳລັບປະສົບການໃນການໃຊ້ທີ່ດີຂຶ້ນ</string>
     <string name="screen_protector_v2_present_title">ເປີດການສຳຜັດທີ່ປັບປ່ຽນໄດ້ບໍ?</string>
+    <string name="screenshot_remember_description">ຈື່ຕົວເລືອກນີ້</string>
+    <string name="screenshot_remember_failed">ເກີດຂໍ້ຜິດພາດໃນການເລີ່ມ Gemini</string>
+    <string name="screenshot_remember_label">ຈື່ໄວ້</string>
     <string name="screenshot_view_description">ເບິ່ງຮູບໜ້າຈໍ</string>
     <string name="severe_battery_notification_switch_text">ສະຫຼັບໄປໃຊ້ຕົວປະຢັດແບັດເຕີຣີຂັ້ນສຸດຂີດບໍ? \n\nລະບົບຈະຢຸດແອັບທີ່ບໍ່ສຳຄັນທັງໝົດ ແລະ ການແຈ້ງເຕືອນຂອງແອັບເຫຼົ່ານັ້ນໄວ້ຊົ່ວຄາວ</string>
     <string name="severe_battery_notification_text">ເປີດໃຊ້ຕົວປະຢັດແບັດເຕີຣີຂັ້ນສຸດຂີດ. ລະບົບຈະຢຸດແອັບທີ່ບໍ່ສຳຄັນທັງໝົດໄວ້ຊົ່ວຄາວ</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">ໂທລະສັບຂອງທ່ານຢູ່ໃນໂໝດພະລັງງານຕໍ່າຊົ່ວຄາວເພື່ອໃຫ້ເຢັນລົງ. ມັນຈະພ້ອມໃຫ້ນຳໃຊ້ອີກຄັ້ງເມື່ອມັນເຢັນລົງ.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">ປິດເຄື່ອງ</string>
     <string name="shutdown_mode_screen_title">ໂທລະສັບຂອງທ່ານອຸ່ນໂພດ</string>
-    <string name="squeeze_invocation_prompt">ບີບເພື່ອລົມ</string>
     <string name="stylus_charging_text_percentage">ແບັດເຕີຣີປາກກາ %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">ເພື່ອໃຊ້ປາກກາຂອງທ່ານໃຫ້ເກີດປະໂຫຍດສູງສຸດ, ໃຫ້ເປີດ Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">ເຊື່ອມຕໍ່ປາກກາຂອງທ່ານ</string>

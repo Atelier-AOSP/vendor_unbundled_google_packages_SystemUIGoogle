@@ -18,10 +18,12 @@ import com.android.systemui.power.EnhancedEstimates;
 import com.android.systemui.settings.UserTracker;
 import com.android.systemui.statusbar.policy.BatteryController;
 import com.android.systemui.statusbar.policy.BatteryControllerLogger;
+import com.android.systemui.statusbar.policy.BatteryEstimateProvider;
 import com.android.systemui.util.settings.SecureSettings;
 
 import com.google.android.systemui.reversecharging.ReverseChargingController;
 
+import dagger.Lazy;
 import dagger.Module;
 import dagger.Provides;
 
@@ -38,6 +40,7 @@ public class GooglePolicyModule {
             DemoModeController demoModeController,
             DumpManager dumpManager,
             BatteryControllerLogger batteryControllerLogger,
+            Lazy<BatteryEstimateProvider> estimateProvider,
             @Main Handler mainHandler,
             @Background Handler bgHandler,
             UserTracker userTracker,
@@ -52,6 +55,7 @@ public class GooglePolicyModule {
                         demoModeController,
                         dumpManager,
                         batteryControllerLogger,
+                        estimateProvider,
                         mainHandler,
                         bgHandler,
                         userTracker,

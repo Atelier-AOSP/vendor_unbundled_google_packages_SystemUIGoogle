@@ -26,9 +26,11 @@ abstract class DeskClockAction(
     private val silenceAlertsDisabled: GateCompat,
     activityManager: IActivityManager,
     executor: Executor,
-) : Action(context, executor, null) {
+) : Action(context, executor) {
     private var alertFiring = false
     private var receiverRegistered = false
+
+    override val availableOnLockscreen = true
 
     protected abstract val alertAction: String
     protected abstract val doneAction: String

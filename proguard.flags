@@ -4,6 +4,3 @@
 
 -keep,allowoptimization,allowaccessmodification class com.google.android.systemui.dagger.DaggerSysUIGoogleGlobalRootComponent** { !synthetic *; }
 -keep,allowoptimization,allowaccessmodification class com.google.android.systemui.titan.DaggerTitanGlobalRootComponent** { !synthetic *; }
-
-# Elmyra: libelmyra registers these natives and calls back into the private methods.
--keep class com.google.android.systemui.elmyra.sensors.JNIGestureSensor { *; }

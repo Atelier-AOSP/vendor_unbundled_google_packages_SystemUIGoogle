@@ -16,7 +16,6 @@ import com.android.systemui.power.domain.interactor.PowerInteractor
 import com.android.systemui.res.R
 import com.android.systemui.shade.domain.interactor.ShadeInteractor
 import com.android.systemui.statusbar.notification.domain.interactor.HeadsUpNotificationInteractor
-import com.android.systemui.statusbar.notification.headsup.HeadsUpManager
 import com.android.wm.shell.bubbles.Bubbles
 import dagger.Lazy
 import dagger.Module
@@ -39,8 +38,6 @@ object MinModeModule {
         powerManager: PowerManager,
         windowManager: IWindowManager,
         shadeInteractor: Lazy<ShadeInteractor>,
-        headsUpManager: Lazy<HeadsUpManager>,
-        // Unused, as in stock.
         headsUpNotificationInteractor: Lazy<HeadsUpNotificationInteractor>,
         bubbles: Optional<Bubbles>,
         minModeManagerImpl: Provider<MinModeManagerImpl>,
@@ -56,7 +53,7 @@ object MinModeModule {
                     powerManager,
                     windowManager,
                     shadeInteractor,
-                    headsUpManager,
+                    headsUpNotificationInteractor,
                     bubbles,
                 )
             )

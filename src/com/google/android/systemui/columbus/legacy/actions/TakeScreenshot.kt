@@ -24,7 +24,7 @@ constructor(
     @Main private val handler: Handler,
     private val uiEventLogger: UiEventLogger,
     @Main executor: Executor,
-) : UserAction(context, executor) {
+) : Action(context, executor) {
     override val tag = "Columbus/TakeScreenshot"
     private val screenshotHelper = ScreenshotHelper(context)
 
@@ -32,7 +32,7 @@ constructor(
         setAvailable(true)
     }
 
-    override fun availableOnLockscreen() = true
+    override val availableOnLockscreen = true
 
     override fun onTrigger(detectionProperties: GestureSensor.DetectionProperties?) {
         screenshotHelper.takeScreenshot(ScreenshotSource.SCREENSHOT_VENDOR_GESTURE, handler, null)

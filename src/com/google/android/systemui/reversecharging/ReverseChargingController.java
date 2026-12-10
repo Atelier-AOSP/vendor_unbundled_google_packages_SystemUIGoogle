@@ -375,7 +375,7 @@ public class ReverseChargingController extends BroadcastReceiver
                 setReverseStateInternal(105, false);
             }
         } else if (UsbManager.ACTION_USB_DEVICE_ATTACHED.equals(action)) {
-            UsbDevice device = (UsbDevice) intent.getParcelableExtra("device");
+            UsbDevice device = intent.getParcelableExtra("device", UsbDevice.class);
             if (device == null) {
                 Log.w(TAG, "handleIntentForReverseCharging() UsbDevice is null!");
                 mIsUsbPlugIn = false;
@@ -407,7 +407,7 @@ public class ReverseChargingController extends BroadcastReceiver
                                 + " plugin!");
             }
         } else if (UsbManager.ACTION_USB_DEVICE_DETACHED.equals(action)) {
-            UsbDevice device = (UsbDevice) intent.getParcelableExtra("device");
+            UsbDevice device = intent.getParcelableExtra("device", UsbDevice.class);
             if (mDoesNfcConflictWithUsbAudio && device != null) {
                 checkAndChangeNfcPollingAgainstUsbAudioDevice(true, device);
             }

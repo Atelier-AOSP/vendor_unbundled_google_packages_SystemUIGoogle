@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Wyłącz raz</string>
     <string name="adaptive_charging_time_estimate">%1$s • Ładowanie adaptacyjne • Pełne naładowanie do %2$s</string>
     <string name="assistant_scrim_label">Słucham. Kliknij, by anulować</string>
+    <string name="battery_charging_intro_dialog_cancel">Nie, dziękuję</string>
+    <string name="battery_charging_intro_dialog_confirm">Włącz</string>
+    <string name="battery_charging_intro_dialog_description">Najlepiej użyj ładowarki o mocy co najmniej 30 W. Telefon automatycznie zarządza baterią i utrzymuje jej temperaturę w prawidłowym zakresie.</string>
+    <string name="battery_charging_intro_dialog_header">Tryb ekstremalnego ładowania tymczasowo wstrzymuje działania w tle, np. aktualizacje aplikacji, aby telefon naładował się szybciej. Nadal będziesz otrzymywać połączenia, SMS-y i powiadomienia.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Więcej informacji o trybie ekstremalnego ładowania</string>
+    <string name="battery_charging_intro_dialog_title">"Ładuj urządzenie szybciej,
+gdy masz mało czasu"</string>
+    <string name="battery_charging_label">Używaj ekstremalnego ładowania</string>
     <string name="battery_health_notify_learn_more">Więcej informacji</string>
     <string name="battery_management_action">Zobacz liczbę cykli</string>
     <string name="battery_replacement_early_notify_des">Bateria osiągnęła 375 cykli ładowania. Po osiągnięciu 400 cykli jej pojemność i wydajność ładowania zostaną ograniczone ze względu na potencjalny problem z przegrzewaniem się. Zalecamy wówczas wymianę baterii. Dostępne są opcje pomocy. Więcej informacji znajdziesz na stronie &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Więcej informacji</string>
     <string name="incompatible_charging_notify_title">Sprawdź akcesoria do ładowania</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Ekstremalne ładowanie • Pełne naładowanie do %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Koniec ładowania do %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Koniec ładowania za %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Pełne naładowanie do %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Pełne naładowanie do %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Pełne naładowanie do %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Pełne naładowanie do %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Ekstremalne ładowanie</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Szybkie ładowanie</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Ładowanie</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Ładowanie</string>
@@ -82,17 +92,8 @@ Temperatura telefonu może wzrastać, gdy:
     <string name="pulsar_enabled_notification_title">Włączono zarządzanie stanem baterii</string>
     <string name="pulsar_reminder_notification_text">Włącz zarządzanie stanem baterii, aby sterować nim i wydajnością w ujęciu długoterminowym.</string>
     <string name="pulsar_reminder_notification_title">Wyłączono zarządzanie stanem baterii</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Pełne rozmycie</string>
-    <string name="qs_desktop_effects_background_label">Tło</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Niewielkie rozmycie</string>
-    <string name="qs_desktop_effects_background_off_option">Wyłączone</string>
-    <string name="qs_desktop_effects_camera_framing_label">Kadrowanie</string>
-    <string name="qs_desktop_effects_dialog_done_button">Gotowe</string>
-    <string name="qs_desktop_effects_dialog_title">Efekty czatu wideo</string>
-    <string name="qs_desktop_effects_face_retouch_label">Retusz portretowy</string>
-    <string name="qs_desktop_effects_label">Czat wideo</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Ulepszenie oświetlenia</string>
-    <string name="qs_desktop_effects_studio_mic_label">Mikrofon studyjny</string>
+    <string name="qs_battery_charging_tile_label">Ekstremalne ładowanie</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Niedostępne</string>
     <string name="reverse_charging_device_name_text">Inny telefon Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s ładuje (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Włączono współdzielenie baterii</string>
@@ -114,6 +115,9 @@ Temperatura telefonu może wzrastać, gdy:
     <string name="screen_protector_v2_absent_title">Wyłączyć zwiększoną czułość?</string>
     <string name="screen_protector_v2_present_message">Automatycznie optymalizuj czułość ekranu z osłoną, aby zapewnić większy komfort obsługi</string>
     <string name="screen_protector_v2_present_title">Włączyć adaptacyjną czułość ekranu?</string>
+    <string name="screenshot_remember_description">Zapamiętaj</string>
+    <string name="screenshot_remember_failed">Podczas uruchamiania Gemini wystąpił błąd</string>
+    <string name="screenshot_remember_label">Zapamiętaj</string>
     <string name="screenshot_view_description">Wyświetl zrzut ekranu</string>
     <string name="severe_battery_notification_switch_text">Przełączyć na maksymalne oszczędzanie baterii? \n\nSpowoduje to wstrzymanie mniej ważnych aplikacji oraz ich powiadomień.</string>
     <string name="severe_battery_notification_text">Włączyć maksymalne oszczędzanie baterii? Spowoduje to wstrzymanie mniej ważnych aplikacji.</string>
@@ -126,7 +130,6 @@ Temperatura telefonu może wzrastać, gdy:
     <string name="shutdown_mode_screen_description">Telefon jest tymczasowo w trybie oszczędzania baterii, aby się schłodzić. Będzie można z niego znowu korzystać, gdy jego temperatura spadnie.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Wyłącz</string>
     <string name="shutdown_mode_screen_title">Telefon jest zbyt ciepły</string>
-    <string name="squeeze_invocation_prompt">Ściśnij, by porozmawiać</string>
     <string name="stylus_charging_text_percentage">Bateria rysika: %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Aby w pełni wykorzystać możliwości rysika, włącz Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Podłącz rysik</string>

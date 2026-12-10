@@ -3,6 +3,8 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <string name="accessibility_next_page">다음 페이지</string>
+    <string name="accessibility_prev_page">이전 페이지</string>
     <string name="accessibility_smartspace_page">%2$d페이지 중 %1$d페이지</string>
     <string name="generic_smartspace_concatenated_desc">%1$s, %2$s</string>
     <string name="smartspace_content_desc">한눈에 보기</string>

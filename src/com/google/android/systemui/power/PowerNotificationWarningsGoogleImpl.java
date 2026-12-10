@@ -4,6 +4,7 @@
 
 package com.google.android.systemui.power;
 
+import android.Manifest;
 import android.app.NotificationManager;
 import android.bluetooth.BluetoothA2dp;
 import android.bluetooth.BluetoothAdapter;
@@ -19,6 +20,7 @@ import android.content.res.Resources;
 import android.hardware.devicestate.DeviceStateManager;
 import android.os.Build;
 import android.os.Handler;
+import android.os.HandlerExecutor;
 import android.os.PowerManager;
 import android.os.SystemProperties;
 import android.os.UserHandle;
@@ -135,11 +137,6 @@ public class PowerNotificationWarningsGoogleImpl extends PowerNotificationWarnin
                                     intent.getStringExtra("extra_severe_low_battery_notification"));
                             dismissLowBatteryWarning();
                             return;
-                        case ShutdownModeController.ACTION_SHUTDOWN_MODE_UPDATE:
-                            if (mShutdownModeController != null) {
-                                mShutdownModeController.onShutdownModeUpdate(intent);
-                            }
-                            return;
                         case Intent.ACTION_BOOT_COMPLETED:
                             if (mShutdownModeController != null) {
                                 mShutdownModeController.recover();
@@ -162,6 +159,22 @@ public class PowerNotificationWarningsGoogleImpl extends PowerNotificationWarnin
                     if (mBatteryReplacementNotification != null
                             && mSecureSettings.getInt("barrel_forcibly_disabled", 0) == 0) {
                         mBatteryReplacementNotification.dispatchIntent(intent);
+                    }
+                }
+            };
+
+    private final BroadcastReceiver mShutdownModeReceiver =
+            new BroadcastReceiver() {
+                @Override
+                public void onReceive(Context context, Intent intent) {
+                    if (intent == null
+                            || !ShutdownModeController.ACTION_SHUTDOWN_MODE_UPDATE.equals(
+                                    intent.getAction())) {
+                        return;
+                    }
+                    Log.d(TAG, "ShutdownModeReceiver onReceive: " + intent.getAction());
+                    if (mShutdownModeController != null) {
+                        mShutdownModeController.onShutdownModeUpdate(intent);
                     }
                 }
             };
@@ -291,7 +304,6 @@ public class PowerNotificationWarningsGoogleImpl extends PowerNotificationWarnin
         filter.addAction(BluetoothHearingAid.ACTION_CONNECTION_STATE_CHANGED);
         filter.addAction("systemui.power.action.START_FLIPENDO");
         filter.addAction("PNW.dismissSevereLowBatteryWarning");
-        filter.addAction(ShutdownModeController.ACTION_SHUTDOWN_MODE_UPDATE);
         filter.addAction(PulsarController.ACTION_CLICK_PULSAR_ENABLED_NOTIFICATION);
         filter.addAction(PulsarController.ACTION_DISMISS_PULSAR_ENABLED_NOTIFICATION);
         filter.addAction(PulsarController.ACTION_CLICK_PULSAR_REMINDER_NOTIFICATION);
@@ -327,11 +339,15 @@ public class PowerNotificationWarningsGoogleImpl extends PowerNotificationWarnin
         }
         mBroadcastDispatcher.registerReceiverWithHandler(
                 mBroadcastReceiver, filter, mHandler, UserHandle.ALL);
-        Intent batteryChanged =
-                context.registerReceiver(null, new IntentFilter(Intent.ACTION_BATTERY_CHANGED));
-        if (batteryChanged != null) {
-            mBroadcastReceiver.onReceive(context, batteryChanged);
-        }
+        mBroadcastDispatcher.registerReceiver(
+                mShutdownModeReceiver,
+                new IntentFilter(ShutdownModeController.ACTION_SHUTDOWN_MODE_UPDATE),
+                new HandlerExecutor(mHandler),
+                UserHandle.ALL,
+                Context.RECEIVER_EXPORTED,
+                Manifest.permission.POWER_SAVER);
+        PowerUtils.getBatteryIntent(context)
+                .ifPresent(batteryChanged -> mBroadcastReceiver.onReceive(context, batteryChanged));
         if (mShutdownModeController != null) {
             mShutdownModeController.checkShutdownModeState();
         }
@@ -425,11 +441,9 @@ public class PowerNotificationWarningsGoogleImpl extends PowerNotificationWarnin
         Log.d(TAG, "Register LotX intents.");
         mBroadcastDispatcher.registerReceiverWithHandler(
                 mLotXBroadcastReceiver, filter, mHandler, UserHandle.ALL);
-        Intent batteryChanged =
-                context.registerReceiver(null, new IntentFilter(Intent.ACTION_BATTERY_CHANGED));
-        if (batteryChanged != null) {
-            mLotXBroadcastReceiver.onReceive(context, batteryChanged);
-        }
+        PowerUtils.getBatteryIntent(context)
+                .ifPresent(
+                        batteryChanged -> mLotXBroadcastReceiver.onReceive(context, batteryChanged));
     }
 
     private void handleStartSaverConfirmation() {

@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">關閉一次</string>
     <string name="adaptive_charging_time_estimate">%1$s • 自動調節充電中 • %2$s 前充飽</string>
     <string name="assistant_scrim_label">聽取中，輕觸即可取消</string>
+    <string name="battery_charging_intro_dialog_cancel">不用了，謝謝</string>
+    <string name="battery_charging_intro_dialog_confirm">開啟</string>
+    <string name="battery_charging_intro_dialog_description">為獲得最佳效果，請使用 30W 以上的變壓器。手機會自動管理電池溫度變化，維持在正常範圍內。</string>
+    <string name="battery_charging_intro_dialog_header">極速充電模式下，應用程式更新等背景活動會暫停，加快充電速度。你仍會接到來電、簡訊和通知。</string>
+    <string name="battery_charging_intro_dialog_learn_more">進一步瞭解極速充電模式</string>
+    <string name="battery_charging_intro_dialog_title">"趕時間就用
+快速充電"</string>
+    <string name="battery_charging_label">使用極速充電</string>
     <string name="battery_health_notify_learn_more">瞭解詳情</string>
     <string name="battery_management_action">查看週期數</string>
     <string name="battery_replacement_early_notify_des">電池充電週期已達 375 次。電池可能有過熱的問題，因此充電週期達 400 次時，容量和充電效能會降低，建議更換電池。歡迎前往 &lt;u>g.co/pixel/6abattery&lt;/u> 進一步瞭解可用的支援選項。</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">瞭解詳情</string>
     <string name="incompatible_charging_notify_title">請檢查充電配件</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • 極速充電中 • %1$s 前充飽</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • %1$s 前充電完成</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • 離充電完成還有 %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • %1$s 前充飽</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • %1$s 前充飽</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • %1$s 前充飽</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • %1$s 前充飽</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • 極速充電</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • 快速充電</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • 充電中</string>
     <string name="keyguard_plugged_in_dock_v2">%s • 充電中</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">電池健康守護功能已開啟</string>
     <string name="pulsar_reminder_notification_text">開啟電池健康守護功能，系統就能協助管理電池的長期健康度和效能。</string>
     <string name="pulsar_reminder_notification_title">電池健康守護功能已關閉</string>
-    <string name="qs_desktop_effects_background_full_blur_option">完全模糊</string>
-    <string name="qs_desktop_effects_background_label">背景</string>
-    <string name="qs_desktop_effects_background_light_blur_option">輕度模糊</string>
-    <string name="qs_desktop_effects_background_off_option">關閉</string>
-    <string name="qs_desktop_effects_camera_framing_label">相機構圖</string>
-    <string name="qs_desktop_effects_dialog_done_button">完成</string>
-    <string name="qs_desktop_effects_dialog_title">視訊通話特效</string>
-    <string name="qs_desktop_effects_face_retouch_label">人像修飾</string>
-    <string name="qs_desktop_effects_label">視訊通訊</string>
-    <string name="qs_desktop_effects_portrait_relight_label">改善光線</string>
-    <string name="qs_desktop_effects_studio_mic_label">錄音室級麥克風</string>
+    <string name="qs_battery_charging_tile_label">極速充電</string>
+    <string name="qs_battery_charging_tile_state_unavailable">無法使用</string>
     <string name="reverse_charging_device_name_text">其他 Pixel 裝置</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s 正在供電 (%2$s)</string>
     <string name="reverse_charging_on_notification_title">電力分享功能已開啟</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">要關閉「提高敏感度」嗎？</string>
     <string name="screen_protector_v2_present_message">使用螢幕保護貼時自動最佳化觸控敏感度，讓使用體驗更佳</string>
     <string name="screen_protector_v2_present_title">要開啟自動調整觸控敏感度功能嗎？</string>
+    <string name="screenshot_remember_description">記住這個設定</string>
+    <string name="screenshot_remember_failed">啟動 Gemini 時發生錯誤</string>
+    <string name="screenshot_remember_label">記住</string>
     <string name="screenshot_view_description">查看螢幕截圖</string>
     <string name="severe_battery_notification_switch_text">要切換到超級省電模式嗎？\n\n系統將暫停所有非必要應用程式及其通知</string>
     <string name="severe_battery_notification_text">開啟超級省電模式可暫停所有非必要應用程式</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">為降低溫度，手機已暫時進入低耗電模式，等到降溫後即可使用。</string>
     <string name="shutdown_mode_screen_shutdown_button_text">關機</string>
     <string name="shutdown_mode_screen_title">手機過熱</string>
-    <string name="squeeze_invocation_prompt">握壓即可下達語音指令</string>
     <string name="stylus_charging_text_percentage">觸控筆電量：%s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">如要充分運用觸控筆，請開啟藍牙</string>
     <string name="stylus_turn_on_bluetooth_notification_title">與觸控筆連線</string>

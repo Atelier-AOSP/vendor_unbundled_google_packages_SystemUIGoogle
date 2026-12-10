@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Бир жолу өчүрүү</string>
     <string name="adaptive_charging_time_estimate">%1$s • Ыңгайлашып кубаттоо • Саат %2$s кубатталып бүтөт</string>
     <string name="assistant_scrim_label">Угуп жатат, жокко чыгаруу үчүн басыңыз</string>
+    <string name="battery_charging_intro_dialog_cancel">Жок, рахмат</string>
+    <string name="battery_charging_intro_dialog_confirm">Күйгүзүү</string>
+    <string name="battery_charging_intro_dialog_description">Мыкты натыйжага жетүү үчүн кубаттуулугу 30 Вт жогору болгон адаптерди колдонуңуз. Телефонуңуз температуранын өзгөрүшүн автоматтык түрдө тескеп, батареяны кадимки диапазондо кармап турат.</string>
+    <string name="battery_charging_intro_dialog_header">Ыкчам кубаттоо үчүн Ыкчам кубаттоо режими колдонмолорду жаңыртуу сыяктуу фондогу аракеттерди убактылуу тындырат. Чалууларды, SMS билдирүүлөрдү жана билдирмелерди ала бересиз.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Ыкчам кубаттоо режими жөнүндө кеңири маалымат</string>
+    <string name="battery_charging_intro_dialog_title">"Убакыт тар болгондо
+ыкчам кубаттаңыз"</string>
+    <string name="battery_charging_label">Ыкчам кубаттоону иштетүү</string>
     <string name="battery_health_notify_learn_more">Кененирээк</string>
     <string name="battery_management_action">Мерчимдердин санын көрүү</string>
     <string name="battery_replacement_early_notify_des">Батареяңыз 375 кубаттоо мерчиминен өттү. 400 кубаттоо мерчимине жеткенде батарея өтө ысып кетиши мүмкүн болгондуктан, анын сыйымдуулугу жана кубаттоо майнаптуулугу төмөндөйт, андыктан батареяны алмаштыруу сунушталат. Көбүрөөк маалымат алуу үчүн &lt;u>g.co/pixel/6abattery&lt;/u> бөлүмүнө өтүңүз.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Кеңири маалымат</string>
     <string name="incompatible_charging_notify_title">Кубаттоо шайманын текшериңиз</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Ыкчам кубаттоо • Саат %1$s кубатталып бүтөт</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Саат %1$s кубатталып бүтөт</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • %1$s кийин кубатталып бүтөт</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • %1$s чейин толук кубатталат</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • %1$s чейин толук кубатталат</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • %1$s чейин толук кубатталат</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • %1$s чейин толук кубатталат</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Ыкчам кубаттоо</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Ыкчам кубаттоо</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Кубатталууда</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Кубатталууда</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">Батареянын абалынын жардамчысы</string>
     <string name="pulsar_reminder_notification_text">Батареянын узак убакыт бою иштешин жана майнаптуулугун тескөө үчүн, батареянын абалы боюнча жардамчыны күйгүзүңүз</string>
     <string name="pulsar_reminder_notification_title">Батареянын абалы боюнча жардамчы өчүк</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Толугу менен бүдөмүктөтүү</string>
-    <string name="qs_desktop_effects_background_label">Фон</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Жеңил бүдөмүктөтүү</string>
-    <string name="qs_desktop_effects_background_off_option">Өчүк</string>
-    <string name="qs_desktop_effects_camera_framing_label">Камеранын алкагы</string>
-    <string name="qs_desktop_effects_dialog_done_button">Бүттү</string>
-    <string name="qs_desktop_effects_dialog_title">Видео маектин эффекттери</string>
-    <string name="qs_desktop_effects_face_retouch_label">Портретти ретуштоо</string>
-    <string name="qs_desktop_effects_label">Видео маек</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Жарыгыраак кылуу</string>
-    <string name="qs_desktop_effects_studio_mic_label">Cтудия стилиндеги микрофон</string>
+    <string name="qs_battery_charging_tile_label">Ыкчам кубаттоо</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Жеткиликсиз</string>
     <string name="reverse_charging_device_name_text">Башка Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s кубатын бөлүшүп жатат (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Батареяны бөлүшүү күйүк</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">Жакшыртылган сезгичтикти өчүрөсүзбү?</string>
     <string name="screen_protector_v2_present_message">Экранды коргогучту пайдаланып жатканда сенсордун сезгичтигин автоматтык түрдө оптималдаштыруу</string>
     <string name="screen_protector_v2_present_title">Cенсордун сезгичтигин ыңгайлаштырууну күйгүзөсүзбү?</string>
+    <string name="screenshot_remember_description">Муну эстеп калуу</string>
+    <string name="screenshot_remember_failed">"Gemini'ды иштетүүдө ката кетти"</string>
+    <string name="screenshot_remember_label">Эсиңизде болсун</string>
     <string name="screenshot_view_description">Скриншотту көрүү</string>
     <string name="severe_battery_notification_switch_text">Батареяны кескин үнөмдөө режимине которуласызбы? \n\nКереги жок колдонмолордун баары жана алардын билдирмелери тындырылат.</string>
     <string name="severe_battery_notification_text">Батареяны кескин үнөмдөө режимин күйгүзүңүз. Кереги жок колдонмолордун баары тындырылат.</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">Телефон кубатты үнөмдөө режимине убактылуу өттү. Ал муздагандан кийин режим өчүп калат.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Өчүрүү</string>
     <string name="shutdown_mode_screen_title">Телефонуңуз өтө ысып кетти</string>
-    <string name="squeeze_invocation_prompt">Сүйлөшүү үчүн кысыңыз</string>
     <string name="stylus_charging_text_percentage">Стилустун батареясы: %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">"Стилустун бардык мүмкүнчүлүктөрүн пайдалануу үчүн Bluetooth'ду күйгүзүңүз"</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Стилусуңузду туташтырыңыз</string>

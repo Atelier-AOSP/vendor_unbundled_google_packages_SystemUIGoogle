@@ -5,6 +5,7 @@
 package com.google.android.systemui.power.batteryevent.domain
 
 import android.content.ComponentName
+import android.content.Context
 import android.content.Intent
 import android.os.Binder
 import android.os.Bundle
@@ -39,6 +40,7 @@ import kotlinx.coroutines.withContext
 class BatteryEventService
 @Inject
 constructor(
+    private val context: Context,
     private val eventStateController: BatteryEventStateController,
     private val batteryTimePredictionRepository: BatteryTimePredictionRepository,
     private val broadcastSender: BroadcastSender,
@@ -261,7 +263,7 @@ constructor(
     private fun ensureSupportedCallers() {
         val callingUid = Binder.getCallingUid()
         Log.d(TAG, "ensureSupportedCallers: uid=$callingUid")
-        val packages = applicationContext.packageManager.getPackagesForUid(callingUid) ?: return
+        val packages = context.packageManager.getPackagesForUid(callingUid) ?: return
         if (packages.none { supportedCallers.contains(it) }) {
             throw SecurityException("ensureSupportedCallers: ${packages.contentToString()}")
         }
@@ -382,7 +384,7 @@ constructor(
     ) {
         try {
             val timeToFullBundle =
-                batteryTimePredictionRepository.getTimeToFullBundle(
+                batteryTimePredictionRepository.getTimeToTargetSocPredictions(
                     callbackData.subscribedTimeToFullSocs
                 )
             val batteryInfoBundle =

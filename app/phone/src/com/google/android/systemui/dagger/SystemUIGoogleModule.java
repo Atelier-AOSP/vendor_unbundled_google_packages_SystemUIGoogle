@@ -23,14 +23,22 @@ import com.android.systemui.accessibility.SystemActionsModule;
 import com.android.systemui.accessibility.data.repository.AccessibilityRepositoryModule;
 import com.android.systemui.actioncorner.ActionCornerModule;
 import com.android.systemui.ambientcue.AmbientCueModule;
+import com.android.systemui.apps.data.AppsDataModule;
 import com.android.systemui.biometrics.FingerprintInteractiveToAuthProvider;
 import com.android.systemui.biometrics.FingerprintReEnrollNotification;
-import com.android.systemui.contextualcursor.ContextualCursorModule;
+import com.android.systemui.brightness.dialog.dagger.BrightnessDialogModule;
+import com.android.systemui.communal.dagger.CommunalStartableModule;
 import com.android.systemui.controls.controller.ControlsTileResourceConfiguration;
+import com.android.systemui.controls.dagger.ControlsModule;
+import com.android.systemui.controls.shared.PackageSignatureChecker;
+import com.android.systemui.coroutine.CoroutineDumperModule;
 import com.android.systemui.cursorposition.CursorPositionModule;
 import com.android.systemui.dagger.SysUISingleton;
+import com.android.systemui.dagger.qualifiers.Background;
+import com.android.systemui.desktop.DesktopHeadsUpAppearanceControllerStartable;
 import com.android.systemui.display.data.repository.DisplayPhoneModule;
 import com.android.systemui.display.ui.viewmodel.ConnectingDisplayViewModel;
+import com.android.systemui.display.wireless.dagger.WirelessConnectedDisplaysModule;
 import com.android.systemui.doze.DozeHost;
 import com.android.systemui.education.dagger.ContextualEducationModule;
 import com.android.systemui.emergency.EmergencyGestureModule;
@@ -39,7 +47,7 @@ import com.android.systemui.inputdevice.tutorial.KeyboardTouchpadTutorialModule;
 import com.android.systemui.inputmethod.ImeSwitcherMenuModule;
 import com.android.systemui.keyboard.shortcut.ShortcutHelperModule;
 import com.android.systemui.keyguard.dagger.KeyguardModule;
-import com.android.systemui.keyguard.data.quickaffordance.KeyguardQuickAffordanceConfig;
+import com.android.systemui.keyguard.dagger.StandardLockscreenStartableModule;
 import com.android.systemui.keyguard.shared.model.KeyguardSection;
 import com.android.systemui.keyguard.ui.view.layout.blueprints.KeyguardBlueprintModule;
 import com.android.systemui.keyguard.ui.view.layout.sections.KeyguardSectionsModule;
@@ -56,6 +64,7 @@ import com.android.systemui.qs.QsEventLogger;
 import com.android.systemui.qs.dagger.QSModuleBase;
 import com.android.systemui.qs.panels.dagger.PanelsModuleBase;
 import com.android.systemui.qs.panels.data.repository.DefaultLargeTilesRepository;
+import com.android.systemui.qs.pipeline.dagger.QSPipelineStartableModule;
 import com.android.systemui.qs.pipeline.domain.model.AutoAddable;
 import com.android.systemui.qs.pipeline.shared.TileSpec;
 import com.android.systemui.qs.shared.model.TileCategory;
@@ -74,6 +83,7 @@ import com.android.systemui.settings.MultiUserUtilsModule;
 import com.android.systemui.settings.UserTracker;
 import com.android.systemui.shade.NotificationShadeWindowControllerImpl;
 import com.android.systemui.shade.ShadeModule;
+import com.android.systemui.shared.clocks.ClockAssetManager;
 import com.android.systemui.smartspace.config.BcSmartspaceConfigProvider;
 import com.android.systemui.smartspace.dagger.SmartspaceModule;
 import com.android.systemui.startable.Dependencies;
@@ -83,12 +93,12 @@ import com.android.systemui.statusbar.NotificationLockscreenUserManager;
 import com.android.systemui.statusbar.NotificationLockscreenUserManagerImpl;
 import com.android.systemui.statusbar.NotificationShadeWindowController;
 import com.android.systemui.statusbar.SysuiStatusBarStateController;
-import com.android.systemui.statusbar.notification.dagger.ReferenceNotificationsModule;
 import com.android.systemui.statusbar.notification.headsup.HeadsUpModule;
 import com.android.systemui.statusbar.phone.CentralSurfaces;
 import com.android.systemui.statusbar.phone.DozeServiceHost;
 import com.android.systemui.statusbar.phone.StatusBarKeyguardViewManager;
 import com.android.systemui.statusbar.phone.dagger.StatusBarPhoneModule;
+import com.android.systemui.statusbar.quickactions.av.data.repository.VideoChatRepository;
 import com.android.systemui.statusbar.policy.DeviceProvisionedController;
 import com.android.systemui.statusbar.policy.DeviceProvisionedControllerImpl;
 import com.android.systemui.statusbar.policy.IndividualSensorPrivacyController;
@@ -101,7 +111,9 @@ import com.android.systemui.topwindoweffects.dagger.TopLevelWindowEffectsModule;
 import com.android.systemui.touchpad.tutorial.TouchpadTutorialModule;
 import com.android.systemui.unfold.SysUIUnfoldStartableModule;
 import com.android.systemui.unfold.UnfoldTransitionModule;
+import com.android.systemui.user.domain.interactor.SelectedUserInteractor;
 import com.android.systemui.util.kotlin.SysUICoroutinesModule;
+import com.android.systemui.util.settings.SecureSettings;
 import com.android.systemui.wallpapers.dagger.WallpaperModule;
 
 import com.google.android.systemui.DisplayCutoutEmulationAdapter;
@@ -110,25 +122,33 @@ import com.google.android.systemui.assist.AssistGoogleModule;
 import com.google.android.systemui.battery.BatterySaverModuleGoogle;
 import com.google.android.systemui.biometrics.BiometricsGoogleModule;
 import com.google.android.systemui.clipboardoverlay.ClipboardOverlayGoogleModule;
+import com.google.android.systemui.clocks.GoogleClockAssetManager;
 import com.google.android.systemui.columbus.legacy.ColumbusModule;
-import com.google.android.systemui.communal.posturing.dagger.PosturingGoogleModule;
+import com.google.android.systemui.communal.posturing.dagger.PosturingModule;
 import com.google.android.systemui.compose.ComposeHsvStartable;
+import com.google.android.systemui.contextualcursor.dagger.ContextualCursorGoogleModule;
 import com.google.android.systemui.controls.GoogleControlsTileResourceConfigurationImpl;
+import com.google.android.systemui.controls.shared.PackageSignatureCheckerGoogle;
 import com.google.android.systemui.coversheet.CoversheetService;
 import com.google.android.systemui.crossdeviceunlock.CrossDeviceUnlockModule;
 import com.google.android.systemui.desktopeffects.data.repository.DesktopEffectsRepository;
+import com.google.android.systemui.desktopeffects.data.repository.VideoChatRepositoryImpl;
 import com.google.android.systemui.dreamliner.WirelessCharger;
 import com.google.android.systemui.dreamliner.WirelessChargerImpl;
+import com.google.android.systemui.dreamliner.kitt.KittSessionStateRepository;
+import com.google.android.systemui.dreamliner.kitt.KittSessionStateRepositoryImpl;
 import com.google.android.systemui.dreams.complication.dagger.DreamWeatherComplicationModule;
+import com.google.android.systemui.dreams.suppression.AndroidAutoAodSuppressionStartable;
 import com.google.android.systemui.dreams.suppression.dagger.ActivityRecognitionCHREModule;
-import com.google.android.systemui.elmyra.ElmyraModule;
 import com.google.android.systemui.fingerprint.FingerprintInteractiveToAuthProviderGoogle;
 import com.google.android.systemui.fingerprint.FingerprintReEnrollNotificationGoogle;
 import com.google.android.systemui.gesture.GestureModule;
 import com.google.android.systemui.keyguard.AmbientIndicationCoreStartable;
 import com.google.android.systemui.keyguard.dagger.KeyguardGoogleModule;
-import com.google.android.systemui.keyguard.data.quickaffordance.NowPlayingQuickAffordanceConfig;
+import com.google.android.systemui.keyguard.data.quickaffordance.KeyguardDataQuickAffordanceGoogleModule;
+import com.google.android.systemui.keyguard.ui.composable.elements.BatteryChargingElementProvider;
 import com.google.android.systemui.keyguard.ui.composable.elements.GoogleAmbientIndicationElementProvider;
+import com.google.android.systemui.keyguard.ui.sections.BatteryChargingPopupMenuSection;
 import com.google.android.systemui.keyguard.ui.sections.DefaultAmbientIndicationAreaSection;
 import com.google.android.systemui.lowlightclock.dagger.LowLightClockDreamModule;
 import com.google.android.systemui.power.dagger.PowerModuleGoogle;
@@ -138,12 +158,13 @@ import com.google.android.systemui.qs.pipeline.domain.autoaddable.ReverseChargin
 import com.google.android.systemui.qs.tiles.OverlayToggleTile;
 import com.google.android.systemui.qs.tiles.ReverseChargingTile;
 import com.google.android.systemui.qs.tiles.RotationLockTileGoogle;
-import com.google.android.systemui.qs.tiles.impl.desktopeffects.DesktopEffectsTileModule;
+import com.google.android.systemui.qs.tiles.impl.batterycharging.BatteryChargingTileModule;
 import com.google.android.systemui.res.R;
 import com.google.android.systemui.reversecharging.ReverseWirelessCharger;
 import com.google.android.systemui.screencapture.common.GoogleScreenCaptureModule;
 import com.google.android.systemui.screencapture.common.ScreenCaptureModuleGoogle;
 import com.google.android.systemui.screenshot.GoogleScreenshotModule;
+import com.google.android.systemui.selectiontoolbar.dagger.SelectionToolbarGoogleModule;
 import com.google.android.systemui.setup.SetupWizardStartable;
 import com.google.android.systemui.smartspace.BcSmartspaceDataProvider;
 import com.google.android.systemui.smartspace.DateSmartspaceDataProvider;
@@ -154,9 +175,11 @@ import com.google.android.systemui.statusbar.KeyguardIndicationControllerGoogle;
 import com.google.android.systemui.statusbar.chips.dagger.StatusBarChipsGoogleModule;
 import com.google.android.systemui.statusbar.dagger.CentralSurfacesModuleGoogle;
 import com.google.android.systemui.statusbar.dagger.StartCentralSurfacesModuleGoogle;
+import com.google.android.systemui.statusbar.notification.dagger.NotificationsGoogleModule;
 import com.google.android.systemui.statusbar.notification.row.dagger.NotificationRowGoogleModule;
 import com.google.android.systemui.statusbar.policy.GooglePolicyModule;
 import com.google.android.systemui.statusbar.policy.SmartRepliesInflationModuleGoogle;
+import com.google.android.systemui.theme.BootColorController;
 import com.google.android.systemui.theme.ThemeOverlayControllerGoogle;
 import com.google.android.systemui.tips.data.repository.SetupWizardRepository;
 import com.google.android.systemui.tips.data.repository.SetupWizardRepositoryImpl;
@@ -177,6 +200,8 @@ import java.util.Optional;
 import java.util.Set;
 
 import javax.inject.Named;
+
+import kotlinx.coroutines.CoroutineDispatcher;
 
 /**
  * A dagger module for injecting default implementations of components of System UI.
@@ -199,13 +224,17 @@ import javax.inject.Named;
             AccessibilityRepositoryModule.class,
             // Replaces AospPolicyModule
             GooglePolicyModule.class,
+            AppsDataModule.class,
             // Replaces BatterySaverModule
             BatterySaverModuleGoogle.class,
+            BrightnessDialogModule.class,
             // Replaces CentralSurfacesModule
             CentralSurfacesModuleGoogle.class,
             // Replaces ClipboardOverlayOverrideModule
             ClipboardOverlayGoogleModule.class,
+            CommunalStartableModule.class,
             ConnectingDisplayViewModel.StartableModule.class,
+            CoroutineDumperModule.class,
             ImeSwitcherMenuModule.class,
             DisplayPhoneModule.class,
             EmergencyGestureModule.class,
@@ -229,11 +258,13 @@ import javax.inject.Named;
             // Replaces QSModule, without PanelsModule's DefaultLargeTilesRepository binding
             PanelsModuleBase.class,
             QSModuleBase.class,
+            QSPipelineStartableModule.class,
             RearDisplayModule.class,
             RecentsModule.class,
-            ReferenceNotificationsModule.class,
+            // Replaces ReferenceNotificationsModule
+            NotificationsGoogleModule.class,
             // Replaces PosturingModule
-            PosturingGoogleModule.class,
+            PosturingModule.class,
             // Replaces ReferenceScreenshotModule
             GoogleScreenshotModule.class,
             // No RotationLockModule: bindRotationLockTileGoogle below replaces its one binding.
@@ -241,9 +272,12 @@ import javax.inject.Named;
             // Replaces ScreenCaptureModule
             ScreenCaptureModuleGoogle.class,
             ScreenDecorationsModule.class,
+            // Replaces SelectionToolbarModule
+            SelectionToolbarGoogleModule.class,
             StatusBarPhoneModule.class,
             SystemActionsModule.class,
             ShadeModule.class,
+            StandardLockscreenStartableModule.class,
             // Replaces StartCentralSurfacesModule
             StartCentralSurfacesModuleGoogle.class,
             SceneContainerFrameworkModule.class,
@@ -263,17 +297,20 @@ import javax.inject.Named;
             ContextualEducationModule.class,
             ActionCornerModule.class,
             CursorPositionModule.class,
-            ContextualCursorModule.class,
+            WirelessConnectedDisplaysModule.class,
+            // No QuickActionsAvDataModule: bindVideoChatRepository below replaces its one binding.
             // Google additions
             AmbientCueModule.class,
             AssistGoogleModule.class,
+            BatteryChargingTileModule.class,
             BiometricsGoogleModule.class,
             ColumbusModule.class,
+            ContextualCursorGoogleModule.class,
             CrossDeviceUnlockModule.class,
-            DesktopEffectsTileModule.class,
             DreamWeatherComplicationModule.class,
-            ElmyraModule.class,
+            GeminiIntelligenceModule.class,
             GoogleScreenCaptureModule.class,
+            KeyguardDataQuickAffordanceGoogleModule.class,
             KeyguardGoogleModule.class,
             LowLightClockDreamModule.class,
             NotificationRowGoogleModule.class,
@@ -324,12 +361,23 @@ public abstract class SystemUIGoogleModule {
 
     @Provides
     @SysUISingleton
+    @Named(ControlsModule.PACKAGE_SIGNATURE_CHECKER_OPTIONAL)
+    static PackageSignatureChecker providePackageSignatureChecker() {
+        return PackageSignatureCheckerGoogle.INSTANCE;
+    }
+
+    @Provides
+    @SysUISingleton
     static Optional<WirelessCharger> provideWirelessCharger(Context context) {
         WirelessChargerImpl wirelessChargerImpl = new WirelessChargerImpl(context);
         return wirelessChargerImpl.initHALInterface()
                 ? Optional.of(wirelessChargerImpl)
                 : Optional.empty();
     }
+
+    @Binds
+    abstract KittSessionStateRepository bindKittSessionStateRepository(
+            KittSessionStateRepositoryImpl impl);
 
     @SysUISingleton
     @Provides
@@ -361,12 +409,15 @@ public abstract class SystemUIGoogleModule {
         return new FingerprintReEnrollNotificationGoogle();
     }
 
-    // ??? Stock's factory is an empty shell, so the parameter list is reconstructed.
     @Provides
     @SysUISingleton
     static FingerprintInteractiveToAuthProvider provideFingerprintInteractiveToAuthProvider(
-            FingerprintInteractiveToAuthProviderGoogle impl) {
-        return impl;
+            @Background CoroutineDispatcher bgDispatcher,
+            Context context,
+            SecureSettings secureSettings,
+            SelectedUserInteractor selectedUserInteractor) {
+        return new FingerprintInteractiveToAuthProviderGoogle(
+                bgDispatcher, context, secureSettings, selectedUserInteractor);
     }
 
     @Binds
@@ -424,6 +475,14 @@ public abstract class SystemUIGoogleModule {
     @ClassKey(GoogleServices.class)
     abstract CoreStartable bindGoogleServices(GoogleServices googleServices);
 
+    /** Stock runs nothing for the desktop heads-up appearance controller. */
+    @Provides
+    @IntoMap
+    @ClassKey(DesktopHeadsUpAppearanceControllerStartable.class)
+    static CoreStartable provideDesktopHeadsUpAppearanceControllerStartable() {
+        return () -> {};
+    }
+
     @Multibinds
     abstract Set<CoroutineInitializer> coroutineInitializers();
 
@@ -451,6 +510,9 @@ public abstract class SystemUIGoogleModule {
     abstract CoreStartable bindDesktopEffectsRepository(DesktopEffectsRepository impl);
 
     @Binds
+    abstract VideoChatRepository bindVideoChatRepository(VideoChatRepositoryImpl impl);
+
+    @Binds
     @IntoMap
     @ClassKey(DisplayCutoutEmulationAdapter.class)
     abstract CoreStartable bindDisplayCutoutEmulationAdapter(DisplayCutoutEmulationAdapter impl);
@@ -476,6 +538,12 @@ public abstract class SystemUIGoogleModule {
     abstract CoreStartable bindAmbientIndicationCoreStartable(AmbientIndicationCoreStartable impl);
 
     @Binds
+    @IntoMap
+    @ClassKey(AndroidAutoAodSuppressionStartable.class)
+    abstract CoreStartable bindAndroidAutoAodSuppressionStartable(
+            AndroidAutoAodSuppressionStartable impl);
+
+    @Binds
     @Named(KeyguardSectionsModule.KEYGUARD_AMBIENT_INDICATION_AREA_SECTION)
     abstract KeyguardSection bindDefaultAmbientIndicationAreaSection(
             DefaultAmbientIndicationAreaSection impl);
@@ -486,12 +554,25 @@ public abstract class SystemUIGoogleModule {
             GoogleAmbientIndicationElementProvider impl);
 
     @Binds
+    @Named(KeyguardSectionsModule.KEYGUARD_BATTERY_CHARGING_SECTION)
+    abstract KeyguardSection bindBatteryChargingPopupMenuSection(
+            BatteryChargingPopupMenuSection impl);
+
+    @Binds
     @IntoSet
-    abstract KeyguardQuickAffordanceConfig bindNowPlayingQuickAffordanceConfig(
-            NowPlayingQuickAffordanceConfig impl);
+    abstract LockscreenElementProvider bindBatteryChargingElementProvider(
+            BatteryChargingElementProvider impl);
 
     @Binds
     abstract ThemeOverlayController bindThemeOverlayController(ThemeOverlayControllerGoogle impl);
+
+    @Binds
+    @IntoMap
+    @ClassKey(BootColorController.class)
+    abstract CoreStartable bindBootColorController(BootColorController impl);
+
+    @Binds
+    abstract ClockAssetManager bindClockAssetManager(GoogleClockAssetManager impl);
 
     @Provides
     @SysUISingleton

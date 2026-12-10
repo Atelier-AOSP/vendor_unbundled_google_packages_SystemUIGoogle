@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">یک‌بار خاموش شود</string>
     <string name="adaptive_charging_time_estimate">‫%1$s • شارژ تطبیقی • تا %2$s کامل می‌شود</string>
     <string name="assistant_scrim_label">درحال گوش دادن، برای لغو تک‌ضرب بزنید</string>
+    <string name="battery_charging_intro_dialog_cancel">نه متشکرم</string>
+    <string name="battery_charging_intro_dialog_confirm">روشن کردن</string>
+    <string name="battery_charging_intro_dialog_description">برای بهترین نتایج، از آداپتور ۳۰ وات یا بیشتر استفاده کنید. تلفن شما به‌طور خودکار هرگونه تغییر دما را مدیریت می‌کند و باتری را در محدوده عادی نگه می‌دارد.</string>
+    <string name="battery_charging_intro_dialog_header">«حالت شارژ حداکثری» موقتاً فعالیت پس‌زمینه مانند به‌روزرسانی برنامه‌ها را متوقف می‌کند تا شارژ سریع‌تر انجام شود. همچنان تماس، پیامک، و اعلان دریافت خواهید کرد.</string>
+    <string name="battery_charging_intro_dialog_learn_more">درباره «حالت شارژ حداکثری» بیشتر بدانید</string>
+    <string name="battery_charging_intro_dialog_title">"وقتی زمان کافی ندارید، سریع‌تر شارژ کنید
+"</string>
+    <string name="battery_charging_label">استفاده از «شارژ حداکثری»</string>
     <string name="battery_health_notify_learn_more">بیشتر بدانید</string>
     <string name="battery_management_action">دیدن تعداد چرخه</string>
     <string name="battery_replacement_early_notify_des">‏باتری شما به چرخه ۳۷۵ شارژ رسیده است. باتوجه‌به مشکل احتمالی گرم شدن بیش‌ازحد باتری، وقتی باتری شما به چرخه ۴۰۰ شارژ برسد، ظرفیت باتری و عملکرد شارژ کاهش می‌یابد و توصیه می‌شود آن را تعویض کنید. گزینه‌های پشتیبانی دردسترس‌اند. برای اطلاعات بیشتر به &lt;u>g.co/pixel/6abattery&lt;/u> مراجعه کنید.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">بیشتر بدانید</string>
     <string name="incompatible_charging_notify_title">لوازم شارژ را بررسی کنید</string>
+    <string name="keyguard_indication_charging_time_battery_charging">‏‫‎%2$s • «شارژ حداکثری» • تا %1$s کامل می‌شود</string>
     <string name="keyguard_indication_charging_time_charge_limit">‫%2$s • شارژ تا %1$s کامل می‌شود</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">‫%2$s • %1$s تا شارژ کامل مانده است</string>
     <string name="keyguard_indication_charging_time_dock_v2">‫%2$s • شارژ تا %1$s کامل می‌شود</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">‫%2$s • شارژ تا %1$s کامل می‌شود</string>
     <string name="keyguard_indication_charging_time_v2">‫%2$s • شارژ تا %1$s کامل می‌شود</string>
     <string name="keyguard_indication_charging_time_wireless_v2">‫%2$s • شارژ تا %1$s کامل می‌شود</string>
+    <string name="keyguard_plugged_in_battery_charging">‏‫‎%1$s • شارژ حداکثری</string>
     <string name="keyguard_plugged_in_charging_fast_v2">‫%s • درحال شارژ سریع</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">‫%s • درحال شارژ شدن</string>
     <string name="keyguard_plugged_in_dock_v2">‫%s • درحال شارژ شدن</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">دستیار سلامت باتری روشن است</string>
     <string name="pulsar_reminder_notification_text">«دستیار سلامت باتری» را روشن کنید تا در مدیریت عملکرد و سلامت بلندمدت باتری به شما کمک کند</string>
     <string name="pulsar_reminder_notification_title">«دستیار سلامت باتری» خاموش است</string>
-    <string name="qs_desktop_effects_background_full_blur_option">محو کردن کامل</string>
-    <string name="qs_desktop_effects_background_label">پس‌زمینه</string>
-    <string name="qs_desktop_effects_background_light_blur_option">محو کردن خفیف</string>
-    <string name="qs_desktop_effects_background_off_option">خاموش</string>
-    <string name="qs_desktop_effects_camera_framing_label">قاب‌بندی دوربین</string>
-    <string name="qs_desktop_effects_dialog_done_button">تمام</string>
-    <string name="qs_desktop_effects_dialog_title">جلوه‌های گپ تصویری</string>
-    <string name="qs_desktop_effects_face_retouch_label">رتوش چهره</string>
-    <string name="qs_desktop_effects_label">گپ تصویری</string>
-    <string name="qs_desktop_effects_portrait_relight_label">بهبود نورپردازی</string>
-    <string name="qs_desktop_effects_studio_mic_label">میکروفون استودیویی</string>
+    <string name="qs_battery_charging_tile_label">شارژ حداکثری</string>
+    <string name="qs_battery_charging_tile_state_unavailable">دردسترس نیست</string>
     <string name="reverse_charging_device_name_text">‏Pixel دیگر</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s درحال انتقال دادن شارژ است (%2$s)</string>
     <string name="reverse_charging_on_notification_title">«اشتراک باتری» روشن است</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">آیا افزایش حساسیت خاموش شود؟</string>
     <string name="screen_protector_v2_present_message">برای تجربه بهتر، حساسیت لمس هنگام استفاده از محافظ صفحه‌نمایش به‌طور خودکار بهینه می‌شود</string>
     <string name="screen_protector_v2_present_title">لمس تطبیقی روشن شود؟</string>
+    <string name="screenshot_remember_description">این را به یاد داشته باش</string>
+    <string name="screenshot_remember_failed">‏خطا در شروع Gemini</string>
+    <string name="screenshot_remember_label">به‌خاطر سپردن</string>
     <string name="screenshot_view_description">مشاهده نماگرفت</string>
     <string name="severe_battery_notification_switch_text">به «نهایت بهینه‌سازی باتری» می‌روید؟ \n\nبا این کار همه برنامه‌های غیرضروری و اعلان‌هایشان موقتاً متوقف خواهد شد.</string>
     <string name="severe_battery_notification_text">«نهایت بهینه‌سازی باتری» را روشن کنید. با این کار همه برنامه‌های غیرضروری موقتاً متوقف خواهند شد.</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">تلفنتان موقتاً در حالت کم‌مصرف است تا خنک شود. پس‌از خنک شدن، می‌توانید دوباره از آن استفاده کنید.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">خاموش کردن</string>
     <string name="shutdown_mode_screen_title">تلفن شما بیش‌از حد گرم شده است</string>
-    <string name="squeeze_invocation_prompt">برای صحبت کردن فشار دهید</string>
     <string name="stylus_charging_text_percentage">شارژ باتری قلم %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">برای بردن بیشترین بهره از قلم، بلوتوث را روشن کنید</string>
     <string name="stylus_turn_on_bluetooth_notification_title">قلم را متصل کنید</string>

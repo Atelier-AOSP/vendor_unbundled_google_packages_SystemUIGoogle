@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">တစ်ကြိမ်ပိတ်ရန်</string>
     <string name="adaptive_charging_time_estimate">%1$s • အလိုက်သင့်အားသွင်းခြင်း • %2$s တွင် အားပြည့်မည်</string>
     <string name="assistant_scrim_label">နားထောင်နေသည်၊ ပယ်ဖျက်ရန် တို့ပါ</string>
+    <string name="battery_charging_intro_dialog_cancel">မလိုပါ</string>
+    <string name="battery_charging_intro_dialog_confirm">ဖွင့်ရန်</string>
+    <string name="battery_charging_intro_dialog_description">အကောင်းဆုံးရလဒ်အတွက် 30W+ အားသွင်းကိရိယာ သုံးပါ။ သင့်ဖုန်းသည် အပူချိန်ပြောင်းလဲမှုများကို အလိုအလျောက် စီမံပြီး ဘက်ထရီကို ပုံမှန်အပူချိန်အတွင်း ထိန်းထားပါမည်။</string>
+    <string name="battery_charging_intro_dialog_header">‘အမြန်ဆုံးနှုန်းဖြင့် အားသွင်းစနစ်မုဒ်’ သည် အမြန်အားသွင်းခြင်းအတွက် အက်ပ်အပ်ဒိတ်များကဲ့သို့သော နောက်ခံလုပ်ဆောင်ချက်ကို ခဏရပ်သည်။ ဖုန်းခေါ်ဆိုမှု၊ စာတိုနှင့် အကြောင်းကြားချက်များကို ဆက်လက်ရရှိပါမည်။</string>
+    <string name="battery_charging_intro_dialog_learn_more">‘အမြန်ဆုံးနှုန်းဖြင့် အားသွင်းစနစ်မုဒ်’ အကြောင်း ပိုလေ့လာရန်</string>
+    <string name="battery_charging_intro_dialog_title">"အချိန်မလောက်သည့်အခါ
+ပိုမိုမြန်ဆန်စွာ အားသွင်းနိုင်သည်"</string>
+    <string name="battery_charging_label">အမြန်ဆုံးနှုန်းဖြင့် အားသွင်းစနစ် သုံးရန်</string>
     <string name="battery_health_notify_learn_more">ပိုလေ့လာရန်</string>
     <string name="battery_management_action">အားသွင်းအကြိမ်ရေ ကြည့်ရန်</string>
     <string name="battery_replacement_early_notify_des">သင်၏ဘက်ထရီသည် အားသွင်းခြင်းသံသရာ ၃၇၅ သို့ ရောက်နေပါပြီ။ ဖြစ်နိုင်ချေရှိသော ဘက်ထရီအပူလွန်ကဲမှုပြဿနာကြောင့် သင်၏ဘက်ထရီသည် အားသွင်းခြင်းသံသရာ ၄၀၀ သို့ ရောက်သောအခါ ဘက်ထရီသိုလှောင်နိုင်မှု ပမာဏနှင့် အားသွင်းနှုန်း လျော့ကျသွားမည်ဖြစ်ပြီး ဘက်ထရီလဲရန် အကြံပြုပါသည်။ ပံ့ပိုးကူညီမှုရွေးစရာများ ရနိုင်သည်။ နောက်ထပ်အချက်အလက်အတွက် &lt;u>g.co/pixel/6abattery&lt;/u> သို့ ဝင်ကြည့်ပါ။</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">ပိုလေ့လာရန်</string>
     <string name="incompatible_charging_notify_title">အားသွင်းပစ္စည်းကို စစ်ခြင်း</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • အမြန်ဆုံးနှုန်းဖြင့် အားသွင်းနေသည် • %1$s တွင် အားပြည့်မည်</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • %1$s တွင် အားသွင်းမှုပြီးမည်</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • %1$s တွင် အားသွင်းမှုပြီးမည်</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • %1$s တွင် အားပြည့်မည်</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • %1$s တွင် အားပြည့်မည်</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • %1$s တွင် အားပြည့်မည်</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • %1$s တွင် အားပြည့်မည်</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s - အမြန်ဆုံးနှုန်းဖြင့် အားသွင်းနေသည်</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • အမြန်အားသွင်းခြင်း</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • အားသွင်းနေသည်</string>
     <string name="keyguard_plugged_in_dock_v2">%s • အားသွင်းနေသည်</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">ဘက်ထရီအခြေအနေ အထောက်အကူ ဖွင့်ထားသည်</string>
     <string name="pulsar_reminder_notification_text">သင့်ဘက်ထရီ၏ ရေရှည်ခံမှုနှင့် စွမ်းဆောင်ရည်တို့ကို ကူညီစီမံရန်အတွက် ဘက်ထရီအခြေအနေ အထောက်အကူ ဖွင့်ပါ</string>
     <string name="pulsar_reminder_notification_title">ဘက်ထရီအခြေအနေ အထောက်အကူ ပိတ်ထားသည်</string>
-    <string name="qs_desktop_effects_background_full_blur_option">အပြည့် မှုန်ဝါးခြင်း</string>
-    <string name="qs_desktop_effects_background_label">နောက်ခံ</string>
-    <string name="qs_desktop_effects_background_light_blur_option">အနည်းငယ် မှုန်ဝါးခြင်း</string>
-    <string name="qs_desktop_effects_background_off_option">ပိတ်</string>
-    <string name="qs_desktop_effects_camera_framing_label">ကင်မရာ ဘောင်သွင်းချိန်ညှိခြင်း</string>
-    <string name="qs_desktop_effects_dialog_done_button">ပြီးပြီ</string>
-    <string name="qs_desktop_effects_dialog_title">ဗီဒီယိုချတ် အထူးပြုလုပ်ချက်များ</string>
-    <string name="qs_desktop_effects_face_retouch_label">အလှပုံ ခြယ်မှုန်းမှု</string>
-    <string name="qs_desktop_effects_label">ဗီဒီယိုချတ်</string>
-    <string name="qs_desktop_effects_portrait_relight_label">မီးရောင်မွမ်းမံခြင်း</string>
-    <string name="qs_desktop_effects_studio_mic_label">စတူဒီယိုပုံစံ မိုက်</string>
+    <string name="qs_battery_charging_tile_label">အမြန်ဆုံးနှုန်းဖြင့် အားသွင်းစနစ်</string>
+    <string name="qs_battery_charging_tile_state_unavailable">မရနိုင်ပါ</string>
     <string name="reverse_charging_device_name_text">အခြား Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s က အားသွင်းပေးနေသည် (%2$s)</string>
     <string name="reverse_charging_on_notification_title">"'ဘက်ထရီမျှဝေခြင်း' ကို ဖွင့်ထားသည်"</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">တိုးမြှင့်ထားသော အာရုံခံနိုင်စွမ်းကို ပိတ်မလား။</string>
     <string name="screen_protector_v2_present_message">ပိုကောင်းသော အသုံးပြုမှုအတွက် ဖန်သားပြင်အကာအကွယ်သုံးနေချိန်တွင် ထိတွေ့မှု အာရုံခံနိုင်စွမ်းကို အလိုအလျောက် အကောင်းဆုံးချိန်ညှိသည်</string>
     <string name="screen_protector_v2_present_title">တို့ထိမှု အလိုက်သင့်ပြုပြင်ခြင်းကို ဖွင့်မလား။</string>
+    <string name="screenshot_remember_description">၎င်းကိုမှတ်ထားရန်</string>
+    <string name="screenshot_remember_failed">Gemini စတင်ရာတွင် အမှားရှိနေသည်</string>
+    <string name="screenshot_remember_label">မှတ်ထားရန်</string>
     <string name="screenshot_view_description">ဖန်သားပြင်ဓာတ်ပုံကို ကြည့်နိုင်သည်</string>
     <string name="severe_battery_notification_switch_text">‘လွန်ကဲ ဘက်ထရီအားထိန်း’ သို့ ပြောင်းမလား။ \n\n၎င်းသည် မရှိမဖြစ်မဟုတ်သည့် အက်ပ်အားလုံးနှင့် ၎င်းတို့၏အကြောင်းကြားချက်များကို ခဏရပ်ပါမည်</string>
     <string name="severe_battery_notification_text">‘လွန်ကဲ ဘက်ထရီအားထိန်း’ ဖွင့်ပါ။ ၎င်းသည် မရှိမဖြစ်မဟုတ်သော အက်ပ်အားလုံးကို ခဏရပ်ပါမည်</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">သင့်ဖုန်းသည် အအေးခံရန် စွမ်းအားနိမ့်မုဒ်တွင် ယာယီရှိနေသည်။ ပိုအေးသွားသောအခါ ၎င်းကို ထပ်သုံးရန် အသင့်ဖြစ်ပါမည်။</string>
     <string name="shutdown_mode_screen_shutdown_button_text">ပါဝါပိတ်ရန်</string>
     <string name="shutdown_mode_screen_title">သင့်ဖုန်းသည် ပူလွန်းသည်</string>
-    <string name="squeeze_invocation_prompt">စကားပြောရန် ဖျစ်ညှစ်ပါ</string>
     <string name="stylus_charging_text_percentage">စတိုင်လပ်စ် ဘက်ထရီ %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">သင့်စတိုင်လပ်စ်ကို အကောင်းဆုံး အသုံးချရန် ဘလူးတုသ် ဖွင့်ပါ</string>
     <string name="stylus_turn_on_bluetooth_notification_title">သင့်စတိုင်လပ်စ်ကို ချိတ်ဆက်ပါ</string>

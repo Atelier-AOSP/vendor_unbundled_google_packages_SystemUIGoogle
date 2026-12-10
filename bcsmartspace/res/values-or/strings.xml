@@ -3,6 +3,8 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <string name="accessibility_next_page">ପରବର୍ତ୍ତୀ ପୃଷ୍ଠା</string>
+    <string name="accessibility_prev_page">ପୂର୍ବବର୍ତ୍ତୀ ପୃଷ୍ଠା</string>
     <string name="accessibility_smartspace_page">%2$d ମଧ୍ୟରୁ %1$d ପୃଷ୍ଠା</string>
     <string name="generic_smartspace_concatenated_desc">%1$s, %2$s</string>
     <string name="smartspace_content_desc">ଏକ ନଜରରେ</string>

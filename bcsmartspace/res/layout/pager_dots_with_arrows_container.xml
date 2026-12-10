@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_gravity="center_horizontal"
+    android:orientation="horizontal"
+    android:id="@+id/pager_dots_with_arrows_container"
+    android:background="@drawable/smartspace_pagination_pill_background"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <com.google.android.systemui.smartspace.PaginationArrow
+        android:layout_gravity="center_vertical"
+        android:id="@+id/left_arrow"
+        android:background="@drawable/pagination_arrow_background"
+        android:visibility="gone"
+        android:layout_width="@dimen/smartspace_pagination_arrow_touch_size"
+        android:layout_height="@dimen/smartspace_pagination_arrow_touch_size"
+        android:src="@drawable/ic_chevron_start_rounded"
+        android:scaleType="center"
+        android:contentDescription="@string/accessibility_prev_page"
+        android:layout_marginStart="@dimen/smartspace_pagination_arrow_margin_edge"
+        android:layout_marginEnd="@dimen/smartspace_pagination_arrow_margin_dots"/>
+    <com.google.android.systemui.smartspace.PagerDots
+        android:layout_gravity="center_vertical"
+        android:id="@+id/pager_dots"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <com.google.android.systemui.smartspace.PaginationArrow
+        android:layout_gravity="center_vertical"
+        android:id="@+id/right_arrow"
+        android:background="@drawable/pagination_arrow_background"
+        android:visibility="gone"
+        android:layout_width="@dimen/smartspace_pagination_arrow_touch_size"
+        android:layout_height="@dimen/smartspace_pagination_arrow_touch_size"
+        android:src="@drawable/ic_chevron_end_rounded"
+        android:scaleType="center"
+        android:contentDescription="@string/accessibility_next_page"
+        android:layout_marginStart="@dimen/smartspace_pagination_arrow_margin_dots"
+        android:layout_marginEnd="@dimen/smartspace_pagination_arrow_margin_edge"/>
+</LinearLayout>

@@ -4,17 +4,14 @@
 
 package com.google.android.systemui.assist
 
-import android.Manifest
-import android.content.BroadcastReceiver
 import android.content.Context
-import android.content.Intent
-import android.content.IntentFilter
 import android.database.ContentObserver
 import android.net.Uri
 import android.os.Handler
 import android.os.UserHandle
 import android.provider.Settings
 import android.util.Log
+import androidx.annotation.VisibleForTesting
 import com.android.internal.app.AssistUtils
 import com.android.systemui.dagger.SysUISingleton
 import com.android.systemui.dagger.qualifiers.Background
@@ -22,10 +19,7 @@ import com.android.systemui.dagger.qualifiers.Main
 import java.util.concurrent.Executor
 import javax.inject.Inject
 
-/**
- * Tracks whether the Google app reports Assistant as eligible and enabled for the current user, and
- * whether long press home invokes it.
- */
+/** Tracks whether the Google app is the current user's assistant and long press home invokes it. */
 @SysUISingleton
 class OpaEnabledReceiver
 @Inject
@@ -33,101 +27,54 @@ constructor(
     private val context: Context,
     @Main private val fgExecutor: Executor,
     @Background private val bgExecutor: Executor,
-    @Background private val bgHandler: Handler,
     private val opaEnabledSettings: OpaEnabledSettings,
 ) {
     private val contentResolver = context.contentResolver
-    private val listeners = mutableListOf<OpaEnabledListener>()
-    private var isOpaEligible = false
+    private val listeners = mutableListOf<OpaEnabledDispatcher>()
     private var isAgsaAssistant = false
-    private var isOpaEnabled = false
     private var isLongPressHomeEnabled = false
 
     /** Invocation types the launcher overrides, set by [AssistManagerGoogle]. */
     var assistOverrideInvocationTypes: IntArray? = null
 
-    private val contentObserver =
+    @VisibleForTesting
+    val contentObserver: ContentObserver =
         object : ContentObserver(Handler(context.mainLooper)) {
             override fun onChange(selfChange: Boolean, uri: Uri?) {
-                updateOpaEnabledState(true, null)
-            }
-        }
-
-    private val broadcastReceiver =
-        object : BroadcastReceiver() {
-            override fun onReceive(context: Context, intent: Intent) {
-                // Stock reads the action per branch and calls equals() on it, so null throws.
-                when {
-                    intent.action!! == ACTION_OPA_ENABLED ->
-                        opaEnabledSettings.setOpaEligible(
-                            intent.getBooleanExtra(EXTRA_OPA_ENABLED, false)
-                        )
-                    intent.action!! == ACTION_OPA_USER_ENABLED ->
-                        opaEnabledSettings.setOpaEnabled(
-                            intent.getBooleanExtra(EXTRA_OPA_USER_ENABLED, false)
-                        )
-                }
-                updateOpaEnabledState(true, goAsync())
+                updateOpaEnabledState(true)
             }
         }
 
     init {
-        updateOpaEnabledState(false, null)
+        updateOpaEnabledState(false)
         registerContentObserver()
-        registerEnabledReceiver(UserHandle.USER_CURRENT)
     }
 
-    /** Re-registers the observers for [userId]; called by [AssistManagerGoogle]. */
-    fun onUserSwitching(userId: Int) {
-        updateOpaEnabledState(true, null)
+    /** Re-registers the observer for the new user; called by [AssistManagerGoogle]. */
+    fun onUserSwitching() {
+        updateOpaEnabledState(true)
         contentResolver.unregisterContentObserver(contentObserver)
         registerContentObserver()
-        context.unregisterReceiver(broadcastReceiver)
-        registerEnabledReceiver(userId)
     }
 
-    fun addOpaEnabledListener(listener: OpaEnabledListener) {
+    fun addOpaEnabledListener(listener: OpaEnabledDispatcher) {
         listeners.add(listener)
-        listener.onOpaEnabledReceived(
-            context,
-            isOpaEligible,
-            isAgsaAssistant,
-            isOpaEnabled,
-            isLongPressHomeEnabled,
-        )
+        listener.onOpaEnabledReceived(context, isAgsaAssistant, isLongPressHomeEnabled)
     }
 
     fun dispatchOpaEnabledState() {
-        Log.i(
-            TAG,
-            "Dispatching OPA eligble = $isOpaEligible; AGSA = $isAgsaAssistant; " +
-                "OPA enabled = $isOpaEnabled",
-        )
+        Log.i(TAG, "Dispatching AGSA = $isAgsaAssistant")
         listeners.forEach {
-            it.onOpaEnabledReceived(
-                context,
-                isOpaEligible,
-                isAgsaAssistant,
-                isOpaEnabled,
-                isLongPressHomeEnabled,
-            )
+            it.onOpaEnabledReceived(context, isAgsaAssistant, isLongPressHomeEnabled)
         }
     }
 
-    private fun updateOpaEnabledState(
-        dispatch: Boolean,
-        pendingResult: BroadcastReceiver.PendingResult?,
-    ) {
+    private fun updateOpaEnabledState(dispatch: Boolean) {
         bgExecutor.execute {
-            isOpaEligible = opaEnabledSettings.isOpaEligible()
             isAgsaAssistant = opaEnabledSettings.isAgsaAssistant()
-            isOpaEnabled = opaEnabledSettings.isOpaEnabled()
             isLongPressHomeEnabled = readLongPressHomeEnabled()
             if (dispatch) {
                 fgExecutor.execute { dispatchOpaEnabledState() }
-            }
-            if (pendingResult != null) {
-                fgExecutor.execute { pendingResult.finish() }
             }
         }
     }
@@ -161,32 +108,8 @@ constructor(
         }
     }
 
-    private fun registerEnabledReceiver(userId: Int) {
-        val user = UserHandle(userId)
-        context.registerReceiverAsUser(
-            broadcastReceiver,
-            user,
-            IntentFilter(ACTION_OPA_ENABLED),
-            Manifest.permission.CAPTURE_AUDIO_HOTWORD,
-            bgHandler,
-            Context.RECEIVER_EXPORTED,
-        )
-        context.registerReceiverAsUser(
-            broadcastReceiver,
-            user,
-            IntentFilter(ACTION_OPA_USER_ENABLED),
-            Manifest.permission.CAPTURE_AUDIO_HOTWORD,
-            bgHandler,
-            Context.RECEIVER_EXPORTED,
-        )
-    }
-
     private companion object {
         const val TAG = "OpaEnabledReceiver"
-        const val ACTION_OPA_ENABLED = "com.google.android.systemui.OPA_ENABLED"
-        const val ACTION_OPA_USER_ENABLED = "com.google.android.systemui.OPA_USER_ENABLED"
-        const val EXTRA_OPA_ENABLED = "OPA_ENABLED"
-        const val EXTRA_OPA_USER_ENABLED = "OPA_USER_ENABLED"
         val OBSERVED_SETTINGS =
             arrayOf(
                 Settings.Secure.ASSISTANT,

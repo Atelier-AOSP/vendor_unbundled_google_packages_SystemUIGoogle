@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Tắt một lần</string>
     <string name="adaptive_charging_time_estimate">%1$s • Đang sạc thích ứng • Đến %2$s pin sẽ đầy</string>
     <string name="assistant_scrim_label">Đang nghe, nhấn để hủy</string>
+    <string name="battery_charging_intro_dialog_cancel">Không, cảm ơn</string>
+    <string name="battery_charging_intro_dialog_confirm">Bật</string>
+    <string name="battery_charging_intro_dialog_description">Để có kết quả tốt nhất, hãy dùng bộ sạc 30 W trở lên. Điện thoại của bạn sẽ tự động quản lý mọi thay đổi về nhiệt độ và giữ pin ở mức nhiệt độ bình thường.</string>
+    <string name="battery_charging_intro_dialog_header">Chế độ sạc siêu tốc sẽ tạm dừng hoạt động ở chế độ nền (chẳng hạn như cập nhật ứng dụng) để sạc nhanh hơn. Bạn vẫn sẽ nhận được cuộc gọi, tin nhắn văn bản và thông báo.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Tìm hiểu thêm về Chế độ sạc siêu tốc</string>
+    <string name="battery_charging_intro_dialog_title">"Sạc nhanh hơn
+khi bạn không có nhiều thời gian"</string>
+    <string name="battery_charging_label">Dùng tính năng Sạc siêu tốc</string>
     <string name="battery_health_notify_learn_more">Tìm hiểu thêm</string>
     <string name="battery_management_action">Xem số chu kỳ</string>
     <string name="battery_replacement_early_notify_des">Pin của bạn đã đạt đến 375 chu kỳ sạc. Khi pin này đạt đến 400 chu kỳ sạc, dung lượng pin và hiệu suất sạc sẽ giảm do pin có thể bị quá nóng. Bạn nên thay pin. Hãy truy cập vào &lt;u>g.co/pixel/6abattery&lt;/u> để biết thêm thông tin về các phương thức hỗ trợ.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Tìm hiểu thêm</string>
     <string name="incompatible_charging_notify_title">Hãy kiểm tra phụ kiện dùng để sạc</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Đang sạc siêu tốc • Đến %1$s pin sẽ đầy</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Đến %1$s sẽ sạc xong</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Sạc xong sau %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Đến %1$s pin sẽ đầy</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Đến %1$s pin sẽ đầy</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Đến %1$s pin sẽ đầy</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Đến %1$s pin sẽ đầy</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Đang sạc siêu tốc</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Đang sạc nhanh</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Đang sạc</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Đang sạc</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">Tính năng hỗ trợ tình trạng pin đang bật</string>
     <string name="pulsar_reminder_notification_text">Bật tính năng hỗ trợ tình trạng pin để giúp quản lý tình trạng và hiệu suất của pin trong thời gian dài</string>
     <string name="pulsar_reminder_notification_title">Tính năng hỗ trợ tình trạng pin đang tắt</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Mờ hoàn toàn</string>
-    <string name="qs_desktop_effects_background_label">Nền</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Mờ nhẹ</string>
-    <string name="qs_desktop_effects_background_off_option">Đang tắt</string>
-    <string name="qs_desktop_effects_camera_framing_label">Lấy khung hình camera</string>
-    <string name="qs_desktop_effects_dialog_done_button">Xong</string>
-    <string name="qs_desktop_effects_dialog_title">Hiệu ứng trò chuyện video</string>
-    <string name="qs_desktop_effects_face_retouch_label">Chỉnh sửa chân dung</string>
-    <string name="qs_desktop_effects_label">Trò chuyện video</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Cải thiện ánh sáng</string>
-    <string name="qs_desktop_effects_studio_mic_label">Micrô kiểu phòng thu</string>
+    <string name="qs_battery_charging_tile_label">Sạc siêu tốc</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Không có</string>
     <string name="reverse_charging_device_name_text">Thiết bị Pixel phía bên kia</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s đang chia sẻ pin (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Tính năng Chia sẻ pin đang bật</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">Tắt tính năng tăng độ nhạy?</string>
     <string name="screen_protector_v2_present_message">Tự động tối ưu hoá chế độ độ nhạy cảm ứng khi dùng miếng bảo vệ màn hình để có trải nghiệm tốt hơn</string>
     <string name="screen_protector_v2_present_title">Bật tính năng cảm ứng thích ứng?</string>
+    <string name="screenshot_remember_description">Lưu thông tin này</string>
+    <string name="screenshot_remember_failed">Đã xảy ra lỗi khi khởi động Gemini</string>
+    <string name="screenshot_remember_label">Ghi nhớ</string>
     <string name="screenshot_view_description">Xem ảnh chụp màn hình</string>
     <string name="severe_battery_notification_switch_text">Chuyển sang Trình siêu tiết kiệm pin? \n\nTính năng này sẽ tạm dừng mọi ứng dụng không thiết yếu cùng các thông báo tương ứng</string>
     <string name="severe_battery_notification_text">Hãy bật Trình siêu tiết kiệm pin. Tính năng này sẽ tạm dừng mọi ứng dụng không thiết yếu</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">Điện thoại của bạn tạm thời ở chế độ tiết kiệm pin để nguội bớt. Bạn sẽ có thể dùng lại điện thoại sau khi điện thoại đã nguội bớt.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Tắt nguồn</string>
     <string name="shutdown_mode_screen_title">Điện thoại của bạn quá nóng</string>
-    <string name="squeeze_invocation_prompt">Bóp vào hai cạnh để trò chuyện</string>
     <string name="stylus_charging_text_percentage">Mức pin bút cảm ứng %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Để tận dụng bút cảm ứng, hãy bật Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Hãy kết nối bút cảm ứng của bạn</string>

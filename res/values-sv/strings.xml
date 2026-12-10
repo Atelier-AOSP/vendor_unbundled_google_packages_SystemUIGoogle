@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Stäng av en gång</string>
     <string name="adaptive_charging_time_estimate">%1$s • Smart laddning • Fulladdat kl. %2$s</string>
     <string name="assistant_scrim_label">Lyssnar, tryck för att avbryta</string>
+    <string name="battery_charging_intro_dialog_cancel">Nej tack</string>
+    <string name="battery_charging_intro_dialog_confirm">Aktivera</string>
+    <string name="battery_charging_intro_dialog_description">Du får bäst resultat om du använder en adapter på minst 30 W. Telefonen hanterar automatiskt eventuella temperaturförändringar och håller batteriet inom normalt intervall.</string>
+    <string name="battery_charging_intro_dialog_header">Läget för extrem laddning pausar tillfälligt bakgrundsaktivitet som appuppdateringar för snabbare laddning. Du får fortfarande samtal, sms och aviseringar.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Läs mer om läget för extrem laddning</string>
+    <string name="battery_charging_intro_dialog_title">"Ladda snabbare
+när du har bråttom"</string>
+    <string name="battery_charging_label">Använd extrem laddning</string>
     <string name="battery_health_notify_learn_more">Läs mer</string>
     <string name="battery_management_action">Se antal cykler</string>
     <string name="battery_replacement_early_notify_des">Batteriet har nått 375 laddningscykler. På grund av ett potentiellt problem med överhettning av batteriet minskar batterikapaciteten och laddningsprestandan när batteriet når 400 laddningscykler. Vi rekommenderar att du byter ut batteriet. Läs mer om tillgängliga supportalternativ på &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Läs mer</string>
     <string name="incompatible_charging_notify_title">Kontrollera laddningstillbehöret</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Extrem laddning • Fulladdat kl. %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Har laddats klart kl. %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Laddas klart om %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Fulladdat kl. %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Fulladdat kl. %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Fulladdat kl. %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Fulladdat kl. %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Extrem laddning</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Snabbladdning</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Laddas</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Laddas</string>
@@ -82,17 +92,8 @@ Telefonen kan bli för varm om du
     <string name="pulsar_enabled_notification_title">Hjälp med batterihälsan har aktiverats</string>
     <string name="pulsar_reminder_notification_text">Aktivera hjälp med batterihälsa för att hantera batteriets hälsa och prestanda på lång sikt</string>
     <string name="pulsar_reminder_notification_title">Hjälp med batterihälsa är inaktiverat</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Full oskärpa</string>
-    <string name="qs_desktop_effects_background_label">Bakgrund</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Lätt oskärpa</string>
-    <string name="qs_desktop_effects_background_off_option">Av</string>
-    <string name="qs_desktop_effects_camera_framing_label">Inramning</string>
-    <string name="qs_desktop_effects_dialog_done_button">Klar</string>
-    <string name="qs_desktop_effects_dialog_title">Effekter för videochatt</string>
-    <string name="qs_desktop_effects_face_retouch_label">Förbättra porträtt</string>
-    <string name="qs_desktop_effects_label">Videochatt</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Bättre ljus</string>
-    <string name="qs_desktop_effects_studio_mic_label">Studiomikrofon</string>
+    <string name="qs_battery_charging_tile_label">Extrem laddning</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Inte tillgängligt</string>
     <string name="reverse_charging_device_name_text">En annan Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s används för att ladda (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Batteridelning är på</string>
@@ -114,6 +115,9 @@ Telefonen kan bli för varm om du
     <string name="screen_protector_v2_absent_title">Vill du inaktivera ökad känslighet?</string>
     <string name="screen_protector_v2_present_message">Optimera tryckkänsligheten automatiskt när du använder skärmskydd för att förbättra upplevelsen</string>
     <string name="screen_protector_v2_present_title">Vill du aktivera smart tryck?</string>
+    <string name="screenshot_remember_description">Kom ihåg detta</string>
+    <string name="screenshot_remember_failed">Det gick inte att starta Gemini</string>
+    <string name="screenshot_remember_label">Kom ihåg</string>
     <string name="screenshot_view_description">Visa skärmbild</string>
     <string name="severe_battery_notification_switch_text">Vill du byta till effektivare batterisparläge? \n\nDetta pausar alla appar som inte är viktiga och deras aviseringar</string>
     <string name="severe_battery_notification_text">Aktivera det effektivare batterisparläget. Detta pausar alla appar som inte är viktiga</string>
@@ -126,7 +130,6 @@ Telefonen kan bli för varm om du
     <string name="shutdown_mode_screen_description">Telefonen är tillfälligt i energisparläge för att svalna. Den kan användas igen när den har svalnat.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Stäng av</string>
     <string name="shutdown_mode_screen_title">Telefonen är för varm</string>
-    <string name="squeeze_invocation_prompt">Kläm och prata</string>
     <string name="stylus_charging_text_percentage">E-pennans batteri: %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Få ut så mycket som möjligt av e-pennan genom att aktivera Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Anslut e-pennan</string>

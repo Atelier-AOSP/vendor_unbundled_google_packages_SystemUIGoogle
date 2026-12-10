@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Išjungti kartą</string>
     <string name="adaptive_charging_time_estimate">%1$s • Prisitaikantis įkrovimas • Visiškai įkrauta bus %2$s</string>
     <string name="assistant_scrim_label">Klausoma; palieskite, kad atšauktumėte</string>
+    <string name="battery_charging_intro_dialog_cancel">Ne, ačiū</string>
+    <string name="battery_charging_intro_dialog_confirm">Įjungti</string>
+    <string name="battery_charging_intro_dialog_description">Kad pasiektumėte geriausių rezultatų, naudokite 30 W ar didesnės galios adapterį. Telefonas automatiškai valdys bet kokius temperatūros pokyčius ir palaikys akumuliatoriaus temperatūrą normaliame diapazone.</string>
+    <string name="battery_charging_intro_dialog_header">Itin spartaus įkrovimo režimu laikinai pristabdoma veikla fone, pvz., programų naujiniai, kad būtų greičiau įkraunama. Vis tiek gausite skambučius, teksto ir kitus pranešimus.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Sužinokite daugiau apie itin spartaus įkrovimo režimą</string>
+    <string name="battery_charging_intro_dialog_title">"Greičiau įkraukite
+, kai trūksta laiko"</string>
+    <string name="battery_charging_label">Naudoti itin spartų įkrovimą</string>
     <string name="battery_health_notify_learn_more">Sužinokite daugiau</string>
     <string name="battery_management_action">Žr. ciklų skaičių</string>
     <string name="battery_replacement_early_notify_des">Akumuliatoriaus įkrovimo ciklų skaičius – 375. Dėl galimo akumuliatoriaus perkaitinimo, kai akumuliatorius pasiekia 400 įkrovimo ciklų, akumuliatoriaus talpa ir įkrovimo našumas sumažės, todėl rekomenduojama pakeisti akumuliatorių. Yra palaikymo parinkčių. Jei reikia daugiau informacijos, apsilankykite adresu &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Sužinokite daugiau</string>
     <string name="incompatible_charging_notify_title">Įkrovimo priedo patikra</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Itin spartus įkrovimas • Bus visiškai įkrauta %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Įkrovimas bus baigtas %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Įkrovimas bus baigtas po %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Bus visiškai įkrauta %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Bus visiškai įkrauta %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Bus visiškai įkrauta %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Bus visiškai įkrauta %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Itin spartus įkrovimas</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Spartusis įkrovimas</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Įkraunama</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Įkraunama</string>
@@ -82,17 +92,8 @@ Telefonas gali per daug įkaisti, kai:
     <string name="pulsar_enabled_notification_title">Pagalba dėl akumuliatoriaus būsenos įjungta</string>
     <string name="pulsar_reminder_notification_text">Įjunkite pagalbą dėl akumuliatoriaus būsenos, kad galėtumėte tvarkyti ilgalaikę akumuliatoriaus būseną ir našumą</string>
     <string name="pulsar_reminder_notification_title">Pagalba dėl akumuliatoriaus būsenos išjungta</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Visiškas suliejimas</string>
-    <string name="qs_desktop_effects_background_label">Fonas</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Nežymus suliejimas</string>
-    <string name="qs_desktop_effects_background_off_option">Išjungti</string>
-    <string name="qs_desktop_effects_camera_framing_label">Vaizdo kameros kadravimas</string>
-    <string name="qs_desktop_effects_dialog_done_button">Atlikta</string>
-    <string name="qs_desktop_effects_dialog_title">Vaizdo pokalbio efektai</string>
-    <string name="qs_desktop_effects_face_retouch_label">Portreto retušavimas</string>
-    <string name="qs_desktop_effects_label">Vaizdo pokalbis</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Apšvietimo tobulinimas</string>
-    <string name="qs_desktop_effects_studio_mic_label">Studijos stiliaus mikrofonas</string>
+    <string name="qs_battery_charging_tile_label">Itin spartus įkrovimas</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Nepasiekiama</string>
     <string name="reverse_charging_device_name_text">Kitas „Pixel“</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s įkrauna (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Akumuliatoriaus bendrinimo funkcija įjungta</string>
@@ -114,6 +115,9 @@ Telefonas gali per daug įkaisti, kai:
     <string name="screen_protector_v2_absent_title">Išjungti padidintą jautrumą?</string>
     <string name="screen_protector_v2_present_message">Automatiškai optimizuokite lietimo jautrumą, kai naudojate apsauginį ekrano stiklą, kad būtų užtikrinta geresnė patirtis</string>
     <string name="screen_protector_v2_present_title">Įjungti adaptyvųjį lietimą?</string>
+    <string name="screenshot_remember_description">Prisiminkite tai</string>
+    <string name="screenshot_remember_failed">Paleidžiant „Gemini“ įvyko klaida</string>
+    <string name="screenshot_remember_label">Įsiminti</string>
     <string name="screenshot_view_description">Žr. ekrano kopiją</string>
     <string name="severe_battery_notification_switch_text">Perjungti į akumuliatoriaus energijos taupymą didžiausiu režimu? \n\nBus pristabdytos visos nebūtinosios programos ir jų pranešimai.</string>
     <string name="severe_battery_notification_text">Įjunkite akumuliatoriaus energijos taupymą didžiausiu režimu. Bus pristabdytos visos nebūtinosios programos</string>
@@ -126,7 +130,6 @@ Telefonas gali per daug įkaisti, kai:
     <string name="shutdown_mode_screen_description">Telefonas laikinai veikia mažiau energijos eikvojančiu režimu, kad atvėstų. Jis bus paruoštas naudoti, kai šiek tiek atvės.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Išjungti maitinimą</string>
     <string name="shutdown_mode_screen_title">Telefonas per daug įkaitęs</string>
-    <string name="squeeze_invocation_prompt">Suspauskite, jei norite kalbėti</string>
     <string name="stylus_charging_text_percentage">Liko rašiklio akumuliatoriaus energijos: %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Kad galėtumėte išnaudoti visas rašiklio galimybes, įjunkite „Bluetooth“</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Rašiklio prijungimas</string>

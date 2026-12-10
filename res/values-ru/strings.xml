@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Отключить один раз</string>
     <string name="adaptive_charging_time_estimate">%1$s • Адаптивная зарядка • Завершится к %2$s</string>
     <string name="assistant_scrim_label">Идет прослушивание. Нажмите, чтобы отменить.</string>
+    <string name="battery_charging_intro_dialog_cancel">Нет, спасибо</string>
+    <string name="battery_charging_intro_dialog_confirm">Включить</string>
+    <string name="battery_charging_intro_dialog_description">Рекомендуем использовать адаптер мощностью не менее 30 Вт. Телефон будет автоматически отслеживать температуру батареи и поддерживать ее в пределах нормы.</string>
+    <string name="battery_charging_intro_dialog_header">Режим экстремальной зарядки временно приостанавливает фоновые процессы, например обновление приложений, чтобы устройство зарядилось быстрее. Вы по-прежнему сможете принимать звонки, получать текстовые сообщения и уведомления.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Подробнее о режиме экстремальной зарядки…</string>
+    <string name="battery_charging_intro_dialog_title">"Используйте ускоренную зарядку,
+когда у вас мало времени"</string>
+    <string name="battery_charging_label">Использовать экстремальную зарядку</string>
     <string name="battery_health_notify_learn_more">Подробнее</string>
     <string name="battery_management_action">Посмотреть число циклов</string>
     <string name="battery_replacement_early_notify_des">Батарея прошла 375 циклов зарядки. Когда число циклов достигнет 400, она может начать перегреваться, поэтому ее емкость и эффективность зарядки будут снижены. Рекомендуем заменить батарею. Чтобы узнать больше, перейдите по ссылке &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Подробнее</string>
     <string name="incompatible_charging_notify_title">Проверьте зарядное устройство</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Экстремальная зарядка • Завершится к %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Зарядка завершится к %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Зарядится через %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Полностью зарядится к %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Полностью зарядится к %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Полностью зарядится к %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Полностью зарядится к %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Экстремальная зарядка</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Быстрая зарядка</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Заряжается</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Заряжается</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">Контроль состояния батареи включен</string>
     <string name="pulsar_reminder_notification_text">Включите эту функцию, чтобы дольше поддерживать батарею устройства в рабочем состоянии.</string>
     <string name="pulsar_reminder_notification_title">Контроль состояния батареи отключен</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Полное размытие</string>
-    <string name="qs_desktop_effects_background_label">Фон</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Слабое размытие</string>
-    <string name="qs_desktop_effects_background_off_option">Без размытия</string>
-    <string name="qs_desktop_effects_camera_framing_label">Кадрирование</string>
-    <string name="qs_desktop_effects_dialog_done_button">Готово</string>
-    <string name="qs_desktop_effects_dialog_title">Визуальные эффекты</string>
-    <string name="qs_desktop_effects_face_retouch_label">Ретушь лица</string>
-    <string name="qs_desktop_effects_label">Видеочат</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Улучшение освещенности</string>
-    <string name="qs_desktop_effects_studio_mic_label">Студийный микрофон</string>
+    <string name="qs_battery_charging_tile_label">Экстремальная зарядка</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Недоступно</string>
     <string name="reverse_charging_device_name_text">Другое устройство Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s передает заряд батареи (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Передача заряда батареи включена</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">Отключить повышенную чувствительность?</string>
     <string name="screen_protector_v2_present_message">Это позволит автоматически оптимизировать чувствительность экрана, если вы используете защитную пленку или стекло.</string>
     <string name="screen_protector_v2_present_title">Включить адаптивную чувствительность?</string>
+    <string name="screenshot_remember_description">Запомнить</string>
+    <string name="screenshot_remember_failed">Ошибка при запуске Gemini.</string>
+    <string name="screenshot_remember_label">Запомнить</string>
     <string name="screenshot_view_description">Посмотреть скриншот</string>
     <string name="severe_battery_notification_switch_text">Включить режим экстренного энергосбережения? \n\nВсе второстепенные приложения и их уведомления будут приостановлены.</string>
     <string name="severe_battery_notification_text">Включите режим экстренного энергосбережения. Все второстепенные приложения будут приостановлены.</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">Телефон временно переведен в режим энергосбережения. Когда устройство охладится, этот режим будет отключен.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Выключить</string>
     <string name="shutdown_mode_screen_title">Телефон слишком нагрелся</string>
-    <string name="squeeze_invocation_prompt">Сожмите телефон, чтобы запустить Ассистента</string>
     <string name="stylus_charging_text_percentage">Батарея стилуса: %s.</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Чтобы использовать все возможности стилуса, включите Bluetooth.</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Подключите стилус</string>

@@ -50,7 +50,6 @@ import com.android.systemui.dock.DockManager;
 import com.android.systemui.keyguard.KeyguardIndication;
 import com.android.systemui.keyguard.KeyguardIndicationRotateTextViewController;
 import com.android.systemui.keyguard.ScreenLifecycle;
-import com.android.systemui.keyguard.domain.interactor.KeyguardInteractor;
 import com.android.systemui.keyguard.util.IndicationHelper;
 import com.android.systemui.plugins.FalsingManager;
 import com.android.systemui.plugins.statusbar.StatusBarStateController;
@@ -70,6 +69,7 @@ import com.android.systemui.util.wakelock.WakeLock;
 
 import com.google.android.systemui.googlebattery.AdaptiveChargingManager;
 import com.google.android.systemui.power.PowerUtils;
+import com.google.android.systemui.power.batterycharging.data.repository.BatteryChargingRepository;
 import com.google.android.systemui.res.R;
 
 import dagger.Lazy;
@@ -98,6 +98,7 @@ public class KeyguardIndicationControllerGoogle extends KeyguardIndicationContro
     private final UserTracker mUserTracker;
     private final SystemClock mSystemClock;
     private final ContentObserver mWirelessIncompatibleChargingObserver;
+    private final ContentObserver mBatteryChargingObserver;
     protected AdaptiveChargingManager mAdaptiveChargingManager;
 
     private boolean mInited;
@@ -123,18 +124,21 @@ public class KeyguardIndicationControllerGoogle extends KeyguardIndicationContro
                     new AdaptiveChargingManager.AdaptiveChargingStatusReceiver() {
                         @Override
                         public void onReceiveStatus(String stage, int deadlineSecs) {
-                            boolean wasActive = mAdaptiveChargingActive;
-                            mAdaptiveChargingActive =
-                                    AdaptiveChargingManager.isActive(stage, deadlineSecs);
-                            long previousCompletion = mEstimatedChargeCompletion;
-                            mEstimatedChargeCompletion =
-                                    TimeUnit.SECONDS.toMillis(deadlineSecs + 29)
-                                            + System.currentTimeMillis();
-                            long delta = Math.abs(mEstimatedChargeCompletion - previousCompletion);
-                            if (wasActive != mAdaptiveChargingActive
-                                    || (mAdaptiveChargingActive && delta > 30000)) {
-                                updateDeviceEntryIndication(true);
-                            }
+                            mExecutor.execute(() -> {
+                                boolean wasActive = mAdaptiveChargingActive;
+                                setAdaptiveChargingActive(
+                                        AdaptiveChargingManager.isActive(stage, deadlineSecs));
+                                long previousCompletion = mEstimatedChargeCompletion;
+                                mEstimatedChargeCompletion =
+                                        TimeUnit.SECONDS.toMillis(deadlineSecs + 29)
+                                                + System.currentTimeMillis();
+                                long delta =
+                                        Math.abs(mEstimatedChargeCompletion - previousCompletion);
+                                if (wasActive != mAdaptiveChargingActive
+                                        || (mAdaptiveChargingActive && delta > 30000)) {
+                                    updateDeviceEntryIndication(true);
+                                }
+                            });
                         }
 
                         @Override
@@ -171,7 +175,6 @@ public class KeyguardIndicationControllerGoogle extends KeyguardIndicationContro
             BouncerMessageInteractor bouncerMessageInteractor,
             IndicationHelper indicationHelper,
             DeviceEntryBiometricSettingsInteractor deviceEntryBiometricSettingsInteractor,
-            KeyguardInteractor keyguardInteractor,
             BiometricMessageInteractor biometricMessageInteractor,
             DeviceEntryFingerprintAuthInteractor deviceEntryFingerprintAuthInteractor,
             DeviceEntryFaceAuthInteractor deviceEntryFaceAuthInteractor,
@@ -211,7 +214,6 @@ public class KeyguardIndicationControllerGoogle extends KeyguardIndicationContro
                 bouncerMessageInteractor,
                 indicationHelper,
                 deviceEntryBiometricSettingsInteractor,
-                keyguardInteractor,
                 biometricMessageInteractor,
                 deviceEntryFingerprintAuthInteractor,
                 deviceEntryFaceAuthInteractor,
@@ -231,6 +233,14 @@ public class KeyguardIndicationControllerGoogle extends KeyguardIndicationContro
                     @Override
                     public void onChange(boolean selfChange) {
                         Log.d(TAG, "mWirelessIncompatibleChargingObserver.onChange");
+                        updateDeviceEntryIndication(true);
+                    }
+                };
+        mBatteryChargingObserver =
+                new ContentObserver(new Handler(mainLooper)) {
+                    @Override
+                    public void onChange(boolean selfChange) {
+                        Log.d(TAG, "mBatteryChargingObserver.onChange");
                         updateDeviceEntryIndication(true);
                     }
                 };
@@ -262,6 +272,10 @@ public class KeyguardIndicationControllerGoogle extends KeyguardIndicationContro
         mGlobalSettings.registerContentObserverAsync(
                 Settings.Global.getUriFor("wireless_incompatible_charging_state"),
                 mWirelessIncompatibleChargingObserver);
+        mGlobalSettings.registerContentObserverAsync(
+                Settings.Global.getUriFor(BatteryChargingRepository.BODEGA_ENABLED),
+                false,
+                mBatteryChargingObserver);
     }
 
     @Override
@@ -327,6 +341,19 @@ public class KeyguardIndicationControllerGoogle extends KeyguardIndicationContro
 
     @Override
     protected String computePowerChargingStringIndication() {
+        if (PowerUtils.isBatteryChargingEnabled(mGlobalSettings)) {
+            String percentage = formatPercentage();
+            if (PowerUtils.isBatteryChargingTtfSuppressed(
+                            mGlobalSettings, mSystemClock.currentTimeMillis())
+                    || mChargingTimeRemaining <= 0) {
+                return mContext.getString(
+                        R.string.keyguard_plugged_in_battery_charging, percentage);
+            }
+            return mContext.getString(
+                    R.string.keyguard_indication_charging_time_battery_charging,
+                    getChargingTimeFormatted(mContext, mChargingTimeRemaining),
+                    percentage);
+        }
         if (mChargingStatus == BatteryManager.CHARGING_POLICY_ADAPTIVE_LONGLIFE
                 && isChargeLimitEnabled()) {
             String percentage = formatPercentage();
@@ -436,18 +463,29 @@ public class KeyguardIndicationControllerGoogle extends KeyguardIndicationContro
                 .format(Date.from(Instant.ofEpochMilli(chargeCompletion)));
     }
 
-    private void refreshAdaptiveChargingEnabled() {
+    private synchronized void refreshAdaptiveChargingEnabled() {
         mAdaptiveChargingEnabledInSettings =
                 mAdaptiveChargingManager.isAvailable() && mAdaptiveChargingManager.isEnabled();
     }
 
     private void triggerAdaptiveChargingStatusUpdate() {
-        refreshAdaptiveChargingEnabled();
-        if (!mAdaptiveChargingEnabledInSettings) {
-            mAdaptiveChargingActive = false;
+        mBackgroundExecutor.execute(() -> {
+            refreshAdaptiveChargingEnabled();
+            if (!mAdaptiveChargingEnabledInSettings) {
+                mExecutor.execute(() -> setAdaptiveChargingActive(false));
+                return;
+            }
+            mAdaptiveChargingManager.queryStatus(mAdaptiveChargingStatusReceiver);
+        });
+    }
+
+    private void setAdaptiveChargingActive(boolean active) {
+        if (mAdaptiveChargingActive == active) {
             return;
         }
-        mAdaptiveChargingManager.queryStatus(mAdaptiveChargingStatusReceiver);
+        mAdaptiveChargingActive = active;
+        mBackgroundExecutor.execute(
+                () -> mGlobalSettings.putInt("adaptive_charging_active_state", active ? 1 : 0));
     }
 
     public void setReverseChargingMessage(CharSequence charSequence) {
@@ -478,7 +516,7 @@ public class KeyguardIndicationControllerGoogle extends KeyguardIndicationContro
             if (mPowerPluggedIn) {
                 triggerAdaptiveChargingStatusUpdate();
             } else {
-                mAdaptiveChargingActive = false;
+                setAdaptiveChargingActive(false);
             }
         }
     }

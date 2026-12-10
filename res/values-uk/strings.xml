@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Вимкнути лише цього разу</string>
     <string name="adaptive_charging_time_estimate">%1$s • Адаптивне заряджання • Завершиться до %2$s</string>
     <string name="assistant_scrim_label">Триває прослуховування. Торкніться, щоб скасувати</string>
+    <string name="battery_charging_intro_dialog_cancel">Ні, дякую</string>
+    <string name="battery_charging_intro_dialog_confirm">Увімкнути</string>
+    <string name="battery_charging_intro_dialog_description">Для оптимальних результатів використовуйте адаптер потужністю від 30 Вт. Телефон автоматично контролюватиме зміни температури й підтримуватиме її в межах норми.</string>
+    <string name="battery_charging_intro_dialog_header">Під час екстремального заряджання фонові процеси, наприклад оновлення додатків, тимчасово призупиняються, щоб прискорити заряджання. Це не завадить вам отримувати дзвінки, текстові повідомлення й сповіщення.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Докладніше про режим екстремального заряджання</string>
+    <string name="battery_charging_intro_dialog_title">"Заряджайте пристрій швидше,
+коли бракує часу"</string>
+    <string name="battery_charging_label">Використовувати екстремальне заряджання</string>
     <string name="battery_health_notify_learn_more">Докладніше</string>
     <string name="battery_management_action">Переглянути кількість циклів</string>
     <string name="battery_replacement_early_notify_des">Ваш акумулятор пройшов 375 циклів заряджання. Через потенційну проблему з перегріванням акумулятора після 400 циклів заряджання його ємність і ефективність заряджання зменшаться. Після цього радимо його замінити. Щоб дізнатися про доступні варіанти підтримки, відвідайте сторінку &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Докладніше</string>
     <string name="incompatible_charging_notify_title">Перевірте зарядний пристрій</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Екстремальне заряджання • Завершиться до %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Заряджання завершиться до %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Заряджання завершиться через %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Повністю зарядиться до %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Повністю зарядиться до %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Повністю зарядиться до %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Повністю зарядиться до %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Екстремальне заряджання</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Швидке заряджання</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Заряджання</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Заряджання</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">Керування станом акумулятора ввімкнено</string>
     <string name="pulsar_reminder_notification_text">Увімкніть керування станом акумулятора, щоб підтримувати його продуктивність й довговічність</string>
     <string name="pulsar_reminder_notification_title">Керування станом акумулятора вимкнено</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Максимальне розмиття</string>
-    <string name="qs_desktop_effects_background_label">Фон</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Легке розмиття</string>
-    <string name="qs_desktop_effects_background_off_option">Вимкнено</string>
-    <string name="qs_desktop_effects_camera_framing_label">Кадрування</string>
-    <string name="qs_desktop_effects_dialog_done_button">Готово</string>
-    <string name="qs_desktop_effects_dialog_title">Ефекти для відеочатів</string>
-    <string name="qs_desktop_effects_face_retouch_label">Портретне ретушування</string>
-    <string name="qs_desktop_effects_label">Відеочат</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Покращення освітлення</string>
-    <string name="qs_desktop_effects_studio_mic_label">Студійний мікрофон</string>
+    <string name="qs_battery_charging_tile_label">Екстремальне заряджання</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Недоступно</string>
     <string name="reverse_charging_device_name_text">Інший пристрій Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">Заряджається від %1$s (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Увімкнено спільний акумулятор</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">Вимкнути підвищену чутливість?</string>
     <string name="screen_protector_v2_present_message">Щоб покращити взаємодію з пристроєм, на якому є захисне скло чи плівка, автоматично оптимізуйте чутливість сенсорного екрана</string>
     <string name="screen_protector_v2_present_title">Увімкнути адаптивну чутливість?</string>
+    <string name="screenshot_remember_description">Запам’ятати</string>
+    <string name="screenshot_remember_failed">Не вдається запустити Gemini</string>
+    <string name="screenshot_remember_label">Запам’ятати</string>
     <string name="screenshot_view_description">Переглянути знімок екрана</string>
     <string name="severe_battery_notification_switch_text">Перейти в режим екстремального енергозбереження? \n\nУсі неважливі додатки й сповіщення з них буде призупинено</string>
     <string name="severe_battery_notification_text">Увімкніть режим екстремального енергозбереження. Буде призупинено роботу всіх неважливих додатків.</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">Телефон тимчасово працює в режимі зниженого енергоспоживання, щоб охолонути. Коли він охолоне, ним можна буде знову користуватися.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Вимкнути</string>
     <string name="shutdown_mode_screen_title">Телефон перегрівся</string>
-    <string name="squeeze_invocation_prompt">Стисніть, щоб говорити</string>
     <string name="stylus_charging_text_percentage">Заряд акумулятора стилуса: %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Щоб використовувати всі можливості стилуса, увімкніть Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Підключіть стилус</string>

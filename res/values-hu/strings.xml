@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Kikapcsolás egyszer</string>
     <string name="adaptive_charging_time_estimate">%1$s • Adaptív töltés • Teljes töltöttség ekkorra: %2$s</string>
     <string name="assistant_scrim_label">Figyelek. Koppintson a megszakításhoz.</string>
+    <string name="battery_charging_intro_dialog_cancel">Köszönöm, nem</string>
+    <string name="battery_charging_intro_dialog_confirm">Bekapcsolás</string>
+    <string name="battery_charging_intro_dialog_description">A legjobb eredmény érdekében használjon 30 W-os vagy nagyobb teljesítményű adaptert. A telefon automatikusan kezeli a hőmérséklet-változásokat, és a normál tartományon belül tartja az akkumulátort.</string>
+    <string name="battery_charging_intro_dialog_header">Az Extrém töltés mód ideiglenesen szünetelteti a háttértevékenységeket (például az alkalmazásfrissítéseket) a gyorsabb töltés érdekében. Továbbra is fogadhat hívásokat, SMS-eket és értesítéseket.</string>
+    <string name="battery_charging_intro_dialog_learn_more">További információ az Extrém töltés módról</string>
+    <string name="battery_charging_intro_dialog_title">"Gyorsabban tölthet,
+amikor kevés ideje van"</string>
+    <string name="battery_charging_label">Extrém töltés használata</string>
     <string name="battery_health_notify_learn_more">További információ</string>
     <string name="battery_management_action">A ciklusok számának megtekintése</string>
     <string name="battery_replacement_early_notify_des">Az akkumulátor töltési ciklusainak száma 375. Az akkumulátor túlmelegedésének lehetséges problémája miatt, amikor az akkumulátor eléri a 400 töltési ciklust, az akkumulátor kapacitása és töltési teljesítménye csökken, ezért javasoljuk az akkumulátor cseréjét. Különböző támogatási lehetőségek állnak rendelkezésre. További információért látogasson el a &lt;u>g.co/pixel/6abattery&lt;/u> oldalra.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">További információ</string>
     <string name="incompatible_charging_notify_title">A töltőtartozék ellenőrzése</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Extrém töltés • Teljes töltöttség ekkorra: %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • A töltés ekkor lesz kész: %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • A töltés befejeződik %1$s múlva</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Ennyi idő kell a teljes feltöltésig: %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Ennyi idő kell a teljes feltöltésig: %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Ennyi idő kell a teljes feltöltésig: %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Ennyi idő kell a teljes feltöltésig: %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Extrém töltés</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Gyors töltés…</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Töltés…</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Töltés…</string>
@@ -82,17 +92,8 @@ A telefon akkor melegedhet túl, ha:
     <string name="pulsar_enabled_notification_title">Az akkumulátor állapotával kapcsolatos segítség be van kapcsolva</string>
     <string name="pulsar_reminder_notification_text">Kapcsolja be az akkumulátor állapotával kapcsolatos segítséget, amely segít az akkumulátor hosszú távú állapotának és teljesítményének kezelésében.</string>
     <string name="pulsar_reminder_notification_title">Az akkumulátor állapotával kapcsolatos segítség ki van kapcsolva</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Teljes homályosítás</string>
-    <string name="qs_desktop_effects_background_label">Háttér</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Enyhe homályosítás</string>
-    <string name="qs_desktop_effects_background_off_option">Ki</string>
-    <string name="qs_desktop_effects_camera_framing_label">Keretezés</string>
-    <string name="qs_desktop_effects_dialog_done_button">Kész</string>
-    <string name="qs_desktop_effects_dialog_title">Videocsevegési effektusok</string>
-    <string name="qs_desktop_effects_face_retouch_label">Portré retusálása</string>
-    <string name="qs_desktop_effects_label">Videocsevegés</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Megvilágítás javítása</string>
-    <string name="qs_desktop_effects_studio_mic_label">Stúdiójellegű mikrofon</string>
+    <string name="qs_battery_charging_tile_label">Extrém töltés</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Nem áll rendelkezésre</string>
     <string name="reverse_charging_device_name_text">Másik Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">A töltést biztosítja: %1$s (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Az akkumumegosztás be van kapcsolva</string>
@@ -114,6 +115,9 @@ A telefon akkor melegedhet túl, ha:
     <string name="screen_protector_v2_absent_title">Kikapcsolja a fokozott érzékenységet?</string>
     <string name="screen_protector_v2_present_message">A jobb felhasználói élmény érdekében automatikusan optimalizálja az érintésérzékenységet kijelzővédő használatakor</string>
     <string name="screen_protector_v2_present_title">Az adaptív érintés bekapcsolása?</string>
+    <string name="screenshot_remember_description">A beállítás tárolása</string>
+    <string name="screenshot_remember_failed">Hiba történt a Gemini indításakor</string>
+    <string name="screenshot_remember_label">Megjegyzés</string>
     <string name="screenshot_view_description">Képernyőkép megtekintése</string>
     <string name="severe_battery_notification_switch_text">Átvált az Extrém akkumulátorkímélő módra? \n\nEzzel a nem alapvető alkalmazásokat és azok értesítéseit is szünetelteti.</string>
     <string name="severe_battery_notification_text">Kapcsolja be az Extrém akkumulátorkímélő módot. Ezzel szüneteltet minden nem alapvető alkalmazást.</string>
@@ -126,7 +130,6 @@ A telefon akkor melegedhet túl, ha:
     <string name="shutdown_mode_screen_description">A telefonja átmenetileg alacsony energiafogyasztású módban van, hogy lehűljön. Miután lehűlt, újra használható lesz.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Kikapcsolás</string>
     <string name="shutdown_mode_screen_title">A telefon túlmelegedett</string>
-    <string name="squeeze_invocation_prompt">Nyomja össze a beszédhez</string>
     <string name="stylus_charging_text_percentage">Érintőceruza töltöttségi szintje: %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Kapcsolja be a Bluetootht, hogy minél többet kihozhasson az érintőceruzájából</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Csatlakoztassa az érintőceruzát</string>

@@ -28,6 +28,7 @@ import javax.inject.Inject
 import javax.inject.Named
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.DisposableHandle
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -46,7 +47,11 @@ constructor(
     @Background val bgDispatcher: CoroutineDispatcher,
 ) {
     val alarmImage: Drawable = context.resources.getDrawable(R.drawable.ic_access_alarms_big, null)
-    val smartspaceViews = mutableSetOf<BcSmartspaceDataPlugin.SmartspaceView>()
+    val smartspaceViews =
+        SmartspaceViews(
+            onFirstViewAdded = { nextAlarmController.addCallback(nextAlarmCallback) },
+            onLastViewRemoved = { nextAlarmController.removeCallback(nextAlarmCallback) },
+        )
 
     private val nextAlarmCallback = NextAlarmController.NextAlarmChangeCallback {
         updateNextAlarm()
@@ -59,16 +64,15 @@ constructor(
             object : View.OnAttachStateChangeListener {
                 override fun onViewAttachedToWindow(view: View) {
                     addSmartspaceView(view as BcSmartspaceDataPlugin.SmartspaceView)
-                    if (smartspaceViews.size == 1) {
-                        nextAlarmController.addCallback(nextAlarmCallback)
-                    }
                     updateNextAlarm()
                 }
 
                 override fun onViewDetachedFromWindow(view: View) {
-                    smartspaceViews.remove(view as BcSmartspaceDataPlugin.SmartspaceView)
-                    if (smartspaceViews.isEmpty()) {
-                        nextAlarmController.removeCallback(nextAlarmCallback)
+                    view as BcSmartspaceDataPlugin.SmartspaceView
+                    smartspaceViews.views.remove(view)
+                    smartspaceViews.disposableHandleByView.remove(view)?.dispose()
+                    if (smartspaceViews.views.isEmpty()) {
+                        smartspaceViews.onLastViewRemoved()
                     }
                 }
             }
@@ -76,14 +80,30 @@ constructor(
         updateNextAlarm()
     }
 
+    fun initForTesting(view: BcSmartspaceDataPlugin.SmartspaceView) {
+        init()
+        addSmartspaceView(view)
+    }
+
     private fun addSmartspaceView(view: BcSmartspaceDataPlugin.SmartspaceView) {
-        if (smartspaceViews.contains(view)) {
+        if (smartspaceViews.views.contains(view)) {
             return
         }
-        smartspaceViews.add(view)
-        (view as View).repeatWhenAttached {
-            zenModeInteractor.mainActiveMode.collect { updateModeIcon(view, it) }
+        smartspaceViews.views.add(view)
+        smartspaceViews.disposableHandleByView[view] =
+            (view as View).repeatWhenAttached {
+                zenModeInteractor.mainActiveMode.collect { updateModeIcon(view, it) }
+            }
+        if (smartspaceViews.views.size == 1) {
+            smartspaceViews.onFirstViewAdded()
         }
+    }
+
+    fun removeAllSmartspaceViews() {
+        smartspaceViews.views.clear()
+        smartspaceViews.disposableHandleByView.values.forEach { it.dispose() }
+        smartspaceViews.disposableHandleByView.clear()
+        smartspaceViews.onLastViewRemoved()
     }
 
     fun updateNextAlarm() {
@@ -118,10 +138,10 @@ constructor(
                     "h:mm"
                 }
             val alarmString = DateFormat.format(pattern, nextAlarm).toString()
-            smartspaceViews.forEach { it.setNextAlarm(alarmImage, alarmString) }
+            smartspaceViews.views.forEach { it.setNextAlarm(alarmImage, alarmString) }
             zenModeInteractor.setHasNextAlarm(true)
         } else {
-            smartspaceViews.forEach { it.setNextAlarm(null, null) }
+            smartspaceViews.views.forEach { it.setNextAlarm(null, null) }
             zenModeInteractor.setHasNextAlarm(false)
         }
     }
@@ -139,5 +159,14 @@ constructor(
                 view.setDnd(null, null)
             }
         }
+    }
+
+    class SmartspaceViews(
+        val onFirstViewAdded: () -> Unit,
+        val onLastViewRemoved: () -> Unit,
+    ) {
+        val views = mutableSetOf<BcSmartspaceDataPlugin.SmartspaceView>()
+        val disposableHandleByView =
+            mutableMapOf<BcSmartspaceDataPlugin.SmartspaceView, DisposableHandle>()
     }
 }

@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Deaktiver én gang</string>
     <string name="adaptive_charging_time_estimate">%1$s • Adaptiv opladning • Opladet senest kl. %2$s</string>
     <string name="assistant_scrim_label">Lytter – tryk for at annullere</string>
+    <string name="battery_charging_intro_dialog_cancel">Nej tak</string>
+    <string name="battery_charging_intro_dialog_confirm">Aktivér</string>
+    <string name="battery_charging_intro_dialog_description">Du opnår det bedste resultat ved at bruge en adapter på mindst 30 W. Din telefon administrerer automatisk eventuelle temperaturændringer og holder dit batteri inden for det normale område.</string>
+    <string name="battery_charging_intro_dialog_header">Tilstanden Ultrahurtig opladning sætter midlertidigt baggrundsaktivitet som f.eks. appopdateringer på pause for at oplade hurtigere. Du modtager stadig opkald, beskeder og notifikationer.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Få flere oplysninger om tilstanden Ultrahurtig opladning</string>
+    <string name="battery_charging_intro_dialog_title">"Oplad hurtigere,
+ når du har travlt"</string>
+    <string name="battery_charging_label">Brug Ultrahurtig opladning</string>
     <string name="battery_health_notify_learn_more">Få flere oplysninger</string>
     <string name="battery_management_action">Se antallet af cyklusser</string>
     <string name="battery_replacement_early_notify_des">Dit batteri har gennemgået 375 opladningscyklusser. På grund af potentiel overophedning af batteriet reduceres batterikapaciteten og opladningseffektiviteten, når dit batteri har nået 400 opladningscyklusser, og det anbefales derfor, at du udskifter batteriet. Der er flere tilgængelige supportmuligheder. Gå til &lt;u>g.co/pixel/6abattery&lt;/u> for at få flere oplysninger.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Få flere oplysninger</string>
     <string name="incompatible_charging_notify_title">Tjek opladningstilbehøret</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Ekstrem opladning • Fuldt opladet senest kl. %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s •Opladning færdig senest kl. %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Fuldt opladet om %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Fuldt opladet senest kl. %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Fuldt opladet senest kl. %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Fuldt opladet senest kl. %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Fuldt opladet senest kl. %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Ultrahurtig opladning</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Lynopladning</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Oplader</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Oplader</string>
@@ -82,17 +92,8 @@ Din telefon kan blive for varm, hvis:
     <string name="pulsar_enabled_notification_title">Hjælp til batteritilstand er aktiveret</string>
     <string name="pulsar_reminder_notification_text">Aktivér Hjælp til batteritilstand for at få hjælp til at administrere dit batteris tilstand og ydeevne på lang sigt</string>
     <string name="pulsar_reminder_notification_title">Hjælp til batteritilstand er deaktiveret</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Fuld sløring</string>
-    <string name="qs_desktop_effects_background_label">Baggrund</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Let sløring</string>
-    <string name="qs_desktop_effects_background_off_option">Fra</string>
-    <string name="qs_desktop_effects_camera_framing_label">Automatisk zoom</string>
-    <string name="qs_desktop_effects_dialog_done_button">Udfør</string>
-    <string name="qs_desktop_effects_dialog_title">Videochateffekter</string>
-    <string name="qs_desktop_effects_face_retouch_label">Retouchering af ansigt</string>
-    <string name="qs_desktop_effects_label">Videochat</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Gør belysningen bedre</string>
-    <string name="qs_desktop_effects_studio_mic_label">Studiemikrofon</string>
+    <string name="qs_battery_charging_tile_label">Ultrahurtig opladning</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Ikke tilgængelig</string>
     <string name="reverse_charging_device_name_text">Anden Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s bruges som oplader (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Batterideling er aktiveret</string>
@@ -114,6 +115,9 @@ Din telefon kan blive for varm, hvis:
     <string name="screen_protector_v2_absent_title">Vil du deaktivere Øget følsomhed?</string>
     <string name="screen_protector_v2_present_message">Optimer automatisk trykfølsomheden, når du bruger en skærmbeskytter, for at få en bedre brugeroplevelse</string>
     <string name="screen_protector_v2_present_title">Vil du aktivere Adaptiv berøring?</string>
+    <string name="screenshot_remember_description">Husk dette</string>
+    <string name="screenshot_remember_failed">Fejl under start af Gemini</string>
+    <string name="screenshot_remember_label">Husk</string>
     <string name="screenshot_view_description">Se screenshot</string>
     <string name="severe_battery_notification_switch_text">Vil du skifte til Ekstrem batterisparefunktion? \n\nDette vil sætte alle apps, der ikke er vigtige, og deres notifikationer på pause</string>
     <string name="severe_battery_notification_text">Aktivér Ekstrem batterisparefunktion. Dette vil sætte alle apps, der ikke er vigtige, på pause</string>
@@ -126,7 +130,6 @@ Din telefon kan blive for varm, hvis:
     <string name="shutdown_mode_screen_description">Din telefon er midlertidigt i strømbesparende tilstand for at køle ned. Enheden er klar til brug igen, når den er kølet ned.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Sluk</string>
     <string name="shutdown_mode_screen_title">Din telefon er for varm</string>
-    <string name="squeeze_invocation_prompt">Klem for at tale</string>
     <string name="stylus_charging_text_percentage">Batteriniveau på styluspen: %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Aktivér bluetooth for at få mest muligt ud af din styluspen</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Opret forbindelse til din styluspen</string>

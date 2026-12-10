@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Desactivar una vez</string>
     <string name="adaptive_charging_time_estimate">%1$s • Carga inteligente • Se completará a las %2$s</string>
     <string name="assistant_scrim_label">Escuchando; toca para cancelar</string>
+    <string name="battery_charging_intro_dialog_cancel">No, gracias</string>
+    <string name="battery_charging_intro_dialog_confirm">Activar</string>
+    <string name="battery_charging_intro_dialog_description">Para obtener los mejores resultados, usa un adaptador de 30 W o más. Tu teléfono gestionará automáticamente cualquier cambio de temperatura y mantendrá la batería dentro del rango normal.</string>
+    <string name="battery_charging_intro_dialog_header">La carga ultrarrápida pausa temporalmente la actividad en segundo plano, como las actualizaciones de aplicaciones, para que el dispositivo se cargue más rápido. Seguirás recibiendo llamadas, mensajes de texto y notificaciones.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Más información sobre la carga ultrarrápida</string>
+    <string name="battery_charging_intro_dialog_title">"Carga más rápido
+cuando tengas poco tiempo"</string>
+    <string name="battery_charging_label">Usar carga ultrarrápida</string>
     <string name="battery_health_notify_learn_more">Más información</string>
     <string name="battery_management_action">Ver número de ciclos</string>
     <string name="battery_replacement_early_notify_des">Tu batería ha completado 375 ciclos de carga. Para evitar un posible sobrecalentamiento de la batería, cuando la batería alcance los 400 ciclos de carga, la capacidad de la batería y el rendimiento de la carga se reducirán, por lo que se recomienda sustituir la batería. Hay opciones de asistencia disponibles. Consulta &lt;u>g.co/pixel/6abattery&lt;/u> para obtener más información.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Más información</string>
     <string name="incompatible_charging_notify_title">Comprueba el accesorio de carga</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Carga ultrarrápida • Completa a las %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • La carga terminará en %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • La carga terminará en %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Carga completa a las %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Carga completa a las %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Carga completa a las %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Carga completa a las %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Carga ultrarrápida</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Carga rápida</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Cargando</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Cargando</string>
@@ -82,17 +92,8 @@ Tu teléfono puede calentarse demasiado cuando:
     <string name="pulsar_enabled_notification_title">La asistencia para la conservación de la batería está activada</string>
     <string name="pulsar_reminder_notification_text">Activa la asistencia para la conservación de la batería para gestionar el estado y el rendimiento de la batería a largo plazo</string>
     <string name="pulsar_reminder_notification_title">La asistencia para la conservación de la batería está desactivada</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Desenfoque completo</string>
-    <string name="qs_desktop_effects_background_label">Fondo</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Desenfoque suave</string>
-    <string name="qs_desktop_effects_background_off_option">Desactivado</string>
-    <string name="qs_desktop_effects_camera_framing_label">Encuadre de la cámara</string>
-    <string name="qs_desktop_effects_dialog_done_button">Hecho</string>
-    <string name="qs_desktop_effects_dialog_title">Efectos de chat de vídeo</string>
-    <string name="qs_desktop_effects_face_retouch_label">Retoque de retrato</string>
-    <string name="qs_desktop_effects_label">Chat de vídeo</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Mejorar iluminación</string>
-    <string name="qs_desktop_effects_studio_mic_label">Micrófono de estudio</string>
+    <string name="qs_battery_charging_tile_label">Carga ultrarrápida</string>
+    <string name="qs_battery_charging_tile_state_unavailable">No disponible</string>
     <string name="reverse_charging_device_name_text">Otro Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s está transfiriendo su carga (%2$s)</string>
     <string name="reverse_charging_on_notification_title">La función Compartir batería está activada</string>
@@ -114,6 +115,9 @@ Tu teléfono puede calentarse demasiado cuando:
     <string name="screen_protector_v2_absent_title">¿Desactivar la sensibilidad aumentada?</string>
     <string name="screen_protector_v2_present_message">Optimiza automáticamente la sensibilidad táctil al usar un protector de pantalla para mejorar la experiencia</string>
     <string name="screen_protector_v2_present_title">¿Activar la sensibilidad adaptativa?</string>
+    <string name="screenshot_remember_description">Recordar esto</string>
+    <string name="screenshot_remember_failed">No se ha podido iniciar Gemini</string>
+    <string name="screenshot_remember_label">Recordar</string>
     <string name="screenshot_view_description">Ver captura de pantalla</string>
     <string name="severe_battery_notification_switch_text">¿Cambiar a Ahorro de batería extremo? \n\nSe pausarán todas las apps no esenciales y sus notificaciones.</string>
     <string name="severe_battery_notification_text">Activa Ahorro de batería extremo. Se pausarán todas las apps no esenciales.</string>
@@ -126,7 +130,6 @@ Tu teléfono puede calentarse demasiado cuando:
     <string name="shutdown_mode_screen_description">El teléfono está temporalmente en modo de bajo consumo para poder enfriarse. Podrás volver a usarlo cuando se enfríe.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Apagar</string>
     <string name="shutdown_mode_screen_title">El teléfono está demasiado caliente</string>
-    <string name="squeeze_invocation_prompt">Aprieta para hablar</string>
     <string name="stylus_charging_text_percentage">Batería del lápiz óptico al %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Para sacarle el máximo partido a tu lápiz óptico, activa el Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Conecta tu lápiz óptico</string>

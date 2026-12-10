@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Disattiva una volta</string>
     <string name="adaptive_charging_time_estimate">%1$s • Ricarica adattiva • Completa entro le ore %2$s</string>
     <string name="assistant_scrim_label">In ascolto, tocca per annullare</string>
+    <string name="battery_charging_intro_dialog_cancel">No, grazie</string>
+    <string name="battery_charging_intro_dialog_confirm">Attiva</string>
+    <string name="battery_charging_intro_dialog_description">"Per risultati ottimali, usa un alimentatore da almeno 30 W. Lo smartphone gestirà automaticamente eventuali variazioni di temperatura e manterrà la batteria entro l'intervallo normale."</string>
+    <string name="battery_charging_intro_dialog_header">"La modalità Ricarica estrema interrompe temporaneamente l'attività in background, come gli aggiornamenti delle app, per garantire una ricarica più rapida. Continuerai a ricevere chiamate, messaggi e notifiche."</string>
+    <string name="battery_charging_intro_dialog_learn_more">Scopri di più sulla modalità Ricarica estrema</string>
+    <string name="battery_charging_intro_dialog_title">"Ricarica più velocemente
+quando hai poco tempo"</string>
+    <string name="battery_charging_label">Usa la ricarica estrema</string>
     <string name="battery_health_notify_learn_more">Scopri di più</string>
     <string name="battery_management_action">Visualizza numero di cicli</string>
     <string name="battery_replacement_early_notify_des">La tua batteria ha 375 cicli di ricarica. A causa di un potenziale problema di surriscaldamento della batteria, quando la batteria raggiunge i 400 cicli di ricarica, la capacità della batteria e le prestazioni della ricarica vengono ridotte ed è consigliata la sostituzione della batteria. Sono disponibili opzioni di assistenza. Per saperne di più, visita la pagina &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Scopri di più</string>
     <string name="incompatible_charging_notify_title">"Controlla l'accessorio di ricarica"</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Ricarica estrema • Completa entro le ore %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Ricarica terminata entro le ore %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Tempo rimanente al completamento della ricarica: %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • La batteria sarà completamente carica entro le ore %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • La batteria sarà completamente carica entro le ore %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • La batteria sarà completamente carica entro le ore %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • La batteria sarà completamente carica entro le ore %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Ricarica estrema</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Ricarica rapida</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • In carica</string>
     <string name="keyguard_plugged_in_dock_v2">%s • In carica</string>
@@ -82,17 +92,8 @@ Lo smartphone può surriscaldarsi se:
     <string name="pulsar_enabled_notification_title">I consigli sulla batteria sono attivi</string>
     <string name="pulsar_reminder_notification_text">Attiva i consigli sulla batteria per gestire l\'integrità e le prestazioni a lungo termine della batteria</string>
     <string name="pulsar_reminder_notification_title">I consigli sulla batteria sono disattivati</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Sfocatura completa</string>
-    <string name="qs_desktop_effects_background_label">Sfondo</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Sfocatura leggera</string>
-    <string name="qs_desktop_effects_background_off_option">Off</string>
-    <string name="qs_desktop_effects_camera_framing_label">Inquadratura della fotocamera</string>
-    <string name="qs_desktop_effects_dialog_done_button">Fine</string>
-    <string name="qs_desktop_effects_dialog_title">Effetti per le videochiamate</string>
-    <string name="qs_desktop_effects_face_retouch_label">Ritocco del ritratto</string>
-    <string name="qs_desktop_effects_label">Videochiamata</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Luce migliorata</string>
-    <string name="qs_desktop_effects_studio_mic_label">Microfono in stile studio</string>
+    <string name="qs_battery_charging_tile_label">Ricarica estrema</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Non disponibile</string>
     <string name="reverse_charging_device_name_text">Altro Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s fornisce carica (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Condividi batteria attivo</string>
@@ -114,6 +115,9 @@ Lo smartphone può surriscaldarsi se:
     <string name="screen_protector_v2_absent_title">Disattivare la sensibilità aumentata?</string>
     <string name="screen_protector_v2_present_message">Per garantire un\'esperienza migliore, ottimizza automaticamente la sensibilità al tocco quando usi una protezione per lo schermo</string>
     <string name="screen_protector_v2_present_title">Attivare il tocco adattivo?</string>
+    <string name="screenshot_remember_description">Ricorda</string>
+    <string name="screenshot_remember_failed">"Errore durante l'avvio di Gemini"</string>
+    <string name="screenshot_remember_label">Ricorda</string>
     <string name="screenshot_view_description">Visualizza screenshot</string>
     <string name="severe_battery_notification_switch_text">Vuoi passare al Risparmio Energetico Estremo? \n\nLe app non essenziali e le relative notifiche verranno messe in pausa</string>
     <string name="severe_battery_notification_text">Attiva il Risparmio Energetico Estremo. Le app non essenziali verranno messe in pausa</string>
@@ -126,7 +130,6 @@ Lo smartphone può surriscaldarsi se:
     <string name="shutdown_mode_screen_description">"Lo smartphone è temporaneamente in modalità a basso consumo per raffreddarsi. Sarà di nuovo pronto all'uso quando si sarà raffreddato."</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Spegni</string>
     <string name="shutdown_mode_screen_title">Il tuo smartphone è troppo caldo</string>
-    <string name="squeeze_invocation_prompt">Stringi per parlare</string>
     <string name="stylus_charging_text_percentage">Batteria dello stilo: %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Per usare al meglio il tuo stilo, attiva il Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Connetti il tuo stilo</string>

@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">একবার বন্ধ করুন</string>
     <string name="adaptive_charging_time_estimate">%1$s • অ্যাডাপ্টিভ চার্জিং • %2$s-এর মধ্যে সম্পূর্ণ চার্জ হয়ে যাবে</string>
     <string name="assistant_scrim_label">শুনছি, বাতিল করতে ট্যাপ করুন</string>
+    <string name="battery_charging_intro_dialog_cancel">না থাক</string>
+    <string name="battery_charging_intro_dialog_confirm">চালু করুন</string>
+    <string name="battery_charging_intro_dialog_description">সেরা ফলাফলের জন্য, ৩০ ওয়াট বা তার বেশি ওয়াটের অ্যাডাপ্টার ব্যবহার করুন। আপনার ফোন অটোমেটিক তাপমাত্রার পরিবর্তন ম্যানেজ করবে এবং ব্যাটারি স্বাভাবিক রেঞ্জের মধ্যে রাখবে।</string>
+    <string name="battery_charging_intro_dialog_header">ফাস্ট চার্জের জন্য এক্সট্রিম চার্জিং মোড সাময়িকভাবে অ্যাপ আপডেটের মতো ব্যাকগ্রাউন্ড অ্যাক্টিভিটি পজ করে। আপনি এখনও কল, টেক্সট ও বিজ্ঞপ্তি পাবেন।</string>
+    <string name="battery_charging_intro_dialog_learn_more">এক্সট্রিম চার্জিং মোড সম্পর্কে আরও জানুন</string>
+    <string name="battery_charging_intro_dialog_title">"সময় কম থাকলে
+আরও দ্রুত চার্জ করুন"</string>
+    <string name="battery_charging_label">"'এক্সট্রিম চার্জিং' ফিচার ব্যবহার করুন"</string>
     <string name="battery_health_notify_learn_more">আরও জানুন</string>
     <string name="battery_management_action">সাইকেলের সংখ্যা দেখুন</string>
     <string name="battery_replacement_early_notify_des">আপনার ব্যাটারি ৩৭৫টি চার্জ সাইকেল সম্পূর্ণ করেছে। ব্যাটারির সম্ভাব্য ওভারহিটিং সমস্যার কারণে, আপনার ব্যাটারি ৪০০টি চার্জ সাইকেল সম্পূর্ণ করলে ব্যাটারির ক্ষমতা এবং চার্জিং পারফর্ম্যান্স কমে যাবে এবং তখন ব্যাটারি পরিবর্তন করতে হবে। সহায়তার বিকল্প উপলভ্য রয়েছে। আরও জানতে, &lt;u>g.co/pixel/6abattery&lt;/u> লিঙ্কে যান।</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">আরও জানুন</string>
     <string name="incompatible_charging_notify_title">চার্জ করার অ্যাক্সেসরি চেক করুন</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • এক্সট্রিম চার্জিং • %1$s-এর মধ্য়ে সম্পূর্ণ চার্জ হয়ে যাবে</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • %1$s-এর মধ্যে চার্জিং সম্পূর্ণ হবে</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • %1$s-এর মধ্যে চার্জ হয়ে যাবে</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • %1$s-এর মধ্যে সম্পূর্ণ চার্জ হয়ে যাবে</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • %1$s-এর মধ্যে সম্পূর্ণ চার্জ হয়ে যাবে</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • %1$s-এর মধ্যে সম্পূর্ণ চার্জ হয়ে যাবে</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • %1$s-এর মধ্যে সম্পূর্ণ চার্জ হয়ে যাবে</string>
+    <string name="keyguard_plugged_in_battery_charging">"%1$s • 'এক্সট্রিম চার্জিং' ফিচার"</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • ফাস্ট চার্জিং</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • চার্জ হচ্ছে</string>
     <string name="keyguard_plugged_in_dock_v2">%s • চার্জ হচ্ছে</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">ব্যাটারির আয়ু সংক্রান্ত সহায়তা চালু রয়েছে</string>
     <string name="pulsar_reminder_notification_text">আপনার ব্যাটারি যাতে দীর্ঘ সময় ধরে ভালো থাকে তার জন্য ব্যাটারির আয়ু ম্যানেজ করতে ব্যাটারির আয়ু সংক্রান্ত সহায়তা চালু করুন</string>
     <string name="pulsar_reminder_notification_title">ব্যাটারির আয়ু সংক্রান্ত সহায়তা বন্ধ আছে</string>
-    <string name="qs_desktop_effects_background_full_blur_option">পুরোপুরি অস্পষ্ট</string>
-    <string name="qs_desktop_effects_background_label">ব্যাকগ্রাউন্ড</string>
-    <string name="qs_desktop_effects_background_light_blur_option">হালকা অস্পষ্ট</string>
-    <string name="qs_desktop_effects_background_off_option">বন্ধ করুন</string>
-    <string name="qs_desktop_effects_camera_framing_label">ক্যামেরা ফ্রেমিং</string>
-    <string name="qs_desktop_effects_dialog_done_button">হয়ে গেছে</string>
-    <string name="qs_desktop_effects_dialog_title">ভিডিও চ্যাটের এফেক্ট</string>
-    <string name="qs_desktop_effects_face_retouch_label">পোর্ট্রেট টাচ-আপ</string>
-    <string name="qs_desktop_effects_label">ভিডিও চ্যাট</string>
-    <string name="qs_desktop_effects_portrait_relight_label">উন্নত লাইটিং</string>
-    <string name="qs_desktop_effects_studio_mic_label">স্টুডিওর স্টাইলে মাইক</string>
+    <string name="qs_battery_charging_tile_label">"'এক্সট্রিম চার্জিং' ফিচার"</string>
+    <string name="qs_battery_charging_tile_state_unavailable">উপলভ্য নেই</string>
     <string name="reverse_charging_device_name_text">আরেকটি Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s থেকে চার্জ হচ্ছে (%2$s)</string>
     <string name="reverse_charging_on_notification_title">ব্যাটারি শেয়ার করার ফিচার চালু আছে</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">বেড়ে যাওয়া সেন্সিটিভিটি বন্ধ করবেন?</string>
     <string name="screen_protector_v2_present_message">আরও ভালো অভিজ্ঞতা পাওয়ার জন্য স্ক্রিন প্রোটেকটর ব্যবহার করার সময় টাচ সেন্সিটিভিটি অটোমেটিক অপ্টিমাইজ করুন</string>
     <string name="screen_protector_v2_present_title">\'অ্যাডাপ্টিভ টাচ\' চালু করবেন?</string>
+    <string name="screenshot_remember_description">এটি মনে রাখুন</string>
+    <string name="screenshot_remember_failed">Gemini চালু করার সময় সমস্যা হয়েছে</string>
+    <string name="screenshot_remember_label">মনে রাখবেন</string>
     <string name="screenshot_view_description">স্ক্রিনশট দেখুন</string>
     <string name="severe_battery_notification_switch_text">এক্সট্রিম ব্যাটারি সেভারে পাল্টাবেন? \n\nএর ফলে সব অপ্রয়োজনীয় অ্যাপ ও সেগুলির বিজ্ঞপ্তি পজ হয়ে যাবে</string>
     <string name="severe_battery_notification_text">এক্সট্রিম ব্যাটারি সেভার চালু করুন। এর ফলে সব অপ্রয়োজনীয় অ্যাপ পজ হয়ে যাবে</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">আপনার ফোন ঠাণ্ডা হওয়ার জন্য সাময়িকভাবে লো পাওয়ার মোডে রয়েছে। একটু ঠাণ্ডা হলেই এটি আবার ব্যবহার করার জন্য রেডি হয়ে যাবে।</string>
     <string name="shutdown_mode_screen_shutdown_button_text">পাওয়ার বন্ধ করুন</string>
     <string name="shutdown_mode_screen_title">আপনার ফোন খুব গরম হয়ে গেছে</string>
-    <string name="squeeze_invocation_prompt">কথা বলতে স্ক্যুইজ করুন</string>
     <string name="stylus_charging_text_percentage">স্টাইলাস ব্যাটারি %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">আপনার স্টাইলাস সবচেয়ে ভালভাবে ব্যবহার করতে ব্লুটুথ চালু করুন</string>
     <string name="stylus_turn_on_bluetooth_notification_title">আপনার স্টাইলাস কানেক্ট করুন</string>

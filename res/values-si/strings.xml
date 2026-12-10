@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">එක් වරක් ක්‍රියාවිරහිත කරන්න</string>
     <string name="adaptive_charging_time_estimate">%1$s • අනුවර්තී ආරෝපණය%2$s • වන විට සම්පූර්ණයි</string>
     <string name="assistant_scrim_label">සවන් දෙනු ලැබේ, අවලංගු කිරීමට තට්ටු කරන්න</string>
+    <string name="battery_charging_intro_dialog_cancel">එපා ස්තූතියි</string>
+    <string name="battery_charging_intro_dialog_confirm">ක්‍රියාත්මක කරන්න</string>
+    <string name="battery_charging_intro_dialog_description">හොඳම ප්‍රතිඵල සඳහා, 30W+ ඇඩැප්ටරයක් ​​භාවිතා කරන්න. ඔබේ දුරකථනය ඕනෑම උෂ්ණත්ව වෙනස්කමක් ස්වයංක්‍රීයව කළමනාකරණය කර ඔබේ බැටරිය සාමාන්‍ය පරාසය තුළ තබා ගනු ඇත.</string>
+    <string name="battery_charging_intro_dialog_header">අතිශය ආරෝපණ මාදිලිය වේගවත් ආරෝපණයක් සඳහා යෙදුම් යාවත්කාලීන කිරීම් වැනි පසුබිම් ක්‍රියාකාරකම් තාවකාලිකව විරාම කරයි. ඔබට තවමත් ඇමතුම්, පෙළ, සහ දැනුම්දීම් ලැබෙනු ඇත.</string>
+    <string name="battery_charging_intro_dialog_learn_more">අතිශය ආරෝපණ මාදිලිය ගැන තව දැන ගන්න</string>
+    <string name="battery_charging_intro_dialog_title">"ඔබට කාලය මදි වූ විට
+ඉක්මන් ආරෝපණයක් ලබා ගන්න"</string>
+    <string name="battery_charging_label">අතිශය ආරෝපණය භාවිතා කරන්න</string>
     <string name="battery_health_notify_learn_more">තව දැන ගන්න</string>
     <string name="battery_management_action">චක්‍ර ගණන බලන්න</string>
     <string name="battery_replacement_early_notify_des">ඔබේ බැටරිය ආරෝපණ චක්‍ර 375ක තිබේ. බැටරිය අධික ලෙස රත් වීමේ ගැටලුවක් හේතුවෙන්, ඔබේ බැටරිය ආරෝපණ චක්‍ර 400කට ළඟා වූ විට බැටරි ධාරිතාව සහ ආරෝපණ ක්‍රියාකාරිත්වය අඩු වන අතර බැටරි ප්‍රතිස්ථාපනය කිරීම නිර්දේශ කරනු ලැබේ. සහාය විකල්ප තිබේ, වැඩිදුර තොරතුරු සඳහා &lt;u>g.co/pixel/6abattery&lt;/u> වෙත පිවිසෙන්න.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">තව දැන ගන්න</string>
     <string name="incompatible_charging_notify_title">ආරෝපණ ආයිත්තම පරීක්ෂා කරන්න</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • අතිශය ආරෝපණය • %1$s වන විට සම්පූර්ණයි</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • නිමයි, %1$s වන විට ආරෝපිතයි</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • %1$sකින් ආරෝපණය කර නිමයි</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • %1$s හට පෙර සම්පූර්ණයෙන් ආරෝපණ වෙයි</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • %1$s හට පෙර සම්පූර්ණයෙන් ආරෝපණ වෙයි</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • %1$s හට පෙර සම්පූර්ණයෙන් ආරෝපණ වෙයි</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • %1$s හට පෙර සම්පූර්ණයෙන් ආරෝපණ වෙයි</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • අතිශය ආරෝපණය</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • වේගවත් ආරෝපණය</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • ආරෝපණ කෙරේ</string>
     <string name="keyguard_plugged_in_dock_v2">%s • ආරෝපණ කෙරේ</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">බැටරි සෞඛ්‍ය සහාය ක්‍රියාත්මකයි</string>
     <string name="pulsar_reminder_notification_text">ඔබේ බැටරියේ දිගුකාලීන සෞඛ්‍යය සහ ක්‍රියාකාරිත්වය කළමනාකරණය කිරීමට උදවු කිරීම සඳහා බැටරි සෞඛ්‍යය සහය ක්‍රියාත්මක කරන්න</string>
     <string name="pulsar_reminder_notification_title">බැටරි සෞඛ්‍යය සහය ක්‍රියාවිරහිතයි</string>
-    <string name="qs_desktop_effects_background_full_blur_option">පූර්ණ නොපැහැදිලි කිරීම</string>
-    <string name="qs_desktop_effects_background_label">පසුබිම</string>
-    <string name="qs_desktop_effects_background_light_blur_option">ළා නොපැහැදිලි කිරීම</string>
-    <string name="qs_desktop_effects_background_off_option">ක්‍රියාවිරහිතයි</string>
-    <string name="qs_desktop_effects_camera_framing_label">කැමරා රාමු කිරීම</string>
-    <string name="qs_desktop_effects_dialog_done_button">නිමයි</string>
-    <string name="qs_desktop_effects_dialog_title">වීඩියෝ කතාබස් ප්‍රයෝග</string>
-    <string name="qs_desktop_effects_face_retouch_label">ප්‍රතිමූර්තියේ ගුණත්වය වැඩි කිරීම</string>
-    <string name="qs_desktop_effects_label">වීඩියෝ කතාබහ</string>
-    <string name="qs_desktop_effects_portrait_relight_label">ආලෝකකරණය වැඩි දියුණු කිරීම</string>
-    <string name="qs_desktop_effects_studio_mic_label">ස්ටූඩියෝ-විලාස මයික්</string>
+    <string name="qs_battery_charging_tile_label">අතිශය ආරෝපණය</string>
+    <string name="qs_battery_charging_tile_state_unavailable">නොමැත</string>
     <string name="reverse_charging_device_name_text">වෙනත් Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s ආරෝපණය ලබා දෙමින් (%2$s)</string>
     <string name="reverse_charging_on_notification_title">බැටරිය බෙදා ගැනීම ක්‍රියාත්මකයි</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">වැඩි වූ සංවේදීතාව ක්‍රියාවිරහිත කරන්න ද?</string>
     <string name="screen_protector_v2_present_message">වඩා හොඳ අත්දැකීමක් සඳහා තිර ආරක්ෂකයක් භාවිතා කරන විට ස්පර්ශ සංවේදීතාව ස්වයංක්‍රීයව ප්‍රශස්ත කරන්න</string>
     <string name="screen_protector_v2_present_title">අනුවර්තන ස්පර්ශය ක්‍රියාත්මක කරන්න ද?</string>
+    <string name="screenshot_remember_description">මෙය මතක තබා ගන්න</string>
+    <string name="screenshot_remember_failed">Gemini ආරම්භ කිරීමේ දෝෂයකි</string>
+    <string name="screenshot_remember_label">මතක තබා ගන්න</string>
     <string name="screenshot_view_description">තිර රුව බලන්න</string>
     <string name="severe_battery_notification_switch_text">උපරිම බැටරි ඉතිරි කරන්නා වෙත මාරු වෙනවා ද? \n\nමෙය සියලු අත්‍යවශ්‍ය නොවන යෙදුම් සහ ඒවායේ දැනුම්දීම් විරාම කරයි</string>
     <string name="severe_battery_notification_text">උපරිම බැටරි ඉතිරි කරන්නා සක්‍රීය කරන්න. මෙය සියලු අත්‍යවශ්‍ය නොවන යෙදුම් විරාම කරයි</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">සිසිල් කිරීම සඳහා ඔබේ දුරකථනය තාවකාලිකව අඩු බල ප්‍රකාරයට දමා ඇත. එය සිසිල් වූ පසු නැවත භාවිතයට සූදානම් වනු ඇත.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">බලය ක්‍රියාවිරහිත කරන්න</string>
     <string name="shutdown_mode_screen_title">ඔබේ දුරකථනය ඉතා උණුසුම් වේ</string>
-    <string name="squeeze_invocation_prompt">කථා කිරීමට මිරිකන්න</string>
     <string name="stylus_charging_text_percentage">පන්හිඳ බැටරිය %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">ඔබේ පන්හිඳ වෙතින් උපරිම ප්‍රයෝජන ගැනීම සඳහා, බ්ලූටූත් ක්‍රියාත්මක කරන්න</string>
     <string name="stylus_turn_on_bluetooth_notification_title">ඔබේ පන්හිඳ සම්බන්ධ කරන්න</string>

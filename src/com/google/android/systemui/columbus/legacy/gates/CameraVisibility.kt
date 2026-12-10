@@ -14,11 +14,11 @@ import android.util.Log
 import com.android.app.tracing.coroutines.runBlockingTraced as runBlocking
 import com.android.systemui.dagger.SysUISingleton
 import com.android.systemui.dagger.qualifiers.Background
-import com.google.android.systemui.columbus.actions.ActionCompat
 import com.google.android.systemui.columbus.gates.DeviceNotInteractiveGate
 import com.google.android.systemui.columbus.gates.GateCompat
 import com.google.android.systemui.columbus.gates.KeyguardShowingGate
 import com.google.android.systemui.columbus.legacy.ColumbusModule.Companion.FULLSCREEN_ACTIONS
+import com.google.android.systemui.columbus.legacy.actions.Action
 import com.google.android.systemui.columbus.util.Listenable
 import dagger.Lazy
 import javax.inject.Inject
@@ -32,7 +32,7 @@ class CameraVisibility
 @Inject
 constructor(
     context: Context,
-    @Named(FULLSCREEN_ACTIONS) private val exceptions: List<@JvmSuppressWildcards ActionCompat>,
+    @Named(FULLSCREEN_ACTIONS) private val exceptions: List<@JvmSuppressWildcards Action>,
     @KeyguardShowingGate private val keyguardGate: GateCompat,
     @DeviceNotInteractiveGate private val powerState: GateCompat,
     private val activityManager: Lazy<IActivityManager>,

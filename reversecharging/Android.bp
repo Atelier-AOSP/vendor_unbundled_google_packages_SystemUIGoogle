@@ -7,6 +7,6 @@ java_library {
     srcs: ["src/**/*.java"],
     static_libs: [
         "android.frameworks.stats-V2-java",
-        "vendor.google.wireless_charger-V7-java",
+        "vendor.google.wireless_charger-V8-java",
     ],
 }

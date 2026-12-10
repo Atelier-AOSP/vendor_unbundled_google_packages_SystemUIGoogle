@@ -4,6 +4,8 @@
 
 package com.google.android.systemui.setup
 
+import android.content.Context
+import android.content.IntentFilter
 import com.android.systemui.CoreStartable
 import com.android.systemui.broadcast.BroadcastDispatcher
 import com.android.systemui.dagger.SysUISingleton
@@ -12,9 +14,15 @@ import javax.inject.Inject
 @SysUISingleton
 class SetupWizardStartable
 @Inject
-constructor(broadcastDispatcher: BroadcastDispatcher, setupReceiver: SetupReceiver) :
-    CoreStartable {
-    // ??? Stock start() is empty and SetupReceiver is never registered: R8 removed the
-    // registration, likely behind a flag that is off. Stock still injects both dependencies.
-    override fun start() {}
+constructor(
+    private val broadcastDispatcher: BroadcastDispatcher,
+    private val setupReceiver: SetupReceiver,
+) : CoreStartable {
+    override fun start() {
+        broadcastDispatcher.registerReceiver(
+            setupReceiver,
+            IntentFilter(ACTION_PLATFORM_SWITCH),
+            flags = Context.RECEIVER_EXPORTED,
+        )
+    }
 }

@@ -24,6 +24,11 @@
         <item>wallet</item>
     </string-array>
 
+    <!-- The tiles to display in QuickSettings in retail mode -->
+    <string name="quick_settings_tiles_retail_mode" translatable="false">
+        night,dark,dnd,flashlight,rotation,location,screenrecord
+    </string>
+
     <!-- Tiles to auto add to Quick Settings upon first change of a given secure setting.
          The syntax is setting-name:spec. If the tile is a TileService, the spec should be specified
          as custom(package/class). Relative class name is supported. -->
@@ -123,5 +128,18 @@
     <string name="config_lowLightMonitorLightSensorName" translatable="false">Auto Brightness</string>
 
     <!-- Configuration for wallpaper focal area -->
-    <string name="focal_area_target" translatable="false">com.google.android.apps.magicportrait.service.MagicPortraitWallpaperService</string>
+    <string-array name="focal_area_targets" translatable="false">
+        <item>com.google.android.apps.magicportrait.service.MagicPortraitWallpaperService</item>
+        <item>com.google.android.apps.magicportrait.service.PhotoShuffleWallpaperService</item>
+    </string-array>
+
+    <!-- The package and class name of the troubleshooting info provider app. -->
+    <string name="config_connectivity_troubleshooting_service_name" translatable="false">com.google.android.apps.pixel.support/.connectivity.troublenotifier.TroubleshootingInfoProviderService</string>
+
+    <!-- Certificate digests for trusted apps that will be allowed to obtain the knownSigner
+         permission for CUSTOMIZE_SYSTEM_UI. This allows access to the keyguard preview. -->
+    <string-array name="config_customize_sysui_known_signers" translatable="false">
+        <item>69A15CCC421A8BC148753C19AC21C9090D035B291795AA474BD82DE5343433E4</item>
+        <item>2E388E5D260EBE9FCB466116CAEC335906F5497D1769BDFBDD3D9B4044CF7141</item>
+    </string-array>
 </resources>

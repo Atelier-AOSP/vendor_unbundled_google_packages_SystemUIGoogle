@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">I-off nang isang beses</string>
     <string name="adaptive_charging_time_estimate">%1$s • Adaptive na Pag-charge • mapupuno bago mag-%2$s</string>
     <string name="assistant_scrim_label">Nakikinig, i-tap para kanselahin</string>
+    <string name="battery_charging_intro_dialog_cancel">Hindi, salamat</string>
+    <string name="battery_charging_intro_dialog_confirm">I-on</string>
+    <string name="battery_charging_intro_dialog_description">Para sa pinakamahuhusay resulta, gumamit ng 30W+ adapter. Awtomatikong papamahalaan ng iyong telepono ang anumang pagbabago sa temperatura at papanatilihin nito ang baterya mo sa normal na saklaw.</string>
+    <string name="battery_charging_intro_dialog_header">Pansamantalang pino-pause ng Mode na Extreme na Pag-charge ang aktibidad sa background tulad ng mga update sa app para sa mas mabilis na pag-charge. Makakatanggap ka pa rin ng mga tawag, text, at notification.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Matuto pa tungkol sa Mode na Extreme na Pag-charge</string>
+    <string name="battery_charging_intro_dialog_title">"Makakuha ng mas mabilis na pag-charge
+kapag nagmamadali ka"</string>
+    <string name="battery_charging_label">Gamitin ang Extreme na Pag-charge</string>
     <string name="battery_health_notify_learn_more">Matuto pa</string>
     <string name="battery_management_action">Tingnan ang bilang ng cycle</string>
     <string name="battery_replacement_early_notify_des">Nasa 375 cycle ng pag-charge ang iyong baterya. Dahil sa potensyal na isyu sa pag-overheat ng baterya, kapag umabot na sa 400 cycle ng pag-charge ang baterya mo, mababawasan ang kapasidad ng baterya at performance ng pag-charge at inirerekomenda ang pagpapalit ng baterya. Available ang mga opsyon sa suporta, bumisita sa &lt;u>g.co/pixel/6abattery&lt;/u> para sa higit pang impormasyon.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Matuto pa</string>
     <string name="incompatible_charging_notify_title">Suriin ang accessory sa pag-charge</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Extreme na Pag-charge • Mapupuno pagkalipas ng %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Matatapos mag-charge bago mag-%1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Matatapos mag-charge sa loob ng %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Mafu-full charge bago mag-%1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Mafu-full charge bago mag-%1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Mafu-full charge bago mag-%1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Mafu-full charge bago mag-%1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s - Extreme na Pag-charge</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Mabilis na pag-charge</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Nagcha-charge</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Nagcha-charge</string>
@@ -82,17 +92,8 @@ Posibleng uminit nang masyado ang iyong telepono kapag:
     <string name="pulsar_enabled_notification_title">Naka-on ang tulong sa tagal ng baterya</string>
     <string name="pulsar_reminder_notification_text">I-on ang tulong sa tagal ng baterya para makatulong na pamahalaan ang pangmatagalang kalusugan at performance ng iyong baterya</string>
     <string name="pulsar_reminder_notification_title">Naka-off ang tulong sa tagal ng baterya</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Full Blur</string>
-    <string name="qs_desktop_effects_background_label">Background</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Light Blur</string>
-    <string name="qs_desktop_effects_background_off_option">Naka-off</string>
-    <string name="qs_desktop_effects_camera_framing_label">Pag-frame ng camera</string>
-    <string name="qs_desktop_effects_dialog_done_button">Tapos na</string>
-    <string name="qs_desktop_effects_dialog_title">Mga effects sa video chat</string>
-    <string name="qs_desktop_effects_face_retouch_label">Pag-touch up ng portrait</string>
-    <string name="qs_desktop_effects_label">Video chat</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Ayusin ang lighting</string>
-    <string name="qs_desktop_effects_studio_mic_label">Studio-style na mikropono</string>
+    <string name="qs_battery_charging_tile_label">Extreme na Pag-charge</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Hindi available</string>
     <string name="reverse_charging_device_name_text">Kabilang Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">Nagbibigay ng charge ang %1$s (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Naka-on ang Battery Share</string>
@@ -114,6 +115,9 @@ Posibleng uminit nang masyado ang iyong telepono kapag:
     <string name="screen_protector_v2_absent_title">I-off ang mas mataas na sensitivity?</string>
     <string name="screen_protector_v2_present_message">Awtomatikong ino-optimize ang sensitivity sa pagpindot kapag gumagamit ng screen protector para sa mas magandang experience</string>
     <string name="screen_protector_v2_present_title">I-on ang adaptive na pagpindot?</string>
+    <string name="screenshot_remember_description">Tandaan ito</string>
+    <string name="screenshot_remember_failed">Nagka-error sa pagsisimula ng Gemini</string>
+    <string name="screenshot_remember_label">Tandaan</string>
     <string name="screenshot_view_description">Tingnan ang screenshot</string>
     <string name="severe_battery_notification_switch_text">Lumipat sa Max na Pantipid ng Baterya? \n\nIpo-pause nito ang lahat ng hindi mahalagang app at ang notification ng mga ito</string>
     <string name="severe_battery_notification_text">I-on ang Max na Pantipid ng Baterya. Ipo-pause nito ang lahat ng hindi mahalagang app</string>
@@ -126,7 +130,6 @@ Posibleng uminit nang masyado ang iyong telepono kapag:
     <string name="shutdown_mode_screen_description">Pansamantalang nasa low power mode ang iyong telepono para lumamig. Magagamit mo ulit ito kapag mas lumamig na ito.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">I-off</string>
     <string name="shutdown_mode_screen_title">Masyadong mainit ang iyong telepono</string>
-    <string name="squeeze_invocation_prompt">I-squeeze para magsalita</string>
     <string name="stylus_charging_text_percentage">Baterya ng stylus %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Para masulit ang iyong stylus, i-on ang Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Ikonekta ang iyong stylus</string>

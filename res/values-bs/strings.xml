@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Isključi jednom</string>
     <string name="adaptive_charging_time_estimate">%1$s • Prilagodljivo punjenje • Potpuno će se napuniti do %2$s</string>
     <string name="assistant_scrim_label">Sluša. Dodirnite da otkažete</string>
+    <string name="battery_charging_intro_dialog_cancel">Ne, hvala</string>
+    <string name="battery_charging_intro_dialog_confirm">Uključi</string>
+    <string name="battery_charging_intro_dialog_description">Za najbolje rezultate koristite adapter od 30 W ili više. Telefon će automatski upravljati promjenama temperature i održavati bateriju u normalnom rasponu.</string>
+    <string name="battery_charging_intro_dialog_header">Način rada za ekstremno punjenje privremeno pauzira aktivnost u pozadini, poput ažuriranja aplikacija, radi bržeg punjenja. I dalje ćete primati pozive, poruke i obavještenja.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Saznajte više o načinu rada za ekstremno punjenje</string>
+    <string name="battery_charging_intro_dialog_title">"Brže punjenje
+kada nemate vremena"</string>
+    <string name="battery_charging_label">Koristi ekstremno punjenje</string>
     <string name="battery_health_notify_learn_more">Saznajte više</string>
     <string name="battery_management_action">Pogledajte broj ciklusa</string>
     <string name="battery_replacement_early_notify_des">Baterija ima 375 ciklusa punjenja. Zbog potencijalnog problema s pregrijavanjem baterije, kada baterija dosegne 400 ciklusa punjenja, kapacitet baterije i performanse se smanjuju i preporučuje se zamjena baterije. Dostupne su opcije podrške. Posjetite &lt;u>g.co/pixel/6abattery&lt;/u> za više informacija.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Saznajte više</string>
     <string name="incompatible_charging_notify_title">Provjera dodatka za punjenje</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Ekstremno punjenje • Potpuno će se napuniti do %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Punjenje će biti gotovo do %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Punjenje će biti gotovo za %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Potpuno napunjeno do %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Potpuno napunjeno do %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Potpuno napunjeno do %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Potpuno napunjeno do %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Ekstremno punjenje</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Brzo punjenje</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Punjenje</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Punjenje</string>
@@ -82,17 +92,8 @@ Telefon se može pregrijati prilikom:
     <string name="pulsar_enabled_notification_title">Uključena je pomoć za stanje baterije</string>
     <string name="pulsar_reminder_notification_text">Uključite pomoć za stanje baterije da upravljate dugoročnim stanjem i performansama baterije</string>
     <string name="pulsar_reminder_notification_title">Pomoć za stanje baterije je isključena</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Potpuno zamućenje</string>
-    <string name="qs_desktop_effects_background_label">Pozadina</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Blago zamućenje</string>
-    <string name="qs_desktop_effects_background_off_option">Isključeno</string>
-    <string name="qs_desktop_effects_camera_framing_label">Kadriranje kamere</string>
-    <string name="qs_desktop_effects_dialog_done_button">Gotovo</string>
-    <string name="qs_desktop_effects_dialog_title">Efekti u video chatu</string>
-    <string name="qs_desktop_effects_face_retouch_label">Dotjerivanje portreta</string>
-    <string name="qs_desktop_effects_label">Video chat</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Poboljšanje osvjetljenja</string>
-    <string name="qs_desktop_effects_studio_mic_label">Studijski mikrofon</string>
+    <string name="qs_battery_charging_tile_label">Ekstremno punjenje</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Nedostupno</string>
     <string name="reverse_charging_device_name_text">Drugi Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s pruža punjenje (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Dijeljenje baterije je uključeno</string>
@@ -114,6 +115,9 @@ Telefon se može pregrijati prilikom:
     <string name="screen_protector_v2_absent_title">Isključiti povećanu osjetljivost?</string>
     <string name="screen_protector_v2_present_message">Automatski optimizirajte osjetljivost na dodir kada koristite zaštitu ekrana radi boljeg iskustva</string>
     <string name="screen_protector_v2_present_title">Uključiti prilagodljivi dodir?</string>
+    <string name="screenshot_remember_description">Zapamtite ovo</string>
+    <string name="screenshot_remember_failed">Došlo je do greške prilikom pokretanja Geminija</string>
+    <string name="screenshot_remember_label">Zapamti</string>
     <string name="screenshot_view_description">Pregled snimka ekrana</string>
     <string name="severe_battery_notification_switch_text">Prebaciti na Ekstremnu uštedu baterije? \n\nOvim će se pauzirati sve neprioritetne aplikacije i njihova obavještenja</string>
     <string name="severe_battery_notification_text">Uključite Ekstremnu uštedu baterije. Ovim će se pauzirati sve neprioritetne aplikacije</string>
@@ -126,7 +130,6 @@ Telefon se može pregrijati prilikom:
     <string name="shutdown_mode_screen_description">Telefon je privremeno u načinu rada niske potrošnje energije radi hlađenja. Ponovo će biti spreman za korištenje nakon što se ohladi.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Isključi</string>
     <string name="shutdown_mode_screen_title">Telefon je pregrijan</string>
-    <string name="squeeze_invocation_prompt">Stisnite za govor</string>
     <string name="stylus_charging_text_percentage">Baterija pisaljke %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Da iskoristite sve prednosti pisaljke, uključite Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Povežite pisaljku</string>

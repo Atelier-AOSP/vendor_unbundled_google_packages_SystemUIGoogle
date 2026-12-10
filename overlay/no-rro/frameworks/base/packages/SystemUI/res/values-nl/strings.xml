@@ -7,5 +7,5 @@
     <string name="keyguard_indication_trust_unlocked">Ontgrendeld gehouden door Ontgrendelen verlengen</string>
 
     <!-- Text displayed indicating that the user is connected to a satellite signal. -->
-    <string name="satellite_connected_carrier_text">SOS via satelliet op de Pixel</string>
+    <string name="satellite_connected_carrier_text">Pixel SOS via satelliet</string>
 </resources>

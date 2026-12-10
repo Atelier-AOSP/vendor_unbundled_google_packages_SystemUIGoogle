@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">一度だけ OFF にする</string>
     <string name="adaptive_charging_time_estimate">%1$s • アダプティブ充電中 • %2$s までにフル充電</string>
     <string name="assistant_scrim_label">認識しています。キャンセルするにはタップします</string>
+    <string name="battery_charging_intro_dialog_cancel">利用しない</string>
+    <string name="battery_charging_intro_dialog_confirm">ON にする</string>
+    <string name="battery_charging_intro_dialog_description">適切に充電できるよう、30 W 以上の充電器をお使いください。スマートフォンが温度変化を自動で調整し、バッテリーを最適な状態に保ちます。</string>
+    <string name="battery_charging_intro_dialog_header">超速充電モードを使うと、アプリの更新など、バックグラウンドで実行されているアクティビティが一時的に停止され、充電が速くなります。通話、テキスト メッセージ、通知の受信は引き続き行えます。</string>
+    <string name="battery_charging_intro_dialog_learn_more">超速充電モードの詳細</string>
+    <string name="battery_charging_intro_dialog_title">"時間がないときは
+急速充電できます"</string>
+    <string name="battery_charging_label">超速充電を使用</string>
     <string name="battery_health_notify_learn_more">詳細</string>
     <string name="battery_management_action">サイクル回数を表示</string>
     <string name="battery_replacement_early_notify_des">バッテリーの充電サイクルは 375 回です。バッテリーが過熱する恐れがあるため、充電サイクルが 400 回に達すると、バッテリー容量と充電性能が低下します。バッテリーの交換をおすすめします。サポート オプションをご利用いただけます。詳しくは &lt;u>g.co/pixel/6abattery&lt;/u> をご覧ください。</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">詳細</string>
     <string name="incompatible_charging_notify_title">充電用アクセサリーを確認してください</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • 超速充電中 • %1$s までにフル充電</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • %1$sまでに充電完了</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • %1$s後に充電完了</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • %1$sまでに充電完了</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • %1$sまでに充電完了</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • %1$sまでに充電完了</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • %1$sまでに充電完了</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • 超速充電中</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • 急速充電中</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • 充電中</string>
     <string name="keyguard_plugged_in_dock_v2">%s • 充電中</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">バッテリー ヘルス アシスタントが ON になっています</string>
     <string name="pulsar_reminder_notification_text">バッテリー ヘルス アシスタントを ON にすると、バッテリー ヘルスやパフォーマンスの長期的な維持に役立ちます</string>
     <string name="pulsar_reminder_notification_title">バッテリー ヘルス アシスタントは OFF です</string>
-    <string name="qs_desktop_effects_background_full_blur_option">ぼかし（強）</string>
-    <string name="qs_desktop_effects_background_label">背景</string>
-    <string name="qs_desktop_effects_background_light_blur_option">ぼかし（弱）</string>
-    <string name="qs_desktop_effects_background_off_option">OFF</string>
-    <string name="qs_desktop_effects_camera_framing_label">カメラのフレーミング</string>
-    <string name="qs_desktop_effects_dialog_done_button">完了</string>
-    <string name="qs_desktop_effects_dialog_title">ビデオチャットのエフェクト</string>
-    <string name="qs_desktop_effects_face_retouch_label">ポートレート レタッチ</string>
-    <string name="qs_desktop_effects_label">ビデオチャット</string>
-    <string name="qs_desktop_effects_portrait_relight_label">明るさ補正</string>
-    <string name="qs_desktop_effects_studio_mic_label">スタジオ仕様マイク</string>
+    <string name="qs_battery_charging_tile_label">超速充電</string>
+    <string name="qs_battery_charging_tile_state_unavailable">使用不可</string>
     <string name="reverse_charging_device_name_text">もう一方の Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s から充電されています（%2$s）</string>
     <string name="reverse_charging_on_notification_title">バッテリー シェアはオンです</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">感度の向上を OFF にしますか？</string>
     <string name="screen_protector_v2_present_message">画面保護シートを使用している場合にタッチの感度を自動的に最適化して、操作性を向上させます</string>
     <string name="screen_protector_v2_present_title">アダプティブ タッチを ON にしますか？</string>
+    <string name="screenshot_remember_description">この設定を保存</string>
+    <string name="screenshot_remember_failed">Gemini の起動中にエラーが発生しました</string>
+    <string name="screenshot_remember_label">保存</string>
     <string name="screenshot_view_description">スクリーンショットを表示</string>
     <string name="severe_battery_notification_switch_text">スーパー バッテリー セーバーに切り替えますか？\n\n必須ではないアプリやその通知を一時停止します。</string>
     <string name="severe_battery_notification_text">スーパー バッテリー セーバーをオンにします。必須ではないアプリをすべて一時停止します</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">スマートフォンの温度を下げるため、一時的に低電力モードになります。温度が下がったら、再び使用できるようになります。</string>
     <string name="shutdown_mode_screen_shutdown_button_text">電源を切る</string>
     <string name="shutdown_mode_screen_title">スマートフォンが熱くなっています</string>
-    <string name="squeeze_invocation_prompt">スクイーズして話しかけてください</string>
     <string name="stylus_charging_text_percentage">タッチペンのバッテリー残量 %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">タッチペンを最大限に活用するには、Bluetooth を ON にしてください</string>
     <string name="stylus_turn_on_bluetooth_notification_title">タッチペンを接続する</string>

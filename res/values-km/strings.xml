@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">បិទម្ដង</string>
     <string name="adaptive_charging_time_estimate">%1$s • ការសាកថ្មដែលមានភាពបត់បែន • ពេញនៅត្រឹមម៉ោង %2$s</string>
     <string name="assistant_scrim_label">កំពុងស្ដាប់ សូមចុចដើម្បីបោះបង់</string>
+    <string name="battery_charging_intro_dialog_cancel">ទេ អរគុណ</string>
+    <string name="battery_charging_intro_dialog_confirm">បើក</string>
+    <string name="battery_charging_intro_dialog_description">ដើម្បីទទួលបានលទ្ធផលល្អបំផុត សូមប្រើអាដាប់ទ័រ 30W ឡើងទៅ។ ទូរសព្ទរបស់អ្នកនឹងគ្រប់គ្រងការប្រែប្រួលសីតុណ្ហភាពដោយស្វ័យប្រវត្តិ និងរក្សាថ្មរបស់អ្នកក្នុងចន្លោះធម្មតា។</string>
+    <string name="battery_charging_intro_dialog_header">មុខងារសាកថ្មលឿនខ្លាំងផ្អាកជាបណ្ដោះអាសន្ននូវសកម្មភាពនៅផ្ទៃខាងក្រោយ ដូចជាការដំឡើងកំណែកម្មវិធី ដើម្បីសាកថ្មបានកាន់តែលឿន។ អ្នកនឹងនៅតែទទួលបានការហៅទូរសព្ទ សារជាអក្សរ និងការជូនដំណឹង។</string>
+    <string name="battery_charging_intro_dialog_learn_more">ស្វែងយល់បន្ថែមអំពីមុខងារសាកថ្មលឿនខ្លាំង</string>
+    <string name="battery_charging_intro_dialog_title">"សាកថ្មកាន់តែលឿន
+នៅពេលអ្នកមានពេលតិចតួច"</string>
+    <string name="battery_charging_label">ប្រើការសាកថ្មលឿនខ្លាំង</string>
     <string name="battery_health_notify_learn_more">ស្វែងយល់បន្ថែម</string>
     <string name="battery_management_action">មើលចំនួនវដ្ដ</string>
     <string name="battery_replacement_early_notify_des">ថ្មរបស់អ្នកឈានដល់វដ្ដសាកថ្ម 375 វដ្ដហើយ។ ដោយសារបញ្ហាឡើងកម្ដៅថ្មខ្លាំងដែលអាចកើតឡើង នៅពេលថ្មរបស់អ្នកឈានដល់វដ្ដសាកថ្ម 400 វដ្ដ កាប៉ាស៊ីតេបន្ទុករបស់ថ្ម និងប្រតិបត្តិការ​សាកថ្មនឹងថយចុះ ហើយការប្ដូរថ្មត្រូវបានណែនាំ។ អាចប្រើជម្រើសជំនួយបាន សូមចូលទៅកាន់ &lt;u>g.co/pixel/6abattery&lt;/u> ដើម្បីទទួលបានព័ត៌មានបន្ថែម។</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">ស្វែងយល់បន្ថែម</string>
     <string name="incompatible_charging_notify_title">ពិនិត្យមើលគ្រឿងសាកថ្ម</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • ការសាកថ្មលឿនខ្លាំង • ពេញនៅត្រឹមម៉ោង %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • សាកថ្មពេញនៅត្រឹមម៉ោង %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • សាកថ្មរួចរាល់ក្នុងរយៈពេល %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • សាកថ្មពេញនៅត្រឹមម៉ោង %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • សាកថ្មពេញនៅត្រឹមម៉ោង %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • សាកថ្មពេញនៅត្រឹមម៉ោង %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • សាកថ្មពេញនៅត្រឹមម៉ោង %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • ការសាកថ្មលឿនខ្លាំង</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • ការសាកថ្មរហ័ស</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • កំពុង​សាកថ្ម</string>
     <string name="keyguard_plugged_in_dock_v2">%s • កំពុង​សាកថ្ម</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">ជំនួយ​ការគុណភាព​ថ្មត្រូវបានបើក</string>
     <string name="pulsar_reminder_notification_text">បើកជំនួយ​ការគុណភាព​ថ្ម ដើម្បីជួយគ្រប់គ្រងប្រតិបត្តិការ និងគុណភាព​ថ្មរយៈពេលវែងរបស់អ្នក</string>
     <string name="pulsar_reminder_notification_title">ជំនួយ​ការគុណភាព​ថ្មត្រូវបានបិទ</string>
-    <string name="qs_desktop_effects_background_full_blur_option">ព្រាល​ទាំងស្រុង</string>
-    <string name="qs_desktop_effects_background_label">ផ្ទៃខាងក្រោយ</string>
-    <string name="qs_desktop_effects_background_light_blur_option">ព្រាល​តិចៗ</string>
-    <string name="qs_desktop_effects_background_off_option">បិទ</string>
-    <string name="qs_desktop_effects_camera_framing_label">ការរក្សាឱ្យនៅក្នុងកាមេរ៉ា</string>
-    <string name="qs_desktop_effects_dialog_done_button">រួចរាល់</string>
-    <string name="qs_desktop_effects_dialog_title">បែបផែនការជជែកជា​វីដេអូ</string>
-    <string name="qs_desktop_effects_face_retouch_label">ការកែលម្អ​រូបបញ្ឈរ</string>
-    <string name="qs_desktop_effects_label">ការជជែក​ជាវីដេអូ</string>
-    <string name="qs_desktop_effects_portrait_relight_label">កែលម្អពន្លឺ</string>
-    <string name="qs_desktop_effects_studio_mic_label">មីក្រូហ្វូន​រចនាបថ​ស្ទូឌីយ៉ូ</string>
+    <string name="qs_battery_charging_tile_label">ការសាកថ្មលឿនខ្លាំង</string>
+    <string name="qs_battery_charging_tile_state_unavailable">មិនអាចប្រើបាន</string>
     <string name="reverse_charging_device_name_text">Pixel ផ្សេងទៀត</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s កំពុងផ្ដល់​ការសាកថ្ម (%2$s)</string>
     <string name="reverse_charging_on_notification_title">ការចែករំលែកថ្ម​ត្រូវបានបើក</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">បិទកម្រិតរំញោចដែលបានបង្កើនឬ?</string>
     <string name="screen_protector_v2_present_message">បង្កើនប្រសិទ្ធភាពកម្រិតរំញោចនៃការចុចដោយស្វ័យប្រវត្តិ នៅពេលប្រើកញ្ចក់​ការពារ​អេក្រង់ ដើម្បីទទួលបានបទពិសោធប្រើប្រាស់កាន់តែប្រសើរ</string>
     <string name="screen_protector_v2_present_title">បើកការចុចបត់បែនឬ?</string>
+    <string name="screenshot_remember_description">ចងចាំរូបថតអេក្រង់នេះ</string>
+    <string name="screenshot_remember_failed">មានបញ្ហាក្នុងការចាប់ផ្ដើម Gemini</string>
+    <string name="screenshot_remember_label">ចង​ចាំ</string>
     <string name="screenshot_view_description">មើលរូបថត​អេក្រង់</string>
     <string name="severe_battery_notification_switch_text">ប្ដូរទៅមុខងារសន្សំថ្មខ្លាំងឬ? \n\nមុខងារនេះនឹងផ្អាកកម្មវិធីមិន​ចាំបាច់ទាំងអស់ ព្រមទាំងការជូនដំណឹងរបស់កម្មវិធីទាំងនោះ</string>
     <string name="severe_battery_notification_text">បើក​មុខងារសន្សំថ្មខ្លាំង។ មុខងារនេះនឹងផ្អាកកម្មវិធីមិន​ចាំបាច់ទាំងអស់</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">ទូរសព្ទរបស់អ្នកស្ថិតក្នុងមុខងារថាមពលទាបជាបណ្ដោះអាសន្ន ដើម្បីធ្វើឱ្យចុះត្រជាក់។ ទូរសព្ទនឹងអាចប្រើម្ដងទៀត នៅពេលចុះត្រជាក់ជាងនេះ។</string>
     <string name="shutdown_mode_screen_shutdown_button_text">បិទថាមពល</string>
     <string name="shutdown_mode_screen_title">ទូរសព្ទរបស់អ្នកក្ដៅពេក</string>
-    <string name="squeeze_invocation_prompt">ច្របាច់ដើម្បីនិយាយ</string>
     <string name="stylus_charging_text_percentage">ថ្មប៊ិក %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">ដើម្បីទាញយកអត្ថប្រយោជន៍ច្រើនបំផុតពីប៊ិករបស់អ្នក សូមបើកប៊្លូធូស</string>
     <string name="stylus_turn_on_bluetooth_notification_title">ភ្ជាប់ប៊ិករបស់អ្នក</string>

@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Izklopi enkrat</string>
     <string name="adaptive_charging_time_estimate">%1$s • Prilagodljivo polnjenje • Popolnoma napolnjena bo do %2$s</string>
     <string name="assistant_scrim_label">Poslušanje. Dotaknite se, če želite preklicati.</string>
+    <string name="battery_charging_intro_dialog_cancel">Ne, hvala</string>
+    <string name="battery_charging_intro_dialog_confirm">Vklopi</string>
+    <string name="battery_charging_intro_dialog_description">Za najboljše rezultate uporabite napajalnik z močjo vsaj 30 W. Telefon bo samodejno upravljal vse temperaturne spremembe in ohranjal baterijo v normalnem temperaturnem območju.</string>
+    <string name="battery_charging_intro_dialog_header">Način izredno hitrega polnjenja začasno zaustavi dejavnost v ozadju, kot je posodabljanje aplikacij, da se baterija hitreje napolni. Še vedno boste prejemali klice, sporočila in obvestila.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Več o načinu izredno hitrega polnjenja</string>
+    <string name="battery_charging_intro_dialog_title">"Hitreje napolnite baterijo,
+ko vam primanjkuje časa"</string>
+    <string name="battery_charging_label">Uporabi izredno hitro polnjenje</string>
     <string name="battery_health_notify_learn_more">Več o tem</string>
     <string name="battery_management_action">Ogled števila ciklov</string>
     <string name="battery_replacement_early_notify_des">Baterija je dosegla 375 polnilnih ciklov. Ko bo baterija dosegla 400 polnilnih ciklov, se bosta zaradi preprečevanja morebitne težave s pregrevanjem baterije zmogljivost baterije in učinkovitost polnjenja zmanjšali, zato je priporočena zamenjava baterije. Na voljo so možnosti podpore. Za več informacij obiščite &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Več o tem</string>
     <string name="incompatible_charging_notify_title">Preverite pripomoček za polnjenje</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Izredno hitro polnjenje • Popolnoma napolnjena bo do %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Polnjenje bo končano do %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Polnjenje bo končano čez %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Popolnoma napolnjena bo do %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Popolnoma napolnjena bo do %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Popolnoma napolnjena bo do %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Popolnoma napolnjena bo do %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s – izredno hitro polnjenje</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • hitro polnjenje</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • polnjenje</string>
     <string name="keyguard_plugged_in_dock_v2">%s • polnjenje</string>
@@ -79,20 +89,11 @@ Telefon se lahko pregreje, če:
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Več o tem</string>
     <string name="post_shutdown_mode_dialog_title">Telefon je bil v načinu nizke porabe zaradi previsoke temperature</string>
     <string name="pulsar_enabled_notification_text">Pixel zdaj pomaga upravljati dolgoročno stanje in učinkovitost delovanja baterije. To lahko izklopite v nastavitvah.</string>
-    <string name="pulsar_enabled_notification_title">Pomoč pri stanju baterije je vklopljena</string>
-    <string name="pulsar_reminder_notification_text">Vklopite pomoč pri stanju baterije, ki vam bo pomagala upravljati dolgoročno stanje in učinkovitost delovanja baterije.</string>
-    <string name="pulsar_reminder_notification_title">Pomoč pri stanju baterije je izklopljena</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Polna zameglitev</string>
-    <string name="qs_desktop_effects_background_label">Ozadje</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Rahla zameglitev</string>
-    <string name="qs_desktop_effects_background_off_option">Izklopljeno</string>
-    <string name="qs_desktop_effects_camera_framing_label">Kadriranje</string>
-    <string name="qs_desktop_effects_dialog_done_button">Končano</string>
-    <string name="qs_desktop_effects_dialog_title">Učinki za videoklepet</string>
-    <string name="qs_desktop_effects_face_retouch_label">Izboljšanje portreta</string>
-    <string name="qs_desktop_effects_label">Videoklepet</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Izboljšanje osvetlitve</string>
-    <string name="qs_desktop_effects_studio_mic_label">Mikrofon v studijskem slogu</string>
+    <string name="pulsar_enabled_notification_title">Pomoč pri ohranjanju zdravja baterije je vklopljena</string>
+    <string name="pulsar_reminder_notification_text">Vklopite pomoč pri ohranjanju zdravja baterije, ki vam bo pomagala upravljati dolgoročno stanje in učinkovitost delovanja baterije.</string>
+    <string name="pulsar_reminder_notification_title">Pomoč pri ohranjanju zdravja baterije je izklopljena</string>
+    <string name="qs_battery_charging_tile_label">Izredno hitro polnjenje</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Ni na voljo</string>
     <string name="reverse_charging_device_name_text">Drugi Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s zagotavlja polnjenje (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Deljenje energije baterije je vklopljeno</string>
@@ -114,6 +115,9 @@ Telefon se lahko pregreje, če:
     <string name="screen_protector_v2_absent_title">Želite izklopiti povečano občutljivost?</string>
     <string name="screen_protector_v2_present_message">Samodejna optimizacija občutljivosti na dotik pri uporabi zaščite zaslona za boljšo izkušnjo</string>
     <string name="screen_protector_v2_present_title">Želite vklopiti prilagodljiv dotik?</string>
+    <string name="screenshot_remember_description">Zapomni si to</string>
+    <string name="screenshot_remember_failed">Napaka pri zagonu Geminija</string>
+    <string name="screenshot_remember_label">Zapomni si</string>
     <string name="screenshot_view_description">Ogled posnetka zaslona</string>
     <string name="severe_battery_notification_switch_text">Želite preklopiti na strogo varčevanje z energijo baterije? \n\nS tem boste začasno zaustavili vse nenujne aplikacije in njihova obvestila.</string>
     <string name="severe_battery_notification_text">Vklopite strogo varčevanje z energijo baterije. S tem boste začasno zaustavili vse nenujne aplikacije.</string>
@@ -126,7 +130,6 @@ Telefon se lahko pregreje, če:
     <string name="shutdown_mode_screen_description">Telefon je začasno v načinu varčevanja z energijo, da se ohladi. Ko bo hladnejši, ga boste lahko znova uporabljali.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Izklopi</string>
     <string name="shutdown_mode_screen_title">Telefon je pretopel</string>
-    <string name="squeeze_invocation_prompt">Stisnite za govor</string>
     <string name="stylus_charging_text_percentage">Napolnjenost baterije pisala: %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Vklopite Bluetooth, da boste čim bolje izkoristili pisalo</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Povežite pisalo</string>

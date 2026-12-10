@@ -24,24 +24,30 @@ constructor(
     context: Context,
     columbusSettings: ColumbusSettings,
     @Named(USER_SELECTABLE_ACTIONS)
-    private val userSelectableActions: Map<String, @JvmSuppressWildcards UserAction>,
+    private val userSelectableActions: Map<String, @JvmSuppressWildcards Action>,
     private val defaultUserAction: TakeScreenshot,
     private val keyguardStateController: KeyguardStateController,
     private val powerManager: PowerManagerWrapper,
     wakefulnessLifecycle: WakefulnessLifecycle,
-) : Action(context, null, null) {
-    private var currentAction: UserAction =
+) : Action(context, null) {
+    private var currentAction: Action =
         userSelectableActions.getOrDefault(columbusSettings.selectedAction(), defaultUserAction)
 
     override val tag: String
         get() = currentAction.tag
+
+    override val availableOnLockscreen: Boolean
+        get() = currentAction.availableOnLockscreen
+
+    override val availableOnScreenOff: Boolean
+        get() = currentAction.availableOnScreenOff
 
     private val settingsChangeListener =
         object : ColumbusSettings.ColumbusSettingsChangeListener {
             override fun onSelectedActionChange(action: String) {
                 val userAction = userSelectableActions.getOrDefault(action, defaultUserAction)
                 if (userAction == currentAction) return
-                currentAction.updateFeedbackEffects(0, null)
+                currentAction.onGestureDetected(0, null)
                 currentAction = userAction
                 Log.i(TAG, "User Action selected: $userAction")
                 updateAvailable()
@@ -63,7 +69,7 @@ constructor(
 
     private val wakefulnessLifecycleObserver =
         object : WakefulnessLifecycle.Observer {
-            override fun onStartedWakingUp() {
+            override fun onFinishedWakingUp() {
                 updateAvailable()
             }
 
@@ -107,9 +113,8 @@ constructor(
         val available =
             when {
                 !currentAction.isAvailable -> false
-                !currentAction.availableOnScreenOff() && powerManager.isInteractive() != true ->
-                    false
-                else -> currentAction.availableOnLockscreen() || !keyguardStateController.isShowing
+                !currentAction.availableOnScreenOff && powerManager.isInteractive() != true -> false
+                else -> currentAction.availableOnLockscreen || !keyguardStateController.isShowing
             }
         setAvailable(available)
     }

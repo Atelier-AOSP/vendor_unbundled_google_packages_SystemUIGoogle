@@ -9,6 +9,7 @@ import android.app.PendingIntent;
 import android.content.ContentResolver;
 import android.content.Context;
 import android.content.Intent;
+import android.content.IntentFilter;
 import android.net.Uri;
 import android.os.Bundle;
 import android.os.LocaleList;
@@ -20,17 +21,21 @@ import android.util.Log;
 
 import androidx.core.app.NotificationCompat;
 
+import com.android.systemui.util.settings.GlobalSettings;
 import com.android.systemui.util.settings.SecureSettings;
 
 import java.util.Arrays;
 import java.util.List;
 import java.util.Locale;
+import java.util.Optional;
 
 public final class PowerUtils {
 
     private static final String TAG = "PowerUtils";
 
     public static final List<String> NON_EU_COUNTRY_CODES = Arrays.asList("us", "in", "sg", "my");
+
+    private static final long DEFAULT_BATTERY_CHARGING_TTF_SUPPRESSION_DELAY_MS = 60000L;
 
     private PowerUtils() {}
 
@@ -54,9 +59,56 @@ public final class PowerUtils {
                 UserHandle.CURRENT);
     }
 
+    public static Optional<Intent> getBatteryIntent(Context context) {
+        return Optional.ofNullable(
+                context.registerReceiver(null, new IntentFilter(Intent.ACTION_BATTERY_CHANGED)));
+    }
+
     public static Locale getLocale(Context context) {
         LocaleList locales = context.getResources().getConfiguration().getLocales();
         return (locales == null || locales.isEmpty()) ? Locale.getDefault() : locales.get(0);
+    }
+
+    // ??? Name not recoverable: R8 inlined it into KeyguardIndicationControllerGoogle.
+    public static boolean isBatteryChargingEnabled(GlobalSettings globalSettings) {
+        return globalSettings.getInt("bodega_enabled", 0) == 1;
+    }
+
+    // ??? Name not recoverable: R8 inlined it into KeyguardIndicationControllerGoogle.
+    public static boolean isBatteryChargingTtfSuppressed(
+            GlobalSettings globalSettings, long currentTimeMillis) {
+        long enabledTimestamp =
+                parseLong(globalSettings.getString("bodega_enabled_timestamp_ms"), 0L);
+        if (enabledTimestamp <= 0) {
+            return false;
+        }
+        long delay =
+                parseLong(
+                        globalSettings.getString("bodega_ttf_suppression_delay_ms"),
+                        DEFAULT_BATTERY_CHARGING_TTF_SUPPRESSION_DELAY_MS);
+        long elapsed = currentTimeMillis - enabledTimestamp;
+        boolean suppressed = elapsed >= 0 && elapsed < delay;
+        if (suppressed) {
+            Log.d(
+                    TAG,
+                    "Battery charging TTF is suppressed (elapsed: "
+                            + elapsed
+                            + " ms, delay: "
+                            + delay
+                            + " ms)");
+        }
+        return suppressed;
+    }
+
+    private static long parseLong(String value, long defaultValue) {
+        if (value == null) {
+            return defaultValue;
+        }
+        try {
+            return Long.parseLong(value);
+        } catch (NumberFormatException e) {
+            return defaultValue;
+        }
     }
 
     public static boolean isChargeLimitEnabledForUser(SecureSettings secureSettings, int userId) {

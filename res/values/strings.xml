@@ -17,6 +17,15 @@
     <string name="adaptive_charging_notify_turn_off_once">Turn off once</string>
     <string name="adaptive_charging_time_estimate">%1$s • Adaptive Charging • Full by %2$s</string>
     <string name="assistant_scrim_label">Listening, tap to cancel</string>
+    <string name="battery_charging_intro_dialog_cancel">No thanks</string>
+    <string name="battery_charging_intro_dialog_confirm">Turn on</string>
+    <string name="battery_charging_intro_dialog_description">For best results, use a 30W+ adapter. Your phone will automatically manage any temperature changes and keep your battery within normal range.</string>
+    <string name="battery_charging_intro_dialog_header">"Extreme Charging Mode temporarily pauses background activity like app updates for a faster charge. You'll still receive calls, texts, and notifications."</string>
+    <string name="battery_charging_intro_dialog_help_url" translatable="false">https://support.google.com/pixelphone?p=pixel_charging</string>
+    <string name="battery_charging_intro_dialog_learn_more">Learn more about Extreme Charging Mode</string>
+    <string name="battery_charging_intro_dialog_title">"Get a faster charge
+when you're short on time"</string>
+    <string name="battery_charging_label">Use Extreme Charging</string>
     <string name="battery_health_notify_learn_more">Learn more</string>
     <string name="battery_management_action">See cycle count</string>
     <string name="battery_replacement_early_notify_des">Your battery is at 375 charge cycles. Due to a potential battery overheating issue, when your battery reaches 400 charge cycles the battery capacity and charging performance will be reduced and battery replacement is recommended. Support options are available, visit &lt;u>g.co/pixel/6abattery&lt;/u> for more information.</string>
@@ -53,15 +62,14 @@
     <string name="dream_cast_complication_description">Cast name, %1$s</string>
     <string name="dwell_defender_notify_title">Charging on hold to protect battery</string>
     <string name="education_manufacturer"/>
-    <string name="elmyra_raw_sensor_string_type" translatable="false">com.google.sensor.elmyra.raw</string>
     <string name="extreme_low_battery_notification_title">Very low battery</string>
     <string name="face_reenroll_dialog_confirm">Set up</string>
-    <string name="google_camera_app_package_name" translatable="false">com.google.android.GoogleCamera</string>
     <string name="handle_invocation_prompt">Swipe to talk</string>
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_help_url" translatable="false">https://support.google.com/pixelphone?p=pixel_power_issues</string>
     <string name="incompatible_charging_learn_more">Learn more</string>
     <string name="incompatible_charging_notify_title">Check charging accessory</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Extreme Charging • Full by %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Done charging by %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Done charging in %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Fully charged by %1$s</string>
@@ -70,6 +78,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Fully charged by %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Fully charged by %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Fully charged by %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Extreme Charging</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Fast charging</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Charging</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Charging</string>
@@ -95,17 +104,8 @@ Your phone can get too warm when:
     <string name="pulsar_enabled_notification_title">Battery health assistance is on</string>
     <string name="pulsar_reminder_notification_text">Turn on battery health assistance to help manage your battery\'s long term health and performance</string>
     <string name="pulsar_reminder_notification_title">Battery health assistance is off</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Full Blur</string>
-    <string name="qs_desktop_effects_background_label">Background</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Light Blur</string>
-    <string name="qs_desktop_effects_background_off_option">Off</string>
-    <string name="qs_desktop_effects_camera_framing_label">Camera framing</string>
-    <string name="qs_desktop_effects_dialog_done_button">Done</string>
-    <string name="qs_desktop_effects_dialog_title">Video chat effects</string>
-    <string name="qs_desktop_effects_face_retouch_label">Portrait touch-up</string>
-    <string name="qs_desktop_effects_label">Video chat</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Improve lighting</string>
-    <string name="qs_desktop_effects_studio_mic_label">Studio-style mic</string>
+    <string name="qs_battery_charging_tile_label">Extreme Charging</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Unavailable</string>
     <string name="reverse_charging_device_name_text">Other Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s providing charge (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Battery Share is on</string>
@@ -128,9 +128,11 @@ Your phone can get too warm when:
     <string name="screen_protector_v2_absent_title">Turn off increased sensitivity?</string>
     <string name="screen_protector_v2_present_message">Automatically optimize touch sensitivity when using a screen protector for better experience</string>
     <string name="screen_protector_v2_present_title">Turn on adaptive touch?</string>
+    <string name="screenshot_remember_description">Remember this</string>
+    <string name="screenshot_remember_failed">Error starting Gemini</string>
+    <string name="screenshot_remember_label">Remember</string>
     <string name="screenshot_view_description">View screenshot</string>
     <string name="set_pairing_prompt_toast_content"/>
-    <string name="settings_app_package_name" translatable="false">com.android.settings</string>
     <string name="severe_battery_notification_switch_text">Switch to Extreme Battery Saver? \n\nThis will pause all non-essential apps and their notifications</string>
     <string name="severe_battery_notification_text">Turn on Extreme Battery Saver. This will pause all non-essential apps</string>
     <string name="severe_battery_notification_title">%s battery left</string>
@@ -142,7 +144,6 @@ Your phone can get too warm when:
     <string name="shutdown_mode_screen_description">Your phone is temporarily in low power mode to cool down. It will be ready to use again once it is cooler.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Power off</string>
     <string name="shutdown_mode_screen_title">Your phone is too warm</string>
-    <string name="squeeze_invocation_prompt">Squeeze to talk</string>
     <string name="status_bar_google_reverse_charging" translatable="false">batteryshare</string>
     <string name="stylus_charging_text_percentage">Stylus battery %s</string>
     <string name="stylus_system_update_notification_text"/>

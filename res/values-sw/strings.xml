@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Zima mara moja</string>
     <string name="adaptive_charging_time_estimate">%1$s • Hali ya Kuchaji Inayojirekebisha • Itajaa chaji kufikia %2$s</string>
     <string name="assistant_scrim_label">Inasikiliza, gusa ili ughairi</string>
+    <string name="battery_charging_intro_dialog_cancel">Hapana</string>
+    <string name="battery_charging_intro_dialog_confirm">Washa</string>
+    <string name="battery_charging_intro_dialog_description">Ili upate matokeo bora, tumia adapta ya Wati 30 na zaidi. Simu yako itadhibiti kiotomatiki mabadiliko yoyote ya halijoto ili kuhakikisha kuwa betri yako inasalia katika kiwango cha kawaida.</string>
+    <string name="battery_charging_intro_dialog_header">Kipengele cha Kuchaji kwa Kasi ya Juu husitisha kwa muda shughuli za chinichini kama vile masasisho ya programu ili kuchaji kwa kasi zaidi. Bado utapokea simu, ujumbe na arifa.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Pata maelezo zaidi kuhusu Hali ya Kuchaji kwa Kasi ya Juu</string>
+    <string name="battery_charging_intro_dialog_title">"Chaji kwa kasi zaidi
+wakati huna muda wa kutosha"</string>
+    <string name="battery_charging_label">Tumia kipengele cha Kuchaji kwa Kasi ya Juu</string>
     <string name="battery_health_notify_learn_more">Pata maelezo zaidi</string>
     <string name="battery_management_action">Angalia idadi ya mizunguko ya kuchaji betri</string>
     <string name="battery_replacement_early_notify_des">Umechaji betri yako ikafikia mizunguko 375. Kutokana na tatizo linaloweza kutokea la betri kupata joto kupita kiasi, wakati betri yako imefikia mizunguko 400 ya kuchaji, uwezo wa betri na utendaji wa kuchaji utapungua na tunapendekeza ubadilishe betri. Chaguo za usaidizi zinapatikana, tembelea &lt;u>g.co/pixel/6abattery&lt;/u> ili upate maelezo zaidi.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Pata maelezo zaidi</string>
     <string name="incompatible_charging_notify_title">Kagua kifaa cha kuchaji</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Inachaji kwa Kasi ya Juu • Itakamilisha kuchaji kufikia %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Itamaliza kuchaji kufikia %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Itamaliza kuchaji baada ya %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Itajaa chaji kufikia %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Itajaa chaji kufikia %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Itajaa chaji kufikia %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Itajaa chaji kufikia %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s - Inachaji kwa Kasi ya Juu</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Inachaji kwa kasi</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Inachaji</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Inachaji</string>
@@ -82,17 +92,8 @@ Simu yako inaweza kuwa na joto jingi ikiwa:
     <string name="pulsar_enabled_notification_title">Umewasha kisaidizi cha kudumu kwa betri</string>
     <string name="pulsar_reminder_notification_text">Washa kisaidizi cha kudumu kwa betri ili kikusaidia kudhibiti utendaji na muda wa kudumu kwa betri yako</string>
     <string name="pulsar_reminder_notification_title">Kipengele cha kisaidizi cha kudumu kwa betri kimezima</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Ukungu Mzito</string>
-    <string name="qs_desktop_effects_background_label">Mandharinyuma</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Ukungu Mwepesi</string>
-    <string name="qs_desktop_effects_background_off_option">Limezimwa</string>
-    <string name="qs_desktop_effects_camera_framing_label">Kuweka kamera kwenye fremu</string>
-    <string name="qs_desktop_effects_dialog_done_button">Nimemaliza</string>
-    <string name="qs_desktop_effects_dialog_title">Madoido kwenye gumzo la video</string>
-    <string name="qs_desktop_effects_face_retouch_label">Kuboresha picha wima</string>
-    <string name="qs_desktop_effects_label">Gumzo la video</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Boresha mwangaza</string>
-    <string name="qs_desktop_effects_studio_mic_label">Maikrofoni yenye madoido ya studio</string>
+    <string name="qs_battery_charging_tile_label">Kuchaji kwa Kasi ya Juu</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Haipatikani</string>
     <string name="reverse_charging_device_name_text">Pixel nyingine</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s inatoa chaji (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Kipengele cha Kushiriki Betri kimewashwa</string>
@@ -114,6 +115,9 @@ Simu yako inaweza kuwa na joto jingi ikiwa:
     <string name="screen_protector_v2_absent_title">Ungependa kuzima hisi ya juu?</string>
     <string name="screen_protector_v2_present_message">Ili upate hali bora zaidi ya utumiaji, boresha kiotomatiki mipangilio ya kiwango cha hisi skrini inapoguswa wakati unatumia kilinda skrini</string>
     <string name="screen_protector_v2_present_title">Ungependa kuwasha kipengele cha hisi inayojirekebisha?</string>
+    <string name="screenshot_remember_description">Kumbuka hii</string>
+    <string name="screenshot_remember_failed">Hitilafu imetokea wakati wa kufungua Gemini</string>
+    <string name="screenshot_remember_label">Kumbuka</string>
     <string name="screenshot_view_description">Angalia picha ya skrini</string>
     <string name="severe_battery_notification_switch_text">Ungependa kutumia Kiokoa Betri kwa Kina? \n\nHatua hii itasitisha programu zote zisizo muhimu na arifa zake</string>
     <string name="severe_battery_notification_text">Washa kipengele cha Kiokoa Betri kwa Kina. Hatua hii itasitisha programu zote zisizo muhimu</string>
@@ -126,7 +130,6 @@ Simu yako inaweza kuwa na joto jingi ikiwa:
     <string name="shutdown_mode_screen_description">Simu yako iko katika hali ya kutumia kiasi kidogo cha chaji kwa muda ili ipoe. Itakuwa tayari kutumika tena mara tu itakapopoa kabisa.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Zima</string>
     <string name="shutdown_mode_screen_title">Simu yako ina joto zaidi</string>
-    <string name="squeeze_invocation_prompt">Bana ili uzungumze</string>
     <string name="stylus_charging_text_percentage">Betri ya stylus %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Ili unufake zaidi kutokana na stylus yako, washa bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Unganisha stylus yako</string>

@@ -24,19 +24,15 @@ import com.android.systemui.minmode.MinModeManager.MinModeEventListener
 import com.android.systemui.power.domain.interactor.PowerInteractor
 import com.android.systemui.power.shared.model.WakefulnessState
 import com.android.systemui.shade.domain.interactor.ShadeInteractor
-import com.android.systemui.statusbar.notification.collection.NotificationEntry
-import com.android.systemui.statusbar.notification.headsup.HeadsUpManager
-import com.android.systemui.statusbar.notification.headsup.OnHeadsUpChangedListener
+import com.android.systemui.statusbar.notification.domain.interactor.HeadsUpNotificationInteractor
 import com.android.wm.shell.bubbles.Bubbles
 import dagger.Lazy
 import java.util.Optional
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Job
-import kotlinx.coroutines.channels.awaitClose
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
-import kotlinx.coroutines.flow.callbackFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.launch
@@ -55,7 +51,7 @@ class MinModeObserver(
     private val powerManager: PowerManager,
     private val windowManager: IWindowManager,
     private val shadeInteractor: Lazy<ShadeInteractor>,
-    private val headsUpManager: Lazy<HeadsUpManager>,
+    private val headsUpNotificationInteractor: Lazy<HeadsUpNotificationInteractor>,
     private val bubbles: Optional<Bubbles>,
 ) : IKeyguardLockedStateListener.Stub(), MinModeManager {
 
@@ -67,6 +63,19 @@ class MinModeObserver(
     private val clients = mutableListOf<MinModeEventListener>()
     private val minModeTransitioning = MutableStateFlow(false)
     private var canSetMinModeActiveSetting = true
+
+    // Never read in stock either.
+    private val proximityWakeLock by lazy {
+        if (!powerManager.isWakeLockLevelSupported(PowerManager.PROXIMITY_SCREEN_OFF_WAKE_LOCK)) {
+            Log.w(TAG, "PROXIMITY_SCREEN_OFF_WAKE_LOCK is not supported on this device")
+            null
+        } else {
+            powerManager.newWakeLock(PowerManager.PROXIMITY_SCREEN_OFF_WAKE_LOCK, TAG).apply {
+                setReferenceCounted(false)
+            }
+        }
+    }
+
     private var minModeState = MinModeState()
     private var startMinModeFromKeyguard = false
     private var wasMainOrMinModeActivityOnTop = false
@@ -109,14 +118,17 @@ class MinModeObserver(
             val tasks = activityTaskManager.getTasks(MAX_TASKS) ?: return null
             var mainActivityIsFloating = false
             for (task in tasks) {
-                val isAppBubbleTask = bubbles.map { it.isAppBubbleTask(task) }.orElse(false)
-                val isFloating =
-                    task.positionInParent.let { it != null && it.x != 0 && it.y != 0 } ||
-                        isAppBubbleTask
+                val isFloating = task.positionInParent.let { it != null && it.x != 0 && it.y != 0 }
                 if (task.topActivity?.className == minModeState.mainActivity && isFloating) {
                     mainActivityIsFloating = true
                     break
                 }
+            }
+            if (!mainActivityIsFloating) {
+                mainActivityIsFloating =
+                    bubbles
+                        .map { it.hasAppBubbleTaskWithActivityName(minModeState.mainActivity) }
+                        .orElse(false)
             }
             val name =
                 activityTaskManager
@@ -153,13 +165,7 @@ class MinModeObserver(
     override val isMinModeInForegroundFlow: Flow<Boolean>
         get() = minModeTransitioning
 
-    override fun onKeyguardLockedStateChanged(isKeyguardLocked: Boolean) {
-        if (isKeyguardLocked && startMinModeFromKeyguard) {
-            startMinModeFromKeyguard = false
-            Log.d(TAG, "Launching MinMode activity from keyguard")
-            launchMinModeActivity()
-        }
-    }
+    override fun onKeyguardLockedStateChanged(isKeyguardLocked: Boolean) {}
 
     private fun onMinModeStateChanged(state: MinModeState) {
         if (minModeState.minModeOn && !minModeState.minModeForceExit && state.minModeForceExit) {
@@ -175,11 +181,6 @@ class MinModeObserver(
                 activityTaskManager.registerTaskStackListener(taskStackListener)
             } else {
                 activityTaskManager.unregisterTaskStackListener(taskStackListener)
-            }
-            if (minModeState.minModeOn) {
-                windowManager.addKeyguardLockedStateListener(this)
-            } else {
-                windowManager.removeKeyguardLockedStateListener(this)
             }
             collectWakefulnessState()
             updateShadeStateSubscription()
@@ -214,7 +215,15 @@ class MinModeObserver(
         wakefulnessStateJob = coroutineScope.launch {
             powerInteractor.detailedWakefulness.collect {
                 when (it.internalWakefulnessState) {
-                    WakefulnessState.ASLEEP -> if (minModeState.minModeOn) lockIfNeeded()
+                    WakefulnessState.ASLEEP -> {
+                        if (startMinModeFromKeyguard) {
+                            Log.d(TAG, "Launching MinMode activity from sleep")
+                            launchMinModeActivity()
+                            powerInteractor.wakeUpForFullScreenIntent()
+                            startMinModeFromKeyguard = false
+                        }
+                        if (minModeState.minModeOn) lockIfNeeded()
+                    }
                     WakefulnessState.AWAKE -> {
                         delay(MINMODE_TRANSITION_END_DELAY_MS)
                         minModeTransitioning.value = false
@@ -344,7 +353,7 @@ class MinModeObserver(
             combine(
                     shadeInteractor.get().isQsExpanded,
                     shadeInteractor.get().isShadeFullyCollapsed,
-                    onHeadsUpChangedFlow(),
+                    headsUpNotificationInteractor.get().hasPinnedRows,
                 ) { isQsExpanded, isShadeFullyCollapsed, hasPinnedHeadsUp ->
                     !isQsExpanded && isShadeFullyCollapsed && !hasPinnedHeadsUp
                 }
@@ -356,22 +365,6 @@ class MinModeObserver(
                     )
                 }
         }
-    }
-
-    private fun onHeadsUpChangedFlow(): Flow<Boolean> = callbackFlow {
-        trySend(headsUpManager.get().hasPinnedHeadsUp())
-        val listener =
-            object : OnHeadsUpChangedListener {
-                override fun onHeadsUpPinned(entry: NotificationEntry) {
-                    trySend(true)
-                }
-
-                override fun onHeadsUpUnPinned(entry: NotificationEntry) {
-                    trySend(false)
-                }
-            }
-        headsUpManager.get().addListener(listener)
-        awaitClose { headsUpManager.get().removeListener(listener) }
     }
 
     private fun setMinModeActiveSetting(active: Boolean) {

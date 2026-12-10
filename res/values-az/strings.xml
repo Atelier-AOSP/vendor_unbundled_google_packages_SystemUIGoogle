@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Deaktiv edin</string>
     <string name="adaptive_charging_time_estimate">%1$s • Adaptiv Şarj • %2$s radələrinə qədər tam dolacaq</string>
     <string name="assistant_scrim_label">Dinlənilir, ləğv etmək üçün toxunun</string>
+    <string name="battery_charging_intro_dialog_cancel">Xeyr, təşəkkürlər</string>
+    <string name="battery_charging_intro_dialog_confirm">Aktiv edin</string>
+    <string name="battery_charging_intro_dialog_description">Ən yaxşı nəticələr üçün 30W+ adapter istifadə edin. Telefonunuz istənilən temperatur dəyişikliyini avtomatik idarə edəcək və batareyanı normal aralıqda saxlayacaq.</string>
+    <string name="battery_charging_intro_dialog_header">Maksimum sürətli şarj rejimi daha sürətli şarj üçün tətbiq güncəlləmələri kimi arxa fon fəaliyyətini müvəqqəti olaraq durdurur. Hələ də zəng, mesaj və bildiriş alacaqsınız.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Maksimum sürətli şarj rejimi haqqında ətraflı məlumat</string>
+    <string name="battery_charging_intro_dialog_title">"Vaxtınız az olduqda
+daha sürətli şarj əldə edin"</string>
+    <string name="battery_charging_label">Maksimum sürətli şarjdan istifadə edin</string>
     <string name="battery_health_notify_learn_more">Ətraflı məlumat</string>
     <string name="battery_management_action">Şarj dövrünə baxın</string>
     <string name="battery_replacement_early_notify_des">Batareya enerjiniz 375 şarj dövründədir. Batareyanın potensial qaydada həddindən artıq qızması probleminə görə batareyanız 400 şarj dövrünə çatdıqda batareya tutumu və şarj performansı azalacaq və batareyanın dəyişdirilməsi tövsiyə olunur. Dəstək seçimləri əlçatandır: Daha ətraflı məlumat üçün &lt;u>g.co/pixel/6abattery&lt;/u> bölməsinə baş çəkin.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Ətraflı məlumat</string>
     <string name="incompatible_charging_notify_title">Şarj aksesuarını yoxlayın</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Ekstremal şarj • %1$s radələrinə qədər tam şarj olacaq</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Şarjetmə %1$s radələrində bitəcək</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • %1$s sonra şarjetmə tamamlanır</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • %1$s radələrinə qədər tam şarj olacaq</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • %1$s radələrinə qədər tam şarj olacaq</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • %1$s radələrinə qədər tam şarj olacaq</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • %1$s radələrinə qədər tam şarj olacaq</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Maksimum sürətli şarj</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Sürətli şarj</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Şarj edilir</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Şarj edilir</string>
@@ -82,17 +92,8 @@ Telefonunuz aşağıdakı hallarda çox isinə bilər:
     <string name="pulsar_enabled_notification_title">Batareya tutumu yardımçısı aktivdir</string>
     <string name="pulsar_reminder_notification_text">Batareyanın uzunmüddətli tutum və performansını idarə etmək üçün batareya tutumu yardımını yandırın</string>
     <string name="pulsar_reminder_notification_title">Batareya tutumu yardımı sönülüdür</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Tam bulanıqlıq</string>
-    <string name="qs_desktop_effects_background_label">Arxa fon</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Az bulanıqlıq</string>
-    <string name="qs_desktop_effects_background_off_option">Deaktiv</string>
-    <string name="qs_desktop_effects_camera_framing_label">Kamera kadrlaması</string>
-    <string name="qs_desktop_effects_dialog_done_button">Hazırdır</string>
-    <string name="qs_desktop_effects_dialog_title">Video çat effektləri</string>
-    <string name="qs_desktop_effects_face_retouch_label">Portret retuşu</string>
-    <string name="qs_desktop_effects_label">Video çat</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Təkmil işıqlanma</string>
-    <string name="qs_desktop_effects_studio_mic_label">Studio üslublu mikrofon</string>
+    <string name="qs_battery_charging_tile_label">Maksimum sürətli şarj</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Əlçatan deyil</string>
     <string name="reverse_charging_device_name_text">Başqa Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s enerji təmin edir (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Enerji Paylaşımı aktivdir</string>
@@ -114,6 +115,9 @@ Telefonunuz aşağıdakı hallarda çox isinə bilər:
     <string name="screen_protector_v2_absent_title">Artırılmış həssaslıq söndürülsün?</string>
     <string name="screen_protector_v2_present_message">Daha yaxşı təcrübə üçün ekran qoruyucusundan istifadə edərkən toxunuşa həssaslığı avtomatik optimallaşdırın</string>
     <string name="screen_protector_v2_present_title">Adaptiv toxunuş aktiv edilsin?</string>
+    <string name="screenshot_remember_description">Bunu unutmayın</string>
+    <string name="screenshot_remember_failed">Gemini-ı işə salarkən xəta oldu</string>
+    <string name="screenshot_remember_label">Yadda saxlayın</string>
     <string name="screenshot_view_description">Skrinşota baxın</string>
     <string name="severe_battery_notification_switch_text">Yüksək Enerji Qənaətinə keçirilsin? \n\nQeyri-zəruri tətbiqlər və bildirişləri durdurulacaq</string>
     <string name="severe_battery_notification_text">Yüksək Enerji Qənaətini aktiv edin. Qeyri-zəruri tətbiqlər durdurulacaq</string>
@@ -126,7 +130,6 @@ Telefonunuz aşağıdakı hallarda çox isinə bilər:
     <string name="shutdown_mode_screen_description">Telefon soyumaq üçün müvəqqəti olaraq aşağı enerji rejimindədir. Soyuduqdan sonra yenidən istifadəyə hazır olacaq.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Söndürün</string>
     <string name="shutdown_mode_screen_title">Telefon çox istidir</string>
-    <string name="squeeze_invocation_prompt">Danışmaq üçün sıxın</string>
     <string name="stylus_charging_text_percentage">Qələmin enerjisi: %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Stilusdan maksimum yararlanmaq üçün Bluetooth-u aktiv edin</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Stilusu qoşun</string>

@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">השבתה פעם אחת</string>
     <string name="adaptive_charging_time_estimate">‫%1$s • טעינה דינמית • טעינה מלאה עד %2$s</string>
     <string name="assistant_scrim_label">ההאזנה מתבצעת, יש ללחוץ כדי לבטל</string>
+    <string name="battery_charging_intro_dialog_cancel">לא תודה</string>
+    <string name="battery_charging_intro_dialog_confirm">הפעלה</string>
+    <string name="battery_charging_intro_dialog_description">כדי לקבל את התוצאות הכי טובות, מומלץ להשתמש במתאם בהספק של 30 ואט ומעלה. הטלפון ינהל באופן אוטומטי את כל שינויי הטמפרטורה וישמור על הסוללה בטווח הרגיל.</string>
+    <string name="battery_charging_intro_dialog_header">כדי לטעון את הטלפון מהר יותר, \"מצב טעינה מואצת\" משהה זמנית את הפעילות ברקע, למשל עדכוני אפליקציות. עדיין יתקבלו שיחות, הודעות טקסט והתראות.</string>
+    <string name="battery_charging_intro_dialog_learn_more">מידע נוסף על מצב \"טעינה מואצת\"</string>
+    <string name="battery_charging_intro_dialog_title">"אפשר לטעון מהר יותר
+כשאין הרבה זמן"</string>
+    <string name="battery_charging_label">שימוש בטעינה מואצת</string>
     <string name="battery_health_notify_learn_more">מידע נוסף</string>
     <string name="battery_management_action">למספר מחזורי הטעינה</string>
     <string name="battery_replacement_early_notify_des">‏הסוללה שלך עברה 375 מחזורי טעינה. עלולה להיווצר בעיה של התחממות יתר של הסוללה. לכן, אחרי 400 מחזורי טעינה, קיבולת הסוללה מצטמצמת וקצב הטעינה איטי יותר. בשלב הזה מומלץ להחליף את הסוללה. יש אפשרויות תמיכה. מידע נוסף זמין בכתובת &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">מידע נוסף</string>
     <string name="incompatible_charging_notify_title">בדיקה של אביזר הטעינה</string>
+    <string name="keyguard_indication_charging_time_battery_charging">‫%2$s • טעינה מואצת • טעינה מלאה עד %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">‫%2$s • טעינה מלאה עד %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">‫%2$s • הטעינה תסתיים בעוד %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">‫%2$s • טעינה מלאה עד %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">‫%2$s • טעינה מלאה עד %1$s</string>
     <string name="keyguard_indication_charging_time_v2">‫%2$s • טעינה מלאה עד %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">‫%2$s • טעינה מלאה עד %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">‫%1$s • בטעינה מואצת</string>
     <string name="keyguard_plugged_in_charging_fast_v2">‫%s • טעינה מהירה</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">‫%s • בטעינה</string>
     <string name="keyguard_plugged_in_dock_v2">‫%s • בטעינה</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">הסיוע לתקינות הסוללה פועל</string>
     <string name="pulsar_reminder_notification_text">כדי לשמור על התקינות והביצועים של הסוללה לאורך זמן, צריך להפעיל את התכונה \"עזרה בנושא תקינות הסוללה\".</string>
     <string name="pulsar_reminder_notification_title">התכונה \"עזרה בנושא תקינות הסוללה\" מושבתת</string>
-    <string name="qs_desktop_effects_background_full_blur_option">טשטוש מלא</string>
-    <string name="qs_desktop_effects_background_label">רקע</string>
-    <string name="qs_desktop_effects_background_light_blur_option">טשטוש עדין</string>
-    <string name="qs_desktop_effects_background_off_option">מושבת</string>
-    <string name="qs_desktop_effects_camera_framing_label">מרכוז המצלמה</string>
-    <string name="qs_desktop_effects_dialog_done_button">סיום</string>
-    <string name="qs_desktop_effects_dialog_title">"אפקטים לווידאו צ'אט"</string>
-    <string name="qs_desktop_effects_face_retouch_label">שיפור המראה של הפנים</string>
-    <string name="qs_desktop_effects_label">"וידאו צ'אט"</string>
-    <string name="qs_desktop_effects_portrait_relight_label">תאורה משופרת</string>
-    <string name="qs_desktop_effects_studio_mic_label">מיקרופון בסגנון אולפן</string>
+    <string name="qs_battery_charging_tile_label">טעינה מואצת</string>
+    <string name="qs_battery_charging_tile_state_unavailable">המידע לא זמין</string>
     <string name="reverse_charging_device_name_text">‏מכשיר Pixel אחר</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s מספק טעינה מהסוללה (%2$s)</string>
     <string name="reverse_charging_on_notification_title">שיתוף הסוללה פועל</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">להשבית את הרגישות המוגברת?</string>
     <string name="screen_protector_v2_present_message">המערכת תתאים אוטומטית את רגישות המגע לחוויה טובה יותר כשמשתמשים במגן מסך</string>
     <string name="screen_protector_v2_present_title">להפעיל את הרגישות הדינמית למגע?</string>
+    <string name="screenshot_remember_description">שמירת המידע הזה</string>
+    <string name="screenshot_remember_failed">‏שגיאה בהפעלת Gemini</string>
+    <string name="screenshot_remember_label">לזכור</string>
     <string name="screenshot_view_description">צפייה בצילום מסך</string>
     <string name="severe_battery_notification_switch_text">לעבור למצב \'חיסכון משמעותי בסוללה\'? \n\nהפעולה הזו תשהה את כל האפליקציות הלא חיוניות ואת ההתראות שלהן</string>
     <string name="severe_battery_notification_text">הפעלת המצב \'חיסכון משמעותי בסוללה\'. הפעולה הזו תשהה את כל האפליקציות הלא חיוניות</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">הטלפון עבר זמנית למצב חיסכון בסוללה כדי להתקרר. הוא יהיה מוכן לשימוש כשהוא יתקרר.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">כיבוי</string>
     <string name="shutdown_mode_screen_title">הטלפון חם מדי</string>
-    <string name="squeeze_invocation_prompt">יש ללחוץ משני צדי המכשיר כדי לדבר</string>
     <string name="stylus_charging_text_percentage">רמת הטעינה בסוללה של הסטיילוס: %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">‏כדי להפיק את המקסימום מהסטיילוס, צריך להפעיל Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">חיבור הסטיילוס</string>

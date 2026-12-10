@@ -19,7 +19,7 @@ Tree path: `vendor/unbundled_google/packages/SystemUIGoogle`
 | `columbus-lib` | library | Quick Tap AIDL |
 | `googlebattery-lib` | library | Google battery HAL client |
 | `reversecharging-lib` | library | Battery Share (wireless charger HAL) client |
-| `*-proto-java`, `*-proto-lite-java` | library | Smartspace, Columbus, Elmyra, autorotate, CAPO and Pixel atoms protos |
+| `*-proto-java`, `*-proto-lite-java` | library | Smartspace, Columbus, autorotate, CAPO and Pixel atoms protos |
 
 ## Layout
 

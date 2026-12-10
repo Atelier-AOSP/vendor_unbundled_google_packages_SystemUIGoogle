@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Nonaktifkan sekali</string>
     <string name="adaptive_charging_time_estimate">%1$s • Pengisian Daya Adaptif • Penuh dalam %2$s</string>
     <string name="assistant_scrim_label">Sedang mendengarkan, ketuk untuk membatalkan</string>
+    <string name="battery_charging_intro_dialog_cancel">Lain kali</string>
+    <string name="battery_charging_intro_dialog_confirm">Aktifkan</string>
+    <string name="battery_charging_intro_dialog_description">Untuk hasil terbaik, gunakan adaptor 30 W+. Ponsel Anda akan otomatis mengelola perubahan suhu dan menjaga baterai tetap dalam rentang suhu normal.</string>
+    <string name="battery_charging_intro_dialog_header">Mode Pengisian Daya Ekstrem menjeda aktivitas latar belakang untuk sementara, seperti update aplikasi untuk pengisian daya yang lebih cepat. Anda akan tetap menerima panggilan, pesan teks, dan notifikasi.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Pelajari lebih lanjut Mode Pengisian Daya Ekstrem</string>
+    <string name="battery_charging_intro_dialog_title">"Dapatkan pengisian daya yang lebih cepat
+saat Anda tidak punya banyak waktu"</string>
+    <string name="battery_charging_label">Gunakan Pengisian Daya Ekstrem</string>
     <string name="battery_health_notify_learn_more">Pelajari lebih lanjut</string>
     <string name="battery_management_action">Lihat jumlah siklus</string>
     <string name="battery_replacement_early_notify_des">Baterai Anda telah melalui 375 siklus pengisian daya. Karena potensi masalah panas berlebih pada baterai, saat baterai mencapai 400 siklus pengisian daya, kapasitas baterai dan performa pengisian daya akan berkurang dan Anda sebaiknya mengganti baterai. Opsi dukungan tersedia, buka &lt;u>g.co/pixel/6abattery&lt;/u> untuk mengetahui informasi selengkapnya.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Pelajari lebih lanjut</string>
     <string name="incompatible_charging_notify_title">Periksa aksesori pengisi daya</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Pengisian Daya Ekstrem • Penuh dalam %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Selesai mengisi daya pada %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Selesai mengisi daya dalam %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Terisi penuh pada %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Terisi penuh pada %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Terisi penuh pada %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Terisi penuh pada %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Pengisian Daya Ekstrem</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Pengisian daya cepat</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Mengisi daya</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Mengisi daya</string>
@@ -82,17 +92,8 @@ Ponsel dapat menjadi terlalu panas saat:
     <string name="pulsar_enabled_notification_title">Bantuan kesehatan baterai aktif</string>
     <string name="pulsar_reminder_notification_text">Aktifkan bantuan kesehatan baterai untuk membantu mengelola kesehatan dan performa jangka panjang baterai Anda</string>
     <string name="pulsar_reminder_notification_title">Bantuan kesehatan baterai nonaktif</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Buram Penuh</string>
-    <string name="qs_desktop_effects_background_label">Latar belakang</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Buram Ringan</string>
-    <string name="qs_desktop_effects_background_off_option">Nonaktif</string>
-    <string name="qs_desktop_effects_camera_framing_label">Framing kamera</string>
-    <string name="qs_desktop_effects_dialog_done_button">Selesai</string>
-    <string name="qs_desktop_effects_dialog_title">Efek video chat</string>
-    <string name="qs_desktop_effects_face_retouch_label">Sempurnakan penampilan</string>
-    <string name="qs_desktop_effects_label">Video chat</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Koreksi pencahayaan</string>
-    <string name="qs_desktop_effects_studio_mic_label">Mikrofon bergaya studio</string>
+    <string name="qs_battery_charging_tile_label">Pengisian Daya Ekstrem</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Tidak tersedia</string>
     <string name="reverse_charging_device_name_text">Pixel Lain</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s menyediakan pengisian daya (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Berbagi Baterai aktif</string>
@@ -114,6 +115,9 @@ Ponsel dapat menjadi terlalu panas saat:
     <string name="screen_protector_v2_absent_title">Nonaktifkan peningkatan sensitivitas?</string>
     <string name="screen_protector_v2_present_message">Otomatis mengoptimalkan sensitivitas layar saat menggunakan pelindung layar untuk pengalaman yang lebih baik</string>
     <string name="screen_protector_v2_present_title">Aktifkan sentuhan adaptif?</string>
+    <string name="screenshot_remember_description">Ingat ini</string>
+    <string name="screenshot_remember_failed">Terjadi error saat memulai Gemini</string>
+    <string name="screenshot_remember_label">Ingat</string>
     <string name="screenshot_view_description">Lihat screenshot</string>
     <string name="severe_battery_notification_switch_text">Beralih ke Penghemat Baterai Super? \n\nFitur ini akan menjeda semua aplikasi yang tidak penting dan notifikasinya</string>
     <string name="severe_battery_notification_text">Aktifkan Penghemat Baterai Super yang akan menjeda semua aplikasi tidak penting</string>
@@ -126,7 +130,6 @@ Ponsel dapat menjadi terlalu panas saat:
     <string name="shutdown_mode_screen_description">Ponsel Anda sementara dalam mode daya rendah agar mendingin. Ponsel akan siap digunakan lagi setelah mendingin.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Matikan</string>
     <string name="shutdown_mode_screen_title">Ponsel terlalu panas</string>
-    <string name="squeeze_invocation_prompt">Tekan kedua sisi secara bersamaan untuk berbicara</string>
     <string name="stylus_charging_text_percentage">Baterai stilus %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Untuk mengoptimalkan penggunaan stilus Anda, aktifkan Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Hubungkan stilus</string>

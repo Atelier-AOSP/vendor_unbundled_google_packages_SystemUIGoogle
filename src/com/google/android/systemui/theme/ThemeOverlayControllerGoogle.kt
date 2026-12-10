@@ -26,6 +26,7 @@ import com.android.systemui.statusbar.policy.ConfigurationController
 import com.android.systemui.statusbar.policy.DeviceProvisionedController
 import com.android.systemui.theme.ThemeOverlayApplier
 import com.android.systemui.theme.ThemeOverlayController
+import com.android.systemui.user.domain.interactor.HeadlessSystemUserMode
 import com.android.systemui.user.utils.UserScopedService
 import com.android.systemui.util.kotlin.JavaAdapter
 import com.android.systemui.util.settings.SecureSettings
@@ -37,7 +38,7 @@ import javax.inject.Inject
 class ThemeOverlayControllerGoogle
 @Inject
 constructor(
-    private val context: Context,
+    context: Context,
     broadcastDispatcher: BroadcastDispatcher,
     @Background bgHandler: Handler,
     @Main mainExecutor: Executor,
@@ -59,6 +60,8 @@ constructor(
     activityManager: ActivityManager,
     systemPropertiesHelper: SystemPropertiesHelper,
     configurationController: ConfigurationController,
+    private val bootAnimationColorsProvider: BootAnimationColorsProvider,
+    headlessSystemUserMode: HeadlessSystemUserMode,
 ) :
     ThemeOverlayController(
         context,
@@ -82,6 +85,7 @@ constructor(
         uiModeManagerProvider,
         activityManager,
         systemPropertiesHelper,
+        headlessSystemUserMode,
     ) {
     private val configurationChangedListener =
         object : ConfigurationController.ConfigurationListener {
@@ -90,7 +94,7 @@ constructor(
                     return
                 }
                 try {
-                    val bootColors = getBootColors()
+                    val bootColors = bootAnimationColorsProvider.getBootColors()
                     for ((i, color) in bootColors.withIndex()) {
                         mSystemPropertiesHelper.set(
                             "persist.bootanim.color${i + 1}",
@@ -112,7 +116,7 @@ constructor(
 
     init {
         configurationController.addCallback(configurationChangedListener)
-        val bootColors = getBootColors()
+        val bootColors = bootAnimationColorsProvider.getBootColors()
         for ((i, color) in bootColors.withIndex()) {
             Log.d(TAG, "Boot animation colors ${i + 1}: $color")
         }
@@ -120,16 +124,8 @@ constructor(
 
     override fun dump(pw: PrintWriter, args: Array<out String>) {
         super.dump(pw, args)
-        pw.println("ThemeOverlayControllerGoogle: yes")
-    }
-
-    fun getBootColors(): IntArray {
-        return intArrayOf(
-            context.getColor(com.android.internal.R.color.system_brand_a_dark),
-            context.getColor(com.android.internal.R.color.system_brand_c_dark),
-            context.getColor(com.android.internal.R.color.system_brand_d_dark),
-            context.getColor(com.android.internal.R.color.system_brand_b_dark),
-        )
+        pw.println("ThemeOverlayControllerGoogle:")
+        bootAnimationColorsProvider.dump(pw)
     }
 
     companion object {

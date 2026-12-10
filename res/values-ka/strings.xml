@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">ერთხელ გამორთვა</string>
     <string name="adaptive_charging_time_estimate">%1$s • ადაპტიური დამუხტვა • სრულად დამუხტვის დრო: %2$s</string>
     <string name="assistant_scrim_label">მიმდინარეობს მოსმენა, გასაუქმებლად შეეხეთ</string>
+    <string name="battery_charging_intro_dialog_cancel">არა, გმადლობთ</string>
+    <string name="battery_charging_intro_dialog_confirm">ჩართვა</string>
+    <string name="battery_charging_intro_dialog_description">საუკეთესო შედეგისთვის გამოიყენეთ 30 ვტ+ ადაპტერი. თქვენი ტელეფონი ავტომატურად მართავს ტემპერატურის ცვლილებებს და ბატარეას ნორმალურ დიაპაზონში შეინარჩუნებს.</string>
+    <string name="battery_charging_intro_dialog_header">უფრო სწრაფი დატენისთვის ექსტრემალური დატენის რეჟიმი დროებით აჩერებს ფონურ აქტივობას, მაგალითად, აპების განახლებებს. თქვენ კვლავ მიიღებთ ზარებს, ტექსტურ შეტყობინებებსა და შეტყობინებებს.</string>
+    <string name="battery_charging_intro_dialog_learn_more">შეიტყვეთ მეტი ექსტრემალური დატენის რეჟიმის შესახებ</string>
+    <string name="battery_charging_intro_dialog_title">"დატენეთ უფრო სწრაფად,
+ როცა დროში შეზღუდული ხართ"</string>
+    <string name="battery_charging_label">ექსტრემალური დატენის გამოყენება</string>
     <string name="battery_health_notify_learn_more">შეიტყვეთ მეტი</string>
     <string name="battery_management_action">ციკლების რაოდენობის ნახვა</string>
     <string name="battery_replacement_early_notify_des">თქვენი ბატარეა დამუხტვის 375-ე ციკლზეა. ბატარეის გადახურების პოტენციური პრობლემის გამო, როდესაც თქვენი ბატარეა დამუხტვის მე-400 ციკლს მიაღწევს, შემცირდება ბატარეის ტევადობა და დატენის ეფექტურობა, შესაბამისად, რეკომენდებულია ბატარეის გამოცვლა. მხარდაჭერის ვარიანტებზე დამატებითი ინფორმაცია ხელმისაწვდომია აქ: &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">შეიტყვეთ მეტი</string>
     <string name="incompatible_charging_notify_title">მიმდინარეობს დამტენი აქსესუარის შემოწმება</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • ექსტრემალური დატენა • სრულად დატენის დრო: %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • დამუხტვის დასრულების დრო: %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • დატენის დასრულებამდე დარჩენილი დრო: %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • სრულად დამუხტვის დრო: %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • სრულად დამუხტვის დრო: %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • სრულად დამუხტვის დრო: %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • სრულად დამუხტვის დრო: %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • ექსტრემალური დატენა</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • სწრაფი დატენა</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • იტენება</string>
     <string name="keyguard_plugged_in_dock_v2">%s • იტენება</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">ბატარეის მდგომარეობის ასისტენტი ჩართულია</string>
     <string name="pulsar_reminder_notification_text">ჩართეთ ბატარეის მდგომარეობის შენარჩუნებაში დამხმარე, რათა თქვენი ბატარეის მდგომარეობა და ეფექტურობა გრძელვადიანად მართოთ</string>
     <string name="pulsar_reminder_notification_title">ბატარეის მდგომარეობის შენარჩუნებაში დამხმარე გამორთულია</string>
-    <string name="qs_desktop_effects_background_full_blur_option">სრული გაბუნდოვნება</string>
-    <string name="qs_desktop_effects_background_label">ფონი</string>
-    <string name="qs_desktop_effects_background_light_blur_option">მსუბუქი გაბუნდოვნება</string>
-    <string name="qs_desktop_effects_background_off_option">გამორთული</string>
-    <string name="qs_desktop_effects_camera_framing_label">კამერის ჩარჩოში მოქცევა</string>
-    <string name="qs_desktop_effects_dialog_done_button">მზადაა</string>
-    <string name="qs_desktop_effects_dialog_title">ვიდეოჩეთის ეფექტები</string>
-    <string name="qs_desktop_effects_face_retouch_label">პორტრეტის რეტუში</string>
-    <string name="qs_desktop_effects_label">ვიდეოჩეთი</string>
-    <string name="qs_desktop_effects_portrait_relight_label">განათების გაუმჯობესება</string>
-    <string name="qs_desktop_effects_studio_mic_label">სტუდიური სტილის მიკროფონი</string>
+    <string name="qs_battery_charging_tile_label">ექსტრემალური დატენა</string>
+    <string name="qs_battery_charging_tile_state_unavailable">მიუწვდომელი</string>
     <string name="reverse_charging_device_name_text">სხვა Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s აწვდის მუხტს (%2$s)</string>
     <string name="reverse_charging_on_notification_title">ბატარეის გაზიარება ჩართულია</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">გსურთ გაზრდილი მგრძნობიარობის გამორთვა?</string>
     <string name="screen_protector_v2_present_message">ეკრანის დამცავის გამოყენებისას შეხებაზე მგრძნობიარობის ავტომატური ოპტიმიზაცია უკეთესი გამოცდილებისთვის</string>
     <string name="screen_protector_v2_present_title">გსურთ მორგებადი სენსორის ჩართვა?</string>
+    <string name="screenshot_remember_description">ამის დამახსოვრება</string>
+    <string name="screenshot_remember_failed">Gemini-ს ჩართვის შეცდომა</string>
+    <string name="screenshot_remember_label">დამახსოვრება</string>
     <string name="screenshot_view_description">ეკრანის ანაბეჭდის ნახვა</string>
     <string name="severe_battery_notification_switch_text">გსურთ ბატარეის სუპერდამზოგ რეჟიმზე გადართვა? \n\nდაპაუზდება ყველა არაარსებითი აპი და მათი შეტყობინებები</string>
     <string name="severe_battery_notification_text">გსურთ ბატარეის სუპერდამზოგის ჩართვა? დაპაუზდება ყველა არაარსებითი აპი და მათი შეტყობინებები</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">თქვენი ტელეფონი დროებით დაბალი სიმძლავრის რეჟიმშია, რათა გაგრილდეს. ის კვლავ მზად იქნება გამოსაყენებლად, როცა შედარებით გაგრილდება.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">გამორთვა</string>
     <string name="shutdown_mode_screen_title">თქვენი ტელეფონი ზედმეტად ცხელია</string>
-    <string name="squeeze_invocation_prompt">მოუჭირეთ სალაპარაკოდ</string>
     <string name="stylus_charging_text_percentage">სტილუსის ბატარეა %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">ჩართეთ Bluetooth, სტილუსით რომ მაქსიმალურად ისარგებლოთ</string>
     <string name="stylus_turn_on_bluetooth_notification_title">დააკავშირეთ თქვენი სტილუსი</string>

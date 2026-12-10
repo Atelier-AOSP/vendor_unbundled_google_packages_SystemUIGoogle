@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">ایک مرتبہ آف کریں</string>
     <string name="adaptive_charging_time_estimate">%1$s • اڈاپٹیو چارجنگ • %2$s تک مکمل چارج ہو جائے گا</string>
     <string name="assistant_scrim_label">سن رہا ہے، منسوخ کرنے کے لیے تھپتھپائيں</string>
+    <string name="battery_charging_intro_dialog_cancel">نہیں شکریہ</string>
+    <string name="battery_charging_intro_dialog_confirm">آن کریں</string>
+    <string name="battery_charging_intro_dialog_description">‏بہترین نتائج کے لیے، 30W+‎ کا اڈاپٹر استعمال کریں۔ آپ کا فون درجہ حرارت میں کسی بھی تبدیلی کا خودکار طور پر نظم کرے گا اور آپ کی بیٹری کو معمول کی حد میں رکھے گا۔</string>
+    <string name="battery_charging_intro_dialog_header">انتہائی تیز رفتار چارجنگ وضع عارضی طور پر پس منظر کی سرگرمی جیسے ایپ کی اپ ڈیٹس کو فاسٹ چارج کے لیے موقوف کر دیتی ہے۔ آپ کو اب بھی کالز، ٹیکسٹس اور اطلاعات موصول ہوں گی۔</string>
+    <string name="battery_charging_intro_dialog_learn_more">انتہائی تیز رفتار چارجنگ وضع کے بارے میں مزید جانیں</string>
+    <string name="battery_charging_intro_dialog_title">"جب آپ کے پاس وقت کم ہو تو
+تیز چارج حاصل کریں"</string>
+    <string name="battery_charging_label">انتہائی تیز رفتار چارجنگ کا استعمال کریں</string>
     <string name="battery_health_notify_learn_more">مزید جانیں</string>
     <string name="battery_management_action">چارج سائیکل کی تعداد دیکھیں</string>
     <string name="battery_replacement_early_notify_des">‏آپ کی بیٹری 375 چارج سائیکلز پر ہے۔ بیٹری کے اوورہیٹنگ کے ممکنہ مسئلے کی وجہ سے، جب آپ کی بیٹری 400 چارج سائیکلز تک پہنچ جائے گی تو بیٹری کی گنجائش اور چارجنگ پرفارمنس کم ہو جائے گی اور بیٹری کی تبدیلی کی تجویز کی جاتی ہے۔ سپورٹ کے اختیارات دستیاب ہیں، معلومات کے لیے &lt;u>g.co/pixel/6abattery&lt;/u> ملاحظہ کریں۔</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">مزید جانیں</string>
     <string name="incompatible_charging_notify_title">چارجنگ ایکسیسری کو چیک کریں</string>
+    <string name="keyguard_indication_charging_time_battery_charging">‫%2$s • انتہائی تیز رفتار چارجنگ • %1$s تک مکمل ہو جائے گی</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • چارجنگ %1$s تک مکمل ہو جائے گا</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • %1$s میں مکمل چارج ہو جائے گی</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • %1$s تک مکمل چارج ہو جائے گا</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • %1$s تک مکمل چارج ہو جائے گا</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • %1$s تک مکمل چارج ہو جائے گا</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • %1$s تک مکمل چارج ہو جائے گا</string>
+    <string name="keyguard_plugged_in_battery_charging">‫%1$s • انتہائی تیز رفتار چارجنگ</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • فاسٹ چارجنگ</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • چارج ہو رہا ہے</string>
     <string name="keyguard_plugged_in_dock_v2">%s • چارج ہو رہا ہے</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">بیٹری کی صحت اسسٹنٹ آن ہے</string>
     <string name="pulsar_reminder_notification_text">اپنی بیٹری کی طویل مدتی صحت اور کارکردگی کا نظم کرنے میں مدد کیلئے، بیٹری کی صحت کی معاونت کو آن کریں</string>
     <string name="pulsar_reminder_notification_title">بیٹری کی صحت کی معاونت آف ہے</string>
-    <string name="qs_desktop_effects_background_full_blur_option">پورا دھندلا</string>
-    <string name="qs_desktop_effects_background_label">پس منظر</string>
-    <string name="qs_desktop_effects_background_light_blur_option">ہلکا دھندلا</string>
-    <string name="qs_desktop_effects_background_off_option">آف</string>
-    <string name="qs_desktop_effects_camera_framing_label">کیمرا فریمنگ</string>
-    <string name="qs_desktop_effects_dialog_done_button">ہو گیا</string>
-    <string name="qs_desktop_effects_dialog_title">ویڈیو چیٹ ایفیکٹس</string>
-    <string name="qs_desktop_effects_face_retouch_label">پورٹریٹ ٹچ اپ</string>
-    <string name="qs_desktop_effects_label">ویڈیو چیٹ</string>
-    <string name="qs_desktop_effects_portrait_relight_label">لائٹنگ کو بہترین بنائیں</string>
-    <string name="qs_desktop_effects_studio_mic_label">اسٹوڈیو طرز کا مائیک</string>
+    <string name="qs_battery_charging_tile_label">انتہائی تیز رفتار چارجنگ</string>
+    <string name="qs_battery_charging_tile_state_unavailable">دستیاب نہیں ہے</string>
     <string name="reverse_charging_device_name_text">‏دیگر Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s (%2$s) چارج فراہم کر رہا ہے</string>
     <string name="reverse_charging_on_notification_title">بیٹری کا اشتراک آن ہے</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">بڑھتی ہوئی حساسیت کو آف کریں؟</string>
     <string name="screen_protector_v2_present_message">بہتر تجربہ کے لیے اسکرین پروٹیکٹر کا استعمال کرتے وقت خودکار طور پر ٹچ کی حساسیت کو بہتر بنائیں</string>
     <string name="screen_protector_v2_present_title">اڈاپٹیو ٹچ آن کریں؟</string>
+    <string name="screenshot_remember_description">اسے یاد رکھیں</string>
+    <string name="screenshot_remember_failed">‏‫Gemini شروع کرنے میں خرابی</string>
+    <string name="screenshot_remember_label">یاد رکھیں</string>
     <string name="screenshot_view_description">اسکرین شاٹ دیکھیں</string>
     <string name="severe_battery_notification_switch_text">انتہائی بیٹری سیور پر سوئچ کریں؟ \n\nاس سے تمام غیر ضروری ایپس اور ان کی اطلاعات موقوف ہو جائیں گی</string>
     <string name="severe_battery_notification_text">انتہائی بیٹری سیور آن کریں۔ اس سے تمام غیر ضروری ایپس موقوف ہو جائیں گی۔</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">آپ کا فون ٹھنڈا ہونے کے لیے عارضی طور پر کم پاور والی وضع میں ہے۔ ٹھنڈا ہونے کے بعد یہ دوبارہ استعمال کے لیے تیار ہو جائے گا۔</string>
     <string name="shutdown_mode_screen_shutdown_button_text">پاور آف کریں</string>
     <string name="shutdown_mode_screen_title">آپ کا فون بہت گرم ہے</string>
-    <string name="squeeze_invocation_prompt">بولنے کے لیے دبائیں</string>
     <string name="stylus_charging_text_percentage">%s اسٹائلس بیٹری</string>
     <string name="stylus_turn_on_bluetooth_notification_text">اپنے اسٹائلس سے زیادہ سے زیادہ فائدہ اٹھانے کے لیے، بلوٹوتھ آن کریں</string>
     <string name="stylus_turn_on_bluetooth_notification_title">اپنا اسٹائلس منسلک کریں</string>

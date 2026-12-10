@@ -9,32 +9,34 @@ import android.os.Handler
 import android.os.Looper
 import android.util.Log
 import com.google.android.systemui.columbus.actions.Action as FlowAction
-import com.google.android.systemui.columbus.actions.ActionCompat
 import com.google.android.systemui.columbus.actions.ActionCompatState
-import com.google.android.systemui.columbus.legacy.feedback.FeedbackEffect
 import com.google.android.systemui.columbus.legacy.sensors.GestureSensor
 import com.google.android.systemui.columbus.util.Listenable
+import com.google.android.systemui.columbus.util.Stateful
 import java.util.concurrent.Executor
 import kotlinx.coroutines.flow.StateFlow
 
-abstract class Action(
-    protected val context: Context,
-    private val executor: Executor?,
-    private val feedbackEffects: Set<FeedbackEffect>?,
-) : ActionCompat {
+abstract class Action(protected val context: Context, private val executor: Executor?) :
+    Stateful<FlowAction.State>, Listenable {
     private val actionCompatState = ActionCompatState()
     override val state: StateFlow<FlowAction.State> by actionCompatState
     private val listeners = mutableSetOf<Listenable.Listener>()
     private val handler = Handler(Looper.getMainLooper())
 
-    final override var isAvailable = true
+    var isAvailable = true
         private set
+
+    open val availableOnLockscreen: Boolean
+        get() = false
+
+    open val availableOnScreenOff: Boolean
+        get() = false
 
     abstract val tag: String
 
     protected abstract fun onTrigger(detectionProperties: GestureSensor.DetectionProperties?)
 
-    override fun onGestureDetected(
+    open fun onGestureDetected(
         flags: Int,
         detectionProperties: GestureSensor.DetectionProperties?,
     ) {
@@ -53,19 +55,17 @@ abstract class Action(
         }
     }
 
-    override fun updateFeedbackEffects(
+    open fun updateFeedbackEffects(
         flags: Int,
         detectionProperties: GestureSensor.DetectionProperties?,
-    ) {
-        feedbackEffects?.forEach { it.onGestureDetected(flags, detectionProperties) }
-    }
+    ) {}
 
     protected fun setAvailable(available: Boolean) {
         if (isAvailable == available) return
         isAvailable = available
         actionCompatState.state.value =
             if (available) FlowAction.State.Available() else FlowAction.State.Unavailable()
-        listeners.forEach { handler.post { it.onChange(this) } }
+        listeners.toSet().forEach { handler.post { it.onChange(this) } }
         if (!isAvailable) {
             handler.post { updateFeedbackEffects(0, null) }
         }

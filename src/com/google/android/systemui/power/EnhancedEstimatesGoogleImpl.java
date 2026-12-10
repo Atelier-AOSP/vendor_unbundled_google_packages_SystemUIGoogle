@@ -12,6 +12,7 @@ import android.provider.Settings;
 import android.util.KeyValueListParser;
 import android.util.Log;
 
+import com.android.app.tracing.TraceUtils;
 import com.android.settingslib.fuelgauge.Estimate;
 import com.android.settingslib.fuelgauge.EstimateKt;
 import com.android.settingslib.utils.PowerUtil;
@@ -58,46 +59,58 @@ public class EnhancedEstimatesGoogleImpl implements EnhancedEstimates {
 
     @Override
     public Estimate getEstimate() {
-        Uri build =
-                new Uri.Builder()
-                        .scheme("content")
-                        .authority("com.google.android.apps.turbo.estimated_time_remaining")
-                        .appendPath("time_remaining")
-                        .build();
-        try (Cursor query = mContext.getContentResolver().query(build, null, null, null, null)) {
-            if (query != null && query.moveToFirst()) {
-                long timeRemaining = -1L;
-                boolean isBasedOnUsage = true;
-                if (query.getColumnIndex("is_based_on_usage") != -1
-                        && query.getInt(query.getColumnIndex("is_based_on_usage")) == 0) {
-                    isBasedOnUsage = false;
-                }
-                int columnIndex = query.getColumnIndex("average_battery_life");
-                if (columnIndex != -1) {
-                    long averageBatteryLife = query.getLong(columnIndex);
-                    if (averageBatteryLife != -1L) {
-                        long duration = Duration.ofMinutes(15L).toMillis();
-                        if (Duration.ofMillis(averageBatteryLife).compareTo(Duration.ofDays(1L))
-                                >= 0) {
-                            duration = Duration.ofHours(1L).toMillis();
+        return TraceUtils.trace(
+                "EnchancedEstimates#getEstimate",
+                () -> {
+                    Uri build =
+                            new Uri.Builder()
+                                    .scheme("content")
+                                    .authority(
+                                            "com.google.android.apps.turbo.estimated_time_remaining")
+                                    .appendPath("time_remaining")
+                                    .build();
+                    try (Cursor query =
+                            mContext.getContentResolver().query(build, null, null, null, null)) {
+                        if (query != null && query.moveToFirst()) {
+                            long timeRemaining = -1L;
+                            boolean isBasedOnUsage = true;
+                            if (query.getColumnIndex("is_based_on_usage") != -1
+                                    && query.getInt(query.getColumnIndex("is_based_on_usage"))
+                                            == 0) {
+                                isBasedOnUsage = false;
+                            }
+                            int columnIndex = query.getColumnIndex("average_battery_life");
+                            if (columnIndex != -1) {
+                                long averageBatteryLife = query.getLong(columnIndex);
+                                if (averageBatteryLife != -1L) {
+                                    long duration = Duration.ofMinutes(15L).toMillis();
+                                    if (Duration.ofMillis(averageBatteryLife)
+                                                    .compareTo(Duration.ofDays(1L))
+                                            >= 0) {
+                                        duration = Duration.ofHours(1L).toMillis();
+                                    }
+                                    timeRemaining =
+                                            PowerUtil.roundTimeToNearestThreshold(
+                                                    averageBatteryLife, duration);
+                                }
+                            }
+                            return new Estimate(
+                                    query.getLong(query.getColumnIndex("battery_estimate")),
+                                    isBasedOnUsage,
+                                    timeRemaining);
                         }
-                        timeRemaining =
-                                PowerUtil.roundTimeToNearestThreshold(averageBatteryLife, duration);
+                    } catch (Exception exception) {
+                        Log.d(
+                                TAG,
+                                "Something went wrong when getting an estimate from Turbo",
+                                exception);
                     }
-                }
-                return new Estimate(
-                        query.getLong(query.getColumnIndex("battery_estimate")),
-                        isBasedOnUsage,
-                        timeRemaining);
-            }
-        } catch (Exception exception) {
-            Log.d(TAG, "Something went wrong when getting an estimate from Turbo", exception);
-        }
-        // Returns an unknown estimate.
-        return new Estimate(
-                EstimateKt.ESTIMATE_MILLIS_UNKNOWN,
-                false /* isBasedOnUsage */,
-                EstimateKt.AVERAGE_TIME_TO_DISCHARGE_UNKNOWN);
+                    // Returns an unknown estimate.
+                    return new Estimate(
+                            EstimateKt.ESTIMATE_MILLIS_UNKNOWN,
+                            false /* isBasedOnUsage */,
+                            EstimateKt.AVERAGE_TIME_TO_DISCHARGE_UNKNOWN);
+                });
     }
 
     @Override

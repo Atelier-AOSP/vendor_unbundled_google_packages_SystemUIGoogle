@@ -26,18 +26,18 @@ import android.provider.DeviceConfig
 import android.provider.MediaStore
 import android.util.Log
 import android.view.WindowManager
-import com.android.app.tracing.traceSection
+import com.android.app.tracing.TraceUtils.traceRunnable
 import com.android.internal.logging.UiEventLogger
 import com.android.keyguard.KeyguardUpdateMonitor
 import com.android.keyguard.KeyguardUpdateMonitorCallback
 import com.android.systemui.dagger.SysUISingleton
-import com.android.systemui.dagger.qualifiers.Background
 import com.android.systemui.dagger.qualifiers.Main
 import com.android.systemui.plugins.ActivityStarter
 import com.android.systemui.settings.UserTracker
 import com.android.systemui.statusbar.phone.StatusBarKeyguardViewManager
 import com.android.systemui.statusbar.policy.KeyguardStateController
 import com.google.android.systemui.columbus.ColumbusEvent
+import com.google.android.systemui.columbus.dagger.QuickTapBackground
 import com.google.android.systemui.columbus.gates.GateCompat
 import com.google.android.systemui.columbus.gates.KeyguardShowingGate
 import com.google.android.systemui.columbus.legacy.ColumbusSettings
@@ -64,10 +64,10 @@ constructor(
     private val keyguardStateController: Lazy<KeyguardStateController>,
     private val keyguardUpdateMonitor: KeyguardUpdateMonitor,
     @Main private val mainExecutor: Executor,
-    @Background private val bgExecutor: Executor,
+    @QuickTapBackground private val bgExecutor: Executor,
     private val uiEventLogger: UiEventLogger,
     private val userTracker: UserTracker,
-) : UserAction(context, mainExecutor) {
+) : Action(context, mainExecutor) {
     override val tag = "Columbus/LaunchApp"
 
     private val messageDigest = MessageDigest.getInstance("SHA-256")
@@ -184,7 +184,7 @@ constructor(
         updateAvailable()
     }
 
-    override fun availableOnLockscreen() = true
+    override val availableOnLockscreen = true
 
     override fun onTrigger(detectionProperties: GestureSensor.DetectionProperties?) {
         val keyguardState = keyguardStateController.get()
@@ -278,16 +278,16 @@ constructor(
     }
 
     private fun updateAvailableAppsAndShortcutsAsync() {
-        bgExecutor.execute {
-            traceSection("updateAvailableAppsAndShortcutsAsync") {
+        bgExecutor.execute(
+            traceRunnable("updateAvailableAppsAndShortcutsAsync") {
                 val currentUser = ActivityManager.getCurrentUser()
                 val userHandle = UserHandle.of(currentUser)
                 if (!userManager.isUserUnlocked(currentUser)) {
                     Log.d(tag, "Did not update apps and shortcuts, user $currentUser not unlocked")
-                    return@traceSection
+                    return@traceRunnable
                 }
-                availableApps.clear()
-                availableShortcuts.clear()
+                val newApps = mutableMapOf<ComponentName, Intent>()
+                val newShortcuts = mutableMapOf<String, MutableMap<String, ShortcutInfo>>()
                 val apps = launcherApps.getActivityLaunchIntentForAllApps(userHandle)
                 val shortcuts = launcherApps.getAvailableShortcuts(userHandle)
                 // Mirrors LauncherApps#maybeUpdateDisabledMessage(), which getShortcuts() applies
@@ -297,15 +297,21 @@ constructor(
                         ?.let { shortcut.setDisabledMessage(it) }
                 }
                 apps.forEach { (componentName, launchIntent) ->
-                    availableApps[componentName] =
+                    newApps[componentName] =
                         Intent(launchIntent).putExtra(KEY_QUICK_TAP_IS_SOURCE, true)
                 }
                 shortcuts.forEach {
-                    availableShortcuts.getOrPut(it.`package`) { mutableMapOf() }[it.id] = it
+                    newShortcuts.getOrPut(it.`package`) { mutableMapOf() }[it.id] = it
                 }
-                mainExecutor.execute { updateAvailable() }
+                mainExecutor.execute {
+                    availableApps.clear()
+                    availableApps.putAll(newApps)
+                    availableShortcuts.clear()
+                    availableShortcuts.putAll(newShortcuts)
+                    updateAvailable()
+                }
             }
-        }
+        )
     }
 
     override fun toString(): String =

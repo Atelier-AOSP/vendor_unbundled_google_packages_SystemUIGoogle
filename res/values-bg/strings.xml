@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Изключване веднъж</string>
     <string name="adaptive_charging_time_estimate">%1$s • Адаптивно зареждане • Ще се зареди напълно до %2$s</string>
     <string name="assistant_scrim_label">Слуша се. Докоснете, за да анулирате</string>
+    <string name="battery_charging_intro_dialog_cancel">Не, благодаря</string>
+    <string name="battery_charging_intro_dialog_confirm">Включване</string>
+    <string name="battery_charging_intro_dialog_description">За най-добри резултати използвайте адаптер с мощност над 30 W. Телефонът ви автоматично ще управлява промените в температурата и ще поддържа батерията в нормалния диапазон.</string>
+    <string name="battery_charging_intro_dialog_header">При режима за екстремно бързо зареждане временно се поставя на пауза активността на заден план, като например актуализациите на приложения, за по-бързо зареждане. Ще продължите да получавате обаждания, текстови съобщения и известия.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Научете повече за режима за екстремно бързото зареждане</string>
+    <string name="battery_charging_intro_dialog_title">"Зареждайте по-бързо,
+когато нямате много време"</string>
+    <string name="battery_charging_label">Използване на екстремно бързото зареждане</string>
     <string name="battery_health_notify_learn_more">Научете повече</string>
     <string name="battery_management_action">Преглед на броя цикли</string>
     <string name="battery_replacement_early_notify_des">Батерията ви е на 375 цикъла на зареждане. Когато тя достигне 400 цикъла, поради потенциален проблем с прегряването ѝ капацитетът и ефективността на зареждане ще бъдат намалени и се препоръчва подмяната ѝ. Налице са опции за поддръжка. За повече информация посетете &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Научете повече</string>
     <string name="incompatible_charging_notify_title">Проверете аксесоара за зареждане</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Екстремно бързо зареждане • Ще се зареди напълно до %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Ще се зареди до %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Зареждането ще завърши след %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Ще се зареди напълно до %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Ще се зареди напълно до %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Ще се зареди напълно до %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Ще се зареди напълно до %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Зарежда се екстремно бързо</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Зарежда се бързо</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Зарежда се</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Зарежда се</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">Функцията за съдействие за състоянието на батерията е включена</string>
     <string name="pulsar_reminder_notification_text">Включете функцията за съдействие за състоянието на батерията, за да управлявате състоянието и ефективността ѝ в дългосрочен план</string>
     <string name="pulsar_reminder_notification_title">Функцията за съдействие за състоянието на батерията е изключена</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Пълно замъгляване</string>
-    <string name="qs_desktop_effects_background_label">Фон</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Слабо замъгляване</string>
-    <string name="qs_desktop_effects_background_off_option">Изкл.</string>
-    <string name="qs_desktop_effects_camera_framing_label">Кадриране</string>
-    <string name="qs_desktop_effects_dialog_done_button">Готово</string>
-    <string name="qs_desktop_effects_dialog_title">Ефекти за видеоразговори</string>
-    <string name="qs_desktop_effects_face_retouch_label">Ретуширане на лицето</string>
-    <string name="qs_desktop_effects_label">Видеоразговор</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Подобряване на осветлението</string>
-    <string name="qs_desktop_effects_studio_mic_label">Студиен микрофон</string>
+    <string name="qs_battery_charging_tile_label">Екстремно бързо зареждане</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Не е налице</string>
     <string name="reverse_charging_device_name_text">Друг телефон Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s предоставя зареждане (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Функцията за споделяне на батерията е включена</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">Да се изключи ли функцията за повишена чувствителност?</string>
     <string name="screen_protector_v2_present_message">Автоматично оптимизиране на чувствителността при докосване, когато използвате защитен слой на екрана, с цел по-добра практическа работа</string>
     <string name="screen_protector_v2_present_title">Да се включи ли функцията за адаптивна чувствителност на дисплея?</string>
+    <string name="screenshot_remember_description">Запомняне</string>
+    <string name="screenshot_remember_failed">Грешка при стартирането на Gemini</string>
+    <string name="screenshot_remember_label">Не забравяйте</string>
     <string name="screenshot_view_description">Преглед на екранната снимка</string>
     <string name="severe_battery_notification_switch_text">Да се превключи ли към екстремния режим за запазване на батерията? \n\nВсички маловажни приложения и съответните известия ще бъдат поставени на пауза</string>
     <string name="severe_battery_notification_text">Включване на екстремния режим за запазване на батерията. Всички маловажни приложения ще бъдат поставени на пауза</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">Телефонът ви временно е в режим на ниска мощност с цел охлаждане. Ще е готов за използване, когато се охлади.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Изключване</string>
     <string name="shutdown_mode_screen_title">Телефонът ви е твърде топъл</string>
-    <string name="squeeze_invocation_prompt">Стиснете, за да говорите</string>
     <string name="stylus_charging_text_percentage">Батерия на писалката: %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">За да се възползвате максимално от писалката си, включете Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Свържете писалката си</string>

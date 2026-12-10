@@ -30,7 +30,12 @@ constructor(
     init {
         val subscribers =
             batteryEventModuleProvider.eventModuleList.map {
-                BatteryEventSubscriber(it.moduleType, it.intentActions, it.eventDataTypes)
+                BatteryEventSubscriber(
+                    it.moduleType,
+                    it.intentActions,
+                    it.eventDataTypes,
+                    it.contentUris,
+                )
             }
         systemEventDataSource.subscribe(subscribers, ::onEventSourceUpdate)
     }

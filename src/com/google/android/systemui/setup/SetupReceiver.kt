@@ -92,7 +92,6 @@ constructor(
 
     private companion object {
         const val TAG = "SetupReceiver"
-        const val ACTION_PLATFORM_SWITCH = "com.google.android.pixel.setupwizard.PLATFORM_SWITCH"
         const val EXTRA_SOURCE_DEVICE_TYPE = "source_device_type"
         const val EXTRA_UPDATE_LOCKSCREEN_SHORTCUT = "update_lockscreen_shortcut"
         const val EXTRA_UPDATE_DOUBLE_TAP_TO_OPEN_WALLET = "update_double_tap_to_open_wallet"
@@ -104,3 +103,5 @@ constructor(
         const val RESULT_LOCKSCREEN_SHORTCUTS_UPDATED = 4
     }
 }
+
+internal const val ACTION_PLATFORM_SWITCH = "com.google.android.pixel.setupwizard.PLATFORM_SWITCH"

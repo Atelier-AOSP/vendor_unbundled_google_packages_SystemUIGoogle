@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Tentokrát vypnout</string>
     <string name="adaptive_charging_time_estimate">%1$s • Adaptivní nabíjení • Plně nabito za %2$s</string>
     <string name="assistant_scrim_label">Poslouchám, klepnutím zrušíte</string>
+    <string name="battery_charging_intro_dialog_cancel">Ne, díky</string>
+    <string name="battery_charging_intro_dialog_confirm">Zapnout</string>
+    <string name="battery_charging_intro_dialog_description">Nejlepších výsledků dosáhnete s adaptérem o výkonu 30 W nebo vyšším. Telefon bude automaticky řídit změny teploty a udržovat baterii v normálním rozsahu.</string>
+    <string name="battery_charging_intro_dialog_header">Extrémní nabíjení dočasně pozastaví aktivitu na pozadí, jako jsou aktualizace aplikací, aby se zařízení rychleji nabíjelo. Hovory, textové zprávy a oznámení vám budou dál chodit.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Další informace o režimu extrémního nabíjení</string>
+    <string name="battery_charging_intro_dialog_title">"Rychlejší nabíjení,
+když nemáte moc času"</string>
+    <string name="battery_charging_label">Používat extrémní nabíjení</string>
     <string name="battery_health_notify_learn_more">Další informace</string>
     <string name="battery_management_action">Zobrazit počet cyklů</string>
     <string name="battery_replacement_early_notify_des">Vaše baterie dosáhla 375 nabíjecích cyklů. Vzhledem k možnému problému s přehříváním se po dosažení 400 nabíjecích cyklů sníží její kapacita a nabíjecí výkon a doporučuje se ji vyměnit. K dispozici jsou možnosti podpory, další informace najdete na stránce &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Další informace</string>
     <string name="incompatible_charging_notify_title">Zkontrolujte nabíjecí příslušenství</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Extrémní nabíjení • Plně nabito do %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Zařízení se nabije do %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Nabito v %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Úplné nabití: %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Úplné nabití: %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Úplné nabití: %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Úplné nabití: %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Extrémní nabíjení</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Rychlé nabíjení</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Nabíjení</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Nabíjení</string>
@@ -82,17 +92,8 @@ Telefon se může přehřát v následujících situacích:
     <string name="pulsar_enabled_notification_title">Asistence s výdrží baterie je zapnutá</string>
     <string name="pulsar_reminder_notification_text">Zapněte asistenci s výdrží baterie, která vám pomůže zachovat dlouhodobě stav a výkon baterie.</string>
     <string name="pulsar_reminder_notification_title">Je vypnutá pomoc s výdrží baterie</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Úplné rozmazání</string>
-    <string name="qs_desktop_effects_background_label">Pozadí</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Mírné rozmazání</string>
-    <string name="qs_desktop_effects_background_off_option">Vypnuto</string>
-    <string name="qs_desktop_effects_camera_framing_label">Automatické zabírání</string>
-    <string name="qs_desktop_effects_dialog_done_button">Hotovo</string>
-    <string name="qs_desktop_effects_dialog_title">Efekty ve videohovoru</string>
-    <string name="qs_desktop_effects_face_retouch_label">Retuš portrétu</string>
-    <string name="qs_desktop_effects_label">Videochat</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Vylepšené osvětlení</string>
-    <string name="qs_desktop_effects_studio_mic_label">Studiový mikrofon</string>
+    <string name="qs_battery_charging_tile_label">Extrémní nabíjení</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Nedostupné</string>
     <string name="reverse_charging_device_name_text">Jiný telefon Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s nabíjí (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Sdílení baterie je zapnuté</string>
@@ -114,6 +115,9 @@ Telefon se může přehřát v následujících situacích:
     <string name="screen_protector_v2_absent_title">Vypnout zvýšenou citlivost?</string>
     <string name="screen_protector_v2_present_message">Automaticky optimalizuje citlivost na dotyk při používání ochrany displeje.</string>
     <string name="screen_protector_v2_present_title">Zapnout adaptivní dotyk?</string>
+    <string name="screenshot_remember_description">Zapamatovat</string>
+    <string name="screenshot_remember_failed">Chyba při spouštění Gemini</string>
+    <string name="screenshot_remember_label">Zapamatovat</string>
     <string name="screenshot_view_description">Zobrazit snímek obrazovky</string>
     <string name="severe_battery_notification_switch_text">Přepnout na Super spořič baterie? \n\nTímto pozastavíte všechny nedůležité aplikace a jejich oznámení.</string>
     <string name="severe_battery_notification_text">Zapněte Super spořič baterie. Tímto pozastavíte všechny nedůležité aplikace.</string>
@@ -126,7 +130,6 @@ Telefon se může přehřát v následujících situacích:
     <string name="shutdown_mode_screen_description">Telefon je dočasně v režimu nízké spotřeby, aby vychladl. Až vychladne, bude znovu připraven k použití.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Vypnout</string>
     <string name="shutdown_mode_screen_title">Telefon je příliš zahřátý</string>
-    <string name="squeeze_invocation_prompt">Zmáčkněte a mluvte</string>
     <string name="stylus_charging_text_percentage">Baterie dotykového pera %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Pokud dotykové pero chcete využít na maximum, zapněte Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Připojte dotykové pero</string>

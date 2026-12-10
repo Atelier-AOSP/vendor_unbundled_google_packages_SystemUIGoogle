@@ -31,5 +31,10 @@
     <dimen name="page_indicator_dot_size">6dp</dimen>
     <dimen name="page_indicator_padding_top">10dp</dimen>
     <dimen name="smartspaceLetterSpacing">0.01</dimen>
+    <dimen name="smartspace_pagination_arrow_margin_dots">-8dp</dimen>
+    <dimen name="smartspace_pagination_arrow_margin_edge">-12dp</dimen>
+    <dimen name="smartspace_pagination_arrow_press_inset">12dp</dimen>
+    <dimen name="smartspace_pagination_arrow_size">24dp</dimen>
+    <dimen name="smartspace_pagination_arrow_touch_size">48dp</dimen>
     <dimen name="subtitle_hit_rect_height">48dp</dimen>
 </resources>

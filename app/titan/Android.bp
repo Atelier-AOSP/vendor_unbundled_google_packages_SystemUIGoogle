@@ -26,6 +26,9 @@ android_library {
         // SysUIGoogleSysUIComponent and includes SystemUIGoogleModule.
         "sysuig_phone",
         "sysuig_monolith",
+        "com.android.systemui.bundle.aosp_dagger",
+        "com.android.systemui.bundle.core_dagger",
+        "com.android.systemui.bundle.legacy_dagger",
         "com.android.systemui.bundle.phone_dagger",
         "dagger2",
     ],

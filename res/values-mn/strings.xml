@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Дараахыг болмогц унтраах</string>
     <string name="adaptive_charging_time_estimate">%1$s • Орчинтой тохируулан цэнэглэх • %2$s гэхэд дүүрнэ</string>
     <string name="assistant_scrim_label">Сонсож байна. Цуцлахын тулд товшино уу</string>
+    <string name="battery_charging_intro_dialog_cancel">Үгүй, баярлалаа</string>
+    <string name="battery_charging_intro_dialog_confirm">Асаах</string>
+    <string name="battery_charging_intro_dialog_description">Үр дүнг аль болох сайн байлгая гэвэл 30 Вт+-ын адаптер ашиглана уу. Таны утас температурын аливаа өөрчлөлтийг автоматаар удирдаж, таны батарейг хэвийн хүрээнд байлгана.</string>
+    <string name="battery_charging_intro_dialog_header">Дээд хурдаар цэнэглэх горим нь илүү шуурхай цэнэглэхийн тулд аппын шинэчлэлт зэрэг арын үйл ажиллагааг түр зогсоодог. Та дуудлага, мессеж, мэдэгдэл хүлээн авсаар байх болно.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Дээд хурдаар цэнэглэх горимын талаар нэмэлт мэдээлэл авах</string>
+    <string name="battery_charging_intro_dialog_title">"Цаг хомс үедээ
+илүү хурдан цэнэглээрэй"</string>
+    <string name="battery_charging_label">Дээд хурдаар цэнэглэхийг ашиглах</string>
     <string name="battery_health_notify_learn_more">Нэмэлт мэдээлэл авах</string>
     <string name="battery_management_action">Мөчлөгийн тоог харах</string>
     <string name="battery_replacement_early_notify_des">Таны батарей 375-р цэнэглэх мөчлөгт байна. Батарей хэт халж болзошгүй асуудлын улмаас таны батарей 400 цэнэглэх мөчлөгт хүрэх үед батарейн багтаамж, цэнэглэх явц багасах бөгөөд батарейг солихыг зөвлөдөг. Янз бүрийн аргаар тусламж авч болно. Нэмэлт мэдээлэл авах бол &lt;u>g.co/pixel/6abattery&lt;/u> URL-д зочилно уу.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Нэмэлт мэдээлэл авах</string>
     <string name="incompatible_charging_notify_title">Цэнэглэх нэмэлт хэрэгслийг шалгах</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Дээд хурдаар цэнэглэж байна • %1$s гэхэд дүүрнэ</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • %1$s гэхэд цэнэглэж дуусна</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • %1$s-н дараа цэнэглэж дуусна</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • %1$s гэхэд бүрэн цэнэглэгдэнэ</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • %1$s гэхэд бүрэн цэнэглэгдэнэ</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • %1$s гэхэд бүрэн цэнэглэгдэнэ</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • %1$s гэхэд бүрэн цэнэглэгдэнэ</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Дээд хурдаар цэнэглэж байна</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Шуурхай цэнэглэх</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Цэнэглэж байна</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Цэнэглэж байна</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">Цэнэг барилтын туслах асаалттай байна</string>
     <string name="pulsar_reminder_notification_text">Цэнэг удаан барих, гүйцэтгэлийг удирдахад туслахын тулд цэнэг барилтын туслахыг асаана уу</string>
     <string name="pulsar_reminder_notification_title">Цэнэг барилтын туслах унтраалттай байна</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Бүтэн бүдгэрэл</string>
-    <string name="qs_desktop_effects_background_label">Дэвсгэр</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Бага зэргийн бүдгэрэл</string>
-    <string name="qs_desktop_effects_background_off_option">Унтраалттай</string>
-    <string name="qs_desktop_effects_camera_framing_label">Камерын хүрээлэх онцлог</string>
-    <string name="qs_desktop_effects_dialog_done_button">Болсон</string>
-    <string name="qs_desktop_effects_dialog_title">Видео чатын эффект</string>
-    <string name="qs_desktop_effects_face_retouch_label">Хөрөг засвар</string>
-    <string name="qs_desktop_effects_label">Видео чат</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Гэрэлтүүлэг сайжруулах</string>
-    <string name="qs_desktop_effects_studio_mic_label">Студийн загвартай микрофон</string>
+    <string name="qs_battery_charging_tile_label">Дээд хурдаар цэнэглэх</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Боломжгүй</string>
     <string name="reverse_charging_device_name_text">Бусад Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s цэнэглэж байна (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Батарей хуваалцах онцлог асаалттай байна</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">Нэмэгдүүлсэн мэдрэгшлийг унтраах уу?</string>
     <string name="screen_protector_v2_present_message">Илүү сайн хэрэглээг авахаар дэлгэц хамгаалагчийг ашиглаж байхад хүрэлтийн мэдрэгшлийг автоматаар оновчилно уу</string>
     <string name="screen_protector_v2_present_title">Дасан зохицох хүрэлтийг асаах уу?</string>
+    <string name="screenshot_remember_description">Үүнийг санах</string>
+    <string name="screenshot_remember_failed">Gemini-г эхлүүлэхэд алдаа гарлаа</string>
+    <string name="screenshot_remember_label">Санах</string>
     <string name="screenshot_view_description">Дэлгэцийн агшныг үзэх</string>
     <string name="severe_battery_notification_switch_text">Дээд зэргээр батарей хэмнэгч рүү сэлгэх үү? \n\nЭнэ нь бүх чухал бус апп болон тэдгээрийн мэдэгдлийг түр зогсооно</string>
     <string name="severe_battery_notification_text">Дээд зэргээр батарей хэмнэгчийг асаана уу. Энэ нь бүх чухал бус аппыг түр зогсооно</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">Таны утас хөрөхийн тулд түр зуур бага тэжээлийн горимд байна. Утас хөрсний дараа ашиглахад бэлэн болно.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Унтраах</string>
     <string name="shutdown_mode_screen_title">Таны утас хэт халуун байна</string>
-    <string name="squeeze_invocation_prompt">Ярихын тулд атгана уу</string>
     <string name="stylus_charging_text_percentage">Мэдрэгч үзгийн батарей %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Мэдрэгч үзгээ бүрэн ашиглахын тулд bluetooth-г ашиглана уу</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Мэдрэгч үзгээ холбоно уу</string>

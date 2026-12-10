@@ -27,12 +27,11 @@ import android.view.View;
 import android.widget.FrameLayout;
 import android.widget.ImageView;
 
-import com.android.systemui.broadcast.BroadcastDispatcher;
 import com.android.systemui.dagger.SysUISingleton;
 import com.android.systemui.dagger.qualifiers.Background;
 import com.android.systemui.dagger.qualifiers.Main;
 import com.android.systemui.dock.DockManager;
-import com.android.systemui.keyguard.domain.interactor.KeyguardInteractor;
+import com.android.systemui.dreams.domain.interactor.DreamInteractor;
 import com.android.systemui.plugins.statusbar.StatusBarStateController;
 import com.android.systemui.settings.UserTracker;
 import com.android.systemui.statusbar.notification.interruption.VisualInterruptionCondition;
@@ -41,16 +40,19 @@ import com.android.systemui.statusbar.notification.interruption.VisualInterrupti
 import com.android.systemui.statusbar.policy.ConfigurationController;
 import com.android.systemui.statusbar.policy.KeyguardStateController;
 import com.android.systemui.util.concurrency.DelayableExecutor;
-import com.android.systemui.util.settings.SecureSettings;
+import com.android.systemui.util.kotlin.JavaAdapterKt;
 
 import com.google.android.systemui.dreamliner.kitt.DreamComponentMigrator;
 import com.google.android.systemui.dreamliner.kitt.DreamPickerReceiver;
 import com.google.android.systemui.dreamliner.kitt.KittCommandReceiver;
+import com.google.android.systemui.dreamliner.kitt.KittDreamSuppressor;
 import com.google.android.systemui.dreamliner.kitt.KittFeatureStateRepository;
+import com.google.android.systemui.dreamliner.kitt.KittSessionStateRepository;
 
 import dagger.Lazy;
 
 import kotlinx.coroutines.CoroutineScope;
+import kotlinx.coroutines.Job;
 
 import vendor.google.wireless_charger.PowerInfo;
 
@@ -62,7 +64,6 @@ import java.util.Set;
 import java.util.concurrent.Executor;
 
 import javax.inject.Inject;
-import javax.inject.Provider;
 
 @SysUISingleton
 public final class DockObserver implements DockManager {
@@ -87,6 +88,8 @@ public final class DockObserver implements DockManager {
     static final int RESULT_NOT_FOUND = -1;
     static final int RESULT_OK = 0;
 
+    private static final String DISABLE_UNSUPPORTED_CHARGING_STATE =
+            "disable_unsupported_charging_state";
     private static final String PERMISSION_WIRELESS_CHARGER_STATUS =
             "com.google.android.systemui.permission.WIRELESS_CHARGER_STATUS";
     private static final String WIRELESS_INCOMPATIBLE_CHARGING_STATE =
@@ -96,8 +99,10 @@ public final class DockObserver implements DockManager {
 
     private final List<DockManager.AlignmentStateListener> mAlignmentStateListeners =
             new ArrayList<>();
+    private final CoroutineScope mBackgroundCoroutineScope;
     private final Executor mBackgroundExecutor;
     private final List<DockManager.DockEventListener> mClients = new ArrayList<>();
+    private Job mCollectShouldPauseJob;
     private final ConfigurationController mConfigurationController;
     private final Context mContext;
     private final DockAlignmentController mDockAlignmentController;
@@ -106,12 +111,16 @@ public final class DockObserver implements DockManager {
             new DockObserverBroadcastReceiver();
     int mDockState = DockManager.STATE_NONE;
     private DreamComponentMigrator mDreamComponentMigrator;
+    private final DreamInteractor mDreamInteractor;
     private final IDreamManager mDreamManager;
+    Intent mDreamlinerChargingSessionIntent;
     private ImageView mDreamlinerGear;
     DreamlinerServiceConn mDreamlinerServiceConn;
     private DockIndicationController mIndicationController;
     private final KeyguardStateController mKeyguardStateController;
+    private KittDreamSuppressor mKittDreamSuppressor;
     private KittFeatureStateRepository mKittFeatureStateRepository;
+    KittSessionStateRepository mKittSessionStateRepository;
     int mLastAlignState = DockManager.ALIGN_STATE_UNKNOWN;
     private final DelayableExecutor mMainExecutor;
     private Runnable mPhotoAction;
@@ -152,7 +161,6 @@ public final class DockObserver implements DockManager {
     @Inject
     public DockObserver(
             Context context,
-            com.android.systemui.util.time.SystemClock systemClock,
             Optional<WirelessCharger> wirelessCharger,
             WirelessChargerCommander wirelessChargerCommander,
             StatusBarStateController statusBarStateController,
@@ -164,12 +172,14 @@ public final class DockObserver implements DockManager {
             IDreamManager dreamManager,
             @Background Executor backgroundExecutor,
             @Background CoroutineScope backgroundScope,
-            SecureSettings secureSettings,
-            BroadcastDispatcher broadcastDispatcher,
-            PowerManager powerManager,
-            Provider<KeyguardInteractor> keyguardInteractorProvider,
-            UserManager userManager,
-            UserTracker userTracker) {
+            DreamInteractor dreamInteractor,
+            UserTracker userTracker,
+            Lazy<KittFeatureStateRepository> kittFeatureStateRepositoryLazy,
+            Lazy<KittSessionStateRepository> kittSessionStateRepositoryLazy,
+            Lazy<DreamComponentMigrator> dreamComponentMigratorLazy,
+            Lazy<DreamPickerReceiver> dreamPickerReceiverLazy,
+            Lazy<KittCommandReceiver> kittCommandReceiverLazy,
+            Lazy<KittDreamSuppressor> kittDreamSuppressorLazy) {
         mVisualInterruptionDecisionProviderLazy = visualInterruptionDecisionProviderLazy;
         mMainExecutor = mainExecutor;
         mContext = context;
@@ -177,6 +187,8 @@ public final class DockObserver implements DockManager {
         mUserTracker = userTracker;
         mProtectedBroadcastSender = new ProtectedBroadcastSender(context.getApplicationContext());
         mDreamManager = dreamManager;
+        mBackgroundCoroutineScope = backgroundScope;
+        mDreamInteractor = dreamInteractor;
         mBackgroundExecutor = backgroundExecutor;
         mWirelessCharger = wirelessCharger;
         if (wirelessCharger.isEmpty()) {
@@ -199,48 +211,30 @@ public final class DockObserver implements DockManager {
             setUpTestingReceiverIfNotProduction();
             if (!context.getPackageManager()
                     .hasSystemFeature("com.google.android.feature.PIXEL_TABLET_2023_EXPERIENCE")) {
-                mKittFeatureStateRepository =
-                        new KittFeatureStateRepository(
-                                userTracker,
-                                userManager,
-                                backgroundScope,
-                                backgroundExecutor,
-                                broadcastDispatcher);
-                mDreamComponentMigrator =
-                        new DreamComponentMigrator(
-                                context,
-                                dreamManager,
-                                userTracker,
-                                userManager,
-                                broadcastDispatcher,
-                                backgroundScope,
-                                backgroundExecutor,
-                                secureSettings);
+                mKittFeatureStateRepository = kittFeatureStateRepositoryLazy.get();
+                mKittFeatureStateRepository.start();
+                mKittSessionStateRepository = kittSessionStateRepositoryLazy.get();
+                clearKittSessionStates();
+                mDreamComponentMigrator = dreamComponentMigratorLazy.get();
                 mDreamComponentMigrator.start();
-                registerDreamPickerReceiver(
-                        broadcastDispatcher, dreamManager, userTracker, backgroundScope);
-                registerKittCommandReceiver(
-                        broadcastDispatcher,
-                        systemClock,
-                        dreamManager,
-                        powerManager,
-                        backgroundScope,
-                        keyguardInteractorProvider);
+                dreamPickerReceiverLazy.get().register();
+                kittCommandReceiverLazy.get().register();
+                mKittDreamSuppressor = kittDreamSuppressorLazy.get();
             }
+            IntentFilter filter = new IntentFilter();
+            filter.addAction(Intent.ACTION_BATTERY_CHANGED);
+            filter.addAction(Intent.ACTION_POWER_DISCONNECTED);
+            filter.addAction(Intent.ACTION_BOOT_COMPLETED);
+            filter.addAction(ACTION_REBIND_DOCK_SERVICE);
+            filter.setPriority(IntentFilter.SYSTEM_HIGH_PRIORITY);
+            context.registerReceiver(
+                    mDockObserverBroadcastReceiver,
+                    filter,
+                    PERMISSION_WIRELESS_CHARGER_STATUS,
+                    null,
+                    Context.RECEIVER_EXPORTED);
         }
         mStatusBarStateController = statusBarStateController;
-        IntentFilter filter = new IntentFilter();
-        filter.addAction(Intent.ACTION_BATTERY_CHANGED);
-        filter.addAction(Intent.ACTION_POWER_DISCONNECTED);
-        filter.addAction(Intent.ACTION_BOOT_COMPLETED);
-        filter.addAction(ACTION_REBIND_DOCK_SERVICE);
-        filter.setPriority(IntentFilter.SYSTEM_HIGH_PRIORITY);
-        context.registerReceiver(
-                mDockObserverBroadcastReceiver,
-                filter,
-                PERMISSION_WIRELESS_CHARGER_STATUS,
-                null,
-                Context.RECEIVER_EXPORTED);
         mDockAlignmentController = dockAlignmentController;
         mConfigurationController = configurationController;
         if (isWirelessIncompatibleCharging()) {
@@ -262,49 +256,6 @@ public final class DockObserver implements DockManager {
                     null,
                     Context.RECEIVER_EXPORTED);
         }
-    }
-
-    private static void registerDreamPickerReceiver(
-            BroadcastDispatcher broadcastDispatcher,
-            IDreamManager dreamManager,
-            UserTracker userTracker,
-            CoroutineScope backgroundScope) {
-        IntentFilter filter = new IntentFilter();
-        filter.addAction(DreamPickerReceiver.ACTION_LOAD_METADATA);
-        filter.addAction(DreamPickerReceiver.ACTION_LAUNCH_SETTINGS);
-        filter.addAction(DreamPickerReceiver.ACTION_PREVIEW);
-        broadcastDispatcher.registerReceiver(
-                new DreamPickerReceiver(dreamManager, userTracker, backgroundScope),
-                filter,
-                null,
-                UserHandle.ALL,
-                Context.RECEIVER_EXPORTED,
-                PERMISSION_WIRELESS_CHARGER_STATUS);
-    }
-
-    private static void registerKittCommandReceiver(
-            BroadcastDispatcher broadcastDispatcher,
-            com.android.systemui.util.time.SystemClock systemClock,
-            IDreamManager dreamManager,
-            PowerManager powerManager,
-            CoroutineScope backgroundScope,
-            Provider<KeyguardInteractor> keyguardInteractorProvider) {
-        IntentFilter filter = new IntentFilter();
-        filter.addAction(KittCommandReceiver.ACTION_TURN_OFF_DREAM);
-        filter.addAction(KittCommandReceiver.ACTION_START_DREAM);
-        filter.addAction(KittCommandReceiver.ACTION_WAKE_UP_DREAM);
-        broadcastDispatcher.registerReceiver(
-                new KittCommandReceiver(
-                        systemClock,
-                        dreamManager,
-                        powerManager,
-                        backgroundScope,
-                        keyguardInteractorProvider),
-                filter,
-                null,
-                UserHandle.ALL,
-                Context.RECEIVER_EXPORTED,
-                PERMISSION_WIRELESS_CHARGER_STATUS);
     }
 
     public static boolean assertNotNull(Object obj) {
@@ -477,17 +428,21 @@ public final class DockObserver implements DockManager {
             boolean isGetInfoSupported,
             int id,
             int manufacturerCode,
-            boolean suppressInterruptions,
+            int productCode,
+            boolean isWireless,
             boolean isNewFlow) {
         if (mDreamlinerServiceConn != null) {
             return;
         }
-        if (suppressInterruptions && !isNewFlow) {
+        if (isWireless && !isNewFlow) {
             addInterruptionSuppressor();
             try {
                 mDreamManager.forceAmbientDisplayEnabled(true);
             } catch (RemoteException e) {
             }
+        }
+        if (mKittDreamSuppressor != null) {
+            mKittDreamSuppressor.start();
         }
         mDreamlinerReceiver.registerReceiver(context);
         Intent intent =
@@ -500,26 +455,89 @@ public final class DockObserver implements DockManager {
                         .putExtra("is_get_info_supported", isGetInfoSupported)
                         .putExtra("id", id)
                         .putExtra("manufacturer_code", manufacturerCode)
+                        .putExtra("product_code", productCode)
+                        .putExtra("isWireless", isWireless)
                         .putExtra("isNewFlow", isNewFlow)
                         .putExtra("occluded", mKeyguardStateController.isOccluded());
-        mDreamlinerServiceConn = new DreamlinerServiceConn(context);
-        boolean bound;
-        try {
-            bound =
-                    context.bindServiceAsUser(
-                            intent,
-                            mDreamlinerServiceConn,
-                            Context.BIND_AUTO_CREATE,
-                            new UserHandle(mUserTracker.getUserId()));
-        } catch (SecurityException e) {
-            Log.e(TAG, e.getMessage(), e);
-            bound = false;
+        if (mDreamInteractor.isDreamSwitcherEnabled()) {
+            intent.putExtra("dream_switcher_enabled", true)
+                    .putExtra("dream_switcher_edge_swipe_enabled", true)
+                    .putExtra("dream_switcher_long_press_enabled", true);
         }
-        if (bound) {
+        mDreamlinerChargingSessionIntent = intent;
+        mDreamlinerServiceConn = new DreamlinerServiceConn(context, false);
+        if (bindDreamlinerService(intent)) {
             mMainExecutor.execute(() -> initDockGestureController(context));
         } else {
+            mDreamlinerChargingSessionIntent = null;
             mDreamlinerServiceConn = null;
             Log.w(TAG, "Unable to bind Dreamliner service: " + intent);
+        }
+    }
+
+    private boolean bindDreamlinerService(Intent intent) {
+        try {
+            return mContext.bindServiceAsUser(
+                    intent,
+                    mDreamlinerServiceConn,
+                    Context.BIND_AUTO_CREATE,
+                    new UserHandle(mUserTracker.getUserId()));
+        } catch (SecurityException e) {
+            Log.e(TAG, e.getMessage(), e);
+            return false;
+        }
+    }
+
+    private void clearKittSessionStates() {
+        if (mKittSessionStateRepository != null) {
+            mKittSessionStateRepository.clearDreamlinerChargingSessionActive(
+                    mUserTracker.getUserId());
+            mKittSessionStateRepository.clearReadyForTemporaryUnbindState(
+                    mUserTracker.getUserId());
+        }
+    }
+
+    private void collectShouldPause() {
+        if (mKittSessionStateRepository == null) {
+            return;
+        }
+        if (mCollectShouldPauseJob != null) {
+            mCollectShouldPauseJob.cancel(null);
+        }
+        mCollectShouldPauseJob =
+                JavaAdapterKt.collectFlow(
+                        mBackgroundCoroutineScope,
+                        mKittSessionStateRepository.createShouldPauseFlow(mUserTracker.getUserId()),
+                        this::onShouldPauseChanged);
+    }
+
+    private void onShouldPauseChanged(boolean shouldPause) {
+        Log.d(TAG, "onShouldPauseChanged, shouldPause=" + shouldPause);
+        if (shouldPause) {
+            synchronized (this) {
+                if (mDreamlinerServiceConn == null) {
+                    return;
+                }
+                try {
+                    mContext.unbindService(mDreamlinerServiceConn);
+                    mDreamlinerServiceConn = null;
+                } catch (IllegalArgumentException e) {
+                    Log.e(TAG, e.getMessage(), e);
+                }
+            }
+        } else {
+            synchronized (this) {
+                if (mDreamlinerChargingSessionIntent == null || mDreamlinerServiceConn != null) {
+                    return;
+                }
+                Intent intent =
+                        new Intent(mDreamlinerChargingSessionIntent).putExtra("isResume", true);
+                mDreamlinerServiceConn = new DreamlinerServiceConn(mContext, true);
+                if (!bindDreamlinerService(intent)) {
+                    mDreamlinerServiceConn = null;
+                    Log.w(TAG, "Unable to resume Dreamliner service: " + intent);
+                }
+            }
         }
     }
 
@@ -530,14 +548,25 @@ public final class DockObserver implements DockManager {
         }
         onDockStateChanged(DockManager.STATE_NONE);
         try {
-            if (mDreamlinerServiceConn != null) {
+            if (mDreamlinerChargingSessionIntent != null) {
                 if (assertNotNull(mDockGestureController)) {
                     mConfigurationController.removeCallback(mDockGestureController);
                     mDockGestureController.stopMonitoring();
                     mDockGestureController = null;
                 }
+                clearKittSessionStates();
+                if (mCollectShouldPauseJob != null) {
+                    mCollectShouldPauseJob.cancel(null);
+                    mCollectShouldPauseJob = null;
+                }
+                if (mKittDreamSuppressor != null) {
+                    mKittDreamSuppressor.stop();
+                }
                 mUserTracker.removeCallback(mUserChangedCallback);
                 mDreamlinerReceiver.unregisterReceiver(context);
+                mDreamlinerChargingSessionIntent = null;
+            }
+            if (mDreamlinerServiceConn != null) {
                 context.unbindService(mDreamlinerServiceConn);
                 mDreamlinerServiceConn = null;
             }
@@ -548,6 +577,7 @@ public final class DockObserver implements DockManager {
 
     private void initDockGestureController(Context context) {
         mUserTracker.addCallback(mUserChangedCallback, mMainExecutor);
+        collectShouldPause();
         if (mDreamlinerGear == null) {
             Log.e(TAG, "initDockGestureController fail. dreamlinerGear is null");
             return;
@@ -575,7 +605,7 @@ public final class DockObserver implements DockManager {
                             new IsDockPresentCallback(context));
                 } else if (isNewFeatureEnabled()) {
                     Log.d(TAG, "starting DreamlinerService from new flow");
-                    startDreamlinerService(mContext, -1, -1, false, 0, -1, false, true);
+                    startDreamlinerService(mContext, -1, -1, false, 0, -1, -1, false, true);
                 }
                 return;
             }
@@ -635,19 +665,26 @@ public final class DockObserver implements DockManager {
             return false;
         }
         try {
-            PowerInfo powerInfo = wirelessCharger.mWirelessCharger.getPowerInformation();
             byte compatibility =
                     wirelessCharger.mWirelessCharger.getDockInformation().compatibility;
+            Log.i("Dreamliner-WLC_HAL", "dockCompatibility: " + compatibility);
+            // ??? Compatibility, power and TX limit reason values are unnamed in the HAL.
+            if ((compatibility == -1 || compatibility == 127 || compatibility == -2)
+                    && Settings.Global.getInt(
+                                    wirelessCharger.mContext.getContentResolver(),
+                                    DISABLE_UNSUPPORTED_CHARGING_STATE,
+                                    Build.IS_DEBUGGABLE ? 0 : 1)
+                            != 1) {
+                return true;
+            }
+            PowerInfo powerInfo = wirelessCharger.mWirelessCharger.getPowerInformation();
             Log.i(
                     "Dreamliner-WLC_HAL",
-                    "dockCompatibility: "
-                            + compatibility
-                            + "powerInfo.negotiated: "
+                    "powerInfo.negotiated: "
                             + powerInfo.negotiated
                             + "powerInfo.txlimitreason: "
                             + powerInfo.txlimitreason);
-            // ??? Compatibility, power and TX limit reason values are unnamed in the HAL.
-            return (compatibility == -1 || compatibility == 6)
+            return (compatibility == 126 || compatibility == 6)
                     && powerInfo.negotiated <= 5000
                     && powerInfo.txlimitreason == 2;
         } catch (Exception e) {
@@ -812,13 +849,20 @@ public final class DockObserver implements DockManager {
 
     final class DreamlinerServiceConn implements ServiceConnection {
         private final Context mContext;
+        private final boolean mIsResume;
 
-        DreamlinerServiceConn(Context context) {
+        DreamlinerServiceConn(Context context, boolean isResume) {
             mContext = context;
+            mIsResume = isResume;
         }
 
         @Override
-        public void onServiceConnected(ComponentName name, IBinder service) {}
+        public void onServiceConnected(ComponentName name, IBinder service) {
+            if (!mIsResume && mKittSessionStateRepository != null) {
+                mKittSessionStateRepository.setDreamlinerChargingSessionActive(
+                        mUserTracker.getUserId());
+            }
+        }
 
         @Override
         public void onServiceDisconnected(ComponentName name) {
@@ -851,7 +895,8 @@ public final class DockObserver implements DockManager {
                 byte orientation,
                 boolean isGetInfoSupported,
                 int id,
-                int manufacturerCode) {
+                int manufacturerCode,
+                int productCode) {
             if (docked || isNewFeatureEnabled()) {
                 startDreamlinerService(
                         mContext,
@@ -860,6 +905,7 @@ public final class DockObserver implements DockManager {
                         isGetInfoSupported,
                         id,
                         manufacturerCode,
+                        productCode,
                         true,
                         !docked && isNewFeatureEnabled());
             }
@@ -910,7 +956,15 @@ public final class DockObserver implements DockManager {
             }
             Log.d(TAG, "start testing");
             startDreamlinerService(
-                    mContext, 0, 2, true, intent.getIntExtra("id", 0), 114, true, false);
+                    mContext,
+                    0,
+                    2,
+                    true,
+                    intent.getIntExtra("id", 0),
+                    intent.getIntExtra("manufacturer_code", 114),
+                    intent.getIntExtra("product_code", 62),
+                    true,
+                    false);
         }
     }
 }

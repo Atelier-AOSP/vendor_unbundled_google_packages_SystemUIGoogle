@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Выключыць адзін раз</string>
     <string name="adaptive_charging_time_estimate">%1$s • Адаптыўная зарадка • Поўнасцю зарадзіцца да %2$s</string>
     <string name="assistant_scrim_label">Слухаецца. Націсніце, каб скасаваць</string>
+    <string name="battery_charging_intro_dialog_cancel">Не, дзякуй</string>
+    <string name="battery_charging_intro_dialog_confirm">Уключыць</string>
+    <string name="battery_charging_intro_dialog_description">Для найлепшых вынікаў выкарыстоўвайце адаптар магутнасцю 30 Вт ці больш. Тэлефон аўтаматычна рэагуе на змяненні тэмпературы і падтрымлівае тэмпературу акумулятара ў межах нормы.</string>
+    <string name="battery_charging_intro_dialog_header">Рэжым \"Экстрэмальная зарадка\" часова прыпыняе фонавую актыўнасць, напрыклад абнаўленні праграм, каб паскорыць зарадку. Выклікі, тэкставыя паведамленні і апавяшчэнні па-ранейшаму будуць прыходзіць.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Даведацца больш пра рэжым \"Экстрэмальная зарадка\"</string>
+    <string name="battery_charging_intro_dialog_title">"Калі ў вас мала часу,
+зараджайце прыладу хутчэй"</string>
+    <string name="battery_charging_label">Выкарыстоўваць Экстрэмальную зарадку</string>
     <string name="battery_health_notify_learn_more">Даведацца больш</string>
     <string name="battery_management_action">Паглядзець колькасць цыклаў</string>
     <string name="battery_replacement_early_notify_des">На акумулятары адбываецца 375 цыкл зарадкі. Калі колькасць цыклаў зарадкі дасягне 400, яго ёмістасць і прадукцыйнасць зарадкі знізяцца – для ўстаранення патэнцыяльнай праблемы перагрэву акумулятара. Рэкамендуем замяніць акумулятар. Вам даступныя пэўныя варыянты падтрымкі – дадатковую інфармацыю глядзіце на старонцы &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Даведацца больш</string>
     <string name="incompatible_charging_notify_title">Праверце зарадную прыладу</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Экстрэмальная зарадка • Прылада зарадзіцца поўнасцю да %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Зарадка будзе завершана да %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Зарадка будзе завершана праз %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Прылада зарадзіцца поўнасцю да %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Прылада зарадзіцца поўнасцю да %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Прылада зарадзіцца поўнасцю да %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Прылада зарадзіцца поўнасцю да %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Экстрэмальная зарадка</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Ідзе хуткая зарадка</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Ідзе зарадка</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Ідзе зарадка</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">Дапамога па стане акумулятара ўключана</string>
     <string name="pulsar_reminder_notification_text">Уключыце дапамогу па стане акумулятара, каб забяспечыць аптымальны стан і прадукцыйнасць акумулятара ў доўгатэрміновай перспектыве.</string>
     <string name="pulsar_reminder_notification_title">Дапамога па стане акумулятара выключана</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Поўная размытасць</string>
-    <string name="qs_desktop_effects_background_label">Фон</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Лёгкая размытасць</string>
-    <string name="qs_desktop_effects_background_off_option">Выключана</string>
-    <string name="qs_desktop_effects_camera_framing_label">Кадраванне</string>
-    <string name="qs_desktop_effects_dialog_done_button">Гатова</string>
-    <string name="qs_desktop_effects_dialog_title">Эфекты відэачата</string>
-    <string name="qs_desktop_effects_face_retouch_label">Партрэтная рэтуш</string>
-    <string name="qs_desktop_effects_label">Відэачат</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Паляпшэнне асвятлення</string>
-    <string name="qs_desktop_effects_studio_mic_label">Мікрафон студыйнага класа</string>
+    <string name="qs_battery_charging_tile_label">Экстрэмальная зарадка</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Недаступна</string>
     <string name="reverse_charging_device_name_text">Іншая прылада Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s зараджае (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Перадача зараду акумулятара ўключана</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">Выключыць павышаную адчувальнасць?</string>
     <string name="screen_protector_v2_present_message">Для зручнасці выкарыстання пры наяўнасці ахоўнай плёнкі адчувальнасць сэнсарнага экрана будзе аўтаматычна аптымізавацца</string>
     <string name="screen_protector_v2_present_title">Уключыць адаптыўны сэнсарны ўвод?</string>
+    <string name="screenshot_remember_description">Запомніць</string>
+    <string name="screenshot_remember_failed">Памылка пры запуску Gemini</string>
+    <string name="screenshot_remember_label">Запомніць</string>
     <string name="screenshot_view_description">Прагледзець здымак экрана</string>
     <string name="severe_battery_notification_switch_text">Пераключыцца ў рэжым экстрэмальнага энергазберажэння? \n\nУсе другарадныя праграмы і іх апавяшчэнні будуць прыпынены.</string>
     <string name="severe_battery_notification_text">Уключыце рэжым экстрэмальнага энергазберажэння. Усе другарадныя праграмы будуць прыпынены.</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">Каб тэлефон мог астыць, ён часова пераведзены ў рэжым эканоміі зараду. Тэлефон будзе гатовы для выкарыстання, калі крыху астыне.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Выключыць</string>
     <string name="shutdown_mode_screen_title">Тэлефон моцна нагрэўся</string>
-    <string name="squeeze_invocation_prompt">Сцісніце, каб гаварыць</string>
     <string name="stylus_charging_text_percentage">Зарад акумулятара пяра – %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Каб выкарыстоўваць усе магчымасці пяра, уключыце Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Падключыце пяро</string>

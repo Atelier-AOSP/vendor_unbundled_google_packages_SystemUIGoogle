@@ -32,7 +32,7 @@ class MinModeProvider : ContentProvider(), ContentProviderContextInitializer {
     private lateinit var uriMatcher: UriMatcher
     private var contextAvailableCallback: ContentProviderContextAvailableCallback? = null
     private var currentClientBinder: IBinder? = null
-    private var lastCallerUid: Int? = null
+    private var lastAccessCheck: AccessCacheKey? = null
 
     private val deathRecipient = IBinder.DeathRecipient {
         Log.d(TAG, "Death recipient binderDied")
@@ -75,7 +75,7 @@ class MinModeProvider : ContentProvider(), ContentProviderContextInitializer {
     }
 
     override fun call(method: String, arg: String?, extras: Bundle?): Bundle {
-        checkAccess()
+        checkAccess(isWrite = true)
         if (method != METHOD_SET_BINDER) {
             Log.e(TAG, "Unsupported method: $method")
             return response(false)
@@ -101,7 +101,7 @@ class MinModeProvider : ContentProvider(), ContentProviderContextInitializer {
     }
 
     override fun getType(uri: Uri): String? {
-        checkAccess()
+        checkAccess(isWrite = false)
         val path = MinModeEnum.fromInt(uriMatcher.match(uri))?.path ?: return null
         return "${ContentResolver.CURSOR_ITEM_BASE_TYPE}/$path"
     }
@@ -113,7 +113,7 @@ class MinModeProvider : ContentProvider(), ContentProviderContextInitializer {
         selectionArgs: Array<out String>?,
         sortOrder: String?,
     ): Cursor? {
-        checkAccess()
+        checkAccess(isWrite = false)
         val entry = MinModeEnum.fromInt(uriMatcher.match(uri)) ?: return null
         val state = currentState
         val value: Any =
@@ -130,12 +130,12 @@ class MinModeProvider : ContentProvider(), ContentProviderContextInitializer {
     }
 
     override fun insert(uri: Uri, values: ContentValues?): Uri? {
-        checkAccess()
+        checkAccess(isWrite = true)
         throw UnsupportedOperationException("Not implemented")
     }
 
     override fun delete(uri: Uri, selection: String?, selectionArgs: Array<out String>?): Int {
-        checkAccess()
+        checkAccess(isWrite = true)
         throw UnsupportedOperationException("Not implemented")
     }
 
@@ -145,7 +145,7 @@ class MinModeProvider : ContentProvider(), ContentProviderContextInitializer {
         selection: String?,
         selectionArgs: Array<out String>?,
     ): Int {
-        checkAccess()
+        checkAccess(isWrite = true)
         val entry = MinModeEnum.fromInt(uriMatcher.match(uri)) ?: return 0
         if (values == null) return 0
         val path = entry.path
@@ -212,14 +212,16 @@ class MinModeProvider : ContentProvider(), ContentProviderContextInitializer {
         context?.contentResolver?.notifyChange(Uri.parse("content://$authority/$path"), null)
     }
 
-    private fun checkAccess() {
-        val callingUid = Binder.getCallingUid()
-        if (lastCallerUid == callingUid) return
-        accessChecker.checkAccess(callingUid)
-        lastCallerUid = callingUid
+    private fun checkAccess(isWrite: Boolean) {
+        val accessCacheKey = AccessCacheKey(Binder.getCallingUid(), isWrite)
+        if (lastAccessCheck == accessCacheKey) return
+        accessChecker.checkAccess(accessCacheKey.uid, isWrite)
+        lastAccessCheck = accessCacheKey
     }
 
     private fun response(success: Boolean) = Bundle().apply { putBoolean(EXTRA_RESPONSE, success) }
+
+    private data class AccessCacheKey(val uid: Int, val isWrite: Boolean)
 
     private companion object {
         const val TAG = "MinModeProvider"

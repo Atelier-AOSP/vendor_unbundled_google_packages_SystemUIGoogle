@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Desaktibatu behin</string>
     <string name="adaptive_charging_time_estimate">%1$s • Karga egokitua • Ordu honetan egongo da guztiz kargatuta: %2$s</string>
     <string name="assistant_scrim_label">Entzuten. Sakatu uzteko.</string>
+    <string name="battery_charging_intro_dialog_cancel">Ez, eskerrik asko</string>
+    <string name="battery_charging_intro_dialog_confirm">Aktibatu</string>
+    <string name="battery_charging_intro_dialog_description">Emaitza onenak lortzeko, erabili 30 W-eko edo gehiagoko egokigailu bat. Telefonoak automatikoki kudeatuko ditu tenperatura-aldaketak, eta bateria ohiko tartean mantenduko.</string>
+    <string name="battery_charging_intro_dialog_header">Muturreko karga moduak aldi baterako pausatzen ditu atzeko planoko jarduerak (adibidez, aplikazio-eguneratzeak), gailua bizkorrago karga dadin. Deiak, testu-mezuak eta jakinarazpenak jasotzen jarraituko duzu.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Lortu muturreko karga moduari buruzko informazio gehiago</string>
+    <string name="battery_charging_intro_dialog_title">"Kargatu bizkorrago
+denbora gutxi duzunean"</string>
+    <string name="battery_charging_label">Erabili muturreko karga</string>
     <string name="battery_health_notify_learn_more">Lortu informazio gehiago</string>
     <string name="battery_management_action">Ikusi ziklo kopurua</string>
     <string name="battery_replacement_early_notify_des">Bateriak 375 karga-ziklo izan ditu. Bateria gehiegi berotzeagatiko arazoak egongo direnez agian, 400 karga-ziklotara heltzen denean bateriaren ahalmena eta kargatzeko prozesuaren errendimendua txikiagotuko dira, eta bateria aldatzea gomendatzen da. Laguntza-aukerak daude. Informazio gehiago lortzeko, joan &lt;u>g.co/pixel/6abattery&lt;/u> helbidera.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Lortu informazio gehiago</string>
     <string name="incompatible_charging_notify_title">Eman begiratu bat kargatzeko osagarriari</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Muturreko karga • Ordu honetan egongo da guztiz kargatuta: %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Ordu honetan egongo da guztiz kargatuta: %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • %1$s barru amaituko da kargatzen</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Ordu honetan egongo da guztiz kargatuta: %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Ordu honetan egongo da guztiz kargatuta: %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Ordu honetan egongo da guztiz kargatuta: %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Ordu honetan egongo da guztiz kargatuta: %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Muturreko karga</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Kargatze bizkorra</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Kargatzen</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Kargatzen</string>
@@ -82,17 +92,8 @@ Baliteke telefonoa gehiegi berotzea kasu hauetan:
     <string name="pulsar_enabled_notification_title">Bateriaren egoerari buruzko laguntza aktibatuta dago</string>
     <string name="pulsar_reminder_notification_text">Aktibatu bateriaren egoerari buruzko laguntza epe luzeko egoera eta errendimendua kudeatzeko</string>
     <string name="pulsar_reminder_notification_title">Bateriaren egoerari buruzko laguntza desaktibatuta dago</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Erabateko lausotzea</string>
-    <string name="qs_desktop_effects_background_label">Atzeko planoa</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Lausotze txikia</string>
-    <string name="qs_desktop_effects_background_off_option">Desaktibatuta</string>
-    <string name="qs_desktop_effects_camera_framing_label">Kamerako markoa</string>
-    <string name="qs_desktop_effects_dialog_done_button">Eginda</string>
-    <string name="qs_desktop_effects_dialog_title">Bideodeien efektuak</string>
-    <string name="qs_desktop_effects_face_retouch_label">Erretratu-ukituak</string>
-    <string name="qs_desktop_effects_label">Bideo-txata</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Hobetu argiztapena</string>
-    <string name="qs_desktop_effects_studio_mic_label">Estudio-estiloko mikrofonoa</string>
+    <string name="qs_battery_charging_tile_label">Muturreko karga</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Ez dago erabilgarri</string>
     <string name="reverse_charging_device_name_text">Beste Pixel gailu bat</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s bateria ematen ari da (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Bateria partekatzea aktibatuta dago</string>
@@ -114,6 +115,9 @@ Baliteke telefonoa gehiegi berotzea kasu hauetan:
     <string name="screen_protector_v2_absent_title">Sentikortasun handitua desaktibatu nahi duzu?</string>
     <string name="screen_protector_v2_present_message">Optimizatu automatikoki ukipen-sentikortasuna pantaila babesteko osagarri bat erabiltzean, erabilera hobea izateko</string>
     <string name="screen_protector_v2_present_title">Ukipen egokitua aktibatu nahi duzu?</string>
+    <string name="screenshot_remember_description">Gogoratu hau</string>
+    <string name="screenshot_remember_failed">Errore bat gertatu da Gemini abiaraztean</string>
+    <string name="screenshot_remember_label">Gogoratu</string>
     <string name="screenshot_view_description">Ikusi pantaila-argazkia</string>
     <string name="severe_battery_notification_switch_text">Muturreko bateria-aurreztailera aldatu nahi duzu? \n\nEzinbestekoak ez diren aplikazioak eta haien jakinarazpenak pausatuko dira.</string>
     <string name="severe_battery_notification_text">Aktibatu Muturreko bateria-aurreztailea. Ezinbestekoak ez diren aplikazioak pausatuko dira.</string>
@@ -126,7 +130,6 @@ Baliteke telefonoa gehiegi berotzea kasu hauetan:
     <string name="shutdown_mode_screen_description">Telefonoa kontsumo txikiko moduan dago aldi baterako, hotz dadin. Hotzago dagoenean erabili ahalko duzu berriro.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Itzali</string>
     <string name="shutdown_mode_screen_title">Telefonoa beroegi dago</string>
-    <string name="squeeze_invocation_prompt">Estutu hitz egiteko</string>
     <string name="stylus_charging_text_percentage">Arkatzaren bateria: %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Arkatzari etekin handiena ateratzeko, aktibatu Bluetootha</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Konektatu arkatza</string>

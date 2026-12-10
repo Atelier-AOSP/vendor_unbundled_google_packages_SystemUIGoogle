@@ -121,11 +121,14 @@ class PagerDots @JvmOverloads constructor(context: Context, attrs: AttributeSet?
         invalidate()
     }
 
-    fun setPageOffset(position: Int, positionOffset: Float) {
-        currentPositionIndex = position
-        currentPositionOffset = positionOffset
+    fun setPageOffset(offset: Float, index: Int) {
+        if (index < 0 || index >= numPages) {
+            return
+        }
+        currentPositionIndex = index
+        currentPositionOffset = offset
         invalidate()
-        updateCurrentPageIndex(if (positionOffset >= 0.5) position + 1 else position)
+        updateCurrentPageIndex(if (offset >= 0.5) index + 1 else index)
     }
 
     fun setPrimaryColor(color: Int) {

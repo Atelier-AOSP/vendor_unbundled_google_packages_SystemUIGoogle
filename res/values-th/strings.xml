@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">ปิดเฉพาะครั้งนี้</string>
     <string name="adaptive_charging_time_estimate">%1$s • กำลังชาร์จแบบปรับอัตโนมัติ • จะเต็มภายใน %2$s</string>
     <string name="assistant_scrim_label">กำลังฟังอยู่ แตะเพื่อยกเลิก</string>
+    <string name="battery_charging_intro_dialog_cancel">ไม่เป็นไร</string>
+    <string name="battery_charging_intro_dialog_confirm">เปิด</string>
+    <string name="battery_charging_intro_dialog_description">โปรดใช้อะแดปเตอร์ 30 วัตต์ขึ้นไปเพื่อให้ได้ผลลัพธ์ที่ดีที่สุด โทรศัพท์จะจัดการการเปลี่ยนแปลงอุณหภูมิโดยอัตโนมัติและรักษาแบตเตอรี่ให้อยู่ในช่วงอุณหภูมิปกติ</string>
+    <string name="battery_charging_intro_dialog_header">โหมดการชาร์จเร็วขั้นสุดจะหยุดกิจกรรมในเบื้องหลังชั่วคราว เช่น การอัปเดตแอป เพื่อให้ชาร์จได้เร็วขึ้น คุณจะยังคงได้รับสาย ข้อความ และการแจ้งเตือน</string>
+    <string name="battery_charging_intro_dialog_learn_more">ดูข้อมูลเพิ่มเติมเกี่ยวกับโหมดการชาร์จเร็วขั้นสุด</string>
+    <string name="battery_charging_intro_dialog_title">"ชาร์จให้เร็วขึ้น
+เมื่อคุณมีเวลาน้อย"</string>
+    <string name="battery_charging_label">ใช้การชาร์จเร็วขั้นสุด</string>
     <string name="battery_health_notify_learn_more">ดูข้อมูลเพิ่มเติม</string>
     <string name="battery_management_action">ดูจำนวนรอบ</string>
     <string name="battery_replacement_early_notify_des">แบตเตอรี่ของคุณมีรอบการชาร์จ 375 รอบ เมื่อแบตเตอรี่มีรอบการชาร์จถึง 400 รอบแล้ว ความจุแบตเตอรี่และประสิทธิภาพการชาร์จจะลดลงเนื่องจากอาจเกิดปัญหาความร้อนของแบตเตอรี่เกินระดับปกติ จึงขอแนะนำให้เปลี่ยนแบตเตอรี่ ตัวเลือกการสนับสนุนพร้อมให้บริการแล้ว โปรดดูข้อมูลเพิ่มเติมที่ &lt;u>g.co/pixel/6abattery&lt;/u></string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">ดูข้อมูลเพิ่มเติม</string>
     <string name="incompatible_charging_notify_title">ตรวจสอบอุปกรณ์เสริมสำหรับการชาร์จ</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • กำลังชาร์จเร็วขั้นสุด • จะเต็มภายใน %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • ชาร์จเสร็จภายใน %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • ชาร์จเสร็จภายใน %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • จะชาร์จเต็มภายใน %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • จะชาร์จเต็มภายใน %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • จะชาร์จเต็มภายใน %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • จะชาร์จเต็มภายใน %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • กำลังชาร์จเร็วขั้นสุด</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • กำลังชาร์จเร็ว</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • กำลังชาร์จ</string>
     <string name="keyguard_plugged_in_dock_v2">%s • กำลังชาร์จ</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">ความช่วยเหลือด้านประสิทธิภาพแบตเตอรี่เปิดอยู่</string>
     <string name="pulsar_reminder_notification_text">เปิดความช่วยเหลือด้านประสิทธิภาพแบตเตอรี่เพื่อช่วยจัดการสุขภาพและประสิทธิภาพของแบตเตอรี่ในระยะยาว</string>
     <string name="pulsar_reminder_notification_title">ความช่วยเหลือด้านประสิทธิภาพแบตเตอรี่ปิดอยู่</string>
-    <string name="qs_desktop_effects_background_full_blur_option">เบลอมาก</string>
-    <string name="qs_desktop_effects_background_label">ฉากหลัง</string>
-    <string name="qs_desktop_effects_background_light_blur_option">เบลอเล็กน้อย</string>
-    <string name="qs_desktop_effects_background_off_option">ปิด</string>
-    <string name="qs_desktop_effects_camera_framing_label">การจัดเฟรมกล้อง</string>
-    <string name="qs_desktop_effects_dialog_done_button">เสร็จสิ้น</string>
-    <string name="qs_desktop_effects_dialog_title">เอฟเฟกต์วิดีโอแชท</string>
-    <string name="qs_desktop_effects_face_retouch_label">ปรับแต่งภาพบุคคล</string>
-    <string name="qs_desktop_effects_label">วิดีโอแชท</string>
-    <string name="qs_desktop_effects_portrait_relight_label">ปรับแสง</string>
-    <string name="qs_desktop_effects_studio_mic_label">ไมค์สไตล์สตูดิโอ</string>
+    <string name="qs_battery_charging_tile_label">การชาร์จเร็วขั้นสุด</string>
+    <string name="qs_battery_charging_tile_state_unavailable">ไม่พร้อมใช้งาน</string>
     <string name="reverse_charging_device_name_text">Pixel เครื่องอื่น</string>
     <string name="reverse_charging_device_providing_charge_text">กำลังจากชาร์จจากแบตเตอรี่ของ %1$s (%2$s)</string>
     <string name="reverse_charging_on_notification_title">การแชร์แบตเตอรี่เปิดอยู่</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">ปิดการเพิ่มความไวไหม</string>
     <string name="screen_protector_v2_present_message">เพิ่มประสิทธิภาพความไวต่อการสัมผัสโดยอัตโนมัติเมื่อใช้แผ่นปกป้องหน้าจอเพื่อประสบการณ์การใช้งานที่ดียิ่งขึ้น</string>
     <string name="screen_protector_v2_present_title">เปิดการสัมผัสแบบปรับอัตโนมัติไหม</string>
+    <string name="screenshot_remember_description">จำตัวเลือกนี้</string>
+    <string name="screenshot_remember_failed">ข้อผิดพลาดในการเริ่มใช้งาน Gemini</string>
+    <string name="screenshot_remember_label">จดจำ</string>
     <string name="screenshot_view_description">ดูภาพหน้าจอ</string>
     <string name="severe_battery_notification_switch_text">เปลี่ยนไปใช้โหมดประหยัดแบตเตอรี่สูงสุดไหม \n\nระบบจะหยุดแอปที่ไม่จำเป็นทั้งหมดและการแจ้งเตือนของแอปเหล่านั้นไว้ชั่วคราว</string>
     <string name="severe_battery_notification_text">เปิดโหมดประหยัดแบตเตอรี่สูงสุด ระบบจะหยุดแอปที่ไม่จำเป็นทั้งหมดไว้ชั่วคราว</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">โทรศัพท์ของคุณอยู่ในโหมดใช้พลังงานต่ำชั่วคราวเพื่อลดอุณหภูมิ อุปกรณ์จะพร้อมใช้งานอีกครั้งเมื่อเย็นลง</string>
     <string name="shutdown_mode_screen_shutdown_button_text">ปิดเครื่อง</string>
     <string name="shutdown_mode_screen_title">โทรศัพท์ของคุณร้อนเกินไป</string>
-    <string name="squeeze_invocation_prompt">บีบเพื่อพูด</string>
     <string name="stylus_charging_text_percentage">แบตเตอรี่สไตลัส %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">เปิดบลูทูธเพื่อใช้สไตลัสให้เกิดประโยชน์สูงสุด</string>
     <string name="stylus_turn_on_bluetooth_notification_title">เชื่อมต่อสไตลัส</string>

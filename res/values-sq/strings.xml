@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Çaktivizo një herë</string>
     <string name="adaptive_charging_time_estimate">%1$s • Karikim me përshtatje • Plot deri në %2$s</string>
     <string name="assistant_scrim_label">Po dëgjon, trokit për të anuluar</string>
+    <string name="battery_charging_intro_dialog_cancel">Jo, faleminderit</string>
+    <string name="battery_charging_intro_dialog_confirm">Aktivizo</string>
+    <string name="battery_charging_intro_dialog_description">Për rezultate më të mira, përdor një përshtatës së paku 30 W. Telefoni yt do të menaxhojë automatikisht çdo ndryshim temperature dhe do ta mbajë baterinë brenda intervalit normal.</string>
+    <string name="battery_charging_intro_dialog_header">"\"Modaliteti i 'Karikimit ekstrem'\" vendos përkohësisht në pauzë aktivitetin në sfond, si p.sh. përditësimet e aplikacioneve, për një karikim më të shpejtë. Do të vazhdosh të marrësh telefonata, mesazhe me tekst dhe njoftime."</string>
+    <string name="battery_charging_intro_dialog_learn_more">"Mëso më shumë rreth \"Modalitetit të 'Karikimit ekstrem'\""</string>
+    <string name="battery_charging_intro_dialog_title">"Përfto karikim më të shpejtë
+kur nuk ke shumë kohë"</string>
+    <string name="battery_charging_label">Përdor \"Karikimin ekstrem\"</string>
     <string name="battery_health_notify_learn_more">Mëso më shumë</string>
     <string name="battery_management_action">Shiko numrin e cikleve</string>
     <string name="battery_replacement_early_notify_des">Bateria jote ka kryer 375 cikle karikimi. Për shkak të një problemi të mundshëm në lidhje me mbinxehjen e baterisë, kur bateria të arrijë 400 cikle karikimi, kapaciteti i baterisë dhe performanca e karikimit do të reduktohen dhe rekomandohet zëvendësimi i baterisë. Ofrohen opsione për mbështetjen. Vizito &lt;u>g.co/pixel/6abattery&lt;/u> për më shumë informacione.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Mëso më shumë</string>
     <string name="incompatible_charging_notify_title">Kontrollo aksesorin e karikimit</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Karikim ekstrem • Plot deri në %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Karikimi përfundon në %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Karikimi përfundoi për %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Karikohet plotësisht deri në %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Karikohet plotësisht deri në %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Karikohet plotësisht deri në %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Karikohet plotësisht deri në %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Karikim ekstrem</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Karikim i shpejtë</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Po karikohet</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Po karikohet</string>
@@ -82,17 +92,8 @@ Telefoni yt mund të nxehet shumë kur:
     <string name="pulsar_enabled_notification_title">Ndihma për gjendjen e baterisë është aktive</string>
     <string name="pulsar_reminder_notification_text">Aktivizo ndihmën për gjendjen e baterisë për të ndihmuar në menaxhimin e gjendjes dhe performancës së baterisë sate në planin afatgjatë</string>
     <string name="pulsar_reminder_notification_title">Ndihma për gjendjen e baterisë është joaktive</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Turbullim i plotë</string>
-    <string name="qs_desktop_effects_background_label">Sfondi</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Turbullim i lehtë</string>
-    <string name="qs_desktop_effects_background_off_option">Çaktivizuar</string>
-    <string name="qs_desktop_effects_camera_framing_label">Inkuadrimi i kamerës</string>
-    <string name="qs_desktop_effects_dialog_done_button">U krye</string>
-    <string name="qs_desktop_effects_dialog_title">Efektet e bisedës me video</string>
-    <string name="qs_desktop_effects_face_retouch_label">Përmirësimi i portretit</string>
-    <string name="qs_desktop_effects_label">Biseda me video</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Përmirësimi i ndriçimit</string>
-    <string name="qs_desktop_effects_studio_mic_label">Mikrofon i stilit të studios</string>
+    <string name="qs_battery_charging_tile_label">Karikim ekstrem</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Nuk ofrohet</string>
     <string name="reverse_charging_device_name_text">Pixel tjetër</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s që ofron karikim (%2$s)</string>
     <string name="reverse_charging_on_notification_title">\"Ndarja e baterisë\" është aktive</string>
@@ -114,6 +115,9 @@ Telefoni yt mund të nxehet shumë kur:
     <string name="screen_protector_v2_absent_title">Të çaktivizohet ndjeshmëria e rritur?</string>
     <string name="screen_protector_v2_present_message">Optimizo automatikisht ndjeshmërinë e prekjes kur përdor një mbrojtës ekrani për një përvojë më të mirë</string>
     <string name="screen_protector_v2_present_title">Të aktivizohet prekja me përshtatje?</string>
+    <string name="screenshot_remember_description">Mbaje mend këtë</string>
+    <string name="screenshot_remember_failed">Gabim gjatë nisjes së Gemini</string>
+    <string name="screenshot_remember_label">Ruaj në kujtesë</string>
     <string name="screenshot_view_description">Shiko pamjen e ekranit</string>
     <string name="severe_battery_notification_switch_text">Të kalohet te \"Kursyesi ekstrem i baterisë\"? \n\nKjo do të vendosë në pauzë të gjitha aplikacionet jothelbësore dhe njoftimet e tyre</string>
     <string name="severe_battery_notification_text">Aktivizo \"Kursyesin ekstrem të baterisë\". Kjo do të vendosë në pauzë të gjitha aplikacionet jothelbësore</string>
@@ -126,7 +130,6 @@ Telefoni yt mund të nxehet shumë kur:
     <string name="shutdown_mode_screen_description">"Telefoni yt është përkohësisht në modalitetin e nivelit të ulët të energjisë për t'u ftohur. Ai do të jetë gati për t'u përdorur përsëri pasi të jetë ftohur."</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Fik</string>
     <string name="shutdown_mode_screen_title">Telefoni yt është shumë i nxehtë</string>
-    <string name="squeeze_invocation_prompt">Shtrydhe për të folur</string>
     <string name="stylus_charging_text_percentage">Bateria e stilolapsit: %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Për të përfituar sa më shumë nga stilolapsi yt, aktivizo Bluetooth-in</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Lidh stilolapsin</string>

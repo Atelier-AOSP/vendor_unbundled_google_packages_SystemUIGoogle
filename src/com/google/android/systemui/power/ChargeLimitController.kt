@@ -5,8 +5,11 @@
 package com.google.android.systemui.power
 
 import android.content.Intent
+import android.database.ContentObserver
 import android.os.IBinder
+import android.os.UserHandle
 import android.util.Log
+import androidx.annotation.VisibleForTesting
 import com.android.systemui.settings.UserTracker
 import com.android.systemui.util.settings.SecureSettings
 import com.google.android.systemui.googlebattery.GoogleBatteryManager
@@ -15,6 +18,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import vendor.google.google_battery.BatteryChargingPolicy
 import vendor.google.google_battery.IGoogleBattery
 
 class ChargeLimitController(
@@ -23,6 +27,41 @@ class ChargeLimitController(
     val backgroundDispatcher: CoroutineDispatcher,
 ) {
     val backgroundCoroutineScope = CoroutineScope(backgroundDispatcher + SupervisorJob())
+
+    @VisibleForTesting
+    val chargeLimitObserver =
+        object : ContentObserver(null) {
+            override fun onChange(selfChange: Boolean) {
+                if (selfChange) return
+                Log.d(TAG, "ChargeLimitObserver onChange")
+                updateChargingPolicy()
+            }
+        }
+
+    private var isObserverRegistered = false
+
+    init {
+        registerChargeLimitObserver()
+    }
+
+    private fun registerChargeLimitObserver() {
+        if (isObserverRegistered) {
+            Log.w(TAG, "registerChargeLimitObserver: Observer already registered, skipping.")
+            return
+        }
+        try {
+            secureSettings.registerContentObserverForUserAsync(
+                "charge_optimization_mode",
+                chargeLimitObserver,
+                UserHandle.USER_ALL,
+            )
+            isObserverRegistered = true
+            Log.d(TAG, "registerChargeLimitObserver: completed")
+        } catch (e: Exception) {
+            Log.e(TAG, "registerChargeLimitObserver failed", e)
+        }
+        updateChargingPolicy()
+    }
 
     private fun withGoogleBattery(action: (IGoogleBattery) -> Unit): Boolean {
         val deathRecipient = IBinder.DeathRecipient { Log.e(TAG, "Service died!!") }
@@ -60,20 +99,30 @@ class ChargeLimitController(
             Intent.ACTION_BOOT_COMPLETED,
             Intent.ACTION_LOCKED_BOOT_COMPLETED -> {
                 Log.d(TAG, "dispatchIntent: ${intent.action}")
-                if (PowerUtils.isChargeLimitEnabledForUser(secureSettings, userTracker.userId)) {
-                    Log.d(TAG, "Enable charge limit upon boot completed.")
-                    setChargingPolicy(2)
-                }
+                updateChargingPolicy()
             }
         }
     }
 
     fun onUserSwitched() {
+        Log.d(TAG, "onUserSwitched")
+        updateChargingPolicy()
+    }
+
+    fun updateChargingPolicy() {
         val userId = userTracker.userId
-        Log.d(TAG, "onUserSwitched - current user= $userId")
         val isChargeLimitEnabled = PowerUtils.isChargeLimitEnabledForUser(secureSettings, userId)
-        Log.d(TAG, "current charge limit= $isChargeLimitEnabled")
-        setChargingPolicy(if (isChargeLimitEnabled) 2 else 1)
+        Log.d(
+            TAG,
+            "updateChargingPolicy - current user= $userId, charge limit= $isChargeLimitEnabled",
+        )
+        setChargingPolicy(
+            if (isChargeLimitEnabled) {
+                BatteryChargingPolicy.LONGLIFE
+            } else {
+                BatteryChargingPolicy.DEFAULT
+            }
+        )
     }
 
     companion object {

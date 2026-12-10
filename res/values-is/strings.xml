@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Slökkva einu sinni</string>
     <string name="adaptive_charging_time_estimate">%1$s • Aðlöguð hleðsla • Full hleðsla kl. %2$s</string>
     <string name="assistant_scrim_label">Hlustar, ýttu til að hætta við</string>
+    <string name="battery_charging_intro_dialog_cancel">Nei, takk</string>
+    <string name="battery_charging_intro_dialog_confirm">Kveikja</string>
+    <string name="battery_charging_intro_dialog_description">Notaðu 30 W straumbreyti eða stærri til að tryggja hámarks afköst. Síminn mun sjálfkrafa hafa stjórn á breytingum á hitastigi og halda rafhlöðunni innan eðlilegs sviðs.</string>
+    <string name="battery_charging_intro_dialog_header">Ofurhraðhleðslustilling gerir tímabundið hlé á bakgrunnsvinnslu á borð við uppfærslur forrita til að hleðslan gangi hraðar fyrir sig. Þú færð áfram símtöl, SMS-skilaboð og tilkynningar.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Nánar um ofurhraðhleðslustillingu</string>
+    <string name="battery_charging_intro_dialog_title">"Njóttu hraðari hleðslu
+þegar tíminn er af skornum skammti"</string>
+    <string name="battery_charging_label">Nota ofurhraðhleðslu</string>
     <string name="battery_health_notify_learn_more">Nánar</string>
     <string name="battery_management_action">Sjá fjölda endurhleðslna</string>
     <string name="battery_replacement_early_notify_des">Rafhlaðan þín hefur verið endurhlaðin 375 sinnum. Vegna hættu á að rafhlaðan ofhitni verður dregið úr rýmd hennar og hleðsluafköstum þegar hún hefur verið endurhlaðin 400 sinnum. Mælt er með því að skipta um rafhlöðu. Aðstoð stendur til boða, sjá &lt;u>g.co/pixel/6abattery&lt;/u> varðandi frekari upplýsingar.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Nánar</string>
     <string name="incompatible_charging_notify_title">Athugaðu hleðslubúnaðinn</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Ofurhraðhleðsla • Full hleðsla kl. %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Hleðslu lýkur kl. %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Hleðslu lokið eftir %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Full hleðsla kl. %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Full hleðsla kl. %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Full hleðsla kl. %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Full hleðsla kl. %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Ofurhraðhleðsla</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Hraðhleðsla</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Í hleðslu</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Í hleðslu</string>
@@ -82,17 +92,8 @@ Síminn getur ofhitnað þegar þú:
     <string name="pulsar_enabled_notification_title">Kveikt er á rafhlöðuaðstoð</string>
     <string name="pulsar_reminder_notification_text">Kveiktu á rafhlöðuaðstoð til að fá hjálp við að fínstilla langtímaástand og -afköst rafhlöðunnar þinnar.</string>
     <string name="pulsar_reminder_notification_title">Slökkt er á rafhlöðuaðstoð</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Blörra alveg</string>
-    <string name="qs_desktop_effects_background_label">Bakgrunnur</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Blörra aðeins</string>
-    <string name="qs_desktop_effects_background_off_option">Slökkt</string>
-    <string name="qs_desktop_effects_camera_framing_label">Myndavélarrammi</string>
-    <string name="qs_desktop_effects_dialog_done_button">Lokið</string>
-    <string name="qs_desktop_effects_dialog_title">Áhrif myndspjalls</string>
-    <string name="qs_desktop_effects_face_retouch_label">Lagfæring á andlitsmynd</string>
-    <string name="qs_desktop_effects_label">Myndspjall</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Bæta lýsingu</string>
-    <string name="qs_desktop_effects_studio_mic_label">Stúdíóhljóðnemi</string>
+    <string name="qs_battery_charging_tile_label">Ofurhraðhleðsla</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Ekki í boði</string>
     <string name="reverse_charging_device_name_text">Hitt Pixel tækið</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s veitir hleðslu (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Kveikt er á „Deiling rafhlöðu“</string>
@@ -114,6 +115,9 @@ Síminn getur ofhitnað þegar þú:
     <string name="screen_protector_v2_absent_title">Slökkva á auknu næmi?</string>
     <string name="screen_protector_v2_present_message">Ef þú ert með skjávörn geturðu fínstillt snertinæmi sjálfkrafa til að tryggja betri upplifun</string>
     <string name="screen_protector_v2_present_title">Kveikja á aðlöguðu snertinæmi?</string>
+    <string name="screenshot_remember_description">Mundu þetta</string>
+    <string name="screenshot_remember_failed">Villa kom upp við að ræsa Gemini</string>
+    <string name="screenshot_remember_label">Muna</string>
     <string name="screenshot_view_description">Skoða skjámynd</string>
     <string name="severe_battery_notification_switch_text">Skipta yfir í ofurrafhlöðusparnað? \n\nÞetta gerir hlé á ónauðsynlegum forritum og tilkynningum frá þeim</string>
     <string name="severe_battery_notification_text">Kveikja á ofurrafhlöðusparnaði. Þetta gerir hlé á ónauðsynlegum forritum</string>
@@ -126,7 +130,6 @@ Síminn getur ofhitnað þegar þú:
     <string name="shutdown_mode_screen_description">Síminn þinn er á orkusparnaðarstillingu eins og er til að kólna. Hann verður aftur tilbúinn til notkunar þegar hann er orðinn kaldari.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Slökkva</string>
     <string name="shutdown_mode_screen_title">Síminn þinn er of heitur</string>
-    <string name="squeeze_invocation_prompt">Kreistu til að tala</string>
     <string name="stylus_charging_text_percentage">Pennarafhlaða %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Kveiktu á Bluetooth til að nýta pennann sem best</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Tengdu pennann</string>

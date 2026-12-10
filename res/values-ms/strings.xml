@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Matikan sekali</string>
     <string name="adaptive_charging_time_estimate">%1$s • Pengecasan Boleh Suai • Penuh selewat-lewatnya pada %2$s</string>
     <string name="assistant_scrim_label">Mendengar, ketik untuk membatalkan</string>
+    <string name="battery_charging_intro_dialog_cancel">Tidak perlu</string>
+    <string name="battery_charging_intro_dialog_confirm">Hidupkan</string>
+    <string name="battery_charging_intro_dialog_description">Untuk mendapatkan hasil yang terbaik, gunakan penyesuai 30W+. Telefon anda akan mengurus sebarang perubahan suhu secara automatik dan memastikan bateri anda berada dalam julat normal.</string>
+    <string name="battery_charging_intro_dialog_header">Pengecasan Ekstrem menjeda aktiviti latar seperti kemaskinian apl untuk sementara waktu bagi pengecasan yang lebih pantas. Anda masih akan menerima panggilan, teks dan pemberitahuan.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Ketahui perihal Mod Pengecasan Ekstrem dengan lebih lanjut</string>
+    <string name="battery_charging_intro_dialog_title">"Dapatkan pengecasan yang lebih pantas
+apabila anda kekurangan masa"</string>
+    <string name="battery_charging_label">Gunakan Pengecasan Ekstrem</string>
     <string name="battery_health_notify_learn_more">Ketahui lebih lanjut</string>
     <string name="battery_management_action">Lihat kiraan kitaran</string>
     <string name="battery_replacement_early_notify_des">Bateri anda telah melalui 375 kitaran pengecasan. Oleh sebab kemungkinan masalah bateri menjadi terlalu panas, apabila bateri anda mencapai 400 kitaran pengecasan, kapasiti bateri dan prestasi pengecasan akan dikurangkan, dan penggantian bateri akan disyorkan. Pilihan sokongan tersedia, lawati &lt;u>g.co/pixel/6abattery&lt;/u> untuk mendapatkan maklumat lanjut.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Ketahui lebih lanjut</string>
     <string name="incompatible_charging_notify_title">Periksa aksesori pengecasan</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Pengecasan Ekstrem • Penuh menjelang %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Pengecasan selesai selewat-lewatnya pada %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Pengecasan selesai selepas %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Dicas penuh selewat-lewatnya pada %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Dicas penuh selewat-lewatnya pada %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Dicas penuh selewat-lewatnya pada %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Dicas penuh selewat-lewatnya pada %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Pengecasan Ekstrem</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Pengecasan pantas</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Mengecas</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Mengecas</string>
@@ -82,17 +92,8 @@ Telefon anda boleh menjadi terlalu panas apabila:
     <string name="pulsar_enabled_notification_title">Bantuan kesihatan bateri dihidupkan</string>
     <string name="pulsar_reminder_notification_text">Hidupkan bantuan kesihatan bateri untuk membantu anda mengurus kesihatan dan prestasi jangka panjang bateri anda</string>
     <string name="pulsar_reminder_notification_title">Bantuan kesihatan bateri dimatikan</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Kabur Penuh</string>
-    <string name="qs_desktop_effects_background_label">Latar</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Kabur Ringan</string>
-    <string name="qs_desktop_effects_background_off_option">Mati</string>
-    <string name="qs_desktop_effects_camera_framing_label">Pembingkaian kamera</string>
-    <string name="qs_desktop_effects_dialog_done_button">Selesai</string>
-    <string name="qs_desktop_effects_dialog_title">Kesan sembang video</string>
-    <string name="qs_desktop_effects_face_retouch_label">Kemasan potret</string>
-    <string name="qs_desktop_effects_label">Sembang video</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Betulkan pencahayaan</string>
-    <string name="qs_desktop_effects_studio_mic_label">Mikrofon gaya studio</string>
+    <string name="qs_battery_charging_tile_label">Pengecasan Ekstrem</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Tidak tersedia</string>
     <string name="reverse_charging_device_name_text">Pixel lain</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s menyediakan cas (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Perkongsian Bateri dihidupkan</string>
@@ -114,6 +115,9 @@ Telefon anda boleh menjadi terlalu panas apabila:
     <string name="screen_protector_v2_absent_title">Matikan kepekaan yang ditingkatkan?</string>
     <string name="screen_protector_v2_present_message">Optimumkan kepekaan sentuhan secara automatik apabila menggunakan pelindung skrin untuk mendapatkan pengalaman yang lebih baik</string>
     <string name="screen_protector_v2_present_title">Hidupkan sentuhan boleh suai?</string>
+    <string name="screenshot_remember_description">Ingat tetapan ini</string>
+    <string name="screenshot_remember_failed">Ralat semasa memulakan Gemini</string>
+    <string name="screenshot_remember_label">Ingat</string>
     <string name="screenshot_view_description">Lihat tangkapan skrin</string>
     <string name="severe_battery_notification_switch_text">Tukar kepada Penjimat Bateri Ekstrem? \n\nCiri ini akan menjeda semua apl yang tidak penting dan pemberitahuan apl tersebut</string>
     <string name="severe_battery_notification_text">Hidupkan Penjimat Bateri Ekstrem. Ciri ini akan menjeda semua apl yang tidak penting</string>
@@ -126,7 +130,6 @@ Telefon anda boleh menjadi terlalu panas apabila:
     <string name="shutdown_mode_screen_description">Telefon anda dalam mod kuasa rendah untuk sementara waktu untuk menyejuk. Telefon akan sedia digunakan semula sebaik sahaja telefon itu menyejuk.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Matikan kuasa</string>
     <string name="shutdown_mode_screen_title">Telefon anda terlalu panas</string>
-    <string name="squeeze_invocation_prompt">Picit untuk bercakap</string>
     <string name="stylus_charging_text_percentage">Bateri stilus %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Untuk memanfaatkan stilus anda sepenuhnya, hidupkan Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Sambungkan stilus anda</string>

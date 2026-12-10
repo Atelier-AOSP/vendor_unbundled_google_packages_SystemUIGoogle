@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">ஒருமுறை முடக்கு</string>
     <string name="adaptive_charging_time_estimate">%1$s • அடாப்டிவ் சார்ஜிங் • %2$sக்கு முழுமையாகச் சார்ஜாகிவிடும்</string>
     <string name="assistant_scrim_label">கவனிக்கிறது, ரத்து செய்யத் தட்டவும்</string>
+    <string name="battery_charging_intro_dialog_cancel">வேண்டாம்</string>
+    <string name="battery_charging_intro_dialog_confirm">ஆன் செய்</string>
+    <string name="battery_charging_intro_dialog_description">சிறந்த முடிவுகளுக்கு 30W+ அடாப்டரைப் பயன்படுத்துங்கள். உங்கள் மொபைல் அதன் வெப்பநிலை மாற்றங்களைத் தானாகவே நிர்வகித்து, உங்கள் பேட்டரியை இயல்பு வரம்பிற்குள் வைத்திருக்கும்.</string>
+    <string name="battery_charging_intro_dialog_header">விரைவாகச் சார்ஜ் செய்ய, ஆப்ஸ் புதுப்பிப்புகள் போன்ற பின்னணிச் செயல்பாட்டை விரைவு சார்ஜிங் மோட் தற்காலிகமாக இடைநிறுத்தும். இருப்பினும் அழைப்புகள், மெசேஜ்கள், அறிவிப்புகள் ஆகியவற்றைப் பெறுவீர்கள்.</string>
+    <string name="battery_charging_intro_dialog_learn_more">விரைவு சார்ஜிங் மோட் குறித்து மேலும் அறிக</string>
+    <string name="battery_charging_intro_dialog_title">"அவசர நேரங்களில்
+விரைவாகச் சார்ஜ் செய்யலாம்"</string>
+    <string name="battery_charging_label">விரைவு சார்ஜிங்கைப் பயன்படுத்துங்கள்</string>
     <string name="battery_health_notify_learn_more">மேலும் அறிக</string>
     <string name="battery_management_action">சுழற்சியின் எண்ணிக்கையைக் காட்டு</string>
     <string name="battery_replacement_early_notify_des">உங்கள் பேட்டரி 375வது சார்ஜ் சைக்கிள்களில் உள்ளது. பேட்டரி அதிக சூடாகி சிக்கல் ஏற்படும் காரணத்தால் உங்கள் பேட்டரி 400 சார்ஜ் சைக்கிள்களை அடையும்போது பேட்டரி திறனும் சார்ஜிங் செயல்திறனும் குறையும், இதனால் பேட்டரியை மாற்றும்படி பரிந்துரைக்கப்படுகிறது. உதவி விருப்பங்கள் உள்ளன, கூடுதல் தகவல்களுக்கு &lt;u>g.co/pixel/6abattery&lt;/u> எனும் பக்கத்தைப் பாருங்கள்.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">மேலும் அறிக</string>
     <string name="incompatible_charging_notify_title">சார்ஜிங் துணைக்கருவியைச் சரிபார்த்தல்</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • அதிவிரைவு சார்ஜிங் • %1$sக்கு முழுமையாகச் சார்ஜாகிவிடும்</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • %1$sக்குச் சார்ஜாகிவிட்டது</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • %1$s இல் சார்ஜாகிவிட்டது</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • %1$sக்கு முழுமையாகச் சார்ஜாகிவிடும்</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • %1$sக்கு முழுமையாகச் சார்ஜாகிவிடும்</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • %1$sக்கு முழுமையாகச் சார்ஜாகிவிடும்</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • %1$sக்கு முழுமையாகச் சார்ஜாகிவிடும்</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s - விரைவு சார்ஜிங்</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • விரைவு சார்ஜிங்</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • சார்ஜாகிறது</string>
     <string name="keyguard_plugged_in_dock_v2">%s • சார்ஜாகிறது</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">பேட்டரி நிலை தொடர்பான உதவி ஆன் செய்யப்பட்டுள்ளது</string>
     <string name="pulsar_reminder_notification_text">உங்கள் பேட்டரியின் நீண்டகாலப் பயன்பாட்டையும் செயல்திறனையும் நிர்வகிக்க உதவுவதற்கு பேட்டரி நிலை உதவியை ஆன் செய்யவும்</string>
     <string name="pulsar_reminder_notification_title">பேட்டரி நிலை உதவி ஆஃப் செய்யப்பட்டுள்ளது</string>
-    <string name="qs_desktop_effects_background_full_blur_option">முழுவதையும் மங்கலாக்கு</string>
-    <string name="qs_desktop_effects_background_label">பின்னணி</string>
-    <string name="qs_desktop_effects_background_light_blur_option">லேசாக மங்கலாக்கு</string>
-    <string name="qs_desktop_effects_background_off_option">ஆஃப்</string>
-    <string name="qs_desktop_effects_camera_framing_label">கேமரா ஃபிரேமிங்</string>
-    <string name="qs_desktop_effects_dialog_done_button">முடிந்தது</string>
-    <string name="qs_desktop_effects_dialog_title">வீடியோ அரட்டை எஃபெக்ட்டுகள்</string>
-    <string name="qs_desktop_effects_face_retouch_label">போர்ட்ரெய்ட் டச்-அப்</string>
-    <string name="qs_desktop_effects_label">வீடியோ அரட்டை</string>
-    <string name="qs_desktop_effects_portrait_relight_label">வெளிச்சம் சரிசெய்தல்</string>
-    <string name="qs_desktop_effects_studio_mic_label">ஸ்டுடியோ ஸ்டைல் மைக்</string>
+    <string name="qs_battery_charging_tile_label">விரைவு சார்ஜிங்</string>
+    <string name="qs_battery_charging_tile_state_unavailable">கிடைக்கவில்லை</string>
     <string name="reverse_charging_device_name_text">பிற Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s சார்ஜை வழங்குகிறது (%2$s)</string>
     <string name="reverse_charging_on_notification_title">பேட்டரி பகிர்வு இயக்கத்தில் உள்ளது</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">அதிகரிக்கப்பட்ட உணர்திறனை முடக்கவா?</string>
     <string name="screen_protector_v2_present_message">சிறந்த அனுபவத்திற்கு, ஸ்கிரீன் கார்டைப் பயன்படுத்தும்போது தொடுதல் உணர்திறனைத் தானாகவே மேம்படுத்தும்</string>
     <string name="screen_protector_v2_present_title">சூழல்சார் தொடுதலை இயக்கவா?</string>
+    <string name="screenshot_remember_description">இதை நினைவில் வைத்திருக்கும்</string>
+    <string name="screenshot_remember_failed">Geminiயைத் தொடங்குவதில் பிழை</string>
+    <string name="screenshot_remember_label">நினைவில்கொள்</string>
     <string name="screenshot_view_description">ஸ்கிரீன்ஷாட்டைக் காட்டும்</string>
     <string name="severe_battery_notification_switch_text">மேம்பட்ட பேட்டரி சேமிப்பான் அம்சத்திற்கு மாற்றவா? \n\nஇது அனைத்து அத்தியாவசியமற்ற ஆப்ஸையும் அவற்றின் அறிவிப்புகளையும் இடைநிறுத்தும்</string>
     <string name="severe_battery_notification_text">மேம்பட்ட பேட்டரி சேமிப்பானை இயக்கவா? இது அனைத்து அத்தியாவசியமற்ற ஆப்ஸையும் இடைநிறுத்தும்</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">உங்கள் மொபைலின் வெப்பநிலையைக் குறைக்க, தற்காலிகமாக அது குறைவான பவர் பயன்முறையில் உள்ளது. வெப்பநிலை குறைந்தவுடன், அது மீண்டும் பயன்படுத்தத் தயாராக இருக்கும்.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">பவர் ஆஃப்</string>
     <string name="shutdown_mode_screen_title">உங்கள் மொபைல் மிகவும் சூடாக உள்ளது</string>
-    <string name="squeeze_invocation_prompt">பேசுவதற்கு அழுத்தவும்</string>
     <string name="stylus_charging_text_percentage">ஸ்டைலஸ் பேட்டரி %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">உங்கள் ஸ்டைலஸைச் சிறந்த முறையில் பயன்படுத்த புளூடூத்தை இயக்கவும்</string>
     <string name="stylus_turn_on_bluetooth_notification_title">உங்கள் ஸ்டைலஸை இணைத்தல்</string>

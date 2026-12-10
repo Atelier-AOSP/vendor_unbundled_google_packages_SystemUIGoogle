@@ -13,6 +13,7 @@ import android.content.pm.PackageManager
 import android.content.res.ColorStateList
 import android.graphics.Outline
 import android.graphics.Rect
+import android.graphics.Typeface
 import android.graphics.drawable.AdaptiveIconDrawable
 import android.graphics.drawable.Animatable2
 import android.graphics.drawable.AnimatedVectorDrawable
@@ -49,6 +50,7 @@ import com.android.systemui.Dependency
 import com.android.systemui.doze.DozeReceiver
 import com.android.systemui.graphics.ImageLoader
 import com.android.systemui.media.NotificationMediaManager
+import com.android.systemui.media.remedia.data.model.MediaDataUtils
 import com.android.systemui.monet.ColorScheme
 import com.android.systemui.plugins.ActivityStarter
 import com.android.systemui.plugins.BcSmartspaceDataPlugin
@@ -96,6 +98,7 @@ open class AmbientIndicationContainer(context: Context, attrs: AttributeSet) :
     var mAnimationState: Int = 0
     lateinit var mBackgroundExecutor: Executor
     var mCurrentLoadedAlbumArtUri: Uri? = null
+    var mDefaultTypeface: Typeface? = null
     lateinit var mDelayedWakeLockFactory: DelayedWakeLock.Factory
     lateinit var mDockedTopIcon: ImageView
     var mDozing: Boolean = false
@@ -213,6 +216,7 @@ open class AmbientIndicationContainer(context: Context, attrs: AttributeSet) :
                 configuration.smallestScreenWidthDp,
             )
         }
+        mDefaultTypeface = mTextView.typeface
         mTextView.isEnabled = !mDozing
         mIsCurrentlyInExpandedState = false
         updateColors()
@@ -281,11 +285,23 @@ open class AmbientIndicationContainer(context: Context, attrs: AttributeSet) :
                 else View.IMPORTANT_FOR_ACCESSIBILITY_NO
             view.contentDescription = if (!isImportant) null else description
         }
+
+        fun setEllipsisStateForTextView(
+            textView: TextView,
+            maxWidth: Int,
+            truncateAt: TextUtils.TruncateAt?,
+        ) {
+            textView.maxWidth = maxWidth
+            textView.ellipsize = truncateAt
+            textView.isSelected = truncateAt == TextUtils.TruncateAt.MARQUEE
+        }
     }
 
     override fun onAttachedToWindow() {
         super.onAttachedToWindow()
-        Dependency.get(StatusBarStateController::class.java).addCallback(this)
+        val statusBarStateController = Dependency.get(StatusBarStateController::class.java)
+        statusBarStateController.addCallback(this)
+        mStatusBarState = statusBarStateController.state
         Dependency.get(NotificationMediaManager::class.java).addCallback(this)
     }
 
@@ -324,7 +340,7 @@ open class AmbientIndicationContainer(context: Context, attrs: AttributeSet) :
     override fun onPrimaryMetadataOrStateChanged(metadata: MediaMetadata?, state: Int) {
         if (mMediaPlaybackState != state) {
             mMediaPlaybackState = state
-            if (NotificationMediaManager.isPlayingState(state)) {
+            if (MediaDataUtils.isPlayingState(state)) {
                 setAmbientMusic(null, null, null, 0, false, null, null)
             }
         }
@@ -1002,7 +1018,7 @@ open class AmbientIndicationContainer(context: Context, attrs: AttributeSet) :
         val artistText =
             if (isExtendedIndicationRecognitionResult()) mExtendedIndication!!.artistName else null
 
-        mTextView.setTypeface(mTextView.typeface, if (mUsingExtendedIndication) 1 else 0)
+        mTextView.setTypeface(mDefaultTypeface, if (mUsingExtendedIndication) 1 else 0)
         mTempTextView.setTypeface(mTextView.typeface, 1)
 
         val finalIconDrawable: Drawable?
@@ -1217,7 +1233,6 @@ open class AmbientIndicationContainer(context: Context, attrs: AttributeSet) :
             .animate()
             .alpha(1.0f)
             .translationY(0.0f)
-            .setStartDelay(150L)
             .setDuration(100L)
             .setListener(
                 object : AnimatorListenerAdapter() {
@@ -1237,14 +1252,13 @@ open class AmbientIndicationContainer(context: Context, attrs: AttributeSet) :
                 resources.getDimensionPixelSize(
                     R.dimen.ambient_indication_extended_container_non_text_width
                 )
-        val shouldEllipsize = mIndicationTextMode == 1 && mUsingExtendedIndication
+        val shouldEllipsize = mIndicationTextMode == 1 && isExtendedIndicationRecognitionResult()
         if (!shouldEllipsize) {
             maxWidth = Int.MAX_VALUE
         }
-        val truncateAt = if (shouldEllipsize) TextUtils.TruncateAt.END else null
+        val truncateAt = if (shouldEllipsize) TextUtils.TruncateAt.MARQUEE else null
         for (tv in listOf(mTextView, mTextViewExtended, mTempTextView, mTempTextViewExtended)) {
-            tv.maxWidth = maxWidth
-            tv.ellipsize = truncateAt
+            setEllipsisStateForTextView(tv, maxWidth, truncateAt)
         }
     }
 

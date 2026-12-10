@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Desativar uma vez</string>
     <string name="adaptive_charging_time_estimate">%1$s • Carregamento adaptável • Carregado até %2$s</string>
     <string name="assistant_scrim_label">Ouvindo, toque para cancelar</string>
+    <string name="battery_charging_intro_dialog_cancel">Agora não</string>
+    <string name="battery_charging_intro_dialog_confirm">Ativar</string>
+    <string name="battery_charging_intro_dialog_description">Para melhores resultados, use um adaptador de 30 W ou mais. O celular vai gerenciar automaticamente as mudanças de temperatura e manter a bateria dentro da faixa normal.</string>
+    <string name="battery_charging_intro_dialog_header">O modo Carregamento Ultrarrápido pausa temporariamente a atividade em segundo plano, como atualizações de apps, para carregar com mais rapidez. Você ainda vai receber ligações, mensagens de texto e notificações.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Saiba mais sobre o modo Carregamento Ultrarrápido</string>
+    <string name="battery_charging_intro_dialog_title">"Carregue mais rápido
+quando estiver sem tempo"</string>
+    <string name="battery_charging_label">Usar o Carregamento Ultrarrápido</string>
     <string name="battery_health_notify_learn_more">Saiba mais</string>
     <string name="battery_management_action">Ver contagem de ciclos</string>
     <string name="battery_replacement_early_notify_des">Sua bateria atingiu 375 ciclos de carga. Devido ao risco de superaquecimento da bateria, quando ela atingir 400 ciclos de carga, a capacidade e o desempenho de carregamento serão reduzidos. Recomendamos trocar a bateria. Há opções de suporte disponíveis. Acesse &lt;u>g.co/pixel/6abattery&lt;/u> para mais informações.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Saiba mais</string>
     <string name="incompatible_charging_notify_title">Verificar acessório de carregamento</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Carregamento ultrarrápido • Carga total até %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Carregamento concluído até %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Carga total em %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Totalmente carregado até %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Totalmente carregado até %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Totalmente carregado até %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Totalmente carregado até %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Carregamento Ultrarrápido</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Carregamento rápido</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Carregando</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Carregando</string>
@@ -82,17 +92,8 @@ Veja algumas possíveis razões para superaquecimento:
     <string name="pulsar_enabled_notification_title">A assistência de integridade da bateria está ativada</string>
     <string name="pulsar_reminder_notification_text">Ative a assistência de integridade da bateria para gerenciar o desempenho e a integridade de longo prazo da bateria</string>
     <string name="pulsar_reminder_notification_title">A assistência de integridade da bateria está desativada</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Desfoque total</string>
-    <string name="qs_desktop_effects_background_label">Contexto</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Desfoque leve</string>
-    <string name="qs_desktop_effects_background_off_option">Desativado</string>
-    <string name="qs_desktop_effects_camera_framing_label">Enquadramento da câmera</string>
-    <string name="qs_desktop_effects_dialog_done_button">Concluído</string>
-    <string name="qs_desktop_effects_dialog_title">Efeitos de chat por vídeo</string>
-    <string name="qs_desktop_effects_face_retouch_label">Retoque de Retrato</string>
-    <string name="qs_desktop_effects_label">Chat por vídeo</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Ajustar iluminação</string>
-    <string name="qs_desktop_effects_studio_mic_label">Microfone de estúdio</string>
+    <string name="qs_battery_charging_tile_label">Carregamento Ultrarrápido</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Indisponível</string>
     <string name="reverse_charging_device_name_text">Outro Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s fornecendo carga (%2$s)</string>
     <string name="reverse_charging_on_notification_title">\"Compartilhamento de bateria\" ativado</string>
@@ -114,6 +115,9 @@ Veja algumas possíveis razões para superaquecimento:
     <string name="screen_protector_v2_absent_title">Desativar a sensibilidade aumentada?</string>
     <string name="screen_protector_v2_present_message">Otimiza automaticamente a sensibilidade ao toque quando você usa uma película para melhorar a experiência</string>
     <string name="screen_protector_v2_present_title">Ativar o toque adaptável?</string>
+    <string name="screenshot_remember_description">Lembrar disso</string>
+    <string name="screenshot_remember_failed">Erro ao iniciar o Gemini</string>
+    <string name="screenshot_remember_label">Lembrar</string>
     <string name="screenshot_view_description">Acessar captura de tela</string>
     <string name="severe_battery_notification_switch_text">Mudar para a economia extrema de bateria? \n\nPausa todos os apps não essenciais e as notificações deles</string>
     <string name="severe_battery_notification_text">Ativar a economia extrema de bateria. Pausa todos os apps não essenciais</string>
@@ -126,7 +130,6 @@ Veja algumas possíveis razões para superaquecimento:
     <string name="shutdown_mode_screen_description">O dispositivo está temporariamente no modo de economia de bateria para que esfrie. Ele poderá ser usado novamente quando estiver mais frio.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Desligar</string>
     <string name="shutdown_mode_screen_title">Seu smartphone está muito quente</string>
-    <string name="squeeze_invocation_prompt">Aperte para falar</string>
     <string name="stylus_charging_text_percentage">Bateria da stylus em %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Para aproveitar a stylus ao máximo, ative o Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Conecte sua stylus</string>

@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Vala kanye</string>
     <string name="adaptive_charging_time_estimate">%1$s • Ukushaja Okuzivumelanisa Nezimo • Izogcwala ngo-%2$s</string>
     <string name="assistant_scrim_label">Iyalalela, thepha ukuze ukhansele</string>
+    <string name="battery_charging_intro_dialog_cancel">Cha ngiyabonga</string>
+    <string name="battery_charging_intro_dialog_confirm">Vula</string>
+    <string name="battery_charging_intro_dialog_description">Ukuze uthole imiphumela engcono kakhulu, sebenzisa i-adaptha engu-30W+. Ifoni yakho izolawula ngokuzenzekelayo noma yiziphi izinguquko zezingakushisa futhi igcine ibhethri lakho lingaphakathi kwebanga elivamile.</string>
+    <string name="battery_charging_intro_dialog_header">Imodi Yokushaja Okuphuthumayo imisiwe okwesikhashana umsebenzi wangemuva njengezibuyekezo ze-app ukuze ishaje ngokushesha. Usazothola izingcingo, imiyalezo, nezaziso.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Funda kabanzi mayelana Nemodi Yokushaja Okuphuthumayo</string>
+    <string name="battery_charging_intro_dialog_title">"Thola ukushaja okusheshayo
+uma ungenaso isikhathi"</string>
+    <string name="battery_charging_label">Sebenzisa Ukushaja Okuphuthumayo</string>
     <string name="battery_health_notify_learn_more">Funda kabanzi</string>
     <string name="battery_management_action">Bona isibalo somjikelezo</string>
     <string name="battery_replacement_early_notify_des">Ibhethri lakho lisemjikelezweni wokushaja wama-375. Ngenxa yokuthi kungase kube nenkinga yokushisha ngokweqile kwebhethri, lapho ibhethri yakho ifinyelela umjikelezo wokushaja wama-400 womthambo webhethri futhi isivinini sokushaja sizoncipha futhi kunconywa ukuba kushintshwe ibhethri. Okungakhethwa kosekelo kuyatholakala, vakashela okuthi &lt;u>g.co/pixel/6abattery&lt;/u> ukuze uthole ulwazi olwengeziwe.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Funda kabanzi</string>
     <string name="incompatible_charging_notify_title">Hlola insiza yokushaja</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Ukushaja Okuphuthumayo • Izogcwala ngo-%1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Iqede ukushaja ngo-%1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Iqedile ukushaja ngo-%1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Ishajwe ngokugcwele ngo-%1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Ishajwe ngokugcwele ngo-%1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Ishajwe ngokugcwele ngo-%1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Ishajwe ngokugcwele ngo-%1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Ukushaja Okuphuthumayo</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Ishaja ngokushesha</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Iyashaja</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Iyashaja</string>
@@ -82,17 +92,8 @@ Ifoni yakho ingafudumala kakhulu uma:
     <string name="pulsar_enabled_notification_title">Ukusizwa kwempilo yebhethri kuvuliwe</string>
     <string name="pulsar_reminder_notification_text">Vula usizo lwempilo yebhethri ukuze usize ukuphatha impilo yebhethri yesikhathi eside nokusebenza kwayo.</string>
     <string name="pulsar_reminder_notification_title">Usizo lwempilo yebhethri luvaliwe</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Ukufiphala Okugcwele</string>
-    <string name="qs_desktop_effects_background_label">Ingemuva</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Ukufiphala Okukhanyayo</string>
-    <string name="qs_desktop_effects_background_off_option">Valiwe</string>
-    <string name="qs_desktop_effects_camera_framing_label">Ukuhlela ifremu yekhamera</string>
-    <string name="qs_desktop_effects_dialog_done_button">Kwenziwe</string>
-    <string name="qs_desktop_effects_dialog_title">Imiphumela yengxoxo yevidiyo</string>
-    <string name="qs_desktop_effects_face_retouch_label">Ukulungiswa kwesithombe</string>
-    <string name="qs_desktop_effects_label">Ingxoxo yevidiyo</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Khanyisa kangcono</string>
-    <string name="qs_desktop_effects_studio_mic_label">Imakrofoni yesitayela seStudio</string>
+    <string name="qs_battery_charging_tile_label">Ukushaja Okuphuthumayo</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Ayitholakali</string>
     <string name="reverse_charging_device_name_text">Enye i-Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">I-%1$s ihlinzeka ngokushaja (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Ukwabelana ngebhethri kuvuliwe</string>
@@ -114,6 +115,9 @@ Ifoni yakho ingafudumala kakhulu uma:
     <string name="screen_protector_v2_absent_title">Uvala ukuzwela kakhulu?</string>
     <string name="screen_protector_v2_present_message">Yenza ukuzwela lapho uthinta isikrini kusebenze kangcono ngokuzenzekelayo lapho usebenzisa isivikeli sesikrini ukuze ukujabulele okwenzayo</string>
     <string name="screen_protector_v2_present_title">Vula ukuthinta okuvumelana nesimo</string>
+    <string name="screenshot_remember_description">Khumbula lokhu</string>
+    <string name="screenshot_remember_failed">Iphutha ekuqaliseni iGemini</string>
+    <string name="screenshot_remember_label">Khumbula</string>
     <string name="screenshot_view_description">Buka isithombe-skrini</string>
     <string name="severe_battery_notification_switch_text">Shintshela Kusilondolozi Sebhethri Esidlulele? \n\nLokhu kuzomisa onke ama-app abalulekile kanye nezaziso zawo</string>
     <string name="severe_battery_notification_text">Vula Ukonga Ibhethri Okuthuthukisiwe. Lokhu kuzomisa okwesikhashana onke ama-app angabalulekile</string>
@@ -126,7 +130,6 @@ Ifoni yakho ingafudumala kakhulu uma:
     <string name="shutdown_mode_screen_description">Ifoni yakho ikumodi yamandla aphansi okwesikhashana ukuze iphole. Izokulungela ukuphinde isetshenziswe lapho isipholile.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Amandla avaliwe</string>
     <string name="shutdown_mode_screen_title">Ifoni yakho ifudumele kakhulu</string>
-    <string name="squeeze_invocation_prompt">Shutheka ukuze ukhulume</string>
     <string name="stylus_charging_text_percentage">Ibhethri le-stylus %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Ukuze usisebenzise ngokugcwele i-stylus yakho, vula i-bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Xhuma i-stylus sakho</string>

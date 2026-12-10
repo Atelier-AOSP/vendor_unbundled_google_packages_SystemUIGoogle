@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:drawable="@drawable/ai_summary_spark_start">
+    <target android:name="spark_group">
+        <aapt:attr name="android:animation">
+            <set android:ordering="together">
+                <objectAnimator
+                    android:interpolator="@anim/ai_summary_emphasized"
+                    android:duration="1000"
+                    android:startOffset="1400"
+                    android:valueFrom="1"
+                    android:valueTo="0.5"
+                    android:propertyName="scaleX"/>
+                <objectAnimator
+                    android:interpolator="@anim/ai_summary_emphasized"
+                    android:duration="1000"
+                    android:startOffset="1400"
+                    android:valueFrom="1"
+                    android:valueTo="0.5"
+                    android:propertyName="scaleY"/>
+                <objectAnimator
+                    android:interpolator="@anim/ai_summary_emphasized"
+                    android:duration="1000"
+                    android:startOffset="1400"
+                    android:valueFrom="12"
+                    android:valueTo="18"
+                    android:propertyName="translateX"/>
+                <objectAnimator
+                    android:interpolator="@anim/ai_summary_emphasized"
+                    android:duration="1000"
+                    android:startOffset="1400"
+                    android:valueFrom="12"
+                    android:valueTo="9"
+                    android:propertyName="translateY"/>
+            </set>
+        </aapt:attr>
+    </target>
+</animated-vector>

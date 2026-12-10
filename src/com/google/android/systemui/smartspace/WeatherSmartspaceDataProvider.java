@@ -8,7 +8,6 @@ import android.app.smartspace.SmartspaceTarget;
 import android.content.Context;
 import android.util.Log;
 import android.view.LayoutInflater;
-import android.view.View;
 import android.view.ViewGroup;
 
 import com.android.systemui.plugins.BcSmartspaceDataPlugin;
@@ -33,11 +32,9 @@ public final class WeatherSmartspaceDataProvider implements BcSmartspaceDataPlug
 
     @Override
     public final BcSmartspaceDataPlugin.SmartspaceView getLargeClockView(Context context) {
-        View view =
+        return (BcSmartspaceDataPlugin.SmartspaceView)
                 LayoutInflater.from(context)
                         .inflate(R.layout.weather_large, (ViewGroup) null, false);
-        view.setId(R.id.weather_smartspace_view_large);
-        return (BcSmartspaceDataPlugin.SmartspaceView) view;
     }
 
     @Override

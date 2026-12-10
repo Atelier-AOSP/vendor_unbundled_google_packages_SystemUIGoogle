@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Desativar uma vez</string>
     <string name="adaptive_charging_time_estimate">%1$s • Carregamento adaptável • Completo até à(s) %2$s</string>
     <string name="assistant_scrim_label">A ouvir… Toque para cancelar.</string>
+    <string name="battery_charging_intro_dialog_cancel">Não</string>
+    <string name="battery_charging_intro_dialog_confirm">Ativar</string>
+    <string name="battery_charging_intro_dialog_description">Para alcançar os melhores resultados, use um transformador de 30 W ou superior. O telemóvel gere automaticamente quaisquer alterações de temperatura e mantém a bateria dentro do intervalo normal.</string>
+    <string name="battery_charging_intro_dialog_header">O modo de Carregamento extremo pausa temporariamente a atividade em segundo plano, como as atualizações de apps, para um carregamento mais rápido. Continua a receber chamadas, mensagens de texto e notificações.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Saiba mais sobre o modo de Carregamento extremo</string>
+    <string name="battery_charging_intro_dialog_title">"Carregue mais rapidamente
+quando tiver pouco tempo"</string>
+    <string name="battery_charging_label">Usar Carregamento extremo</string>
     <string name="battery_health_notify_learn_more">Saber mais</string>
     <string name="battery_management_action">Veja o número de ciclos</string>
     <string name="battery_replacement_early_notify_des">A sua bateria tem 375 ciclos de carregamento. Devido a um potencial problema de sobreaquecimento da bateria, quando a bateria atingir 400 ciclos de carregamento, a capacidade da bateria e o desempenho de carregamento vão ser reduzidos e é recomendada a substituição da bateria. Existem opções de apoio técnico disponíveis. Visite &lt;u>g.co/pixel/6abattery&lt;/u> para mais informações.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Saber mais</string>
     <string name="incompatible_charging_notify_title">Verifique o acessório de carregamento</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Carregamento extremo • Carga completa até à(s) %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Carregamento concluído até à(s) %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Carregamento concluído em %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Completamente carregado até à(s) %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Completamente carregado até à(s) %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Completamente carregado até à(s) %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Completamente carregado até à(s) %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Carregamento extremo</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Carregamento rápido</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • A carregar</string>
     <string name="keyguard_plugged_in_dock_v2">%s • A carregar</string>
@@ -82,17 +92,8 @@ O telemóvel pode aquecer demasiado quando:
     <string name="pulsar_enabled_notification_title">A assistência do estado da bateria está ativada</string>
     <string name="pulsar_reminder_notification_text">Ative a assistência do estado da bateria para ajudar a gerir o estado e o desempenho da bateria a longo prazo</string>
     <string name="pulsar_reminder_notification_title">A assistência do estado da bateria está desativada</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Efeito totalmente esbatido</string>
-    <string name="qs_desktop_effects_background_label">Fundo</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Efeito esbatido ligeiro</string>
-    <string name="qs_desktop_effects_background_off_option">Desativado</string>
-    <string name="qs_desktop_effects_camera_framing_label">Enquadramento da câmara</string>
-    <string name="qs_desktop_effects_dialog_done_button">Concluir</string>
-    <string name="qs_desktop_effects_dialog_title">Efeitos do chat de vídeo</string>
-    <string name="qs_desktop_effects_face_retouch_label">Retoque do retrato</string>
-    <string name="qs_desktop_effects_label">Chat de vídeo</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Melhorar a iluminação</string>
-    <string name="qs_desktop_effects_studio_mic_label">Microfone de estúdio</string>
+    <string name="qs_battery_charging_tile_label">Carregamento extremo</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Indisponível</string>
     <string name="reverse_charging_device_name_text">Outro Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s a fornecer carga (%2$s)</string>
     <string name="reverse_charging_on_notification_title">A Partilha de bateria está ativada</string>
@@ -114,6 +115,9 @@ O telemóvel pode aquecer demasiado quando:
     <string name="screen_protector_v2_absent_title">Desativar a sensibilidade aumentada?</string>
     <string name="screen_protector_v2_present_message">Para garantir uma melhor experiência, otimize automaticamente a sensibilidade ao toque quando usar um protetor de ecrã</string>
     <string name="screen_protector_v2_present_title">Ativar o toque adaptável?</string>
+    <string name="screenshot_remember_description">Memorizar</string>
+    <string name="screenshot_remember_failed">Erro ao iniciar o Gemini</string>
+    <string name="screenshot_remember_label">Memorizar</string>
     <string name="screenshot_view_description">Ver captura de ecrã</string>
     <string name="severe_battery_notification_switch_text">Mudar para a Poupança de bateria extrema? \n\nIsto vai pausar todas as aps não essenciais e as respetivas notificações</string>
     <string name="severe_battery_notification_text">Ative a Poupança de bateria extrema. Isto vai pausar todas as apps não essenciais</string>
@@ -126,7 +130,6 @@ O telemóvel pode aquecer demasiado quando:
     <string name="shutdown_mode_screen_description">O telemóvel está temporariamente no modo de baixo consumo para arrefecer. Vai estar pronto a usar novamente quando estiver mais frio.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Desligar</string>
     <string name="shutdown_mode_screen_title">O telemóvel está demasiado quente</string>
-    <string name="squeeze_invocation_prompt">Aperte para falar.</string>
     <string name="stylus_charging_text_percentage">Bateria da caneta stylus a %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Para tirar o máximo partido da sua caneta stylus, ative o Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Ligue a caneta stylus</string>

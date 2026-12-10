@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">ಒಮ್ಮೆ ಆಫ್ ಮಾಡಿ</string>
     <string name="adaptive_charging_time_estimate">%1$s • ಅಡಾಪ್ಟಿವ್ ಚಾರ್ಜಿಂಗ್ • %2$s ಸಮಯದಲ್ಲಿ ಪೂರ್ಣಗೊಳ್ಳುತ್ತದೆ</string>
     <string name="assistant_scrim_label">ಆಲಿಸಲಾಗುತ್ತಿದೆ, ರದ್ದುಮಾಡಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="battery_charging_intro_dialog_cancel">ಬೇಡ</string>
+    <string name="battery_charging_intro_dialog_confirm">ಆನ್‌ ಮಾಡಿ</string>
+    <string name="battery_charging_intro_dialog_description">ಉತ್ತಮ ಫಲಿತಾಂಶಗಳಿಗಾಗಿ, 30W+ ಅಡಾಪ್ಟರ್‌ ಅನ್ನು ಬಳಸಿ. ನಿಮ್ಮ ಫೋನ್‌ ಯಾವುದೇ ತಾಪಮಾನ ಬದಲಾವಣೆಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನಿರ್ವಹಿಸುತ್ತದೆ ಮತ್ತು ನಿಮ್ಮ ಬ್ಯಾಟರಿಯನ್ನು ಸಾಮಾನ್ಯ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಇರಿಸುತ್ತದೆ.</string>
+    <string name="battery_charging_intro_dialog_header">ತೀವ್ರ ಚಾರ್ಜಿಂಗ್ ಮೋಡ್ ಫಾಸ್ಟ್ ಚಾರ್ಜ್ ಮಾಡುವುದಕ್ಕಾಗಿ ಆ್ಯಪ್ ಅಪ್‌ಡೇಟ್‌ಗಳಂತಹ ಹಿನ್ನೆಲೆ ಚಟುವಟಿಕೆಯನ್ನು ತಾತ್ಕಾಲಿಕವಾಗಿ ವಿರಾಮಗೊಳಿಸುತ್ತದೆ. ನೀವು ಈಗಲೂ ಕರೆಗಳು, ಪಠ್ಯ ಸಂದೇಶಗಳು ಮತ್ತು ನೋಟಿಫಿಕೇಶನ್‌ಗಳನ್ನು ಸ್ವೀಕರಿಸುತ್ತೀರಿ.</string>
+    <string name="battery_charging_intro_dialog_learn_more">ತೀವ್ರ ಚಾರ್ಜಿಂಗ್ ಮೋಡ್ ಕುರಿತು ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ</string>
+    <string name="battery_charging_intro_dialog_title">"ನಿಮ್ಮ ಬಳಿ ಸಮಯ ಕಡಿಮೆ ಇದ್ದಾಗ
+ವೇಗವಾಗಿ ಚಾರ್ಜ್‌ ಮಾಡಿ"</string>
+    <string name="battery_charging_label">ತೀವ್ರ ಚಾರ್ಜಿಂಗ್ ಅನ್ನು ಬಳಸಿ</string>
     <string name="battery_health_notify_learn_more">ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ</string>
     <string name="battery_management_action">ಸೈಕಲ್ ಎಣಿಕೆಯನ್ನು ನೋಡಿ</string>
     <string name="battery_replacement_early_notify_des">ನಿಮ್ಮ ಬ್ಯಾಟರಿಯು 375 ಚಾರ್ಜ್ ಸೈಕಲ್‌ಗಳಲ್ಲಿದೆ. ಸಂಭಾವ್ಯ ಬ್ಯಾಟರಿ ಓವರ್‌ಹೀಟಿಂಗ್ ಸಮಸ್ಯೆಯಿಂದಾಗಿ, ನಿಮ್ಮ ಬ್ಯಾಟರಿ 400 ಚಾರ್ಜ್ ಸೈಕಲ್‌ಗಳನ್ನು ತಲುಪಿದಾಗ ಬ್ಯಾಟರಿ ಸಾಮರ್ಥ್ಯ ಮತ್ತು ಚಾರ್ಜಿಂಗ್ ಪರ್ಫಾರ್ಮೆನ್ಸ್ ಕಡಿಮೆಯಾಗುತ್ತದೆ ಹಾಗೂ ಬ್ಯಾಟರಿಯನ್ನು ಬದಲಾಯಿಸಲು ಶಿಫಾರಸು ಮಾಡಲಾಗುತ್ತದೆ. ಬೆಂಬಲ ಆಯ್ಕೆಗಳು ಲಭ್ಯವಿವೆ, ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗಾಗಿ &lt;u>g.co/pixel/6abattery&lt;/u> ಗೆ ಭೇಟಿ ನೀಡಿ.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ</string>
     <string name="incompatible_charging_notify_title">ಚಾರ್ಜಿಂಗ್ ಪರಿಕರವನ್ನು ಪರಿಶೀಲಿಸಿ</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • ತೀವ್ರ ಚಾರ್ಜಿಂಗ್ • %1$s ವೇಳೆಗೆ ಪೂರ್ಣಗೊಳ್ಳುತ್ತದೆ</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • %1$s ವೇಳೆಗೆ ಸಂಪೂರ್ಣವಾಗಿ ಚಾರ್ಜ್ ಆಗುತ್ತದೆ</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • %1$s ಸಮಯದಲ್ಲಿ ಚಾರ್ಜಿಂಗ್ ಪೂರ್ಣಗೊಳ್ಳುತ್ತದೆ</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • %1$s ವೇಳೆಗೆ ಸಂಪೂರ್ಣವಾಗಿ ಚಾರ್ಜ್ ಆಗುತ್ತದೆ</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • %1$s ವೇಳೆಗೆ ಸಂಪೂರ್ಣವಾಗಿ ಚಾರ್ಜ್ ಆಗುತ್ತದೆ</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • %1$s ವೇಳೆಗೆ ಸಂಪೂರ್ಣವಾಗಿ ಚಾರ್ಜ್ ಆಗುತ್ತದೆ</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • %1$s ವೇಳೆಗೆ ಸಂಪೂರ್ಣವಾಗಿ ಚಾರ್ಜ್ ಆಗುತ್ತದೆ</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • ತೀವ್ರ ಚಾರ್ಜಿಂಗ್</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • ತ್ವರಿತವಾಗಿ ಚಾರ್ಜ್ ಆಗುತ್ತಿದೆ</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • ಚಾರ್ಜ್ ಆಗುತ್ತಿದೆ</string>
     <string name="keyguard_plugged_in_dock_v2">%s • ಚಾರ್ಜ್ ಆಗುತ್ತಿದೆ</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">ಬ್ಯಾಟರಿ ಹೆಲ್ತ್ ಅಸಿಸ್ಟೆನ್ಸ್ ಆನ್ ಆಗಿದೆ</string>
     <string name="pulsar_reminder_notification_text">ನಿಮ್ಮ ಬ್ಯಾಟರಿಯ ದೀರ್ಘಕಾಲೀನ ಹೆಲ್ತ್ ಮತ್ತು ಪರ್ಫಾರ್ಮೆನ್ಸ್ ಅನ್ನು ನಿರ್ವಹಿಸುವುದಕ್ಕೆ ಸಹಾಯ ಮಾಡಲು ಬ್ಯಾಟರಿ ಹೆಲ್ತ್ ಅಸಿಸ್ಟೆನ್ಸ್ ಅನ್ನು ಆನ್ ಮಾಡಿ</string>
     <string name="pulsar_reminder_notification_title">ಬ್ಯಾಟರಿ ಹೆಲ್ತ್ ಅಸಿಸ್ಟೆನ್ಸ್ ಆಫ್ ಆಗಿದೆ</string>
-    <string name="qs_desktop_effects_background_full_blur_option">ಫುಲ್ ಬ್ಲರ್</string>
-    <string name="qs_desktop_effects_background_label">ಹಿನ್ನೆಲೆ</string>
-    <string name="qs_desktop_effects_background_light_blur_option">ಲೈಟ್ ಬ್ಲರ್</string>
-    <string name="qs_desktop_effects_background_off_option">ಆಫ್ ಆಗಿದೆ</string>
-    <string name="qs_desktop_effects_camera_framing_label">ಕ್ಯಾಮರಾ ಫ್ರೇಮಿಂಗ್</string>
-    <string name="qs_desktop_effects_dialog_done_button">ಮುಗಿದಿದೆ</string>
-    <string name="qs_desktop_effects_dialog_title">ವೀಡಿಯೊ ಚಾಟ್ ಎಫೆಕ್ಟ್‌ಗಳು</string>
-    <string name="qs_desktop_effects_face_retouch_label">ಪೋರ್ಟ್ರೇಟ್ ಟಚ್‌-ಅಪ್</string>
-    <string name="qs_desktop_effects_label">ವೀಡಿಯೊ ಚಾಟ್</string>
-    <string name="qs_desktop_effects_portrait_relight_label">ಸುಧಾರಿತ ಲೈಟಿಂಗ್</string>
-    <string name="qs_desktop_effects_studio_mic_label">ಸ್ಟುಡಿಯೋ-ಸ್ಟೈಲ್ ಮೈಕ್</string>
+    <string name="qs_battery_charging_tile_label">ತೀವ್ರ ಚಾರ್ಜಿಂಗ್</string>
+    <string name="qs_battery_charging_tile_state_unavailable">ಲಭ್ಯವಿಲ್ಲ</string>
     <string name="reverse_charging_device_name_text">ಇತರ Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s ಚಾರ್ಜ್‌ ಒದಗಿಸುತ್ತಿದೆ (%2$s)</string>
     <string name="reverse_charging_on_notification_title">ಬ್ಯಾಟರಿ ಹಂಚಿಕೆ ಆನ್ ಆಗಿದೆ</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">ಹೆಚ್ಚಿದ ಸೂಕ್ಷ್ಮತೆಯನ್ನು ಆಫ್ ಮಾಡಬೇಕೆ?</string>
     <string name="screen_protector_v2_present_message">ಉತ್ತಮ ಅನುಭವಕ್ಕಾಗಿ ಸ್ಕ್ರೀನ್ ಪ್ರೊಟೆಕ್ಟರ್ ಬಳಸುವಾಗ ಟಚ್ ಸೆನ್ಸಿಟಿವಿಟಿಯನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಆಪ್ಟಿಮೈಸ್ ಮಾಡಿ</string>
     <string name="screen_protector_v2_present_title">ಅಡಾಪ್ಟಿವ್ ಟಚ್ ಅನ್ನು ಆನ್ ಮಾಡಬೇಕೆ?</string>
+    <string name="screenshot_remember_description">ಇದನ್ನು ನೆನಪಿಡಿ</string>
+    <string name="screenshot_remember_failed">Gemini ಪ್ರಾರಂಭಿಸುವಾಗ ದೋಷ ಎದುರಾಗಿದೆ</string>
+    <string name="screenshot_remember_label">ನೆನಪಿಡಿ</string>
     <string name="screenshot_view_description">ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ವೀಕ್ಷಿಸಿ</string>
     <string name="severe_battery_notification_switch_text">ಎಕ್ಸ್‌ಟ್ರೀಮ್ ಬ್ಯಾಟರಿ ಸೇವರ್‌ಗೆ ಬದಲಾಯಿಸಬೇಕೆ? \n\nಇದು ಎಲ್ಲಾ ಅಗತ್ಯವಲ್ಲದ ಆ್ಯಪ್‌ಗಳು ಮತ್ತು ಅವುಗಳ ನೋಟಿಫಿಕೇಶನ್‌ಗಳನ್ನು ವಿರಾಮಗೊಳಿಸುತ್ತದೆ</string>
     <string name="severe_battery_notification_text">ಎಕ್ಸ್‌ಟ್ರೀಮ್ ಬ್ಯಾಟರಿ ಸೇವರ್ ಅನ್ನು ಆನ್ ಮಾಡಿ ಇದು ಎಲ್ಲಾ ಅಗತ್ಯವಲ್ಲದ ಆ್ಯಪ್‌ಗಳನ್ನು ವಿರಾಮಗೊಳಿಸುತ್ತದೆ</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">ತಣ್ಣಗಾಗಲು ನಿಮ್ಮ ಫೋನ್ ತಾತ್ಕಾಲಿಕವಾಗಿ ಕಡಿಮೆ ಪವರ್ ಮೋಡ್‌ನಲ್ಲಿದೆ. ಅದು ತಣ್ಣಗಾದ ನಂತರ ಮತ್ತೆ ಬಳಸಲು ಸಿದ್ಧವಾಗುತ್ತದೆ.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">ಪವರ್ ಆಫ್ ಮಾಡಿ</string>
     <string name="shutdown_mode_screen_title">ನಿಮ್ಮ ಫೋನ್ ತುಂಬಾ ಬಿಸಿಯಾಗಿದೆ</string>
-    <string name="squeeze_invocation_prompt">ಮಾತನಾಡಲು ಸ್ಕ್ವೀಜ್‌‌ ಮಾಡಿ</string>
     <string name="stylus_charging_text_percentage">ಸ್ಟೈಲಸ್ ಬ್ಯಾಟರಿ %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">ನಿಮ್ಮ ಸ್ಟೈಲಸ್‌ನಿಂದ ಅತ್ಯಧಿಕ ಪ್ರಯೋಜನ ಪಡೆಯಲು, ಬ್ಲೂಟೂತ್ ಆನ್ ಮಾಡಿ</string>
     <string name="stylus_turn_on_bluetooth_notification_title">ನಿಮ್ಮ ಸ್ಟೈಲಸ್ ಅನ್ನು ಕನೆಕ್ಟ್ ಮಾಡಿ</string>

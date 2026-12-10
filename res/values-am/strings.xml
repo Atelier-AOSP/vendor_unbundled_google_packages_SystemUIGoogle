@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">አንዴ አጥፋ</string>
     <string name="adaptive_charging_time_estimate">%1$s • ተስማሚ የኃይል መሙላት • እስከ %2$s ድረስ ይሞላል</string>
     <string name="assistant_scrim_label">በማዳመጥ ላይ፣ ለመሰረዝ መታ ያድርጉ</string>
+    <string name="battery_charging_intro_dialog_cancel">አይ፣ አመሰግናለሁ</string>
+    <string name="battery_charging_intro_dialog_confirm">አብራ</string>
+    <string name="battery_charging_intro_dialog_description">ለምርጥ ውጤቶች፣ 30W+ አስማሚ ይጠቀሙ። ስልክዎ ማናቸውንም የሙቀት መጠን ለውጦች በራስ-ሰር ያስተዳድራል እና ባትሪዎን በመደበኛ ክልል ውስጥ ያቆያል።</string>
+    <string name="battery_charging_intro_dialog_header">ከፍተኛ ኃይል መሙላት ሁነታ እንደ የመተግበሪያ ዝማኔዎች ያሉ የዳራ እንቅስቃሴን ለፈጣን ኃይል መሙላት ለተወሰነ ጊዜ ባለበት ያቆማል። አሁንም ጥሪዎች፣ ጽሑፎች እና ማሳወቂያዎች ይደርሱዎታል።</string>
+    <string name="battery_charging_intro_dialog_learn_more">ስለ ከፍተኛ ኃይል መሙላት ሁነታ የበለጠ ይወቁ</string>
+    <string name="battery_charging_intro_dialog_title">"ጊዜ ሲያጥርዎት
+ፈጣን ኃይል መሙላት ያግኙ"</string>
+    <string name="battery_charging_label">ከፍተኛ ኃይል መሙላትን ተጠቀም</string>
     <string name="battery_health_notify_learn_more">የበለጠ መረዳት</string>
     <string name="battery_management_action">የዑደት ቁጥርን ይመልከቱ</string>
     <string name="battery_replacement_early_notify_des">ባትሪዎ 375 የኃይል መሙያ ዑደቶች ላይ ነው። የባትሪ ግለት ችግር ሊሆን በሚችል ምክንያት ባትሪዎ 400 የኃይል መሙያ ዑደቶች ላይ ሲደርስ የባትሪ አቅም እና የኃይል መሙላት አፈጻጸም ይቀንሳል እና የባትሪ መተካት ይመከራል። የድጋፍ አማራጮች ይገኛሉ፣ ተጨማሪ መረጃ ለማግኘት &lt;u>g.co/pixel/6abattery&lt;/u> ይጎብኙ።</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">የበለጠ ለመረዳት</string>
     <string name="incompatible_charging_notify_title">የኃይል መሙላት መለዋወጫን ይፈትሹ</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • ከፍተኛ ኃይል መሙላት • እስከ %1$s ድረስ ይሞላል</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • %1$s ላይ ኃይል መሙላት ተጠናቅቋል</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • %1$s ውስጥ ኃይል መሙላት ተጠናቅቋል</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • እስከ %1$s ድረስ ሙሉ ለሙሉ ይሞላል</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • እስከ %1$s ድረስ ሙሉ ለሙሉ ይሞላል</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • እስከ %1$s ድረስ ሙሉ ለሙሉ ይሞላል</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • እስከ %1$s ድረስ ሙሉ ለሙሉ ይሞላል</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • ከፍተኛ ኃይል መሙላት</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • ፈጣን መሙያ</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • ኃይል በመሙላት ላይ</string>
     <string name="keyguard_plugged_in_dock_v2">%s • ኃይል በመሙላት ላይ</string>
@@ -82,17 +92,8 @@
     <string name="pulsar_enabled_notification_title">የባትሪ ጤና ረዳት በርቷል</string>
     <string name="pulsar_reminder_notification_text">የባትሪዎን የረዥም ጊዜ ጤና እና አፈጻጸም ለማስተዳደር የባትሪ ጤና ረዳትን ያብሩ</string>
     <string name="pulsar_reminder_notification_title">የባትሪ ጤና ረዳት ጠፍቷል</string>
-    <string name="qs_desktop_effects_background_full_blur_option">ሙሉ ብዥታ</string>
-    <string name="qs_desktop_effects_background_label">ዳራ</string>
-    <string name="qs_desktop_effects_background_light_blur_option">ፈዘዝ ያለ ብዥታ</string>
-    <string name="qs_desktop_effects_background_off_option">ጠፍቷል</string>
-    <string name="qs_desktop_effects_camera_framing_label">የካሜራ በክፈፍ ውስጥ መክተት</string>
-    <string name="qs_desktop_effects_dialog_done_button">ተከናውኗል</string>
-    <string name="qs_desktop_effects_dialog_title">የቪድዮ ውይይት ተጽዕኖዎች</string>
-    <string name="qs_desktop_effects_face_retouch_label">የቁም ፎቶ ማሳመሪያ</string>
-    <string name="qs_desktop_effects_label">የቪድዮ ውይይት</string>
-    <string name="qs_desktop_effects_portrait_relight_label">ብርሃን አሻሽል</string>
-    <string name="qs_desktop_effects_studio_mic_label">የስቱዲዮ-ቅጥ ማይክሮፎን</string>
+    <string name="qs_battery_charging_tile_label">ከፍተኛ ኃይል መሙላት</string>
+    <string name="qs_battery_charging_tile_state_unavailable">አይገኝም</string>
     <string name="reverse_charging_device_name_text">ሌላ Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s ኃይልን በማቅረብ ላይ ነው (%2$s)</string>
     <string name="reverse_charging_on_notification_title">ባትሪን ማጋራት በርቷል</string>
@@ -114,6 +115,9 @@
     <string name="screen_protector_v2_absent_title">ከፍ ያለ ስሜታዊነት ይጥፋ?</string>
     <string name="screen_protector_v2_present_message">ለተሻለ ተሞክሮ የማያ ገፅ መከላከያ ሲጠቀሙ የመነካካት ስሜትን በራስ-ሰር ያትቡ</string>
     <string name="screen_protector_v2_present_title">የሚለምደዉ ንክኪ ይብራ?</string>
+    <string name="screenshot_remember_description">ይህን ያስታውሱ</string>
+    <string name="screenshot_remember_failed">Geminiን በመጀመር ላይ ስህተት</string>
+    <string name="screenshot_remember_label">አስታውስ</string>
     <string name="screenshot_view_description">ቅጽበታዊ ገፅ እይታን አሳይ</string>
     <string name="severe_battery_notification_switch_text">ወደ ከፍተኛ ባትሪ ቆጣቢ ይቀየር? \n\nይህ ሁሉንም መሠረታዊ ያልሆኑ መተግበሪያዎችን እና ማሳወቂያዎቻቸውን ባሉበት ያቆማል</string>
     <string name="severe_battery_notification_text">ከፍተኛ ባትሪ ቆጣቢን ያቡሩ። ይህ ሁሉንም መሠረታዊ ያልሆኑ መተግበሪያዎችን ባሉበት ያቆማል</string>
@@ -126,7 +130,6 @@
     <string name="shutdown_mode_screen_description">ስልክዎ ለመቀዝቀዝ በጊዜያዊነት በዝቅተኛ ኃይል ሁነታ ውስጥ ነው። አንዴ ከቀዘቀዘ በኋላ እንደገና ለመጠቀም ዝግጁ ይሆናል።</string>
     <string name="shutdown_mode_screen_shutdown_button_text">ኃይል አጥፋ</string>
     <string name="shutdown_mode_screen_title">ስልክዎ በጣም ሞቋል።</string>
-    <string name="squeeze_invocation_prompt">ለመናገር ጨመቅ ያድርጉ</string>
     <string name="stylus_charging_text_percentage">የብሮስፌ ባትሪ %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">ከእርስዎ ብሮስፌ ምርጡን ለማግኘት ብሉቱዝ ያብሩ</string>
     <string name="stylus_turn_on_bluetooth_notification_title">ብሮስፌዎን ያገናኙ</string>

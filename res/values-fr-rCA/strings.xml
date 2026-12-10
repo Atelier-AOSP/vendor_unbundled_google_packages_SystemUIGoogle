@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Désactiver une fois</string>
     <string name="adaptive_charging_time_estimate">%1$s • Recharge adaptative • Pile chargée d\'ici %2$s</string>
     <string name="assistant_scrim_label">"Écoute en cours, touchez l'écran pour annuler"</string>
+    <string name="battery_charging_intro_dialog_cancel">Non merci</string>
+    <string name="battery_charging_intro_dialog_confirm">Activer</string>
+    <string name="battery_charging_intro_dialog_description">Pour obtenir de meilleurs résultats, utilisez un adaptateur de 30 W ou plus. Votre téléphone gérera automatiquement tout changement de température et maintiendra votre pile dans une plage normale.</string>
+    <string name="battery_charging_intro_dialog_header">"Le mode Recharge ultra-rapide met temporairement en pause l'activité en arrière-plan, comme les mises à jour des applis, pour une recharge plus rapide. Vous continuerez à recevoir des appels, des messages texte et des notifications."</string>
+    <string name="battery_charging_intro_dialog_learn_more">En savoir plus sur le mode Recharge ultra-rapide</string>
+    <string name="battery_charging_intro_dialog_title">"Obtenez une recharge plus rapide
+lorsque vous manquez de temps"</string>
+    <string name="battery_charging_label">Utiliser la fonctionnalité Recharge ultra-rapide</string>
     <string name="battery_health_notify_learn_more">En savoir plus</string>
     <string name="battery_management_action">Voir le nombre de cycles</string>
     <string name="battery_replacement_early_notify_des">"Votre pile a effectué 375 cycles de charge. Si la pile dépasse 400 cycles de charge, elle pourrait surchauffer, ce qui entraînerait une baisse de sa capacité et de ses performances de recharge. Il est recommandé de la remplacer à ce stade. Des options d'assistance sont offertes, visitez &lt;u>g.co/pixel/6abattery&lt;/u> pour en savoir plus."</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">En savoir plus</string>
     <string name="incompatible_charging_notify_title">"Vérifier l'accessoire de recharge"</string>
+    <string name="keyguard_indication_charging_time_battery_charging">"%2$s • Recharge ultrarapide • Recharge complète d'ici %1$s"</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Fin de la recharge à %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Chargement terminé dans %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Recharge complète à %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Recharge complète à %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Recharge complète à %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Recharge complète à %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Recharge ultra-rapide</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Recharge rapide</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Recharge en cours…</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Recharge en cours…</string>
@@ -82,17 +92,8 @@ Votre téléphone peut surchauffer lorsque :
     <string name="pulsar_enabled_notification_title">L\'assistance à l\'état de santé de la pile est activée</string>
     <string name="pulsar_reminder_notification_text">Activez l\'assistance à l\'état de santé de la pile pour vous aider à gérer la santé et les performances à long terme de votre pile</string>
     <string name="pulsar_reminder_notification_title">L\'assistance à l\'état de santé de la pile est désactivée</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Flou intégral</string>
-    <string name="qs_desktop_effects_background_label">Arrière-plan</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Flou léger</string>
-    <string name="qs_desktop_effects_background_off_option">Désactivé</string>
-    <string name="qs_desktop_effects_camera_framing_label">"Cadrage de l'appareil photo"</string>
-    <string name="qs_desktop_effects_dialog_done_button">Terminé</string>
-    <string name="qs_desktop_effects_dialog_title">Effets du clavardage vidéo</string>
-    <string name="qs_desktop_effects_face_retouch_label">Retouche de portrait</string>
-    <string name="qs_desktop_effects_label">Clavardage vidéo</string>
-    <string name="qs_desktop_effects_portrait_relight_label">"Améliorer l'éclairage"</string>
-    <string name="qs_desktop_effects_studio_mic_label">Micro de type studio</string>
+    <string name="qs_battery_charging_tile_label">Recharge ultra-rapide</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Non disponible</string>
     <string name="reverse_charging_device_name_text">Autre Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">Appareil fournissant la recharge : %1$s (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Le partage de la pile est activé</string>
@@ -114,6 +115,9 @@ Votre téléphone peut surchauffer lorsque :
     <string name="screen_protector_v2_absent_title">Désactiver la sensibilité accrue?</string>
     <string name="screen_protector_v2_present_message">Optimisez automatiquement la sensibilité tactile en utilisant un protecteur d\'écran pour une meilleure expérience</string>
     <string name="screen_protector_v2_present_title">Activer le Toucher adaptatif?</string>
+    <string name="screenshot_remember_description">Se souvenir de cela</string>
+    <string name="screenshot_remember_failed">Erreur lors du démarrage de Gemini</string>
+    <string name="screenshot_remember_label">Mémoriser</string>
     <string name="screenshot_view_description">"Afficher la capture d'écran"</string>
     <string name="severe_battery_notification_switch_text">Activer l\'Économiseur de pile extrême? \n\nCette opération mettra en pause toutes les applis non essentielles et leurs notifications</string>
     <string name="severe_battery_notification_text">Activez l\'Économiseur de pile extrême. Cette opération mettra en pause toutes les applis non essentielles</string>
@@ -126,7 +130,6 @@ Votre téléphone peut surchauffer lorsque :
     <string name="shutdown_mode_screen_description">"Votre téléphone est temporairement en mode Économie d'énergie pour refroidir. Il sera de nouveau prêt à être utilisé une fois refroidi."</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Éteindre</string>
     <string name="shutdown_mode_screen_title">Votre téléphone est trop chaud</string>
-    <string name="squeeze_invocation_prompt">Serrer pour parler</string>
     <string name="stylus_charging_text_percentage">Pile du stylet : %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Pour tirer le meilleur parti de votre stylet, activez le Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Connecter votre stylet</string>

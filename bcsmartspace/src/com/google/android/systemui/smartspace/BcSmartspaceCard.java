@@ -217,10 +217,9 @@ public class BcSmartspaceCard extends ConstraintLayout implements SmartspaceCard
     }
 
     @Override
-    public final AccessibilityNodeInfo createAccessibilityNodeInfo() {
-        AccessibilityNodeInfo info = super.createAccessibilityNodeInfo();
-        AccessibilityNodeInfoCompat.wrap(info).setRoleDescription(" ");
-        return info;
+    public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo info) {
+        super.onInitializeAccessibilityNodeInfo(info);
+        AccessibilityNodeInfoCompat.wrap(info).setRoleDescription("\u200b");
     }
 
     @Override
@@ -458,7 +457,6 @@ public class BcSmartspaceCard extends ConstraintLayout implements SmartspaceCard
         context.getTheme().applyStyle(R.style.Smartspace, false);
         mIconDrawable = new DoubleShadowIconDrawable(context);
         mBaseActionIconDrawable = new DoubleShadowIconDrawable(context);
-        setDefaultFocusHighlightEnabled(false);
     }
 
     @Override

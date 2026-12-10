@@ -17,17 +17,19 @@ class ColumbusServiceProxy : Service() {
         object : IColumbusService.Stub() {
             override fun registerGestureListener(token: IBinder?, listener: IBinder?) {
                 enforceConfigurePermission()
-                for (i in columbusServiceListeners.indices.reversed()) {
-                    val serviceListener = columbusServiceListeners[i].listener
-                    if (serviceListener == null) {
-                        columbusServiceListeners.removeAt(i)
-                        continue
-                    }
-                    try {
-                        serviceListener.setListener(token, listener)
-                    } catch (e: RemoteException) {
-                        Log.e(TAG, "Cannot set listener", e)
-                        columbusServiceListeners.removeAt(i)
+                synchronized(columbusServiceListeners) {
+                    for (i in columbusServiceListeners.indices.reversed()) {
+                        val serviceListener = columbusServiceListeners[i].listener
+                        if (serviceListener == null) {
+                            columbusServiceListeners.removeAt(i)
+                            continue
+                        }
+                        try {
+                            serviceListener.setListener(token, listener)
+                        } catch (e: RemoteException) {
+                            Log.e(TAG, "Cannot set listener", e)
+                            columbusServiceListeners.removeAt(i)
+                        }
                     }
                 }
             }
@@ -38,28 +40,30 @@ class ColumbusServiceProxy : Service() {
                     Log.e(TAG, "Binder token must not be null")
                     return
                 }
-                if (listener == null) {
-                    columbusServiceListeners.removeAll {
-                        if (it.token == token) {
-                            it.token?.unlinkToDeath(it, 0)
-                            true
-                        } else {
-                            false
+                synchronized(columbusServiceListeners) {
+                    if (listener == null) {
+                        columbusServiceListeners.removeAll {
+                            if (it.token == token) {
+                                it.token?.unlinkToDeath(it, 0)
+                                true
+                            } else {
+                                false
+                            }
                         }
+                        return
                     }
-                    return
+                    val serviceListener =
+                        ColumbusServiceListener(
+                            token,
+                            IColumbusServiceListener.Stub.asInterface(listener),
+                        )
+                    try {
+                        token.linkToDeath(serviceListener, 0)
+                    } catch (e: RemoteException) {
+                        Log.e(TAG, "Unable to linkToDeath", e)
+                    }
+                    columbusServiceListeners.add(serviceListener)
                 }
-                val serviceListener =
-                    ColumbusServiceListener(
-                        token,
-                        IColumbusServiceListener.Stub.asInterface(listener),
-                    )
-                try {
-                    token.linkToDeath(serviceListener, 0)
-                } catch (e: RemoteException) {
-                    Log.e(TAG, "Unable to linkToDeath", e)
-                }
-                columbusServiceListeners.add(serviceListener)
             }
         }
 

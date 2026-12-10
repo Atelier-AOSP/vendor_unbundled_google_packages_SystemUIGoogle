@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Bir marta faolsizlantirish</string>
     <string name="adaptive_charging_time_estimate">%1$s • Moslashuvchan quvvatlash • %2$s qoldi</string>
     <string name="assistant_scrim_label">Tinglanmoqda, bekor qilish uchun bosing</string>
+    <string name="battery_charging_intro_dialog_cancel">Kerak emas</string>
+    <string name="battery_charging_intro_dialog_confirm">Yoqish</string>
+    <string name="battery_charging_intro_dialog_description">Eng yaxshi natijalar uchun 30W+ adapter ishlating. Telefon harorat oʻzgarishlarini avtomatik boshqarib, batareyani normal diapazonda saqlaydi.</string>
+    <string name="battery_charging_intro_dialog_header">Maksimal tezlikda quvvatlash rejimi uchun Ustuvor quvvatlash ilovalarni yangilash kabi fondagi faollikni vaqtincha pauza qiladi. Chaqiruvlar, SMS va bildirishnomalar kelishda davom etadi.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Maksimal tezlikda quvvatlash rejimi haqida batafsil</string>
+    <string name="battery_charging_intro_dialog_title">"Vaqtingiz kam boʻlganda
+tezkor quvvatlang"</string>
+    <string name="battery_charging_label">Maksimal tezlikda quvvatlash ishlatilsin</string>
     <string name="battery_health_notify_learn_more">Batafsil</string>
     <string name="battery_management_action">Sikllar sonini koʻrish</string>
     <string name="battery_replacement_early_notify_des">Batareyangiz quvvatlash sikli: 375. Batareya qizib ketishi bilan aloqador muammo tufayli batareyangiz quvvatlash sikli 400 ga yetganda batareya sigʻimi va quvvatlash unumdorligi kamayadi hamda batareyani almashtirish tavsiya etiladi. Yordam variantlari mavjud, batafsil axborot uchun &lt;u>g.co/pixel/6abattery&lt;/u> manziliga kiring.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Batafsil</string>
     <string name="incompatible_charging_notify_title">Quvvatlash aksessuarini tekshiring</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Maksimal tezlikda quvvatlash • Toʻlishiga %1$s qoldi</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Quvvatlanishiga %1$s qoldi</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Quvvatlanishiga %1$s qoldi</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Toʻliq quvvatlananishiga %1$s qoldi</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Toʻliq quvvatlananishiga %1$s qoldi</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Toʻliq quvvatlananishiga %1$s qoldi</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Toʻliq quvvatlananishiga %1$s qoldi</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s – Ekstremal quvvatlash</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Tezkor quvvatlash</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Quvvatlanmoqda</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Quvvatlanmoqda</string>
@@ -82,17 +92,8 @@ Telefoningiz quyidagi hollarda qizib ketishi mumkin:
     <string name="pulsar_enabled_notification_title">Batareya salomatligiga yordam yoniq</string>
     <string name="pulsar_reminder_notification_text">Batareyaning uzoq muddatli salomatligi va unumdorligini boshqarishga yordam berish uchun batareya salomatligiga yordam funksiyasini yoqing</string>
     <string name="pulsar_reminder_notification_title">Batareya salomatligiga yordam funksiyasi oʻchiq</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Toʻliq fokus</string>
-    <string name="qs_desktop_effects_background_label">Orqa fon</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Yengil fokus</string>
-    <string name="qs_desktop_effects_background_off_option">Yoqilmagan</string>
-    <string name="qs_desktop_effects_camera_framing_label">Kamerani freymlash</string>
-    <string name="qs_desktop_effects_dialog_done_button">Tayyor</string>
-    <string name="qs_desktop_effects_dialog_title">Video chat effektlari</string>
-    <string name="qs_desktop_effects_face_retouch_label">Yuzni retushlash</string>
-    <string name="qs_desktop_effects_label">Video chat</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Yoritish darajasini yaxshilash</string>
-    <string name="qs_desktop_effects_studio_mic_label">Studiyaviy mikrofon</string>
+    <string name="qs_battery_charging_tile_label">Maksimal tezlikda quvvatlash</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Mavjud emas</string>
     <string name="reverse_charging_device_name_text">Boshqa Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s quvvatlamoqda (%2$s)</string>
     <string name="reverse_charging_on_notification_title">Quvvat ulashish yoniq</string>
@@ -114,6 +115,9 @@ Telefoningiz quyidagi hollarda qizib ketishi mumkin:
     <string name="screen_protector_v2_absent_title">Oshirilgan sezgirlik faolsizlantirilsinmi?</string>
     <string name="screen_protector_v2_present_message">Yaxshiroq tajriba uchun ekran himoyasidan foydalanganda sensor sezgirligini avtomatik optimallashtirish</string>
     <string name="screen_protector_v2_present_title">Moslashuvchan sensor yoqilsinmi?</string>
+    <string name="screenshot_remember_description">Eslab qolish</string>
+    <string name="screenshot_remember_failed">Gemini ishga tushmadi</string>
+    <string name="screenshot_remember_label">Diqqat!</string>
     <string name="screenshot_view_description">Skrinshotni ochish</string>
     <string name="severe_battery_notification_switch_text">Batareyani qattiq tejash rejimiga almashilsinmi? \n\nBunda barcha keraksiz ilovalar va ularning bildirishnomalari pauza qilinadi</string>
     <string name="severe_battery_notification_text">Batareyani qattiq tejash rejimini yoqish. Barcha asosiy boʻlmagan ilovalar pauza qilinadi.</string>
@@ -126,7 +130,6 @@ Telefoningiz quyidagi hollarda qizib ketishi mumkin:
     <string name="shutdown_mode_screen_description">Telefoningiz sovishi uchun vaqtincha quvvat tejash rejimida olindi. Sovishi bilan ishlatish mumkin.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Oʻchirish</string>
     <string name="shutdown_mode_screen_title">Telefoningiz juda issiq</string>
-    <string name="squeeze_invocation_prompt">Assistentni ishga tushirish uchun telefonni siqing</string>
     <string name="stylus_charging_text_percentage">Stilus batareyasi: %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Stilusning barcha imkoniyatlaridan foydalanish uchun Bluetooth aloqasini yoqing</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Stilusni ulang</string>

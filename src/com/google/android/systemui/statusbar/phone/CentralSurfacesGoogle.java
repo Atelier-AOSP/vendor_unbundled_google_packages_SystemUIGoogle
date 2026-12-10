@@ -109,6 +109,7 @@ import com.android.systemui.util.kotlin.JavaAdapter;
 import com.android.systemui.utils.windowmanager.WindowManagerProvider;
 import com.android.systemui.volume.VolumeComponent;
 import com.android.systemui.wallet.controller.QuickAccessWalletController;
+import com.android.systemui.window.domain.interactor.WindowRootViewBlurInteractor;
 import com.android.wm.shell.bubbles.Bubbles;
 import com.android.wm.shell.startingsurface.StartingSurface;
 
@@ -289,6 +290,7 @@ public class CentralSurfacesGoogle extends CentralSurfacesImpl {
             KeyguardIndicationController keyguardIndicationController,
             DemoModeController demoModeController,
             Lazy<NotificationShadeDepthController> notificationShadeDepthControllerLazy,
+            Lazy<WindowRootViewBlurInteractor> windowRootViewBlurInteractorLazy,
             ShadeTouchableRegionManager shadeTouchableRegionManager,
             ScreenOffAnimationController screenOffAnimationController,
             WallpaperController wallpaperController,
@@ -304,7 +306,7 @@ public class CentralSurfacesGoogle extends CentralSurfacesImpl {
             WiredChargingRippleController wiredChargingRippleController,
             IDreamManager dreamManager,
             Lazy<CameraLauncher> cameraLauncherLazy,
-            LightRevealScrim lightRevealScrim,
+            Optional<LightRevealScrim> lightRevealScrim,
             AlternateBouncerInteractor alternateBouncerInteractor,
             UserTracker userTracker,
             ActivityStarter activityStarter,
@@ -385,6 +387,7 @@ public class CentralSurfacesGoogle extends CentralSurfacesImpl {
                 keyguardIndicationController,
                 demoModeController,
                 notificationShadeDepthControllerLazy,
+                windowRootViewBlurInteractorLazy,
                 shadeTouchableRegionManager,
                 screenOffAnimationController,
                 wallpaperController,

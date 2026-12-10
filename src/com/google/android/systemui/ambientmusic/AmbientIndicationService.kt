@@ -68,12 +68,14 @@ class AmbientIndicationService(
 
         val text = intent.getCharSequenceExtra("com.google.android.ambientindication.extra.TEXT")
         val openIntent =
-            intent.getParcelableExtra<PendingIntent>(
-                "com.google.android.ambientindication.extra.OPEN_INTENT"
+            intent.getParcelableExtra(
+                "com.google.android.ambientindication.extra.OPEN_INTENT",
+                PendingIntent::class.java,
             )
         val favoritingIntent =
-            intent.getParcelableExtra<PendingIntent>(
-                "com.google.android.ambientindication.extra.FAVORITING_INTENT"
+            intent.getParcelableExtra(
+                "com.google.android.ambientindication.extra.FAVORITING_INTENT",
+                PendingIntent::class.java,
             )
         val songTitle =
             intent.getCharSequenceExtra("com.google.android.ambientindication.extra.SONG_TITLE")
@@ -132,8 +134,9 @@ class AmbientIndicationService(
                         ExtendedIndication(
                             songTitle,
                             artistName,
-                            intent.getParcelableExtra<PendingIntent>(
-                                "com.google.android.ambientindication.extra.EXPAND_INTENT"
+                            intent.getParcelableExtra(
+                                "com.google.android.ambientindication.extra.EXPAND_INTENT",
+                                PendingIntent::class.java,
                             ),
                             intent.getBooleanExtra(
                                 "com.google.android.ambientindication.extra.IS_RECOGNITION_RESULT",
@@ -157,12 +160,12 @@ class AmbientIndicationService(
                         null,
                     )
                 }
-                alarmManager.setExact(
+                alarmManager.setExactAndAllowWhileIdle(
                     AlarmManager.ELAPSED_REALTIME_WAKEUP,
                     SystemClock.elapsedRealtime() + ttlMillis,
                     "AmbientIndication",
+                    this.context.mainExecutor,
                     mHideIndicationListener,
-                    null,
                 )
                 Log.i(TAG, "Showing ambient indication.")
             }
@@ -198,8 +201,9 @@ class AmbientIndicationService(
                         false,
                     )
                 val dmpIntent =
-                    intent.getParcelableExtra<PendingIntent>(
-                        "com.google.android.ambientindication.extra.DMP_INTENT"
+                    intent.getParcelableExtra(
+                        "com.google.android.ambientindication.extra.DMP_INTENT",
+                        PendingIntent::class.java,
                     )
                 val dmpPackageName =
                     intent.getStringExtra(
@@ -230,12 +234,12 @@ class AmbientIndicationService(
                         expandedIndicationData,
                     ),
                 )
-                alarmManager.setExact(
+                alarmManager.setExactAndAllowWhileIdle(
                     AlarmManager.ELAPSED_REALTIME_WAKEUP,
                     SystemClock.elapsedRealtime() + ttlMillis,
                     "AmbientIndication",
+                    this.context.mainExecutor,
                     mHideIndicationListener,
-                    null,
                 )
                 Log.i(TAG, "Showing expanded ambient indication.")
             }

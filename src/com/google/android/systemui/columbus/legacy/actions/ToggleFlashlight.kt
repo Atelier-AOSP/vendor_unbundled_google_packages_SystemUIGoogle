@@ -25,7 +25,7 @@ constructor(
     @Main private val handler: Handler,
     private val uiEventLogger: UiEventLogger,
     @Main executor: Executor,
-) : UserAction(context, executor) {
+) : Action(context, executor) {
     override val tag = "ToggleFlashlight"
 
     private val turnOffFlashlight = Runnable { flashlightController.setFlashlight(false) }
@@ -57,7 +57,7 @@ constructor(
         updateAvailable()
     }
 
-    override fun availableOnLockscreen() = true
+    override val availableOnLockscreen = true
 
     override fun onTrigger(detectionProperties: GestureSensor.DetectionProperties?) {
         handler.removeCallbacks(turnOffFlashlight)

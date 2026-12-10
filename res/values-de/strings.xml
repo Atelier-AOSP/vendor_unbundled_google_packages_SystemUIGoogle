@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Dieses Mal deaktivieren</string>
     <string name="adaptive_charging_time_estimate">%1$s • Adaptives Laden • Vollständig geladen um %2$s</string>
     <string name="assistant_scrim_label">Google Assistant hört dir zu – zum Abbrechen tippen</string>
+    <string name="battery_charging_intro_dialog_cancel">Nein danke</string>
+    <string name="battery_charging_intro_dialog_confirm">Aktivieren</string>
+    <string name="battery_charging_intro_dialog_description">Verwende für optimale Ergebnisse ein Netzteil mit mindestens 30 W. Dein Smartphone passt sich an alle Temperaturänderungen automatisch an und hält den Akku im normalen Temperaturbereich.</string>
+    <string name="battery_charging_intro_dialog_header">Im Modus für sehr schnelles Laden werden Hintergrundaktivitäten wie App-Updates vorübergehend pausiert, damit das Gerät schneller geladen wird. Du erhältst weiterhin Anrufe, Nachrichten und Benachrichtigungen.</string>
+    <string name="battery_charging_intro_dialog_learn_more">Weitere Informationen zum Modus für sehr schnelles Laden</string>
+    <string name="battery_charging_intro_dialog_title">"Schneller aufladen,
+ wenn du wenig Zeit hast"</string>
+    <string name="battery_charging_label">Sehr schnelles Laden verwenden</string>
     <string name="battery_health_notify_learn_more">Weitere Informationen</string>
     <string name="battery_management_action">Anzahl der Ladezyklen anzeigen</string>
     <string name="battery_replacement_early_notify_des">Dein Akku hat 375 Ladezyklen erreicht. Da sich der Akku potenziell überhitzen kann, werden nach 400 Ladezyklen die Akkukapazität und die Ladeleistung reduziert und es wird ein Akkutausch empfohlen. Informationen zu den verfügbaren Supportoptionen findest du unter &lt;u>g.co/pixel/6abattery&lt;/u>.</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Weitere Informationen</string>
     <string name="incompatible_charging_notify_title">Ladezubehör prüfen</string>
+    <string name="keyguard_indication_charging_time_battery_charging">%2$s • Sehr schnelles Laden • Vollständig geladen um %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • Um %1$s geladen</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • Vollständig geladen in %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Vollständig geladen um %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Vollständig geladen bis %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Vollständig geladen bis %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Vollständig geladen bis %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Sehr schnelles Laden</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Schnelles Laden</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • Wird geladen</string>
     <string name="keyguard_plugged_in_dock_v2">%s • Wird geladen</string>
@@ -82,17 +92,8 @@ Dein Smartphone kann zu heiß werden, wenn du:
     <string name="pulsar_enabled_notification_title">Optimierung des Akkuzustands ist aktiviert</string>
     <string name="pulsar_reminder_notification_text">Wenn du die Optimierung des Akkuzustands aktivierst, trägt das dazu bei, Zustand und Leistung des Akkus auf lange Sicht zu optimieren.</string>
     <string name="pulsar_reminder_notification_title">Optimierung des Akkuzustands deaktiviert</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Weichzeichnen (stark)</string>
-    <string name="qs_desktop_effects_background_label">Hintergrund</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Weichzeichnen (leicht)</string>
-    <string name="qs_desktop_effects_background_off_option">Aus</string>
-    <string name="qs_desktop_effects_camera_framing_label">Bildausschnitt</string>
-    <string name="qs_desktop_effects_dialog_done_button">Fertig</string>
-    <string name="qs_desktop_effects_dialog_title">Videoanruf-Effekte</string>
-    <string name="qs_desktop_effects_face_retouch_label">Porträtretusche</string>
-    <string name="qs_desktop_effects_label">Videoanruf</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Belichtung verbessern</string>
-    <string name="qs_desktop_effects_studio_mic_label">Studiomikrofon</string>
+    <string name="qs_battery_charging_tile_label">Sehr schnelles Laden</string>
+    <string name="qs_battery_charging_tile_state_unavailable">Nicht verfügbar</string>
     <string name="reverse_charging_device_name_text">Anderes Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s lädt dieses Pixel (%2$s)</string>
     <string name="reverse_charging_on_notification_title">„Akku teilen“ aktiviert</string>
@@ -114,6 +115,9 @@ Dein Smartphone kann zu heiß werden, wenn du:
     <string name="screen_protector_v2_absent_title">Erhöhte Empfindlichkeit deaktivieren?</string>
     <string name="screen_protector_v2_present_message">Bei Verwendung eines Displayschutzes die Berührungsempfindlichkeit automatisch optimieren, um die Touchbedienung zu verbessern</string>
     <string name="screen_protector_v2_present_title">Adaptive Touchbedienung aktivieren?</string>
+    <string name="screenshot_remember_description">Speichern</string>
+    <string name="screenshot_remember_failed">Fehler beim Starten von Gemini</string>
+    <string name="screenshot_remember_label">Speichern</string>
     <string name="screenshot_view_description">Screenshot anzeigen</string>
     <string name="severe_battery_notification_switch_text">Zum Extrem-Energiesparmodus wechseln? \n\nDadurch werden alle weniger wichtigen Apps und ihre Benachrichtigungen pausiert.</string>
     <string name="severe_battery_notification_text">Aktiviere den Extrem-Energiesparmodus. Dadurch werden alle weniger wichtigen Apps pausiert.</string>
@@ -126,7 +130,6 @@ Dein Smartphone kann zu heiß werden, wenn du:
     <string name="shutdown_mode_screen_description">Dein Smartphone ist vorübergehend im Energiesparmodus, damit es abkühlen kann. Du kannst es wieder verwenden, sobald es kühler ist.</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Ausschalten</string>
     <string name="shutdown_mode_screen_title">Dein Smartphone ist zu warm</string>
-    <string name="squeeze_invocation_prompt">Zum Sprechen beide Seiten gleichzeitig drücken</string>
     <string name="stylus_charging_text_percentage">Akkustand des Eingabestifts: %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Aktiviere Bluetooth, um die Möglichkeiten deines Eingabestifts optimal nutzen zu können</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Eingabestift verbinden</string>

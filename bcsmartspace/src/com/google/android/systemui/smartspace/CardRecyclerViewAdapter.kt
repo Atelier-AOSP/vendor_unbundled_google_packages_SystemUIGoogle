@@ -243,6 +243,9 @@ class CardRecyclerViewAdapter(
                 check(!dateView.isAttachedToWindow) { "Must call before attaching view to window." }
                 dateView.mUpdatesOnAod = true
             }
+            if (BcSmartspaceDataPlugin.UI_SURFACE_HOME_SCREEN == uiSurface) {
+                templateCard.setDefaultFocusHighlightEnabled(false)
+            }
             if (dateView != null) {
                 check(!dateView.isAttachedToWindow) { "Must call before attaching view to window." }
                 dateView.mTimeChangedDelegate = timeChangedDelegate
@@ -284,6 +287,9 @@ class CardRecyclerViewAdapter(
             val inflater = LayoutInflater.from(parent.context)
             val legacyCard = inflater.inflate(layoutId, parent, false) as BcSmartspaceCard
             legacyCard.mUiSurface = uiSurface
+            if (BcSmartspaceDataPlugin.UI_SURFACE_HOME_SCREEN == uiSurface) {
+                legacyCard.setDefaultFocusHighlightEnabled(false)
+            }
             legacyCard.layoutParams =
                 ViewGroup.LayoutParams(
                     ViewGroup.LayoutParams.MATCH_PARENT,

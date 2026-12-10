@@ -5,9 +5,7 @@
 package com.google.android.systemui;
 
 import android.content.Context;
-import android.content.pm.PackageManager;
 
-import com.android.internal.logging.UiEventLogger;
 import com.android.systemui.Dumpable;
 import com.android.systemui.VendorServices;
 import com.android.systemui.dagger.SysUISingleton;
@@ -15,8 +13,6 @@ import com.android.wm.shell.sysui.ShellInterface;
 
 import com.google.android.systemui.autorotate.AutorotateDataService;
 import com.google.android.systemui.columbus.legacy.ColumbusServiceWrapper;
-import com.google.android.systemui.elmyra.ElmyraService;
-import com.google.android.systemui.elmyra.ServiceConfigurationGoogle;
 import com.google.android.systemui.input.TouchContextService;
 import com.google.android.systemui.res.R;
 import com.google.android.systemui.screenprotector.ScreenProtectorNotifierService;
@@ -33,8 +29,6 @@ public class GoogleServices extends VendorServices {
     private static final String FEATURE_QUICK_TAP = "com.google.android.feature.QUICK_TAP";
 
     private final Context mContext;
-    private final Lazy<ServiceConfigurationGoogle> mServiceConfigurationGoogle;
-    private final UiEventLogger mUiEventLogger;
     private final Lazy<ColumbusServiceWrapper> mColumbusStarter;
     private final AutorotateDataService mAutorotateDataService;
     private final ShellInterface mShellInterface;
@@ -43,14 +37,10 @@ public class GoogleServices extends VendorServices {
     @Inject
     public GoogleServices(
             Context context,
-            Lazy<ServiceConfigurationGoogle> serviceConfigurationGoogle,
-            UiEventLogger uiEventLogger,
             Lazy<ColumbusServiceWrapper> columbusStarter,
             AutorotateDataService autorotateDataService,
             ShellInterface shellInterface) {
         mContext = context;
-        mServiceConfigurationGoogle = serviceConfigurationGoogle;
-        mUiEventLogger = uiEventLogger;
         mColumbusStarter = columbusStarter;
         mAutorotateDataService = autorotateDataService;
         mShellInterface = shellInterface;
@@ -61,14 +51,7 @@ public class GoogleServices extends VendorServices {
         mAutorotateDataService.init();
         addService(mAutorotateDataService);
 
-        PackageManager packageManager = mContext.getPackageManager();
-        if (packageManager.hasSystemFeature(PackageManager.FEATURE_CONTEXT_HUB)
-                && packageManager.hasSystemFeature(PackageManager.FEATURE_ASSIST_GESTURE)) {
-            addService(
-                    new ElmyraService(mContext, mServiceConfigurationGoogle.get(), mUiEventLogger));
-        }
-
-        if (packageManager.hasSystemFeature(FEATURE_QUICK_TAP)) {
+        if (mContext.getPackageManager().hasSystemFeature(FEATURE_QUICK_TAP)) {
             addService(mColumbusStarter.get());
         }
 

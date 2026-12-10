@@ -17,6 +17,14 @@
     <string name="adaptive_charging_notify_turn_off_once">Desactiva una vegada</string>
     <string name="adaptive_charging_time_estimate">%1$s • Càrrega intel·ligent • S\'haurà completat a les %2$s</string>
     <string name="assistant_scrim_label">"S'està escoltant; toca per cancel·lar."</string>
+    <string name="battery_charging_intro_dialog_cancel">No, gràcies</string>
+    <string name="battery_charging_intro_dialog_confirm">Activa</string>
+    <string name="battery_charging_intro_dialog_description">"Per obtenir els millors resultats, utilitza un adaptador de 30 W o més. El telèfon gestionarà automàticament qualsevol canvi de temperatura i mantindrà la bateria dins de l'interval normal."</string>
+    <string name="battery_charging_intro_dialog_header">"El mode Càrrega extrema posa en pausa temporalment l'activitat en segon pla, com ara les actualitzacions d'aplicacions, per carregar el dispositiu més ràpidament. Continuaràs rebent trucades, missatges de text i notificacions."</string>
+    <string name="battery_charging_intro_dialog_learn_more">Més informació sobre el mode Càrrega extrema</string>
+    <string name="battery_charging_intro_dialog_title">"Agilitza la càrrega
+quan tinguis poc temps"</string>
+    <string name="battery_charging_label">Utilitza Càrrega extrema</string>
     <string name="battery_health_notify_learn_more">Més informació</string>
     <string name="battery_management_action">Mostra el recompte de cicles</string>
     <string name="battery_replacement_early_notify_des">"La bateria ha completat 375 cicles de càrrega. A causa d'un possible problema de sobreescalfament de la bateria, quan la bateria arribi als 400 cicles de càrrega, es reduiran la capacitat de la bateria i el rendiment de la càrrega i es recomanarà substituir la bateria. Hi ha opcions d'assistència disponibles. Visita &lt;u>g.co/pixel/6abattery&lt;/u> per obtenir més informació."</string>
@@ -49,6 +57,7 @@
     <string name="home_controls_tile_title">Home</string>
     <string name="incompatible_charging_learn_more">Més informació</string>
     <string name="incompatible_charging_notify_title">"Revisa l'accessori de càrrega"</string>
+    <string name="keyguard_indication_charging_time_battery_charging">"%2$s • Càrrega extrema • S'haurà completat a les %1$s"</string>
     <string name="keyguard_indication_charging_time_charge_limit">%2$s • La càrrega es completarà a les %1$s</string>
     <string name="keyguard_indication_charging_time_charge_limit_v1">%2$s • La càrrega es completarà d\'aquí a %1$s</string>
     <string name="keyguard_indication_charging_time_dock_v2">%2$s • Càrrega completa a les %1$s</string>
@@ -57,6 +66,7 @@
     <string name="keyguard_indication_charging_time_slowly_v2">%2$s • Càrrega completa a les %1$s</string>
     <string name="keyguard_indication_charging_time_v2">%2$s • Càrrega completa a les %1$s</string>
     <string name="keyguard_indication_charging_time_wireless_v2">%2$s • Càrrega completa a les %1$s</string>
+    <string name="keyguard_plugged_in_battery_charging">%1$s • Càrrega extrema</string>
     <string name="keyguard_plugged_in_charging_fast_v2">%s • Càrrega ràpida</string>
     <string name="keyguard_plugged_in_charging_slowly_v2">%s • S\'està carregant</string>
     <string name="keyguard_plugged_in_dock_v2">%s • S\'està carregant</string>
@@ -82,17 +92,8 @@ El telèfon es pot sobreescalfar quan:
     <string name="pulsar_enabled_notification_title">L\'assistència sobre l\'estat de la bateria està activada</string>
     <string name="pulsar_reminder_notification_text">Activa l\'assistència sobre l\'estat de la bateria per gestionar-ne l\'estat i el rendiment a llarg termini</string>
     <string name="pulsar_reminder_notification_title">L\'assistència sobre l\'estat de la bateria està desactivada</string>
-    <string name="qs_desktop_effects_background_full_blur_option">Desenfocament complet</string>
-    <string name="qs_desktop_effects_background_label">Fons</string>
-    <string name="qs_desktop_effects_background_light_blur_option">Desenfocament suau</string>
-    <string name="qs_desktop_effects_background_off_option">Desactivat</string>
-    <string name="qs_desktop_effects_camera_framing_label">Enquadrament de la càmera</string>
-    <string name="qs_desktop_effects_dialog_done_button">Fet</string>
-    <string name="qs_desktop_effects_dialog_title">Efectes del xat de vídeo</string>
-    <string name="qs_desktop_effects_face_retouch_label">Retoc de retrat</string>
-    <string name="qs_desktop_effects_label">Xat de vídeo</string>
-    <string name="qs_desktop_effects_portrait_relight_label">Millora la il·luminació</string>
-    <string name="qs_desktop_effects_studio_mic_label">"Micròfon d'estudi"</string>
+    <string name="qs_battery_charging_tile_label">Càrrega extrema</string>
+    <string name="qs_battery_charging_tile_state_unavailable">No disponible</string>
     <string name="reverse_charging_device_name_text">Un altre dispositiu Pixel</string>
     <string name="reverse_charging_device_providing_charge_text">%1$s està proporcionant la càrrega (%2$s)</string>
     <string name="reverse_charging_on_notification_title">La funció Compartició de bateria està activada</string>
@@ -114,6 +115,9 @@ El telèfon es pot sobreescalfar quan:
     <string name="screen_protector_v2_absent_title">Vols desactivar la sensibilitat augmentada?</string>
     <string name="screen_protector_v2_present_message">Optimitza automàticament la sensibilitat tàctil quan utilitzis un protector de pantalla per obtenir una millor experiència</string>
     <string name="screen_protector_v2_present_title">Vols activar el tacte adaptatiu?</string>
+    <string name="screenshot_remember_description">Recorda-ho</string>
+    <string name="screenshot_remember_failed">Hi ha hagut un error en iniciar Gemini</string>
+    <string name="screenshot_remember_label">Recorda-ho</string>
     <string name="screenshot_view_description">Mostra la captura de pantalla</string>
     <string name="severe_battery_notification_switch_text">Vols canviar a Estalvi de bateria extrem? \n\nAquesta acció posarà en pausa totes les aplicacions no essencials i les seves notificacions</string>
     <string name="severe_battery_notification_text">Activa l\'estalvi de bateria extrem i es posaran en pausa totes les aplicacions no essencials</string>
@@ -126,7 +130,6 @@ El telèfon es pot sobreescalfar quan:
     <string name="shutdown_mode_screen_description">"El telèfon està temporalment en mode de baix consum per refredar-se. Podràs tornar a utilitzar-lo quan s'hagi refredat."</string>
     <string name="shutdown_mode_screen_shutdown_button_text">Apaga</string>
     <string name="shutdown_mode_screen_title">El telèfon està massa calent</string>
-    <string name="squeeze_invocation_prompt">Estreny per parlar</string>
     <string name="stylus_charging_text_percentage">Bateria del llapis òptic: %s</string>
     <string name="stylus_turn_on_bluetooth_notification_text">Per treure el màxim profit del llapis òptic, activa el Bluetooth</string>
     <string name="stylus_turn_on_bluetooth_notification_title">Connecta el llapis òptic</string>
