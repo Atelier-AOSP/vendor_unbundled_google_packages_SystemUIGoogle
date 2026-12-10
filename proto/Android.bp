@@ -47,29 +47,6 @@ java_library {
 }
 
 java_library {
-    name: "capo-proto-lite-java",
-    proto: {
-        type: "lite",
-    },
-    srcs: [
-        "CapoProto.proto",
-    ],
-    sdk_version: "current",
-}
-
-java_library {
-    name: "elmyra-proto-java",
-    proto: {
-        type: "nano",
-        canonical_path_from_root: false,
-    },
-    srcs: [
-        "elmyra/*.proto",
-    ],
-    sdk_version: "current",
-}
-
-java_library {
     name: "pixelatoms-proto-lite-java",
     proto: {
         type: "lite",

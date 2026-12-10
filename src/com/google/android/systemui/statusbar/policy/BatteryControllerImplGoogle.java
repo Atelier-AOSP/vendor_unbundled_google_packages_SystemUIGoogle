@@ -24,10 +24,13 @@ import com.android.systemui.settings.UserTracker;
 import com.android.systemui.statusbar.policy.BatteryController;
 import com.android.systemui.statusbar.policy.BatteryControllerImpl;
 import com.android.systemui.statusbar.policy.BatteryControllerLogger;
+import com.android.systemui.statusbar.policy.BatteryEstimateProvider;
 import com.android.systemui.util.settings.SecureSettings;
 
 import com.google.android.systemui.power.PowerUtils;
 import com.google.android.systemui.reversecharging.ReverseChargingController;
+
+import dagger.Lazy;
 
 import java.io.PrintWriter;
 
@@ -64,6 +67,7 @@ public class BatteryControllerImplGoogle extends BatteryControllerImpl
             DemoModeController demoModeController,
             DumpManager dumpManager,
             BatteryControllerLogger batteryControllerLogger,
+            Lazy<BatteryEstimateProvider> estimateProvider,
             @Main Handler handler,
             @Background Handler handler2,
             UserTracker userTracker,
@@ -77,6 +81,7 @@ public class BatteryControllerImplGoogle extends BatteryControllerImpl
                 demoModeController,
                 dumpManager,
                 batteryControllerLogger,
+                estimateProvider,
                 handler,
                 handler2);
         mReverseChargingController = reverseChargingController;

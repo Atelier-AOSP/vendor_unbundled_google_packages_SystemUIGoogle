@@ -6,6 +6,7 @@ package com.google.android.systemui.titan;
 
 import com.android.systemui.dagger.GlobalModule;
 import com.android.systemui.dagger.GlobalRootComponent;
+import com.android.wm.shell.dagger.WMComponent;
 
 import dagger.Component;
 
@@ -21,6 +22,9 @@ public interface TitanGlobalRootComponent extends GlobalRootComponent {
     interface Builder extends GlobalRootComponent.Builder {
         TitanGlobalRootComponent build();
     }
+
+    @Override
+    WMComponent.Builder getWMComponentBuilder();
 
     /** Builder for a {@link TitanSysUIComponent}, which makes it a subcomponent of this class. */
     @Override

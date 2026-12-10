@@ -8,8 +8,8 @@ import com.android.app.tracing.coroutines.runBlockingTraced as runBlocking
 import com.android.systemui.dagger.SysUISingleton
 import com.android.systemui.dagger.qualifiers.Background
 import com.android.systemui.statusbar.policy.DeviceProvisionedController
-import com.google.android.systemui.columbus.actions.ActionCompat
 import com.google.android.systemui.columbus.legacy.ColumbusModule.Companion.SETUP_WIZARD_EXCEPTIONS
+import com.google.android.systemui.columbus.legacy.actions.Action
 import com.google.android.systemui.columbus.util.Listenable
 import dagger.Lazy
 import javax.inject.Inject
@@ -22,7 +22,7 @@ import kotlinx.coroutines.launch
 class SetupWizard
 @Inject
 constructor(
-    @Named(SETUP_WIZARD_EXCEPTIONS) private val exceptions: Set<@JvmSuppressWildcards ActionCompat>,
+    @Named(SETUP_WIZARD_EXCEPTIONS) private val exceptions: Set<@JvmSuppressWildcards Action>,
     private val provisionedController: Lazy<DeviceProvisionedController>,
     @Background private val bgDispatcher: CoroutineDispatcher,
 ) : Gate() {

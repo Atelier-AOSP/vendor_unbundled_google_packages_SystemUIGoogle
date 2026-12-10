@@ -155,7 +155,9 @@ public class ScreenshotNotificationSmartActionsProviderGoogle
     @VisibleForTesting
     void completeFuture(Bundle bundle, CompletableFuture<List<Notification.Action>> future) {
         if (bundle.containsKey(SCREENSHOT_NOTIFICATION_ACTIONS)) {
-            future.complete(bundle.getParcelableArrayList(SCREENSHOT_NOTIFICATION_ACTIONS));
+            future.complete(
+                    bundle.getParcelableArrayList(
+                            SCREENSHOT_NOTIFICATION_ACTIONS, Notification.Action.class));
         } else {
             future.complete(Collections.emptyList());
         }

@@ -29,34 +29,34 @@ constructor(
         when (uri) {
             COLUMBUS_ENABLED_URI -> {
                 val enabled = isColumbusEnabled()
-                listeners.forEach { it.onColumbusEnabledChange(enabled) }
+                listeners.toSet().forEach { it.onColumbusEnabledChange(enabled) }
                 dataChanged()
             }
             // No listener reacts to this; the sensor type is only chosen when it is created.
             COLUMBUS_AP_SENSOR_URI -> {}
             COLUMBUS_ACTION_URI -> {
                 val action = selectedAction()
-                listeners.forEach { it.onSelectedActionChange(action) }
+                listeners.toSet().forEach { it.onSelectedActionChange(action) }
                 dataChanged()
             }
             COLUMBUS_LAUNCH_APP_URI -> {
                 val app = selectedApp()
-                listeners.forEach { it.onSelectedAppChange(app) }
+                listeners.toSet().forEach { it.onSelectedAppChange(app) }
                 dataChanged()
             }
             COLUMBUS_LAUNCH_APP_SHORTCUT_URI -> {
                 val shortcut = selectedAppShortcut()
-                listeners.forEach { it.onSelectedAppShortcutChange(shortcut) }
+                listeners.toSet().forEach { it.onSelectedAppShortcutChange(shortcut) }
                 dataChanged()
             }
             COLUMBUS_LOW_SENSITIVITY_URI -> {
                 val lowSensitivity = useLowSensitivity()
-                listeners.forEach { it.onLowSensitivityChange(lowSensitivity) }
+                listeners.toSet().forEach { it.onLowSensitivityChange(lowSensitivity) }
                 dataChanged()
             }
             COLUMBUS_SILENCE_ALERTS_URI -> {
                 val silenceAlerts = silenceAlertsEnabled()
-                listeners.forEach { it.onAlertSilenceEnabledChange(silenceAlerts) }
+                listeners.toSet().forEach { it.onAlertSilenceEnabledChange(silenceAlerts) }
             }
             else -> Log.w(TAG, "Unknown setting change: $uri")
         }

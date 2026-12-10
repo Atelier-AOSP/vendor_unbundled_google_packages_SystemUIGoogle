@@ -9,6 +9,9 @@
     <color name="edge_light_green">#3aa853</color>
     <color name="edge_light_red">#ea4234</color>
     <color name="edge_light_yellow">#fbbc06</color>
+    <color name="phishing_animated_action_button_icon_color">#c54339</color>
+    <color name="phishing_animated_action_button_inner_color">#ff7f8c</color>
+    <color name="phishing_animated_action_button_outer_color">#ff7467</color>
     <color name="shutdown_mode_thermometer_icon_color">#f55e57</color>
     <color name="transcription_text_dark">#ffffff</color>
     <color name="transcription_text_light">#de000000</color>

@@ -22,6 +22,7 @@ class FlowListener<T>(
     }
 
     fun stopListening() {
-        activeJobs.keys.forEach { activeJobs.remove(it)?.cancel() }
+        activeJobs.values.forEach { it.cancel() }
+        activeJobs.clear()
     }
 }

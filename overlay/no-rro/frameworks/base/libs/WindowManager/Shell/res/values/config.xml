@@ -44,4 +44,10 @@
         <item>com.asana.app</item>
         <item>com.adobe.reader</item>
     </string-array>
+
+    <!-- Base intent packages allowed to override app header resources using TaskDescription. -->
+    <string-array name="config_windowDecorTaskDescriptionAllowlist">
+        <item>com.google.android.apps.nexuslauncher</item>
+        <item>com.google.ambient.streaming</item>
+    </string-array>
 </resources>

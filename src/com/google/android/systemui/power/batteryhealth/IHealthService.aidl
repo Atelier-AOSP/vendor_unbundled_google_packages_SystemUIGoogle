@@ -17,6 +17,6 @@ interface IHealthService {
     boolean setChargingPolicy(int policy);
     boolean isPulsarEnabled();
     void setPulsarEnabled(boolean enabled);
-    void setRescheduled(boolean rescheduled);
-    boolean isRescheduled();
+    void setBodegaEnabled(boolean enabled);
+    boolean isBodegaEligible();
 }

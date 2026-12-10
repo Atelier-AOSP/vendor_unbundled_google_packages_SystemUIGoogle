@@ -47,7 +47,8 @@ public abstract class WirelessCharger {
                 byte orientation,
                 boolean isGetInfoSupported,
                 int id,
-                int manufacturerCode);
+                int manufacturerCode,
+                int product);
     }
 
     public abstract void asyncIsDockPresent(IsDockPresentCallback callback);

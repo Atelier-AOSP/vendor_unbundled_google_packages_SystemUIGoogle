@@ -41,6 +41,9 @@ interface DomainGoogleModule {
                 VolumePanelComponents.VOLUME_SLIDERS,
                 VolumePanelComponents.MEDIA_OUTPUT,
                 VolumePanelComponents.MEDIA_INPUT,
+                VolumePanelComponents.NOISE_CANCELLATION,
+                VolumePanelComponents.STUDIO_QUALITY_MIC,
+                VolumePanelComponents.DIRECTIONAL_AUDIO_ISOLATION,
                 VolumePanelGoogleComponents.CLEAR_CALLING,
                 VolumePanelGoogleComponents.DEVICE_SETTINGS,
             )

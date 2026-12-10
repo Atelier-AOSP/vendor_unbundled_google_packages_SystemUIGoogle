@@ -69,6 +69,7 @@ constructor(
     private fun startListeningForTouch() {
         coroutineScope.launch {
             if (inputEventReceiver == null) {
+                inputMonitor?.dispose()
                 inputMonitor = inputMonitorProvider.get()
                 inputEventReceiver =
                     inputMonitor?.getInputReceiver(
@@ -82,10 +83,16 @@ constructor(
 
     private fun stopListeningForTouch() {
         coroutineScope.launch {
-            inputEventReceiver?.dispose()
-            inputEventReceiver = null
-            inputMonitor?.dispose()
-            inputMonitor = null
+            try {
+                inputEventReceiver?.dispose()
+            } finally {
+                inputEventReceiver = null
+                try {
+                    inputMonitor?.dispose()
+                } finally {
+                    inputMonitor = null
+                }
+            }
         }
     }
 }

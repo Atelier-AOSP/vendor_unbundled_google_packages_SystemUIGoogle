@@ -20,9 +20,12 @@ import android.service.dreams.IDreamManager
 import android.text.TextUtils
 import android.util.Log
 import com.android.systemui.broadcast.BroadcastDispatcher
+import com.android.systemui.dagger.SysUISingleton
+import com.android.systemui.dagger.qualifiers.Background
 import com.android.systemui.settings.UserTracker
 import com.android.systemui.util.settings.SecureSettings
 import java.util.concurrent.Executor
+import javax.inject.Inject
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Job
@@ -31,14 +34,17 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.yield
 
-class DreamComponentMigrator(
+@SysUISingleton
+class DreamComponentMigrator
+@Inject
+constructor(
     private val context: Context,
     private val dreamManager: IDreamManager,
     private val userTracker: UserTracker,
     private val userManager: UserManager,
     private val broadcastDispatcher: BroadcastDispatcher,
-    private val backgroundScope: CoroutineScope,
-    private val backgroundExecutor: Executor,
+    @Background private val backgroundScope: CoroutineScope,
+    @Background private val backgroundExecutor: Executor,
     private val secureSettings: SecureSettings,
 ) : UserTracker.Callback {
     private val packageManager: PackageManager = context.packageManager

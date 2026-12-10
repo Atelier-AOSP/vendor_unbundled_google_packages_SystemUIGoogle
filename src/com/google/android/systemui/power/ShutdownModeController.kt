@@ -6,10 +6,12 @@ package com.google.android.systemui.power
 
 import android.app.Dialog
 import android.app.StatusBarManager
+import android.bluetooth.BluetoothAdapter
 import android.content.Context
 import android.content.Intent
 import android.content.SharedPreferences
 import android.content.res.Configuration
+import android.location.LocationManager
 import android.net.Uri
 import android.net.wifi.WifiManager
 import android.os.PowerManager
@@ -25,13 +27,16 @@ import com.android.internal.logging.UiEventLogger
 import com.android.settingslib.fuelgauge.BatterySaverLogging
 import com.android.settingslib.fuelgauge.BatterySaverUtils
 import com.android.systemui.broadcast.BroadcastSender
+import com.android.systemui.dagger.qualifiers.Background
 import com.android.systemui.plugins.ActivityStarter
 import com.android.systemui.res.R as AR
 import com.android.systemui.statusbar.phone.SystemUIDialog
 import com.android.systemui.statusbar.policy.FlashlightController
 import com.android.systemui.util.settings.GlobalSettings
+import com.android.systemui.util.settings.SecureSettings
 import com.android.systemui.util.time.SystemClock
 import com.google.android.systemui.res.R
+import java.util.concurrent.Executor
 import javax.inject.Inject
 
 class ShutdownModeController
@@ -44,9 +49,13 @@ constructor(
     val activityStarter: ActivityStarter,
     val flashlightController: FlashlightController,
     val globalSettings: GlobalSettings,
+    val secureSettings: SecureSettings,
     val wifiManager: WifiManager?,
+    val bluetoothAdapter: BluetoothAdapter?,
+    val locationManager: LocationManager?,
     val systemClock: SystemClock,
     val uiEventLogger: UiEventLogger?,
+    @Background val bgExecutor: Executor,
 ) {
     var isShutdownModeEnabled = false
     var dialog: Dialog? = null
@@ -85,33 +94,94 @@ constructor(
     }
 
     fun recover() {
-        if (sharedPreferences.contains(KEY_RECOVER_STATUS_BAR)) {
-            setStatusBarEnable(sharedPreferences.getBoolean(KEY_RECOVER_STATUS_BAR, false), false)
-            sharedPreferences.edit().remove(KEY_RECOVER_STATUS_BAR).apply()
-        }
-        if (sharedPreferences.contains(KEY_RECOVER_POWER_BUTTON_LONG_PRESS)) {
-            setPowerButtonLongPressState(
-                sharedPreferences.getInt(
-                    KEY_RECOVER_POWER_BUTTON_LONG_PRESS,
-                    defaultPowerButtonLongPressBehavior(),
-                ),
-                false,
+        bgExecutor.execute {
+            if (sharedPreferences.contains(KEY_RECOVER_STATUS_BAR)) {
+                try {
+                    setStatusBarEnableInternal(
+                        sharedPreferences.getBoolean(KEY_RECOVER_STATUS_BAR, false),
+                        false,
+                    )
+                    sharedPreferences.edit().remove(KEY_RECOVER_STATUS_BAR).apply()
+                } catch (e: Exception) {
+                    Log.e(TAG, "Failed to recover status bar state", e)
+                }
+            }
+            if (sharedPreferences.contains(KEY_RECOVER_POWER_BUTTON_LONG_PRESS)) {
+                try {
+                    setPowerButtonLongPressStateInternal(
+                        sharedPreferences.getInt(
+                            KEY_RECOVER_POWER_BUTTON_LONG_PRESS,
+                            defaultPowerButtonLongPressBehavior(),
+                        ),
+                        false,
+                    )
+                    sharedPreferences.edit().remove(KEY_RECOVER_POWER_BUTTON_LONG_PRESS).apply()
+                } catch (e: Exception) {
+                    Log.e(TAG, "Failed to recover power button long press state", e)
+                }
+            }
+            if (sharedPreferences.contains(KEY_RECOVER_AIRPLANE_MODE)) {
+                try {
+                    setAirplaneModeEnableInternal(
+                        sharedPreferences.getInt(KEY_RECOVER_AIRPLANE_MODE, 0),
+                        false,
+                    )
+                    sharedPreferences.edit().remove(KEY_RECOVER_AIRPLANE_MODE).apply()
+                } catch (e: Exception) {
+                    Log.e(TAG, "Failed to recover airplane mode state", e)
+                }
+            }
+            if (wifiManager != null && sharedPreferences.contains(KEY_RECOVER_WIFI)) {
+                try {
+                    setWifiEnableInternal(
+                        sharedPreferences.getBoolean(KEY_RECOVER_WIFI, false),
+                        false,
+                    )
+                    sharedPreferences.edit().remove(KEY_RECOVER_WIFI).apply()
+                } catch (e: Exception) {
+                    Log.e(TAG, "Failed to recover Wi-Fi state", e)
+                }
+            }
+            if (bluetoothAdapter != null && sharedPreferences.contains(KEY_RECOVER_BLUETOOTH)) {
+                try {
+                    setBluetoothEnableInternal(
+                        sharedPreferences.getBoolean(KEY_RECOVER_BLUETOOTH, false),
+                        false,
+                    )
+                    sharedPreferences.edit().remove(KEY_RECOVER_BLUETOOTH).apply()
+                } catch (e: Exception) {
+                    Log.e(TAG, "Failed to recover Bluetooth state", e)
+                }
+            }
+            if (locationManager != null && sharedPreferences.contains(KEY_RECOVER_LOCATION)) {
+                try {
+                    setLocationEnableInternal(
+                        sharedPreferences.getBoolean(KEY_RECOVER_LOCATION, false),
+                        false,
+                    )
+                    sharedPreferences.edit().remove(KEY_RECOVER_LOCATION).apply()
+                } catch (e: Exception) {
+                    Log.e(TAG, "Failed to recover location state", e)
+                }
+            }
+            recoverSecureSettingIntIfNeeded(
+                Settings.Secure.FACE_UNLOCK_KEYGUARD_ENABLED,
+                KEY_RECOVER_FACE_UNLOCK_KEYGUARD,
             )
-            sharedPreferences.edit().remove(KEY_RECOVER_POWER_BUTTON_LONG_PRESS).apply()
-        }
-        if (sharedPreferences.contains(KEY_RECOVER_AIRPLANE_MODE)) {
-            setAirplaneModeEnable(sharedPreferences.getInt(KEY_RECOVER_AIRPLANE_MODE, 0), false)
-            sharedPreferences.edit().remove(KEY_RECOVER_AIRPLANE_MODE).apply()
-        }
-        if (wifiManager != null && sharedPreferences.contains(KEY_RECOVER_WIFI)) {
-            setWifiEnable(sharedPreferences.getBoolean(KEY_RECOVER_WIFI, false), false)
-            sharedPreferences.edit().remove(KEY_RECOVER_WIFI).apply()
+            recoverSecureSettingIntIfNeeded(
+                Settings.Secure.FACE_KEYGUARD_ENABLED,
+                KEY_RECOVER_FACE_KEYGUARD,
+            )
+            recoverSecureSettingIntIfNeeded(
+                Settings.Secure.BIOMETRIC_KEYGUARD_ENABLED,
+                KEY_RECOVER_BIOMETRIC_KEYGUARD,
+            )
         }
         uiEventLogger?.log(BatteryMetricEvent.RECOVER_SHUTDOWN_MODE)
     }
 
     fun dismissShutdownModeScreen() {
-        Log.d(TAG, "Dismiss shutdown mode screen")
+        Log.i(TAG, "Dismiss shutdown mode screen")
         recover()
         if (dialog?.isShowing != true) {
             return
@@ -122,7 +192,7 @@ constructor(
         uiEventLogger?.log(BatteryMetricEvent.DISMISS_SHUTDOWN_MODE_SCREEN)
     }
 
-    fun setStatusBarEnable(enable: Boolean, saveForRecovery: Boolean) {
+    fun setStatusBarEnableInternal(enable: Boolean, saveForRecovery: Boolean) {
         val current = sharedPreferences.getBoolean(KEY_RECOVER_STATUS_BAR, true)
         if (current == enable) {
             return
@@ -135,7 +205,7 @@ constructor(
         }
     }
 
-    fun setPowerButtonLongPressState(state: Int, saveForRecovery: Boolean) {
+    fun setPowerButtonLongPressStateInternal(state: Int, saveForRecovery: Boolean) {
         val current =
             globalSettings.getInt(
                 Settings.Global.POWER_BUTTON_LONG_PRESS,
@@ -150,7 +220,7 @@ constructor(
         }
     }
 
-    fun setAirplaneModeEnable(state: Int, saveForRecovery: Boolean) {
+    fun setAirplaneModeEnableInternal(state: Int, saveForRecovery: Boolean) {
         val current = globalSettings.getInt(Settings.Global.AIRPLANE_MODE_ON, 0)
         if (state == current) {
             return
@@ -163,7 +233,7 @@ constructor(
         }
     }
 
-    fun setWifiEnable(enable: Boolean, saveForRecovery: Boolean) {
+    fun setWifiEnableInternal(enable: Boolean, saveForRecovery: Boolean) {
         val current = wifiManager?.isWifiEnabled ?: return
         if (current == enable) {
             return
@@ -174,25 +244,133 @@ constructor(
         }
     }
 
+    fun setBluetoothEnableInternal(enable: Boolean, saveForRecovery: Boolean) {
+        val current = bluetoothAdapter?.isEnabled ?: return
+        if (current == enable) {
+            return
+        }
+        if (enable) {
+            bluetoothAdapter.enable()
+        } else {
+            bluetoothAdapter.disable()
+        }
+        if (saveForRecovery) {
+            sharedPreferences.edit().putBoolean(KEY_RECOVER_BLUETOOTH, current).apply()
+        }
+    }
+
+    fun setLocationEnableInternal(enable: Boolean, saveForRecovery: Boolean) {
+        val current = locationManager?.isLocationEnabledForUser(UserHandle.CURRENT) ?: return
+        if (current == enable) {
+            return
+        }
+        locationManager.setLocationEnabledForUser(enable, UserHandle.CURRENT)
+        if (saveForRecovery) {
+            sharedPreferences.edit().putBoolean(KEY_RECOVER_LOCATION, current).apply()
+        }
+    }
+
+    fun setSecureSettingIntInternal(
+        key: String,
+        value: Int,
+        recoverKey: String,
+        saveForRecovery: Boolean,
+    ) {
+        val current = secureSettings.getIntForUser(key, 1, UserHandle.USER_CURRENT)
+        if (current == value) {
+            return
+        }
+        secureSettings.putIntForUser(key, value, UserHandle.USER_CURRENT)
+        if (saveForRecovery) {
+            sharedPreferences.edit().putInt(recoverKey, current).apply()
+        }
+    }
+
+    fun setSecureSettingInt(key: String, recoverKey: String) {
+        try {
+            setSecureSettingIntInternal(key, 0, recoverKey, true)
+        } catch (e: Exception) {
+            Log.e(TAG, "Failed to set secure setting $key", e)
+        }
+    }
+
+    fun recoverSecureSettingIntIfNeeded(key: String, recoverKey: String) {
+        if (!sharedPreferences.contains(recoverKey)) {
+            return
+        }
+        try {
+            setSecureSettingIntInternal(
+                key,
+                sharedPreferences.getInt(recoverKey, 1),
+                recoverKey,
+                false,
+            )
+            sharedPreferences.edit().remove(recoverKey).apply()
+        } catch (e: Exception) {
+            Log.e(TAG, "Failed to recover secure setting $key", e)
+        }
+    }
+
     private fun showShutdownModeScreen() {
-        Log.d(TAG, "Show shutdown mode screen")
-        setStatusBarEnable(false, true)
-        setPowerButtonLongPressState(0, true)
-        setAirplaneModeEnable(1, true)
-        setWifiEnable(false, true)
+        Log.i(TAG, "Show shutdown mode screen")
+        bgExecutor.execute {
+            try {
+                setStatusBarEnableInternal(false, true)
+            } catch (e: Exception) {
+                Log.e(TAG, "Failed to set status bar state", e)
+            }
+            try {
+                setPowerButtonLongPressStateInternal(0, true)
+            } catch (e: Exception) {
+                Log.e(TAG, "Failed to set power button long press state", e)
+            }
+            try {
+                setAirplaneModeEnableInternal(1, true)
+            } catch (e: Exception) {
+                Log.e(TAG, "Failed to set airplane mode state", e)
+            }
+            try {
+                setWifiEnableInternal(false, true)
+            } catch (e: Exception) {
+                Log.e(TAG, "Failed to set Wi-Fi state", e)
+            }
+            try {
+                setBluetoothEnableInternal(false, true)
+            } catch (e: Exception) {
+                Log.e(TAG, "Failed to set Bluetooth state", e)
+            }
+            try {
+                setLocationEnableInternal(false, true)
+            } catch (e: Exception) {
+                Log.e(TAG, "Failed to set location state", e)
+            }
+            setSecureSettingInt(
+                Settings.Secure.FACE_UNLOCK_KEYGUARD_ENABLED,
+                KEY_RECOVER_FACE_UNLOCK_KEYGUARD,
+            )
+            setSecureSettingInt(Settings.Secure.FACE_KEYGUARD_ENABLED, KEY_RECOVER_FACE_KEYGUARD)
+            setSecureSettingInt(
+                Settings.Secure.BIOMETRIC_KEYGUARD_ENABLED,
+                KEY_RECOVER_BIOMETRIC_KEYGUARD,
+            )
+            try {
+                if (
+                    flashlightController.hasFlashlight() &&
+                        flashlightController.isAvailable &&
+                        flashlightController.isEnabled
+                ) {
+                    flashlightController.setFlashlight(false)
+                }
+            } catch (e: Exception) {
+                Log.e(TAG, "Failed to turn off flashlight", e)
+            }
+        }
         if (dialog == null) {
             createShutdownModeScreen()
         }
         if (dialog?.isShowing != true) {
             dialog?.show()
             uiEventLogger?.log(BatteryMetricEvent.SHOW_SHUTDOWN_MODE_SCREEN)
-        }
-        if (
-            flashlightController.hasFlashlight() &&
-                flashlightController.isAvailable &&
-                flashlightController.isEnabled
-        ) {
-            flashlightController.setFlashlight(false)
         }
     }
 
@@ -338,5 +516,10 @@ constructor(
         private const val KEY_RECOVER_POWER_BUTTON_LONG_PRESS = "recover_power_button_long_press"
         private const val KEY_RECOVER_AIRPLANE_MODE = "recover_airplane_mode"
         private const val KEY_RECOVER_WIFI = "recover_wifi"
+        private const val KEY_RECOVER_BLUETOOTH = "recover_bluetooth"
+        private const val KEY_RECOVER_LOCATION = "recover_location"
+        private const val KEY_RECOVER_FACE_UNLOCK_KEYGUARD = "recover_face_unlock_keyguard"
+        private const val KEY_RECOVER_FACE_KEYGUARD = "recover_face_keyguard"
+        private const val KEY_RECOVER_BIOMETRIC_KEYGUARD = "recover_biometric_keyguard"
     }
 }

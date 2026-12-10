@@ -17,7 +17,7 @@ import java.util.ArrayList;
 import javax.inject.Inject;
 
 /** Turns the Opa home button animation on or off. */
-public class OpaEnabledDispatcher implements OpaEnabledListener {
+public class OpaEnabledDispatcher {
     private final Lazy<CentralSurfaces> mCentralSurfacesLazy;
 
     @Inject
@@ -25,15 +25,11 @@ public class OpaEnabledDispatcher implements OpaEnabledListener {
         mCentralSurfacesLazy = centralSurfacesLazy;
     }
 
-    @Override
+    /** Called by {@link OpaEnabledReceiver} whenever the assistant state may have changed. */
     public void onOpaEnabledReceived(
-            Context context,
-            boolean isOpaEligible,
-            boolean isAgsaAssistant,
-            boolean isOpaEnabled,
-            boolean isLongPressHomeEnabled) {
+            Context context, boolean isAgsaAssistant, boolean isLongPressHomeEnabled) {
         dispatchUnchecked(
-                (isLongPressHomeEnabled && isOpaEligible && isAgsaAssistant)
+                (isLongPressHomeEnabled && isAgsaAssistant)
                         || UserManager.isDeviceInDemoMode(context));
     }
 

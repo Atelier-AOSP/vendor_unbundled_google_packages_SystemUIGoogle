@@ -4,6 +4,8 @@
 -->
 <resources>
     <string name="accessibility_next_alarm">આગલું અલાર્મ %s વાગ્યે વાગશે</string>
+    <string name="accessibility_next_page">આગલું પેજ</string>
+    <string name="accessibility_prev_page">પાછલું પેજ</string>
     <string name="accessibility_smartspace_page">%2$dમાંથી %1$d પેજ</string>
     <string name="generic_smartspace_concatenated_desc">%1$s, %2$s</string>
     <string name="smartspace_content_desc">એક નજરમાં</string>

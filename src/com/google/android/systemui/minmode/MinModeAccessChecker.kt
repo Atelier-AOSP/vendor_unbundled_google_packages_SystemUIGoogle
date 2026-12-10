@@ -10,12 +10,13 @@ import android.content.pm.PackageManager
 import android.content.pm.Signature
 import android.content.pm.SigningInfo
 import android.os.Build
+import android.os.Process
 import android.util.Log
 import java.security.MessageDigest
 import java.security.NoSuchAlgorithmException
 import javax.inject.Inject
 
-/** Allows only callers signed with a minmode client certificate. */
+/** Allows only allowlisted callers signed with a minmode client certificate. */
 class MinModeAccessChecker @Inject constructor(private val context: Context) {
     private val allowedSignaturesProd =
         setOf(
@@ -23,10 +24,21 @@ class MinModeAccessChecker @Inject constructor(private val context: Context) {
             "3d7a1223019aa39d9ea0e3436ab7c0896bfb4fb679f4de5fe7c23f326c8f994a",
         )
     private val allowedSignaturesDev =
-        setOf("1975b2f17177bc89a5dff31f9e64a6cae281a53dc1d1d59b1d147fe1c82afa00")
+        setOf(
+            "1975b2f17177bc89a5dff31f9e64a6cae281a53dc1d1d59b1d147fe1c82afa00",
+            "301aa3cb081134501c45f1422abc66c24224fd5ded5fdc8f17e697176fd866aa",
+        )
+    private val allowedPackages = setOf("com.google.android.apps.maps")
 
-    /** Throws [SecurityException] unless a package of [callingUid] has an allowed signature. */
-    fun checkAccess(callingUid: Int) {
+    /**
+     * Throws [SecurityException] unless an allowed package of [callingUid] has an allowed
+     * signature. Dev builds also let root read.
+     */
+    fun checkAccess(callingUid: Int, isWrite: Boolean) {
+        if (!isWrite && allowDevSigned() && callingUid == Process.ROOT_UID) {
+            Log.w(TAG, "Allowing read access to root caller on dev build")
+            return
+        }
         val packageManager = context.packageManager
         val packages = packageManager.getPackagesForUid(callingUid)
         if (packages == null || packages.isEmpty()) {
@@ -36,6 +48,10 @@ class MinModeAccessChecker @Inject constructor(private val context: Context) {
         for (packageName in packages) {
             if (packageName == null) {
                 Log.d(TAG, "Found null package name for UID $callingUid, skipping.")
+                continue
+            }
+            if (packageName !in allowedPackages) {
+                Log.d(TAG, "Package $packageName is not allowed.")
                 continue
             }
             try {

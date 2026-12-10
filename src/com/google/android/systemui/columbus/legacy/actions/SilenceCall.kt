@@ -29,8 +29,9 @@ constructor(
     private val telephonyManager: Lazy<TelephonyManager>,
     private val telephonyListenerManager: Lazy<TelephonyListenerManager>,
     @Main executor: Executor,
-) : Action(context, executor, null) {
+) : Action(context, executor) {
     override val tag = "Columbus/SilenceCall"
+    override val availableOnLockscreen = true
     private var isPhoneRinging = false
 
     private val phoneStateListener = TelephonyCallback.CallStateListener { state ->

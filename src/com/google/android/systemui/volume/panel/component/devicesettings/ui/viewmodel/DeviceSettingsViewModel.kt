@@ -13,6 +13,7 @@ import com.android.systemui.common.shared.model.Icon
 import com.android.systemui.plugins.ActivityStarter
 import com.android.systemui.volume.panel.component.button.ui.viewmodel.ButtonViewModel
 import com.android.systemui.volume.panel.dagger.scope.VolumePanelScope
+import com.android.systemui.volume.panel.shared.model.VolumePanelGlobalStateChangedSource
 import com.android.systemui.volume.panel.ui.viewmodel.VolumePanelViewModel
 import com.google.android.systemui.res.R
 import com.google.android.systemui.volume.panel.domain.interactor.PixelDeviceInteractor
@@ -52,7 +53,9 @@ constructor(
     /** Opens the Settings page of the active Bluetooth device. */
     fun onDeviceSettingsClicked(expandable: Expandable) {
         uiEventLogger.log(VolumePanelGoogleUiEvent.VOLUME_PANEL_DEVICE_SETTINGS_BUTTON_CLICKED)
-        volumePanelViewModel.dismissPanel()
+        volumePanelViewModel.dismissPanel(
+            VolumePanelGlobalStateChangedSource.DEVICE_SETTINGS_BUTTON
+        )
         val device = pixelDeviceInteractor.activeNonPixelBluetoothMediaDevice.value ?: return
         val intent =
             Intent(ACTION_BLUETOOTH_DEVICE_DETAILS)

@@ -1,4 +1,0 @@
-# SPDX-License-Identifier: Apache-2.0
-
-# Elmyra: libelmyra registers these natives and calls back into the private methods.
--keep class com.google.android.systemui.elmyra.sensors.JNIGestureSensor { *; }

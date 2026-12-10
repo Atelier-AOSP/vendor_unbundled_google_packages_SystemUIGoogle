@@ -170,7 +170,7 @@ public class NgaMessageHandler {
     private boolean handleNgaMessage(String action, Bundle bundle) {
         switch (action) {
             case ACTION_SWIPE:
-                Bundle swipeAction = bundle.getParcelable(KEY_SWIPE_ACTION);
+                Bundle swipeAction = bundle.getParcelable(KEY_SWIPE_ACTION, Bundle.class);
                 if (swipeAction == null) {
                     Log.e(TAG, "Missing swipe action argument, ignoring request");
                 } else {

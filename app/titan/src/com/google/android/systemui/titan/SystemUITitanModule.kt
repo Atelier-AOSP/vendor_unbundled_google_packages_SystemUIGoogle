@@ -9,7 +9,6 @@ import com.android.systemui.complication.DreamHomeControlsComplication
 import com.android.systemui.complication.SmartSpaceComplication
 import com.android.systemui.display.dagger.SystemUIDisplaySubcomponent
 import com.android.systemui.dock.DockManager
-import com.android.systemui.media.dream.MediaDreamSentinel
 import com.android.systemui.statusbar.quickactions.media.MediaControlChipStartable
 import com.google.android.systemui.communal.dock.CommunalDockManager
 import com.google.android.systemui.communal.dock.DockMonitor
@@ -40,12 +39,12 @@ import dagger.multibindings.IntoMap
             DockSetupModule::class,
             StylusModule::class,
         ],
-    subcomponents = [SystemUITitanDisplaySubcomponent::class],
+    subcomponents = [TitanDisplaySubcomponent::class],
 )
 interface SystemUITitanModule {
     @Binds
     fun bindSystemUIDisplaySubcomponentFactory(
-        factory: SystemUITitanDisplaySubcomponent.Factory
+        factory: TitanDisplaySubcomponent.Factory
     ): SystemUIDisplaySubcomponent.Factory
 
     @Binds fun bindDockManager(dockManager: CommunalDockManager): DockManager
@@ -76,11 +75,6 @@ interface SystemUITitanModule {
     @IntoMap
     @ClassKey(MediaControlChipStartable::class)
     fun bindMediaControlChipStartable(startable: MediaControlChipStartable): CoreStartable
-
-    @Binds
-    @IntoMap
-    @ClassKey(MediaDreamSentinel::class)
-    fun bindMediaDreamSentinel(sentinel: MediaDreamSentinel): CoreStartable
 
     @Binds
     @IntoMap

@@ -4,30 +4,49 @@
 
 package com.google.android.systemui.dreamliner.kitt
 
+import android.Manifest
 import android.app.Activity
 import android.content.ActivityNotFoundException
 import android.content.BroadcastReceiver
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
+import android.content.IntentFilter
 import android.content.pm.PackageManager
+import android.content.pm.ResolveInfo
 import android.content.pm.ServiceInfo
 import android.os.Bundle
 import android.os.RemoteException
 import android.os.ResultReceiver
+import android.os.UserHandle
 import android.service.dreams.DreamService
 import android.service.dreams.IDreamManager
 import android.util.Log
 import com.android.internal.R
+import com.android.systemui.broadcast.BroadcastDispatcher
+import com.android.systemui.dagger.SysUISingleton
+import com.android.systemui.dagger.qualifiers.Background
 import com.android.systemui.settings.UserTracker
+import javax.inject.Inject
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
 
-class DreamPickerReceiver(
+@SysUISingleton
+class DreamPickerReceiver
+@Inject
+constructor(
     private val dreamManager: IDreamManager,
+    private val broadcastDispatcher: BroadcastDispatcher,
     private val userTracker: UserTracker,
-    private val backgroundScope: CoroutineScope,
+    @Background private val backgroundScope: CoroutineScope,
 ) : BroadcastReceiver() {
+
+    private val intentFilter =
+        IntentFilter().apply {
+            addAction(ACTION_LOAD_METADATA)
+            addAction(ACTION_LAUNCH_SETTINGS)
+            addAction(ACTION_PREVIEW)
+        }
 
     private data class DreamMetadataInfo(
         val settingsActivity: ComponentName?,
@@ -36,6 +55,16 @@ class DreamPickerReceiver(
         val dreamCategory: Int,
         val userSelectable: Boolean,
     )
+
+    // ??? Name: stock inlines this into DockObserver.
+    fun register() {
+        broadcastDispatcher.registerReceiver(
+            this,
+            intentFilter,
+            user = UserHandle.ALL,
+            permission = PERMISSION_WIRELESS_CHARGER_STATUS,
+        )
+    }
 
     override fun onReceive(context: Context, intent: Intent?) {
         if (intent == null) {
@@ -58,8 +87,16 @@ class DreamPickerReceiver(
             Log.w(TAG, "failed to launch preview. pkgName: $pkgName, clsName: $clsName")
             return
         }
+        val componentName = ComponentName(pkgName, clsName)
+        val isValidDream =
+            queryDreamServices(Intent(DreamService.SERVICE_INTERFACE).setComponent(componentName))
+                .any { it.serviceInfo?.permission == Manifest.permission.BIND_DREAM_SERVICE }
+        if (!isValidDream) {
+            Log.w(TAG, "failed to launch preview, invalid component: $componentName")
+            return
+        }
         try {
-            dreamManager.testDream(userTracker.userId, ComponentName(pkgName, clsName))
+            dreamManager.testDream(userTracker.userId, componentName)
         } catch (e: RemoteException) {
             Log.e(TAG, "failed to launch preview", e)
         }
@@ -93,9 +130,20 @@ class DreamPickerReceiver(
             Log.w(TAG, "failed to launch dream settings. pkgName $pkgName, clsName: $clsName")
             return
         }
+        val componentName = ComponentName(pkgName, clsName)
+        val isValidSettings =
+            queryDreamServices(Intent(DreamService.SERVICE_INTERFACE)).any { resolveInfo ->
+                userTracker.userContext.packageManager
+                    ?.let { getDreamMetadata(it, resolveInfo.serviceInfo) }
+                    ?.settingsActivity == componentName
+            }
+        if (!isValidSettings) {
+            Log.w(TAG, "failed to launch dream settings, invalid component: $componentName")
+            return
+        }
         val settingsIntent =
             Intent().apply {
-                component = ComponentName(pkgName, clsName)
+                component = componentName
                 addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_EXCLUDE_FROM_RECENTS)
             }
         try {
@@ -105,15 +153,13 @@ class DreamPickerReceiver(
         }
     }
 
+    private fun queryDreamServices(intent: Intent): List<ResolveInfo> =
+        userTracker.userContext.packageManager
+            ?.queryIntentServices(intent, PackageManager.GET_META_DATA)
+            ?.filterNotNull() ?: emptyList()
+
     private fun loadDreamMetadataList(): Bundle {
-        val packageManager = userTracker.userContext.packageManager
-        val dreamServices =
-            packageManager
-                ?.queryIntentServices(
-                    Intent(DreamService.SERVICE_INTERFACE),
-                    PackageManager.GET_META_DATA,
-                )
-                ?.filterNotNull() ?: emptyList()
+        val dreamServices = queryDreamServices(Intent(DreamService.SERVICE_INTERFACE))
         if (dreamServices.isEmpty()) {
             return Bundle(1).apply { putParcelableList(KEY_DREAM_METADATA_LIST, dreamServices) }
         }
@@ -134,7 +180,7 @@ class DreamPickerReceiver(
                 .map { resolveInfo ->
                     val serviceInfo = resolveInfo.serviceInfo
                     ComponentName(serviceInfo.packageName, serviceInfo.name) to
-                        getDreamMetadata(serviceInfo)
+                        getDreamMetadata(userTracker.userContext.packageManager, serviceInfo)
                 }
                 .filter { (componentName, metadata) ->
                     disabledDreams?.contains(componentName) != true &&
@@ -156,8 +202,10 @@ class DreamPickerReceiver(
         return Bundle(1).apply { putParcelableList(KEY_DREAM_METADATA_LIST, dreams) }
     }
 
-    private fun getDreamMetadata(serviceInfo: ServiceInfo): DreamMetadataInfo? {
-        val packageManager = userTracker.userContext.packageManager
+    private fun getDreamMetadata(
+        packageManager: PackageManager,
+        serviceInfo: ServiceInfo,
+    ): DreamMetadataInfo? {
         val attributes =
             packageManager.extractPackageItemInfoAttributes(
                 serviceInfo,
@@ -189,11 +237,14 @@ class DreamPickerReceiver(
 
     companion object {
         private const val TAG = "DreamPickerReceiver"
+        private const val PERMISSION_WIRELESS_CHARGER_STATUS =
+            "com.google.android.systemui.permission.WIRELESS_CHARGER_STATUS"
 
-        const val ACTION_PREVIEW = "com.google.android.systemui.dreamliner.action.ACTION_PREVIEW"
-        const val ACTION_LOAD_METADATA =
+        private const val ACTION_PREVIEW =
+            "com.google.android.systemui.dreamliner.action.ACTION_PREVIEW"
+        private const val ACTION_LOAD_METADATA =
             "com.google.android.systemui.dreamliner.action.ACTION_LOAD_METADATA"
-        const val ACTION_LAUNCH_SETTINGS =
+        private const val ACTION_LAUNCH_SETTINGS =
             "com.google.android.systemui.dreamliner.action.ACTION_LAUNCH_SETTINGS"
 
         private const val EXTRA_DREAM_PKG_NAME = "dream_pkg_name"

@@ -4,6 +4,8 @@
 -->
 <resources>
     <string name="accessibility_next_alarm">Kitas signalas %s</string>
+    <string name="accessibility_next_page">Kitas puslapis</string>
+    <string name="accessibility_prev_page">Ankstesnis puslapis</string>
     <string name="accessibility_smartspace_page">%1$d psl. iš %2$d</string>
     <string name="generic_smartspace_concatenated_desc">%1$s, %2$s</string>
     <string name="smartspace_content_desc">Apžvalga</string>

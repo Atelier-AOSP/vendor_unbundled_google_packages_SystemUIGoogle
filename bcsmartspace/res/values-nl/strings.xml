@@ -4,6 +4,8 @@
 -->
 <resources>
     <string name="accessibility_next_alarm">Volgende wekker om %s</string>
+    <string name="accessibility_next_page">Volgende pagina</string>
+    <string name="accessibility_prev_page">Vorige pagina</string>
     <string name="accessibility_smartspace_page">Pagina %1$d van %2$d</string>
     <string name="generic_smartspace_concatenated_desc">%1$s, %2$s</string>
     <string name="smartspace_content_desc">Snel overzicht</string>

@@ -80,21 +80,21 @@ open class CustomDigitalTextView(private val clockCtx: CustomClockContext, font:
             if (theme.isDarkTheme) it.fillColorLight else it.fillColorDark
         }
 
-        val assets = clockCtx.assets
+        val assetLoader = clockCtx.assetLoader
         val lockscreenColor =
-            assets.tryReadColor(lockscreenColorRes) ?: assets.getDefaultColor(theme)
+            assetLoader.tryReadColor(lockscreenColorRes) ?: assetLoader.getDefaultColor(theme)
         val aodColor =
-            assets.tryReadColor(aodColorRes)
+            assetLoader.tryReadColor(aodColorRes)
                 ?: when (renderType) {
-                    RenderType.CHANGE_WEIGHT -> assets.getAodColor(theme)
+                    RenderType.CHANGE_WEIGHT -> assetLoader.getAodColor(theme)
                     RenderType.HOLLOW_TEXT,
                     RenderType.STROKE_TEXT,
                     RenderType.OUTER_OUTLINE_TEXT -> Color.TRANSPARENT
                 }
         updateColor(lockscreenColor, aodColor)
 
-        textOutlineColor = assets.tryReadColor(textStyle.outlineColor) ?: Color.TRANSPARENT
-        aodOutlineColor = assets.tryReadColor(aodStyle?.outlineColor) ?: Color.WHITE
+        textOutlineColor = assetLoader.tryReadColor(textStyle.outlineColor) ?: Color.TRANSPARENT
+        aodOutlineColor = assetLoader.tryReadColor(aodStyle?.outlineColor) ?: Color.WHITE
         outlineAnimator.setTextStyle(
             TextAnimator.Style(color = if (dozeFraction < 1f) textOutlineColor else aodOutlineColor)
         )

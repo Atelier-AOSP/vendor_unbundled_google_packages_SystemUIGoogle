@@ -21,7 +21,7 @@ import com.google.android.systemui.columbus.legacy.sensors.GestureSensor
 import java.util.concurrent.Executor
 
 abstract class ServiceAction(context: Context, executor: Executor?) :
-    Action(context, executor, null), IBinder.DeathRecipient {
+    Action(context, executor), IBinder.DeathRecipient {
     protected abstract val supportedCallerPackages: Set<String>
 
     private var columbusService: IColumbusService? = null

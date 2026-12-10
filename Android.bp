@@ -4,10 +4,14 @@
 
 // Stock enables these com.google.android.systemui flags and R8 folds the checks, so src/
 // uses the enabled paths without declaring the flags:
-// - assistant_session_combo_chip_promoted
+// - battery_charging_qs_tile
+// - blueflax_quick_affordance
+// - cdas_message_service
+// - enable_setup_receiver
 // - enable_whiskey
 // - now_playing_lockscreen_extended_interaction
-// - now_playing_lockscreen_shortcut
+// - screenshot_remember_button
+// - suppress_dream_on_battery_charging
 android_library {
     name: "sysuig_monolith",
     // Links the latest com.google.hardware.pixel.display Java library.
@@ -28,6 +32,10 @@ android_library {
     ],
     manifest: "AndroidManifest-res.xml",
     libs: [
+        // Soong repackages the framework's copy of android.service.dreams.Flags for
+        // modules outside its unpackaged-header allowlist. Compile against the flag
+        // library but call the framework's class at runtime, without bundling a copy.
+        "android.service.dreams.flags-aconfig-java",
         "keepanno-annotations",
     ],
     kotlincflags: [
@@ -37,6 +45,9 @@ android_library {
     ],
     plugins: ["dagger2-compiler"],
     static_libs: [
+        "//hardware/google/interfaces:pixel-power-ext-V2-java",
+        "EnergyEffectsColorsLib",
+        "EnergyEffectsLib",
         "PearlLib",
         "ScreenRecordCameraLib",
         "SettingsGoogleLib",
@@ -47,11 +58,9 @@ android_library {
         "androidx.compose.runtime_runtime",
         "autorotate-proto-java",
         "bcsmartspace",
-        "capo-proto-lite-java",
         "columbus-lib",
         "columbus-proto-java",
         "com.google.input-V4-java",
-        "elmyra-proto-java",
         "googlebattery-lib",
         "pixelatoms-proto-lite-java",
         "reversecharging-lib",
@@ -98,10 +107,7 @@ java_defaults {
     system_ext_specific: true,
     dxflags: ["--multi-dex"],
     optimize: {
-        proguard_flags_files: [
-            ":sysui_proguard_common_and_kotlin",
-            "proguard.flags",
-        ],
+        proguard_flags_files: [":sysui_proguard_common_and_kotlin"],
     },
     required: [
         "privapp_whitelist_com.android.systemui",

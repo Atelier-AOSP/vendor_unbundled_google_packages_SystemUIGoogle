@@ -15,6 +15,9 @@ android_library {
     kotlincflags: ["-Xjvm-default=all"],
     plugins: ["dagger2-compiler"],
     static_libs: [
+        "com.android.systemui.bundle.aosp_dagger",
+        "com.android.systemui.bundle.core_dagger",
+        "com.android.systemui.bundle.legacy_dagger",
         "com.android.systemui.bundle.phone_dagger",
         "dagger2",
         "sysuig_monolith",

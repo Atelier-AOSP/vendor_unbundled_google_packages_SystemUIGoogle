@@ -4,6 +4,8 @@
 -->
 <resources>
     <string name="accessibility_next_alarm">Келесі оятқыш уақыты: %s</string>
+    <string name="accessibility_next_page">Келесі бет</string>
+    <string name="accessibility_prev_page">Алдыңғы бет</string>
     <string name="accessibility_smartspace_page">Бет: %1$d/%2$d</string>
     <string name="generic_smartspace_concatenated_desc">%1$s, %2$s</string>
     <string name="smartspace_content_desc">Қысқаша мәлімет</string>

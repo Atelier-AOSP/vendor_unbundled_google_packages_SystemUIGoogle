@@ -12,6 +12,7 @@ import com.android.systemui.screencapture.common.ScreenCaptureReleasable
 import com.android.systemui.screencapture.common.ScreenCaptureScope
 import com.android.systemui.screencapture.common.ScreenCaptureStartable
 import com.android.systemui.screencapture.record.camera.data.repository.ScreenRecordCameraRepository
+import com.android.systemui.screencapture.record.camera.data.repository.ScreenRecordCameraRepositoryImpl
 import com.android.systemui.screencapture.record.camera.domain.interactor.ScreenCaptureCameraHintInteractor
 import com.android.systemui.screencapture.record.camera.domain.interactor.ScreenRecordCameraInteractor
 import com.android.systemui.screencapture.record.camera.domain.interactor.ScreenRecordCameraSurfaceInteractor
@@ -20,6 +21,7 @@ import com.google.android.systemui.screencapture.record.camera.data.repository.G
 import com.google.android.systemui.screenrecord.service.camera.ScreenRecordCameraManager
 import com.google.android.systemui.screenrecord.service.camera.ScreenRecordCameraManagerImpl
 import dagger.Binds
+import dagger.Lazy
 import dagger.Module
 import dagger.Provides
 import dagger.multibindings.IntoSet
@@ -51,12 +53,15 @@ interface GoogleScreenCaptureCameraModule {
         interactor: ScreenCaptureCameraHintInteractor
     ): ScreenCaptureStartable
 
-    @Binds
-    fun bindScreenRecordCameraRepository(
-        impl: GoogleScreenRecordCameraRepositoryImpl
-    ): ScreenRecordCameraRepository
-
     companion object {
+        // ??? Names: R8 inlined this provider. The AOSP repository is injected but never read;
+        // whatever chose between the two was removed.
+        @Provides
+        fun provideScreenRecordCameraRepository(
+            aospRepository: Lazy<ScreenRecordCameraRepositoryImpl>,
+            googleRepository: Lazy<GoogleScreenRecordCameraRepositoryImpl>,
+        ): ScreenRecordCameraRepository = googleRepository.get()
+
         /** Bound to the user selected when the screen capture session starts, as in stock. */
         @Provides
         @ScreenCaptureScope

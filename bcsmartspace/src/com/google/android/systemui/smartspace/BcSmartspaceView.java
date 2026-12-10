@@ -10,10 +10,12 @@ import android.app.smartspace.SmartspaceTargetEvent;
 import android.content.ContentResolver;
 import android.content.Context;
 import android.database.ContentObserver;
+import android.graphics.Rect;
 import android.os.Debug;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.Parcelable;
+import android.os.SystemClock;
 import android.os.UserHandle;
 import android.provider.Settings;
 import android.text.TextUtils;
@@ -21,8 +23,10 @@ import android.util.ArraySet;
 import android.util.AttributeSet;
 import android.util.Log;
 import android.view.MotionEvent;
+import android.view.TouchDelegate;
 import android.view.View;
 import android.view.ViewConfiguration;
+import android.view.ViewStub;
 import android.widget.FrameLayout;
 
 import androidx.recyclerview.widget.RecyclerView;
@@ -39,6 +43,8 @@ import com.google.android.systemui.smartspace.logging.BcSmartspaceCardLoggingInf
 import com.google.android.systemui.smartspace.logging.BcSmartspaceSubcardLoggingInfo;
 import com.google.android.systemui.smartspace.uitemplate.BaseTemplateCard;
 
+import java.lang.ref.WeakReference;
+import java.lang.reflect.Field;
 import java.time.DateTimeException;
 import java.time.Instant;
 import java.util.Collections;
@@ -60,16 +66,22 @@ public class BcSmartspaceView extends FrameLayout
     public int mCardPosition;
     public BcSmartspaceConfigPlugin mConfigProvider;
     public BcSmartspaceDataPlugin mDataProvider;
+    public final Rect mExpandedPagerDotsTouchRect;
     public boolean mHasPerformedLongPress;
+    public boolean mHasPerformedLongPressOnDots;
     public boolean mHasPostedLongPress;
     public float mInitialTouchX;
     public float mInitialTouchY;
+    public boolean mInterceptingTouchForPagerDots;
     public boolean mIsAodEnabled;
     public boolean mIsBackgroundEnabled;
     public final Set<String> mLastReceivedTargets;
     public final Runnable mLongPressCallback;
-    public PageIndicator mPageIndicator;
     public PagerDots mPagerDots;
+    public float mPagerDotsDownX;
+    public float mPagerDotsDownY;
+    public PagerDotsWithArrows mPagerDotsWithArrows;
+    public Runnable mPendingDotsLongPressRunnable;
     public RecyclerView.ViewHolder mPreInflatedViewHolder;
     public float mPreviousDozeAmount;
     public final RecyclerView.RecycledViewPool mRecycledViewPool;
@@ -86,6 +98,9 @@ public class BcSmartspaceView extends FrameLayout
             mScrollState = state;
             if (state == ViewPager2.SCROLL_STATE_DRAGGING) {
                 mSwipedCardPosition = mViewPager2.getCurrentItem();
+                if (mPagerDotsWithArrows != null) {
+                    mPagerDotsWithArrows.setArrowsEnabled(false);
+                }
             }
             if (state == ViewPager2.SCROLL_STATE_IDLE) {
                 if (mSwipedCardPosition != null
@@ -112,6 +127,47 @@ public class BcSmartspaceView extends FrameLayout
         public final void onPageSelected(int position) {
             setSelectedDot(0.0f, position);
             onViewPagerPageSelected(BcSmartspaceView.this, position);
+        }
+    }
+
+    private static class AodContentObserver extends ContentObserver {
+        private final WeakReference<BcSmartspaceView> mViewRef;
+
+        AodContentObserver(Handler handler, BcSmartspaceView view) {
+            super(handler);
+            mViewRef = new WeakReference<>(view);
+        }
+
+        @Override
+        public final void onChange(boolean selfChange) {
+            BcSmartspaceView view = mViewRef.get();
+            if (view != null) {
+                Context context = view.getContext();
+                view.mIsAodEnabled =
+                        Settings.Secure.getIntForUser(
+                                        context.getContentResolver(),
+                                        Settings.Secure.DOZE_ALWAYS_ON,
+                                        0,
+                                        context.getUserId())
+                                == 1;
+            }
+        }
+    }
+
+    private static class BackgroundToggleContentObserver extends ContentObserver {
+        private final WeakReference<BcSmartspaceView> mViewRef;
+
+        BackgroundToggleContentObserver(Handler handler, BcSmartspaceView view) {
+            super(handler);
+            mViewRef = new WeakReference<>(view);
+        }
+
+        @Override
+        public final void onChange(boolean selfChange) {
+            BcSmartspaceView view = mViewRef.get();
+            if (view != null) {
+                view.onBackgroundToggled();
+            }
         }
     }
 
@@ -168,30 +224,14 @@ public class BcSmartspaceView extends FrameLayout
         mLastReceivedTargets = new ArraySet<>();
         mIsAodEnabled = false;
         mIsBackgroundEnabled = false;
+        mExpandedPagerDotsTouchRect = new Rect();
         mCardPosition = 0;
         mPreviousDozeAmount = 0.0f;
         mScrollState = 0;
         mSplitShadeEnabled = false;
-        mAodObserver =
-                new ContentObserver(new Handler()) {
-                    @Override
-                    public final void onChange(boolean selfChange) {
-                        mIsAodEnabled =
-                                Settings.Secure.getIntForUser(
-                                                getContext().getContentResolver(),
-                                                Settings.Secure.DOZE_ALWAYS_ON,
-                                                0,
-                                                getContext().getUserId())
-                                        == 1;
-                    }
-                };
+        mAodObserver = new AodContentObserver(new Handler(), this);
         mBackgroundToggleObserver =
-                new ContentObserver(new Handler(Looper.getMainLooper())) {
-                    @Override
-                    public final void onChange(boolean selfChange) {
-                        onBackgroundToggled();
-                    }
-                };
+                new BackgroundToggleContentObserver(new Handler(Looper.getMainLooper()), this);
         mViewPager2OnPageChangeCallback = new ViewPager2OnPageChangeCallback();
         mLongPressCallback =
                 () -> {
@@ -210,6 +250,87 @@ public class BcSmartspaceView extends FrameLayout
             mHasPostedLongPress = false;
             mViewPager2.removeCallbacks(mLongPressCallback);
         }
+    }
+
+    @Override
+    public final boolean dispatchTouchEvent(MotionEvent event) {
+        if (mPagerDotsWithArrows != null && mPagerDotsWithArrows.getVisibility() == View.VISIBLE) {
+            int action = event.getActionMasked();
+            boolean isInDots =
+                    mExpandedPagerDotsTouchRect.contains((int) event.getX(), (int) event.getY());
+            if (mPagerDotsWithArrows.getArrowsEnabled()) {
+                if (action == MotionEvent.ACTION_DOWN) {
+                    mInterceptingTouchForPagerDots = isInDots;
+                    if (!isInDots) {
+                        mPagerDotsWithArrows.setArrowsEnabled(false);
+                        return true;
+                    }
+                }
+                if (mInterceptingTouchForPagerDots) {
+                    MotionEvent dotsEvent = MotionEvent.obtain(event);
+                    dotsEvent.offsetLocation(
+                            -mPagerDotsWithArrows.getLeft(), -mPagerDotsWithArrows.getTop());
+                    boolean handled = mPagerDotsWithArrows.dispatchTouchEvent(dotsEvent);
+                    dotsEvent.recycle();
+                    if (action == MotionEvent.ACTION_UP || action == MotionEvent.ACTION_CANCEL) {
+                        mInterceptingTouchForPagerDots = false;
+                    }
+                    return handled;
+                }
+            } else if (action == MotionEvent.ACTION_DOWN) {
+                mHasPerformedLongPressOnDots = false;
+                if (isInDots) {
+                    mPagerDotsDownX = event.getX();
+                    mPagerDotsDownY = event.getY();
+                    if (mPendingDotsLongPressRunnable != null) {
+                        removeCallbacks(mPendingDotsLongPressRunnable);
+                    }
+                    mPendingDotsLongPressRunnable =
+                            () -> {
+                                mHasPerformedLongPressOnDots = true;
+                                mPendingDotsLongPressRunnable = null;
+                                if (getParent() != null) {
+                                    getParent().requestDisallowInterceptTouchEvent(true);
+                                }
+                                if (mPagerDotsWithArrows != null) {
+                                    mPagerDotsWithArrows.setArrowsEnabled(true);
+                                }
+                                if (mViewPager2 != null) {
+                                    long now = SystemClock.uptimeMillis();
+                                    MotionEvent cancelEvent =
+                                            MotionEvent.obtain(
+                                                    now, now, MotionEvent.ACTION_CANCEL, 0f, 0f, 0);
+                                    mViewPager2.dispatchTouchEvent(cancelEvent);
+                                    cancelEvent.recycle();
+                                }
+                            };
+                    postDelayed(
+                            mPendingDotsLongPressRunnable, ViewConfiguration.getLongPressTimeout());
+                }
+            } else if (action == MotionEvent.ACTION_MOVE) {
+                if (mPendingDotsLongPressRunnable != null
+                        && Math.hypot(
+                                        event.getX() - mPagerDotsDownX,
+                                        event.getY() - mPagerDotsDownY)
+                                > mTouchSlop) {
+                    removeCallbacks(mPendingDotsLongPressRunnable);
+                    mPendingDotsLongPressRunnable = null;
+                }
+            } else if (action == MotionEvent.ACTION_UP || action == MotionEvent.ACTION_CANCEL) {
+                if (mPendingDotsLongPressRunnable != null) {
+                    removeCallbacks(mPendingDotsLongPressRunnable);
+                    mPendingDotsLongPressRunnable = null;
+                }
+                if (mHasPerformedLongPressOnDots) {
+                    mHasPerformedLongPressOnDots = false;
+                    if (getParent() != null) {
+                        getParent().requestDisallowInterceptTouchEvent(false);
+                    }
+                    return true;
+                }
+            }
+        }
+        return super.dispatchTouchEvent(event);
     }
 
     @Override
@@ -243,7 +364,10 @@ public class BcSmartspaceView extends FrameLayout
             mInitialTouchX = event.getX();
             mInitialTouchY = event.getY();
             mHasPerformedLongPress = false;
-            if (mViewPager2.isLongClickable()) {
+            if ((mPagerDotsWithArrows == null
+                            || !mExpandedPagerDotsTouchRect.contains(
+                                    (int) event.getX(), (int) event.getY()))
+                    && mViewPager2.isLongClickable()) {
                 cancelScheduledLongPress();
                 mHasPostedLongPress = true;
                 mViewPager2.postDelayed(
@@ -328,9 +452,13 @@ public class BcSmartspaceView extends FrameLayout
         super.onAttachedToWindow();
         mViewPager2.setAdapter(mAdapter);
         mViewPager2.registerOnPageChangeCallback(mViewPager2OnPageChangeCallback);
+        if (mPagerDotsWithArrows != null) {
+            mPagerDotsWithArrows.setNumPages(mAdapter.getSmartspaceTargets().size(), isLayoutRtl());
+        }
         if (mPagerDots != null) {
             mPagerDots.setNumPages(mAdapter.getSmartspaceTargets().size(), isLayoutRtl());
         }
+        setViewPager2TouchSlop();
         if (mBgHandler == null) {
             throw new IllegalStateException(
                     "Must set background handler to avoid making binder calls on main thread");
@@ -392,6 +520,14 @@ public class BcSmartspaceView extends FrameLayout
     @Override
     public final void onDetachedFromWindow() {
         super.onDetachedFromWindow();
+        if (mPagerDotsWithArrows != null) {
+            mPagerDotsWithArrows.setArrowsEnabled(false);
+        }
+        setTouchDelegate(null);
+        if (mPendingDotsLongPressRunnable != null) {
+            removeCallbacks(mPendingDotsLongPressRunnable);
+            mPendingDotsLongPressRunnable = null;
+        }
         if (mBgHandler == null) {
             throw new IllegalStateException(
                     "Must set background handler to avoid making binder calls on main thread");
@@ -413,6 +549,7 @@ public class BcSmartspaceView extends FrameLayout
         mViewPager2 = (ViewPager2) pager;
         // The no-op transformer only serves to disable the item animator.
         mViewPager2.setPageTransformer((page, position) -> {});
+        setViewPager2TouchSlop();
         mAdapter = new CardRecyclerViewAdapter(this, mConfigProvider);
         CardRecyclerViewAdapter cardRecyclerViewAdapter =
                 new CardRecyclerViewAdapter(this, mConfigProvider);
@@ -425,9 +562,40 @@ public class BcSmartspaceView extends FrameLayout
                     cardRecyclerViewAdapter.createViewHolder(
                             recyclerView, cardRecyclerViewAdapter.getItemViewType(0));
         }
+        ViewStub indicatorStub = findViewById(R.id.smartspace_page_indicator_stub);
+        if (indicatorStub != null) {
+            indicatorStub.setLayoutResource(R.layout.pager_dots_with_arrows);
+            mPagerDotsWithArrows = (PagerDotsWithArrows) indicatorStub.inflate();
+        }
         View indicator = findViewById(R.id.smartspace_page_indicator);
-        if (indicator instanceof PagerDots) {
+        if (indicator instanceof PagerDotsWithArrows) {
+            mPagerDotsWithArrows = (PagerDotsWithArrows) indicator;
+        } else if (indicator instanceof PagerDots) {
             mPagerDots = (PagerDots) indicator;
+        }
+        if (mPagerDotsWithArrows != null) {
+            int paddingStart =
+                    getResources()
+                            .getDimensionPixelSize(R.dimen.non_remoteviews_card_padding_start);
+            mPagerDotsWithArrows.setPaddingRelative(
+                    paddingStart,
+                    mPagerDotsWithArrows.getPaddingTop(),
+                    mPagerDotsWithArrows.getPaddingEnd(),
+                    mPagerDotsWithArrows.getPaddingBottom());
+            mPagerDotsWithArrows.setOnArrowClickListener(
+                    direction -> {
+                        int currentItem = mViewPager2.getCurrentItem();
+                        if (direction == PagerDotsWithArrows.Direction.START) {
+                            if (currentItem > 0) {
+                                mViewPager2.setCurrentItem(currentItem - 1, true);
+                            }
+                        } else if (currentItem < mAdapter.getSmartspaceTargets().size() - 1) {
+                            mViewPager2.setCurrentItem(currentItem + 1, true);
+                        }
+                    });
+            mPagerDotsWithArrows.addOnLayoutChangeListener(
+                    (v, left, top, right, bottom, oldLeft, oldTop, oldRight, oldBottom) ->
+                            updateExpandedPagerDotsTouchRect());
         }
         if (mPagerDots != null) {
             int paddingStart =
@@ -454,6 +622,7 @@ public class BcSmartspaceView extends FrameLayout
             mPreInflatedViewHolder = null;
         }
         super.onLayout(changed, left, top, right, bottom);
+        updateExpandedPagerDotsTouchRect();
     }
 
     @Override
@@ -501,6 +670,9 @@ public class BcSmartspaceView extends FrameLayout
         Runnable updateTargetsRunnable =
                 () -> {
                     int size = mAdapter.getSmartspaceTargets().size();
+                    if (mPagerDotsWithArrows != null) {
+                        mPagerDotsWithArrows.setNumPages(size, isRtl);
+                    }
                     if (mPagerDots != null) {
                         mPagerDots.setNumPages(size, isRtl);
                     }
@@ -560,6 +732,14 @@ public class BcSmartspaceView extends FrameLayout
     }
 
     @Override
+    public final void onWindowVisibilityChanged(int visibility) {
+        super.onWindowVisibilityChanged(visibility);
+        if (visibility != View.VISIBLE && mPagerDotsWithArrows != null) {
+            mPagerDotsWithArrows.setArrowsEnabled(false);
+        }
+    }
+
+    @Override
     public final void registerConfigProvider(BcSmartspaceConfigPlugin configProvider) {
         mConfigProvider = configProvider;
         mAdapter.setConfigProvider(configProvider);
@@ -606,6 +786,14 @@ public class BcSmartspaceView extends FrameLayout
             alpha = progress < 0.36f ? (0.36f - progress) / 0.36f : (progress - 0.36f) / 0.64f;
         }
         setAlpha(alpha);
+        if (mPagerDotsWithArrows != null) {
+            mPagerDotsWithArrows.setNumPages(mAdapter.getSmartspaceTargets().size(), isLayoutRtl());
+            mPagerDotsWithArrows.setAlpha(alpha);
+            if (mPagerDotsWithArrows.getVisibility() != View.GONE) {
+                BcSmartspaceTemplateDataUtils.updateVisibility(
+                        mPagerDotsWithArrows, dozeAmount == 1.0f ? View.INVISIBLE : View.VISIBLE);
+            }
+        }
         if (mPagerDots != null) {
             mPagerDots.setNumPages(mAdapter.getSmartspaceTargets().size(), isLayoutRtl());
             mPagerDots.setAlpha(alpha);
@@ -669,6 +857,13 @@ public class BcSmartspaceView extends FrameLayout
 
     @Override
     public final void setHorizontalPaddings(int padding) {
+        if (mPagerDotsWithArrows != null) {
+            mPagerDotsWithArrows.setPaddingRelative(
+                    padding,
+                    mPagerDotsWithArrows.getPaddingTop(),
+                    padding,
+                    mPagerDotsWithArrows.getPaddingBottom());
+        }
         if (mPagerDots != null) {
             mPagerDots.setPaddingRelative(
                     padding, mPagerDots.getPaddingTop(), padding, mPagerDots.getPaddingBottom());
@@ -694,6 +889,9 @@ public class BcSmartspaceView extends FrameLayout
     @Override
     public final void setPrimaryTextColor(int color) {
         mAdapter.setPrimaryTextColor(color);
+        if (mPagerDotsWithArrows != null) {
+            mPagerDotsWithArrows.setPrimaryColor(color);
+        }
         if (mPagerDots != null) {
             mPagerDots.setPrimaryColor(color);
         }
@@ -705,8 +903,11 @@ public class BcSmartspaceView extends FrameLayout
     }
 
     public final void setSelectedDot(float f, int i) {
-        if (mPagerDots != null && i >= 0 && i < mPagerDots.getNumPages()) {
-            mPagerDots.setPageOffset(i, f);
+        if (mPagerDotsWithArrows != null) {
+            mPagerDotsWithArrows.setPageOffset(f, i);
+        }
+        if (mPagerDots != null) {
+            mPagerDots.setPageOffset(f, i);
         }
     }
 
@@ -729,6 +930,61 @@ public class BcSmartspaceView extends FrameLayout
             getContext().getTheme().applyStyle(R.style.LauncherSmartspaceView, true);
         }
         mAdapter.setUiSurface(uiSurface);
+    }
+
+    public final void setViewPager2TouchSlop() {
+        try {
+            if (mViewPager2 == null) {
+                return;
+            }
+            View child = mViewPager2.getChildAt(0);
+            if (child instanceof RecyclerView) {
+                RecyclerView recyclerView = (RecyclerView) child;
+                // setScrollingTouchSlop() only takes the default or paging slop.
+                Field touchSlopField = RecyclerView.class.getDeclaredField("mTouchSlop");
+                int touchSlop =
+                        (int)
+                                (ViewConfiguration.get(recyclerView.getContext())
+                                                        .getScaledTouchSlop()
+                                                * 0.5f
+                                        - 1.0f);
+                touchSlopField.setAccessible(true);
+                touchSlopField.setInt(recyclerView, touchSlop);
+                touchSlopField.setAccessible(false);
+            }
+        } catch (IllegalAccessException | NoSuchFieldException e) {
+            if (DEBUG) {
+                Log.w("BcSmartspaceView", "Issue while setting recyclerView touchSlop", e);
+            }
+        }
+    }
+
+    public final void updateExpandedPagerDotsTouchRect() {
+        if (mPagerDotsWithArrows == null || mPagerDotsWithArrows.getVisibility() != View.VISIBLE) {
+            mExpandedPagerDotsTouchRect.setEmpty();
+            setTouchDelegate(null);
+            return;
+        }
+        mPagerDotsWithArrows.getHitRect(mExpandedPagerDotsTouchRect);
+        if (mExpandedPagerDotsTouchRect.isEmpty()) {
+            return;
+        }
+        int minTouchSize =
+                getContext()
+                        .getResources()
+                        .getDimensionPixelSize(R.dimen.smartspace_pagination_arrow_touch_size);
+        int width = mExpandedPagerDotsTouchRect.width();
+        if (width < minTouchSize) {
+            int extraWidth = minTouchSize - width;
+            mExpandedPagerDotsTouchRect.left -= extraWidth / 2;
+            mExpandedPagerDotsTouchRect.right += extraWidth - extraWidth / 2;
+        }
+        int height = mExpandedPagerDotsTouchRect.height();
+        if (height < minTouchSize) {
+            mExpandedPagerDotsTouchRect.top -= minTouchSize - height;
+        }
+        setTouchDelegate(
+                new TouchDelegate(new Rect(mExpandedPagerDotsTouchRect), mPagerDotsWithArrows));
     }
 
     @Override

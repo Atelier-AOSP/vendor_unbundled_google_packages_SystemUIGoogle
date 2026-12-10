@@ -4,6 +4,8 @@
 -->
 <resources>
     <string name="accessibility_next_alarm">Hurrengo alarma: %s</string>
+    <string name="accessibility_next_page">Hurrengo orria</string>
+    <string name="accessibility_prev_page">Aurreko orria</string>
     <string name="accessibility_smartspace_page">%2$d orritik %1$dgarrena</string>
     <string name="generic_smartspace_concatenated_desc">%1$s: %2$s</string>
     <string name="smartspace_content_desc">Begi-kolpean</string>

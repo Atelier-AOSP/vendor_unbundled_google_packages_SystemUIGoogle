@@ -22,6 +22,7 @@ import com.android.systemui.util.settings.SecureSettings
 import com.google.android.systemui.power.IncompatibleChargerNotification
 import com.google.android.systemui.power.PulsarController
 import com.google.android.systemui.power.batterycharging.domain.interactor.BatteryChargingInteractor
+import com.google.android.systemui.power.batterycharging.domain.interactor.BatteryChargingInteractor.BatteryChargingTriggerSource
 import com.google.android.systemui.res.R
 import javax.inject.Inject
 import kotlin.properties.Delegates
@@ -168,9 +169,26 @@ constructor(
                 }
             }
 
-            override fun setRescheduled(rescheduled: Boolean) {}
+            override fun setBodegaEnabled(enabled: Boolean) {
+                val callerPackage = ensureSupportedCallers()
+                runBlockingTraced {
+                    Log.i(TAG, "setBodegaEnabled: ${callerPackage.contentToString()}")
+                    batteryChargingInteractor.setBodegaEnabled(
+                        enabled,
+                        BatteryChargingTriggerSource.SETTINGS,
+                    )
+                }
+            }
 
-            override fun isRescheduled(): Boolean = false
+            override fun isBodegaEligible(): Boolean {
+                val callerPackage = ensureSupportedCallers()
+                return runBlockingTraced {
+                    Log.i(TAG, "isBodegaEligible: ${callerPackage.contentToString()}")
+                    batteryChargingInteractor.checkEligibility().also {
+                        Log.d(TAG, "isBodegaEligible = $it")
+                    }
+                }
+            }
         }
 
     override fun onCreate() {
@@ -232,7 +250,7 @@ constructor(
         val callingUid = Binder.getCallingUid()
         Log.d(TAG, "ensureSupportedCallers: pkg=$callingUid")
         val packages = context.packageManager.getPackagesForUid(callingUid)
-        if (packages != null && packages.none { it in SUPPORTED_CALLERS }) {
+        if (packages == null || packages.none { it in SUPPORTED_CALLERS }) {
             throw SecurityException("ensureSupportedCallers: ${packages.contentToString()}")
         }
         return packages

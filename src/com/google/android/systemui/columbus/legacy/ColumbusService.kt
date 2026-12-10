@@ -11,11 +11,11 @@ import com.android.systemui.dagger.SysUISingleton
 import com.android.systemui.dagger.qualifiers.Main
 import com.android.systemui.util.concurrency.DelayableExecutor
 import com.android.systemui.util.time.SystemClock
-import com.google.android.systemui.columbus.actions.ActionCompat
 import com.google.android.systemui.columbus.gates.GateCompat
 import com.google.android.systemui.columbus.legacy.ColumbusModule.Companion.COLUMBUS_ACTIONS
 import com.google.android.systemui.columbus.legacy.ColumbusModule.Companion.COLUMBUS_EFFECTS
 import com.google.android.systemui.columbus.legacy.ColumbusModule.Companion.COLUMBUS_GATES
+import com.google.android.systemui.columbus.legacy.actions.Action
 import com.google.android.systemui.columbus.legacy.feedback.FeedbackEffect
 import com.google.android.systemui.columbus.legacy.sensors.GestureController
 import com.google.android.systemui.columbus.legacy.sensors.GestureSensor
@@ -28,7 +28,7 @@ import javax.inject.Named
 class ColumbusService
 @Inject
 constructor(
-    @Named(COLUMBUS_ACTIONS) private val actions: List<@JvmSuppressWildcards ActionCompat>,
+    @Named(COLUMBUS_ACTIONS) private val actions: List<@JvmSuppressWildcards Action>,
     @Named(COLUMBUS_EFFECTS) private val effects: Set<@JvmSuppressWildcards FeedbackEffect>,
     @Named(COLUMBUS_GATES) private val gates: Set<@JvmSuppressWildcards GateCompat>,
     private val gestureController: GestureController,
@@ -37,7 +37,7 @@ constructor(
     private val systemClock: SystemClock,
 ) : Dumpable {
     private val wakeLock = powerManager.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, TAG)
-    private var lastActiveAction: ActionCompat? = null
+    private var lastActiveAction: Action? = null
     private var lastStateChangeTimestamp = 0L
     private var removeStartListeningRunnable: Runnable? = null
     private var removeStopListeningRunnable: Runnable? = null
@@ -75,7 +75,7 @@ constructor(
         updateSensorListener()
     }
 
-    private fun updateActiveAction(): ActionCompat? {
+    private fun updateActiveAction(): Action? {
         val action = actions.firstOrNull { it.isAvailable }
         lastActiveAction?.let {
             if (action != it) {

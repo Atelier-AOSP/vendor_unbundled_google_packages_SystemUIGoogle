@@ -8,6 +8,8 @@ import android.app.smartspace.SmartspaceTarget
 import android.appwidget.AppWidgetHostView
 import android.content.Context
 import android.view.View
+import android.view.accessibility.AccessibilityNodeInfo
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import com.android.systemui.plugins.BcSmartspaceDataPlugin
 import com.google.android.systemui.smartspace.logging.BcSmartspaceCardLoggingInfo
 
@@ -70,6 +72,11 @@ class BcSmartspaceRemoteViewsCard(context: Context) : AppWidgetHostView(context)
             )
 
     override fun getView(): View = this
+
+    override fun onInitializeAccessibilityNodeInfo(info: AccessibilityNodeInfo) {
+        super.onInitializeAccessibilityNodeInfo(info)
+        AccessibilityNodeInfoCompat.wrap(info).setRoleDescription("\u200B")
+    }
 
     override fun setDozeAmount(dozeAmount: Float) {}
 

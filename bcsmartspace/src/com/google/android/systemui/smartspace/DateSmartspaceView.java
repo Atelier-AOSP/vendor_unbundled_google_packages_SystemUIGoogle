@@ -119,6 +119,8 @@ public class DateSmartspaceView extends LinearLayout
     public final void onFinishInflate() {
         super.onFinishInflate();
         mDateView = findViewById(R.id.date);
+        mDateView.setClickable(false);
+        mDateView.setFocusable(false);
         mNextAlarmTextView = findViewById(R.id.alarm_text_view);
         mDndImageView = findViewById(R.id.dnd_icon);
     }

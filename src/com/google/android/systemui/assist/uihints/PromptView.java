@@ -19,7 +19,7 @@ import com.android.systemui.assist.AssistManager;
 
 import com.google.android.systemui.res.R;
 
-/** Shows the invocation hint ("squeeze" or "swipe") while the assistant gesture progresses. */
+/** Shows the invocation hint ("swipe") while the assistant gesture progresses. */
 public class PromptView extends TextView {
     private static final float HIDE_PROGRESS = 0.8f;
     // Stock folds 0.8f * 0.4f, which is 0.32000002f rather than 0.32f.
@@ -35,7 +35,6 @@ public class PromptView extends TextView {
     private boolean mEnabled = false;
     private int mLastInvocationType = AssistManager.INVOCATION_TYPE_UNKNOWN;
     private String mHandleString;
-    private String mSqueezeString;
 
     public PromptView(Context context) {
         this(context, null);
@@ -56,7 +55,6 @@ public class PromptView extends TextView {
         mTextColorLight = getContext().getColor(R.color.transcription_text_light);
         mRiseDistance = getResources().getDimension(R.dimen.assist_prompt_rise_distance);
         mHandleString = getResources().getString(R.string.handle_invocation_prompt);
-        mSqueezeString = getResources().getString(R.string.squeeze_invocation_prompt);
         setHasDarkBackground(!mHasDarkBackground);
     }
 
@@ -64,7 +62,6 @@ public class PromptView extends TextView {
     protected void onConfigurationChanged(Configuration newConfig) {
         super.onConfigurationChanged(newConfig);
         mHandleString = getResources().getString(R.string.handle_invocation_prompt);
-        mSqueezeString = getResources().getString(R.string.squeeze_invocation_prompt);
         int changes = mLastConfig.updateFrom(newConfig);
         boolean densityChanged = (changes & ActivityInfo.CONFIG_DENSITY) != 0;
         boolean fontScaleChanged = (changes & ActivityInfo.CONFIG_FONT_SCALE) != 0;
@@ -120,12 +117,6 @@ public class PromptView extends TextView {
                 setText(mHandleString);
                 announceForAccessibility(mHandleString);
             }
-        } else if (type == AssistManager.INVOCATION_TYPE_OTHER) {
-            if (mLastInvocationType != type) {
-                mLastInvocationType = type;
-                setText(mSqueezeString);
-                announceForAccessibility(mSqueezeString);
-            }
         } else {
             mLastInvocationType = AssistManager.INVOCATION_TYPE_UNKNOWN;
             setText("");
@@ -133,7 +124,7 @@ public class PromptView extends TextView {
 
         setVisibility(VISIBLE);
         setTranslationY(-mRiseDistance * progress);
-        if (type != AssistManager.INVOCATION_TYPE_OTHER && progress > HIDE_PROGRESS) {
+        if (progress > HIDE_PROGRESS) {
             setAlpha(0);
         } else if (progress > FULL_ALPHA_PROGRESS) {
             setAlpha(1);

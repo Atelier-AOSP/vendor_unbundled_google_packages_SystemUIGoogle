@@ -56,6 +56,7 @@ import com.android.systemui.Dependency;
 import com.android.systemui.doze.DozeReceiver;
 import com.android.systemui.graphics.ImageLoader;
 import com.android.systemui.media.NotificationMediaManager;
+import com.android.systemui.media.remedia.data.model.MediaDataUtils;
 import com.android.systemui.monet.ColorScheme;
 import com.android.systemui.plugins.ActivityStarter;
 import com.android.systemui.plugins.BcSmartspaceDataPlugin;
@@ -111,6 +112,7 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
     private int mAnimationState;
     private Executor mBackgroundExecutor;
     private Uri mCurrentLoadedAlbumArtUri;
+    private Typeface mDefaultTypeface;
     private DelayedWakeLock.Factory mDelayedWakeLockFactory;
     private ImageView mDockedTopIcon;
     private boolean mDozing;
@@ -166,6 +168,13 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
         } catch (PendingIntent.CanceledException e) {
             Log.w(TAG, "Sending intent failed: " + e);
         }
+    }
+
+    public static void setEllipsisStateForTextView(
+            TextView textView, int maxWidth, TextUtils.TruncateAt truncateAt) {
+        textView.setMaxWidth(maxWidth);
+        textView.setEllipsize(truncateAt);
+        textView.setSelected(truncateAt == TextUtils.TruncateAt.MARQUEE);
     }
 
     public static void updateContainerAccessibility(
@@ -267,6 +276,7 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
                 updateContainerWidthOnFoldableDevice(
                         configuration.screenWidthDp, configuration.smallestScreenWidthDp);
             }
+            mDefaultTypeface = mTextView.getTypeface();
             mTextView.setEnabled(!mDozing);
             mIsCurrentlyInExpandedState = false;
             updateColors();
@@ -320,7 +330,10 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
     @Override
     public void onAttachedToWindow() {
         super.onAttachedToWindow();
-        Dependency.get(StatusBarStateController.class).addCallback(this);
+        StatusBarStateController statusBarStateController =
+                Dependency.get(StatusBarStateController.class);
+        statusBarStateController.addCallback(this);
+        mStatusBarState = statusBarStateController.getState();
         Dependency.get(NotificationMediaManager.class).addCallback(this);
     }
 
@@ -380,7 +393,7 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
     public void onPrimaryMetadataOrStateChanged(MediaMetadata metadata, int state) {
         if (mMediaPlaybackState != state) {
             mMediaPlaybackState = state;
-            if (NotificationMediaManager.isPlayingState(state)) {
+            if (MediaDataUtils.isPlayingState(state)) {
                 setAmbientMusic(null, null, null, 0, false, null, null);
             }
         }
@@ -594,8 +607,7 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
                 isExtendedIndicationRecognitionResult() ? mExtendedIndication.artistName : null;
 
         mTextView.setTypeface(
-                mTextView.getTypeface(),
-                mUsingExtendedIndication ? Typeface.BOLD : Typeface.NORMAL);
+                mDefaultTypeface, mUsingExtendedIndication ? Typeface.BOLD : Typeface.NORMAL);
         mTempTextView.setTypeface(mTextView.getTypeface(), Typeface.BOLD);
 
         Drawable finalIcon;
@@ -796,7 +808,6 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
                 .animate()
                 .alpha(1.0f)
                 .translationY(0.0f)
-                .setStartDelay(150L)
                 .setDuration(100L)
                 .setListener(
                         new AnimatorListenerAdapter() {
@@ -818,20 +829,16 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
                                         R.dimen
                                                 .ambient_indication_extended_container_non_text_width);
         TextUtils.TruncateAt truncateAt;
-        if (mIndicationTextMode == 1 && mUsingExtendedIndication) {
-            truncateAt = TextUtils.TruncateAt.END;
+        if (mIndicationTextMode == 1 && isExtendedIndicationRecognitionResult()) {
+            truncateAt = TextUtils.TruncateAt.MARQUEE;
         } else {
             maxWidth = Integer.MAX_VALUE;
             truncateAt = null;
         }
-        mTextView.setMaxWidth(maxWidth);
-        mTextView.setEllipsize(truncateAt);
-        mTextViewExtended.setMaxWidth(maxWidth);
-        mTextViewExtended.setEllipsize(truncateAt);
-        mTempTextView.setMaxWidth(maxWidth);
-        mTempTextView.setEllipsize(truncateAt);
-        mTempTextViewExtended.setMaxWidth(maxWidth);
-        mTempTextViewExtended.setEllipsize(truncateAt);
+        setEllipsisStateForTextView(mTextView, maxWidth, truncateAt);
+        setEllipsisStateForTextView(mTextViewExtended, maxWidth, truncateAt);
+        setEllipsisStateForTextView(mTempTextView, maxWidth, truncateAt);
+        setEllipsisStateForTextView(mTempTextViewExtended, maxWidth, truncateAt);
     }
 
     private void runSongChangeSlideAnimation(

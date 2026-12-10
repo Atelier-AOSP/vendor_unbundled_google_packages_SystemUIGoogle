@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:name="root_vector"
+    android:height="16sp"
+    android:width="16sp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:name="lines_group"
+        android:pivotX="0"
+        android:pivotY="0"
+        android:scaleX="1"
+        android:scaleY="1">
+        <path
+            android:name="bottom_line"
+            android:pathData="M3 18H21"
+            android:strokeColor="#ffffff"
+            android:strokeWidth="3"
+            android:trimPathEnd="0"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0"/>
+        <path
+            android:name="top_line"
+            android:pathData="M3 12H10.5"
+            android:strokeColor="#ffffff"
+            android:strokeWidth="3"
+            android:trimPathEnd="0"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0"/>
+    </group>
+</vector>

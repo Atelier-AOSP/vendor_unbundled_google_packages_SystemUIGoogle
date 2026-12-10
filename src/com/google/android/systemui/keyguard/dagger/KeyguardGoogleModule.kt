@@ -4,17 +4,16 @@
 
 package com.google.android.systemui.keyguard.dagger
 
-import android.content.Context
 import com.android.systemui.CoreStartable
-import com.android.systemui.keyguard.data.quickaffordance.KeyguardQuickAffordanceConfig
-import com.android.systemui.keyguard.ui.view.LowLightLottieView
+import com.android.systemui.keyguard.ui.composable.DeviceEntryOverlay
 import com.google.android.systemui.keyguard.ActiveUnlockChipbarManager
 import com.google.android.systemui.keyguard.RefreshRateRequesterBinder
-import com.google.android.systemui.keyguard.data.quickaffordance.ThermometerQuickAffordanceConfig
-import com.google.android.systemui.keyguard.ui.binder.LowLightFaceAnimationBinder
+import com.google.android.systemui.keyguard.data.repository.FaceAuthLowLightRepository
+import com.google.android.systemui.keyguard.data.repository.FaceAuthLowLightRepositoryImpl
+import com.google.android.systemui.keyguard.domain.interactor.FaceAuthLowLightAnimationInteractor
+import com.google.android.systemui.keyguard.ui.composable.FaceAuthLowLightOverlay
 import dagger.Binds
 import dagger.Module
-import dagger.Provides
 import dagger.multibindings.ClassKey
 import dagger.multibindings.IntoMap
 import dagger.multibindings.IntoSet
@@ -33,21 +32,18 @@ interface KeyguardGoogleModule {
     fun bindRefreshRateRequesterBinder(binder: RefreshRateRequesterBinder): CoreStartable
 
     @Binds
+    fun bindFaceAuthLowLightRepository(
+        impl: FaceAuthLowLightRepositoryImpl
+    ): FaceAuthLowLightRepository
+
+    @Binds
     @IntoMap
-    @ClassKey(LowLightFaceAnimationBinder::class)
-    fun bindLowLightFaceAnimationBinder(binder: LowLightFaceAnimationBinder): CoreStartable
+    @ClassKey(FaceAuthLowLightAnimationInteractor::class)
+    fun bindFaceAuthLowLightAnimationInteractor(
+        interactor: FaceAuthLowLightAnimationInteractor
+    ): CoreStartable
 
     @Binds
     @IntoSet
-    fun bindThermometerQuickAffordanceConfig(
-        config: ThermometerQuickAffordanceConfig
-    ): KeyguardQuickAffordanceConfig
-
-    companion object {
-        // r1 binds no LowLightLottieView; stock builds one from Context for
-        // LowLightFaceAnimationBinder.
-        @Provides
-        fun provideLowLightLottieView(context: Context): LowLightLottieView =
-            LowLightLottieView(context)
-    }
+    fun bindFaceAuthLowLightOverlay(overlay: FaceAuthLowLightOverlay): DeviceEntryOverlay
 }

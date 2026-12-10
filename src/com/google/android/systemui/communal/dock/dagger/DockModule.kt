@@ -12,8 +12,6 @@ import android.net.Uri
 import android.os.UserHandle
 import android.os.UserManager
 import android.provider.Settings
-import android.view.LayoutInflater
-import android.view.View
 import com.android.systemui.dagger.SysUISingleton
 import com.android.systemui.dagger.qualifiers.Application
 import com.android.systemui.dagger.qualifiers.Main
@@ -26,14 +24,12 @@ import com.android.systemui.settings.UserTracker
 import com.android.systemui.shared.condition.Condition
 import com.android.systemui.shared.condition.Monitor
 import com.android.systemui.shared.condition.toCondition
-import com.android.systemui.util.settings.SecureSettings
 import com.google.android.systemui.communal.dock.callbacks.DockingAnimationCallback
 import com.google.android.systemui.communal.dock.callbacks.ServiceBinderCallback
 import com.google.android.systemui.communal.dock.callbacks.TimeoutToDockUserCallback
 import com.google.android.systemui.communal.dock.callbacks.mediashell.MediaShellCallback
-import com.google.android.systemui.communal.dock.callbacks.mediashell.MediaShellInfo
-import com.google.android.systemui.communal.dock.callbacks.mediashell.MediaShellStatusBarView
 import com.google.android.systemui.communal.dock.callbacks.mediashell.dagger.MediaShellComponent
+import com.google.android.systemui.communal.dock.callbacks.mediashell.dagger.MediaShellModule
 import com.google.android.systemui.communal.dock.callbacks.nestdockmanagerservice.NestDockManagerServiceCallback
 import com.google.android.systemui.communal.dock.callbacks.nestdockmanagerservice.dagger.NestDockManagerComponent
 import com.google.android.systemui.communal.dock.conditions.OngoingCommunicationCondition
@@ -43,6 +39,7 @@ import com.google.android.systemui.communal.dock.conditions.TimeoutToDockUserMed
 import com.google.android.systemui.communal.dock.conditions.TimeoutToDockUserSettingCondition
 import com.google.android.systemui.communal.dock.conditions.TimeoutToDockUserSwitchAllowedCondition
 import com.google.android.systemui.communal.dock.conditions.UserUnlockCondition
+import com.google.android.systemui.communal.dock.conditions.dagger.DockConditionsModule
 import com.google.android.systemui.communal.dock.data.DockRepository
 import com.google.android.systemui.communal.dock.data.DockRepositoryImpl
 import com.google.android.systemui.communal.dock.setup.common.OnlineCondition
@@ -58,7 +55,10 @@ import kotlinx.coroutines.CoroutineScope
  * Tablet dock: the dock state, and the callbacks that run while docked (bound services, timeout to
  * the dock user, the Nest dock manager, the docking ripple and the media shell cast name).
  */
-@Module(subcomponents = [MediaShellComponent::class, NestDockManagerComponent::class])
+@Module(
+    includes = [DockConditionsModule::class, MediaShellModule::class],
+    subcomponents = [MediaShellComponent::class, NestDockManagerComponent::class],
+)
 interface DockModule {
     @Binds fun bindDockRepository(impl: DockRepositoryImpl): DockRepository
 
@@ -136,21 +136,6 @@ interface DockModule {
             }
 
         @Provides
-        @Named(TIMEOUT_TO_DOCK_USER_SETTING_DURATION)
-        fun provideTimeoutToDockUserUserSettingDuration(
-            secureSettings: SecureSettings,
-            @Main resources: Resources,
-            @Named(USER_ID) userId: Int,
-        ): Int =
-            secureSettings.getIntForUser(
-                Settings.Secure.TIMEOUT_TO_DOCK_USER,
-                resources.getInteger(
-                    com.android.systemui.res.R.integer.config_defaultDockUserTimeoutMs
-                ),
-                userId,
-            )
-
-        @Provides
         @Named(USER_ID)
         fun provideUserId(userTracker: UserTracker): Int = userTracker.userId
 
@@ -221,22 +206,7 @@ interface DockModule {
         }
 
         @Provides
-        @Named(DEVICE_NAME)
-        fun providesDeviceName(context: Context): String =
-            Settings.Global.getString(context.contentResolver, Settings.Global.DEVICE_NAME)
-
-        @Provides
         @Named(DEVICE_NAME_URI)
         fun providesDeviceNameUri(): Uri = Settings.Global.getUriFor(Settings.Global.DEVICE_NAME)
-
-        @Provides
-        @Named(STATUS_BAR_ITEM_VIEW)
-        fun providesStatusBarItemView(
-            layoutInflater: LayoutInflater,
-            mediaShellInfo: MediaShellInfo,
-        ): View =
-            (layoutInflater.inflate(R.layout.media_shell_status_bar_item, null)
-                    as MediaShellStatusBarView)
-                .apply { setMediaShellInfo(mediaShellInfo) }
     }
 }

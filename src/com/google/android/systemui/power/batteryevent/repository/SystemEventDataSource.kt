@@ -8,16 +8,21 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
+import android.database.ContentObserver
 import android.hardware.usb.UsbManager
-import android.os.BatteryManager
+import android.net.Uri
+import android.os.Handler
+import android.os.Looper
 import android.util.Log
 import com.android.systemui.broadcast.BroadcastDispatcher
+import com.android.systemui.util.settings.GlobalSettings
 import com.google.android.systemui.power.batteryevent.aidl.BatteryEventType
 import com.google.android.systemui.power.batteryevent.common.BatteryEventSubscriber
 import com.google.android.systemui.power.batteryevent.common.EventDataType
 import com.google.android.systemui.power.batteryevent.common.FrameworkApiDataType
 import com.google.android.systemui.power.batteryevent.common.HalDataType
 import com.google.android.systemui.power.batteryevent.common.SettingsDataType
+import com.google.android.systemui.power.batteryevent.common.data.BatteryExtras
 import com.google.android.systemui.power.batteryevent.common.data.EventData
 import com.google.android.systemui.power.batteryevent.common.data.FrameworkApiEventData
 import com.google.android.systemui.power.batteryevent.common.data.HalEventData
@@ -29,16 +34,27 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 class SystemEventDataSource(
+    private val context: Context,
     private val halDataSource: HalDataSource,
     private val settingsDataSource: SettingsDataSource,
     private val frameworkDataSource: FrameworkDataSource,
     private val broadcastDispatcher: BroadcastDispatcher,
     private val backgroundDispatcher: CoroutineDispatcher,
     private val applicationScope: CoroutineScope,
+    private val globalSettings: GlobalSettings,
 ) : BroadcastReceiver() {
     private var subscribers: List<BatteryEventSubscriber> = emptyList()
     private var onEventSourceUpdate: (SystemEventData, List<BatteryEventType>) -> Unit = { _, _ -> }
-    private val actionToEventDataTypeCache = mutableMapOf<String, List<EventDataType>>()
+    private val actionToEventDataTypesCache = mutableMapOf<String, List<EventDataType>>()
+    private val uriToEventDataTypesCache = mutableMapOf<String, List<EventDataType>>()
+    private val settingsObserver =
+        object : ContentObserver(Handler(Looper.getMainLooper())) {
+            override fun onChange(selfChange: Boolean, uri: Uri?) {
+                Log.d(TAG, "settingsObserver.onChange: $uri")
+                if (uri == null) return
+                applicationScope.launch { processUriChange(uri) }
+            }
+        }
     private var lastSystemEventData =
         SystemEventData(
             intentAction = "",
@@ -62,8 +78,15 @@ class SystemEventDataSource(
         this.subscribers = subscribers
         this.onEventSourceUpdate = onEventSourceUpdate
         val filter = IntentFilter()
-        subscribers.forEach { subscriber -> subscriber.actions.forEach { filter.addAction(it) } }
+        val contentUris = linkedSetOf<Uri>()
+        subscribers.forEach { subscriber ->
+            subscriber.actions.forEach { filter.addAction(it) }
+            contentUris.addAll(subscriber.contentUris)
+        }
         broadcastDispatcher.registerReceiver(this, filter)
+        contentUris.forEach {
+            globalSettings.registerContentObserverAsync(it, false, settingsObserver)
+        }
     }
 
     override fun onReceive(context: Context, intent: Intent?) {
@@ -72,57 +95,60 @@ class SystemEventDataSource(
             Log.w(TAG, "onReceive, unexpected intent $intent")
             return
         }
-        Log.d(TAG, "onReceive: intentAction")
-        applicationScope.launch {
-            withContext(backgroundDispatcher) { processIntent(context, intent, intentAction) }
-        }
+        Log.d(TAG, "onReceive: $intentAction")
+        applicationScope.launch { processIntent(context, intent, intentAction) }
     }
 
-    private fun processIntent(context: Context, receivedIntent: Intent, intentAction: String) {
-        val batteryIntent =
-            if (intentAction == Intent.ACTION_BATTERY_CHANGED) {
-                receivedIntent
-            } else {
-                context.registerReceiver(null, IntentFilter(Intent.ACTION_BATTERY_CHANGED))
+    private suspend fun processIntent(
+        context: Context,
+        receivedIntent: Intent,
+        intentAction: String,
+    ) =
+        withContext(backgroundDispatcher) {
+            val batteryIntent =
+                if (intentAction == Intent.ACTION_BATTERY_CHANGED) {
+                    receivedIntent
+                } else {
+                    context.registerReceiver(null, IntentFilter(Intent.ACTION_BATTERY_CHANGED))
+                }
+            if (batteryIntent == null) {
+                Log.w(TAG, "no battery sticky intent")
+                return@withContext
             }
-        if (batteryIntent == null) {
-            Log.i(TAG, "no battery sticky intent")
-            return
+            updateState(intentAction, null, BatteryExtras(batteryIntent))
         }
-        val plugged = batteryIntent.getIntExtra(BatteryManager.EXTRA_PLUGGED, 0)
-        val scale = batteryIntent.getIntExtra(BatteryManager.EXTRA_SCALE, 100)
-        val level = batteryIntent.getIntExtra(BatteryManager.EXTRA_LEVEL, 0)
-        val chargingStatus =
-            batteryIntent.getIntExtra(
-                BatteryManager.EXTRA_CHARGING_STATUS,
-                BatteryManager.CHARGING_POLICY_DEFAULT,
-            )
-        val maxChargingCurrent =
-            batteryIntent.getIntExtra(BatteryManager.EXTRA_MAX_CHARGING_CURRENT, 0)
-        val maxChargingVoltage =
-            batteryIntent.getIntExtra(BatteryManager.EXTRA_MAX_CHARGING_VOLTAGE, 0)
-        val status =
-            batteryIntent.getIntExtra(
-                BatteryManager.EXTRA_STATUS,
-                BatteryManager.BATTERY_STATUS_UNKNOWN,
-            )
 
-        val eventDataTypes = getAllEventDataType(intentAction)
-        halDataSource.update(eventDataTypes.filterIsInstance<HalDataType>(), plugged)
+    private suspend fun processUriChange(uri: Uri) =
+        withContext(backgroundDispatcher) {
+            val batteryIntent =
+                context.registerReceiver(null, IntentFilter(Intent.ACTION_BATTERY_CHANGED))
+            if (batteryIntent == null) {
+                Log.i(TAG, "no battery sticky intent for uri change")
+                return@withContext
+            }
+            updateState(null, uri, BatteryExtras(batteryIntent))
+        }
+
+    private fun updateState(intentAction: String?, uri: Uri?, extras: BatteryExtras) {
+        val eventDataTypes = buildList {
+            if (intentAction != null) addAll(getEventDataTypesForAction(intentAction))
+            if (uri != null) addAll(getEventDataTypesForUri(uri))
+        }
+        halDataSource.update(eventDataTypes.filterIsInstance<HalDataType>(), extras.plugged)
         settingsDataSource.update(eventDataTypes.filterIsInstance<SettingsDataType>())
         frameworkDataSource.update(eventDataTypes.filterIsInstance<FrameworkApiDataType>())
 
         val last = lastSystemEventData
         val updatedEventData =
             SystemEventData(
-                intentAction = intentAction,
-                plugged = last.plugged.update(plugged),
-                batteryScale = last.batteryScale.update(scale),
-                batteryLevel = last.batteryLevel.update(level),
-                chargingStatus = last.chargingStatus.update(chargingStatus),
-                maxChargingCurrent = last.maxChargingCurrent.update(maxChargingCurrent),
-                maxChargingVoltage = last.maxChargingVoltage.update(maxChargingVoltage),
-                batteryStatus = last.batteryStatus.update(status),
+                intentAction = intentAction ?: CONTENT_OBSERVER_UPDATE,
+                plugged = last.plugged.update(extras.plugged),
+                batteryScale = last.batteryScale.update(extras.scale),
+                batteryLevel = last.batteryLevel.update(extras.level),
+                chargingStatus = last.chargingStatus.update(extras.chargingStatus),
+                maxChargingCurrent = last.maxChargingCurrent.update(extras.maxChargingCurrent),
+                maxChargingVoltage = last.maxChargingVoltage.update(extras.maxChargingVoltage),
+                batteryStatus = last.batteryStatus.update(extras.status),
                 halEventData =
                     HalEventData(
                         last.halEventData.dockDefendStatus.update(
@@ -159,8 +185,10 @@ class SystemEventDataSource(
                     ),
             )
         Log.d(TAG, "updatedEventData: $updatedEventData")
+        // Content URI updates are always dispatched.
         if (
-            intentAction != UsbManager.ACTION_USB_PORT_COMPLIANCE_CHANGED &&
+            intentAction != null &&
+                intentAction != UsbManager.ACTION_USB_PORT_COMPLIANCE_CHANGED &&
                 updatedEventData == lastSystemEventData
         ) {
             Log.d(TAG, "extra doesn't changed, no need to onEventSourceUpdate")
@@ -170,13 +198,23 @@ class SystemEventDataSource(
         onEventSourceUpdate(updatedEventData, BatteryEventType.entries)
     }
 
-    private fun getAllEventDataType(intentAction: String): List<EventDataType> =
-        actionToEventDataTypeCache.getOrPut(intentAction) {
+    private fun getEventDataTypesForAction(intentAction: String): List<EventDataType> =
+        actionToEventDataTypesCache.getOrPut(intentAction) {
             subscribers
                 .filter { it.actions.contains(intentAction) }
                 .flatMap { it.eventDataType }
                 .distinct()
         }
+
+    private fun getEventDataTypesForUri(uri: Uri): List<EventDataType> {
+        val uriString = uri.toString()
+        return uriToEventDataTypesCache.getOrPut(uriString) {
+            subscribers
+                .filter { subscriber -> subscriber.contentUris.any { it.toString() == uriString } }
+                .flatMap { it.eventDataType }
+                .distinct()
+        }
+    }
 
     private fun <T : Any> EventData<T>.update(newValue: T): EventData<T> =
         if (value == newValue) {
@@ -187,5 +225,6 @@ class SystemEventDataSource(
 
     private companion object {
         const val TAG = "SystemEventDataSource"
+        const val CONTENT_OBSERVER_UPDATE = "content_observer_update"
     }
 }

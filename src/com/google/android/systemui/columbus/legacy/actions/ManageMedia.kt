@@ -24,16 +24,16 @@ constructor(
     private val audioManager: AudioManager,
     private val uiEventLogger: UiEventLogger,
     @Main executor: Executor,
-) : UserAction(context, executor) {
+) : Action(context, executor) {
     override val tag = "Columbus/ManageMedia"
 
     init {
         setAvailable(true)
     }
 
-    override fun availableOnLockscreen() = true
+    override val availableOnLockscreen = true
 
-    override fun availableOnScreenOff() = true
+    override val availableOnScreenOff = true
 
     override fun onTrigger(detectionProperties: GestureSensor.DetectionProperties?) {
         val isMusicActive = audioManager.isMusicActive || audioManager.isMusicActiveRemotely

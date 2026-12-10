@@ -104,11 +104,12 @@ class WirelessChargerCommander @Inject constructor(val wirelessCharger: Optional
                 orientation,
                 isGetInfoSupported,
                 id,
-                manufacturerCode ->
+                manufacturerCode,
+                product ->
                 Log.i(
                     TAG,
-                    "IDP() response: d=$docked, i=$id, m=$manufacturerCode, t=$type, " +
-                        "o=$orientation, sgi=$isGetInfoSupported",
+                    "IDP() response: d=$docked, i=$id, m=$manufacturerCode, p=$product, " +
+                        "t=$type, o=$orientation, sgi=$isGetInfoSupported",
                 )
                 callback.onCallback(
                     docked,
@@ -117,6 +118,7 @@ class WirelessChargerCommander @Inject constructor(val wirelessCharger: Optional
                     isGetInfoSupported,
                     id,
                     manufacturerCode,
+                    product,
                 )
             }
         }

@@ -4,6 +4,7 @@
 
 package com.google.android.systemui.columbus.gates
 
+import android.content.Context
 import android.view.Display
 import android.view.KeyEvent
 import com.android.systemui.shared.system.InputMonitorCompat
@@ -126,8 +127,8 @@ abstract class GateModule {
         @Provides
         @JvmStatic
         @Named(QUICK_TAP_INPUT_MONITOR)
-        fun provideInputMonitor(): InputMonitorCompat =
-            InputMonitorCompat("Quick Tap", Display.DEFAULT_DISPLAY)
+        fun provideInputMonitor(context: Context): InputMonitorCompat =
+            InputMonitorCompat("Quick Tap", Display.DEFAULT_DISPLAY, context)
 
         @Provides
         @JvmStatic

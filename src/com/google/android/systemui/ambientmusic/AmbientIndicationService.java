@@ -109,10 +109,13 @@ public class AmbientIndicationService extends BroadcastReceiver {
         CharSequence text =
                 intent.getCharSequenceExtra("com.google.android.ambientindication.extra.TEXT");
         PendingIntent openIntent =
-                intent.getParcelableExtra("com.google.android.ambientindication.extra.OPEN_INTENT");
+                intent.getParcelableExtra(
+                        "com.google.android.ambientindication.extra.OPEN_INTENT",
+                        PendingIntent.class);
         PendingIntent favoritingIntent =
                 intent.getParcelableExtra(
-                        "com.google.android.ambientindication.extra.FAVORITING_INTENT");
+                        "com.google.android.ambientindication.extra.FAVORITING_INTENT",
+                        PendingIntent.class);
         CharSequence songTitle =
                 intent.getCharSequenceExtra(
                         "com.google.android.ambientindication.extra.SONG_TITLE");
@@ -164,7 +167,8 @@ public class AmbientIndicationService extends BroadcastReceiver {
                                         songTitle,
                                         artistName,
                                         intent.getParcelableExtra(
-                                                "com.google.android.ambientindication.extra.EXPAND_INTENT"),
+                                                "com.google.android.ambientindication.extra.EXPAND_INTENT",
+                                                PendingIntent.class),
                                         intent.getBooleanExtra(
                                                 "com.google.android.ambientindication.extra.IS_RECOGNITION_RESULT",
                                                 false),
@@ -182,12 +186,12 @@ public class AmbientIndicationService extends BroadcastReceiver {
                                 iconDescription,
                                 null);
                     }
-                    mAlarmManager.setExact(
+                    mAlarmManager.setExactAndAllowWhileIdle(
                             AlarmManager.ELAPSED_REALTIME_WAKEUP,
                             SystemClock.elapsedRealtime() + ttlMillis,
                             "AmbientIndication",
-                            mHideIndicationListener,
-                            null);
+                            mContext.getMainExecutor(),
+                            mHideIndicationListener);
                     Log.i(TAG, "Showing ambient indication.");
                     break;
                 }
@@ -226,7 +230,8 @@ public class AmbientIndicationService extends BroadcastReceiver {
                                     false);
                     PendingIntent dmpIntent =
                             intent.getParcelableExtra(
-                                    "com.google.android.ambientindication.extra.DMP_INTENT");
+                                    "com.google.android.ambientindication.extra.DMP_INTENT",
+                                    PendingIntent.class);
                     String dmpPackageName =
                             intent.getStringExtra(
                                     "com.google.android.ambientindication.extra.DMP_PACKAGE_NAME");
@@ -249,12 +254,12 @@ public class AmbientIndicationService extends BroadcastReceiver {
                                     true,
                                     false,
                                     expandedIndicationData));
-                    mAlarmManager.setExact(
+                    mAlarmManager.setExactAndAllowWhileIdle(
                             AlarmManager.ELAPSED_REALTIME_WAKEUP,
                             SystemClock.elapsedRealtime() + ttlMillis,
                             "AmbientIndication",
-                            mHideIndicationListener,
-                            null);
+                            mContext.getMainExecutor(),
+                            mHideIndicationListener);
                     Log.i(TAG, "Showing expanded ambient indication.");
                     break;
                 }

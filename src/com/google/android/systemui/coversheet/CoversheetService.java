@@ -22,6 +22,7 @@ import com.android.systemui.CoreStartable;
 import com.android.systemui.dagger.qualifiers.Application;
 import com.android.systemui.shared.system.ActivityManagerWrapper;
 import com.android.systemui.statusbar.policy.DeviceProvisionedController;
+import com.android.systemui.user.domain.interactor.HeadlessSystemUserMode;
 import com.android.systemui.util.settings.SystemSettings;
 
 import javax.inject.Inject;
@@ -49,6 +50,7 @@ public class CoversheetService implements CoreStartable {
     private final DeviceProvisionedController mDeviceProvisionedController;
     private final KeyguardUpdateMonitor mKeyguardUpdateMonitor;
     private final ActivityManagerWrapper mActivityManagerWrapper;
+    private final HeadlessSystemUserMode mHeadlessSystemUserMode;
     private final UiEventLogger mLogger;
     private final InstanceId mInstanceId;
     private final String mBuildId;
@@ -87,12 +89,14 @@ public class CoversheetService implements CoreStartable {
             DeviceProvisionedController deviceProvisionedController,
             KeyguardUpdateMonitor keyguardUpdateMonitor,
             ActivityManagerWrapper activityManagerWrapper,
+            HeadlessSystemUserMode headlessSystemUserMode,
             UiEventLogger logger) {
         mContext = context;
         mSystemSettings = systemSettings;
         mDeviceProvisionedController = deviceProvisionedController;
         mKeyguardUpdateMonitor = keyguardUpdateMonitor;
         mActivityManagerWrapper = activityManagerWrapper;
+        mHeadlessSystemUserMode = headlessSystemUserMode;
         mLogger = logger;
         mInstanceId = new InstanceIdSequence(INSTANCE_ID_MAX).newInstanceId();
 
@@ -115,6 +119,14 @@ public class CoversheetService implements CoreStartable {
             }
             mSystemSettings.putString(COVERSHEET_ID, mBuildId);
             mLogger.log(CoversheetEvent.COVERSHEET_SERVICE_NOT_DEVICE_PROVISIONED, mInstanceId);
+            return;
+        }
+
+        if (mHeadlessSystemUserMode.isHeadlessSystemUserMode()) {
+            if (DEBUG) {
+                Log.d(TAG, "Skip coversheet in headless mode. Store initial ID: " + mBuildId);
+            }
+            mSystemSettings.putString(COVERSHEET_ID, mBuildId);
             return;
         }
 

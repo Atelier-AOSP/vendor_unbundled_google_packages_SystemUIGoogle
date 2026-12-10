@@ -10,6 +10,7 @@ import android.view.ViewConfiguration
 import com.android.systemui.dagger.SysUISingleton
 import com.android.systemui.dagger.qualifiers.Main
 import com.android.systemui.shared.system.InputChannelCompat.InputEventListener
+import com.android.systemui.shared.system.InputChannelCompat.InputEventReceiver
 import com.android.systemui.shared.system.InputMonitorCompat
 import com.android.systemui.utils.coroutines.flow.conflatedCallbackFlow
 import com.android.systemui.utils.coroutines.flow.flatMapLatestConflated
@@ -45,39 +46,48 @@ constructor(
     private val choreographer: ChoreographerWrapperImpl,
 ) : Gate by delegate {
     private val mutex = Mutex()
-    private val inputEventsFlow = conflatedCallbackFlow {
+    private val blockingActions = conflatedCallbackFlow {
         val listener = InputEventListener { event ->
             if (event is MotionEvent) {
                 when (event.actionMasked) {
                     MotionEvent.ACTION_DOWN,
                     MotionEvent.ACTION_UP,
                     MotionEvent.ACTION_POINTER_DOWN,
-                    MotionEvent.ACTION_POINTER_UP -> trySend(event)
+                    MotionEvent.ACTION_POINTER_UP -> trySend(event.action)
                 }
             }
         }
         val inputMonitor = inputMonitorProvider.get()
-        val inputReceiver =
-            inputMonitor.getInputReceiver(mainLooper, choreographer.getInstance(), listener)
-        awaitClose {
-            inputReceiver.dispose()
+        var inputReceiver: InputEventReceiver? = null
+        try {
+            inputReceiver =
+                inputMonitor.getInputReceiver(mainLooper, choreographer.getInstance(), listener)
+        } catch (e: RuntimeException) {
             inputMonitor.dispose()
+            throw e
+        }
+        awaitClose {
+            try {
+                inputReceiver?.dispose()
+            } finally {
+                inputMonitor.dispose()
+            }
         }
     }
-    private val closeDurationsFlow =
+    private val closeDurations =
         deviceNotInteractive.state
             .flatMapLatestConflated { state ->
-                if (state is Gate.State.Open) inputEventsFlow else emptyFlow()
+                if (state is Gate.State.Open) blockingActions else emptyFlow()
             }
-            .map { event ->
-                when (event.actionMasked) {
+            .map { action ->
+                when (action and MotionEvent.ACTION_MASK) {
                     MotionEvent.ACTION_DOWN,
                     MotionEvent.ACTION_POINTER_DOWN ->
                         (ViewConfiguration.getLongPressTimeout() + longPressAddedDuration)
                             .milliseconds
                     MotionEvent.ACTION_UP,
                     MotionEvent.ACTION_POINTER_UP -> actionUpDuration.milliseconds
-                    else -> error("No valid delay for MotionEvent action: ${event.action}")
+                    else -> error("No valid delay for MotionEvent action: $action")
                 }
             }
     private var collectCloseDurationJob: Job? = null
@@ -93,7 +103,7 @@ constructor(
                 if (collectCloseDurationJob == null) {
                     collectCloseDurationJob =
                         delegate.scope.launch(mainContext) {
-                            closeDurationsFlow.collectLatest { duration ->
+                            closeDurations.collectLatest { duration ->
                                 delegate.closeFor(duration, "Screen touch")
                             }
                         }

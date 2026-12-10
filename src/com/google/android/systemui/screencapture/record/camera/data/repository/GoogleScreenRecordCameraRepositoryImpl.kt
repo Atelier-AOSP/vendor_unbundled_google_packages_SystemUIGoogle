@@ -4,7 +4,7 @@
 
 package com.google.android.systemui.screencapture.record.camera.data.repository
 
-import android.graphics.Region
+import android.graphics.Path
 import android.util.Size
 import android.view.Surface
 import com.android.systemui.screencapture.common.ScreenCapture
@@ -57,9 +57,11 @@ constructor(@ScreenCapture scope: CoroutineScope, private val manager: ScreenRec
             }
             .stateIn(scope, SharingStarted.Eagerly, manager.isConnected)
 
-    override val cameraSubjectBounds: StateFlow<Region?> =
+    override val cameraSubjectBounds: StateFlow<Path?> =
         conflatedCallbackFlow {
-                val listener = ScreenRecordCameraManager.SubjectRegionListener { trySend(it) }
+                val listener = ScreenRecordCameraManager.SubjectRegionListener {
+                    trySend(it.boundaryPath)
+                }
                 manager.addSubjectRegionListener(listener)
                 awaitClose { manager.removeSubjectRegionListener(listener) }
             }
@@ -77,15 +79,19 @@ constructor(@ScreenCapture scope: CoroutineScope, private val manager: ScreenRec
             .onStart { emit(isBackgroundColorSupported()) }
             .stateIn(scope, SharingStarted.Eagerly, false)
 
-    override fun connect() {
+    override suspend fun connect() {
         manager.connect()
     }
 
-    override fun disconnect() {
+    override suspend fun disconnect() {
         manager.disconnect()
     }
 
-    override suspend fun startStream(surface: Surface, size: Size) {
+    override suspend fun startStream(
+        surface: Surface,
+        size: Size,
+        @Surface.Rotation displayRotation: Int,
+    ) {
         manager.startStream(
             surface,
             StreamSize().apply {
@@ -108,7 +114,7 @@ constructor(@ScreenCapture scope: CoroutineScope, private val manager: ScreenRec
     override suspend fun isBackgroundColorSupported(): Boolean =
         manager.getSupportedFeatures()?.isBackgroundColorSupported == true
 
-    override suspend fun prepareStream(
+    override suspend fun getStreamConfiguration(
         displayUniqueId: String?,
         @Surface.Rotation displayRotation: Int,
     ): StreamConfiguration? {

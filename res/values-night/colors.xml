@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <color name="phishing_animated_action_button_icon_color">#b43e35</color>
+    <color name="phishing_animated_action_button_inner_color">#ff7483</color>
+    <color name="phishing_animated_action_button_outer_color">#ff776a</color>
+</resources>

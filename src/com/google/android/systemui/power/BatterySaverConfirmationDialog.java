@@ -105,7 +105,9 @@ public class BatterySaverConfirmationDialog {
                     controller);
         });
 
-        mConfirmationDialog = mSystemUIDialogFactory.create(context);
+        mConfirmationDialog =
+                new BatterySaverConfirmationDialogDelegate(context, mSystemUIDialogFactory)
+                        .createDialog();
         mConfirmationDialog.setTitle(R.string.saver_confirmation_dialog_title);
         mConfirmationDialog.setMessage(R.string.saver_confirmation_dialog_subtitle);
         mConfirmationDialog.setView(view);
@@ -168,6 +170,28 @@ public class BatterySaverConfirmationDialog {
             } else {
                 mUiEventLogger.log(batteryMetricEvent);
             }
+        }
+    }
+
+    private static final class BatterySaverConfirmationDialogDelegate
+            implements SystemUIDialog.Delegate {
+        private final Context mContext;
+        private final SystemUIDialog.Factory mSystemUIDialogFactory;
+
+        BatterySaverConfirmationDialogDelegate(
+                Context context, SystemUIDialog.Factory systemUIDialogFactory) {
+            mContext = context;
+            mSystemUIDialogFactory = systemUIDialogFactory;
+        }
+
+        @Override
+        public SystemUIDialog createDialog() {
+            return mSystemUIDialogFactory.create(this, mContext);
+        }
+
+        @Override
+        public boolean shouldStashTaskbar(SystemUIDialog dialog) {
+            return false;
         }
     }
 }

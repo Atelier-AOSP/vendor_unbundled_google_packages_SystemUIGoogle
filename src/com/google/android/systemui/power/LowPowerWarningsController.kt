@@ -189,6 +189,11 @@ class LowPowerWarningsController(
     }
 
     fun onLowBatteryEvent(batteryLevel: Int, isSevere: Boolean) {
+        val alertForSevereLowBattery =
+            !lowBatteryNotificationAlertedForSevereLowBattery && isSevere
+        if (alertForSevereLowBattery) {
+            lowBatteryNotificationCancelled = false
+        }
         if (lowBatteryNotificationCancelled) {
             Log.d(TAG, "not showing notification -> notificationCanceled: true")
             return
@@ -215,7 +220,7 @@ class LowPowerWarningsController(
             alert = true
         }
 
-        if (!lowBatteryNotificationAlertedForSevereLowBattery && isSevere) {
+        if (alertForSevereLowBattery) {
             lowBatteryNotificationAlertedForSevereLowBattery = true
             alert = true
         }

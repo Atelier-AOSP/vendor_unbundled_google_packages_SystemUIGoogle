@@ -8,6 +8,7 @@ import android.content.Context
 import android.util.Log
 import com.android.systemui.dagger.SysUISingleton
 import com.android.systemui.dagger.qualifiers.Main
+import com.android.systemui.notifications.visualalerts.shared.PinnedStatus
 import com.android.systemui.statusbar.notification.headsup.HeadsUpManager
 import com.android.systemui.statusbar.notification.headsup.OnHeadsUpChangedListener
 import com.google.android.systemui.columbus.gates.GateCompat
@@ -26,15 +27,16 @@ constructor(
     @SilenceAlertsDisabledGate private val silenceAlertsDisabled: GateCompat,
     headsUpManagerOptional: Optional<HeadsUpManager>,
     @Main executor: Executor,
-) : Action(context, executor, null) {
+) : Action(context, executor) {
     override val tag = "Columbus/UnpinNotif"
+    override val availableOnLockscreen = true
     private val headsUpManager = headsUpManagerOptional.orElse(null)
     private var hasPinnedHeadsUp = false
 
     private val headsUpChangedListener =
         object : OnHeadsUpChangedListener {
-            override fun onHeadsUpPinnedModeChanged(inPinnedMode: Boolean) {
-                hasPinnedHeadsUp = inPinnedMode
+            override fun onHeadsUpPinnedModeChanged(pinnedStatus: PinnedStatus) {
+                hasPinnedHeadsUp = pinnedStatus.isPinned
                 updateAvailable()
             }
         }

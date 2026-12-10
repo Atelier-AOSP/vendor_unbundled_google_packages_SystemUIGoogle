@@ -26,7 +26,7 @@ constructor(
     private val shadeController: ShadeController,
     private val uiEventLogger: UiEventLogger,
     @Main executor: Executor,
-) : UserAction(context, executor) {
+) : Action(context, executor) {
     override val tag = "Columbus/OpenNotif"
 
     init {

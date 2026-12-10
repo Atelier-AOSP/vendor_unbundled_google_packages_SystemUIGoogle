@@ -39,6 +39,9 @@ interface UiGoogleModule {
             listOf(
                 VolumePanelComponents.ANC,
                 VolumePanelComponents.MNC,
+                VolumePanelComponents.NOISE_CANCELLATION,
+                VolumePanelComponents.STUDIO_QUALITY_MIC,
+                VolumePanelComponents.DIRECTIONAL_AUDIO_ISOLATION,
                 VolumePanelComponents.SPATIAL_AUDIO,
                 VolumePanelGoogleComponents.CLEAR_CALLING,
                 VolumePanelGoogleComponents.DEVICE_SETTINGS,

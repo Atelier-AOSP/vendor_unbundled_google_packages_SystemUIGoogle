@@ -62,7 +62,9 @@ abstract class Gate : GateCompat {
                 gateCompatState.state.value =
                     if (blocking) FlowGate.State.Closed("Legacy Gate") else FlowGate.State.Open()
                 if (active) {
-                    listeners.forEach { launch(mainPostDispatcher) { it.onChange(this@Gate) } }
+                    listeners.toSet().forEach {
+                        launch(mainPostDispatcher) { it.onChange(this@Gate) }
+                    }
                 }
             }
         }

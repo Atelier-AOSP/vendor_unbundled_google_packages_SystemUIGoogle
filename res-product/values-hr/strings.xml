@@ -7,6 +7,6 @@
     <string name="dwell_defender_notify_des" product="tablet">Time se produljuje vijek trajanja baterije kada se tablet predugo puni</string>
     <string name="extreme_low_battery_notification_text" product="default">Telefon će se isključiti ako ga uskoro ne napunite</string>
     <string name="extreme_low_battery_notification_text" product="tablet">Tablet će se isključiti ako ga uskoro ne napunite</string>
-    <string name="incompatible_charging_notify_des" product="default">Telefon se možda sporo puni ili se ne puni. Za brže punjenje upotrijebite preporučeni kabel i pretvarač napona.</string>
-    <string name="incompatible_charging_notify_des" product="tablet">Tablet se možda sporo puni ili se ne puni. Za brže punjenje upotrijebite preporučeni kabel i pretvarač napona.</string>
+    <string name="incompatible_charging_notify_des" product="default">Telefon se možda sporo puni ili se ne puni. Za brže punjenje upotrijebite preporučeni kabel i adapter.</string>
+    <string name="incompatible_charging_notify_des" product="tablet">Tablet se možda sporo puni ili se ne puni. Za brže punjenje upotrijebite preporučeni kabel i adapter.</string>
 </resources>

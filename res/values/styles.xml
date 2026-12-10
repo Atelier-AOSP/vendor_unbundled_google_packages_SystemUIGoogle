@@ -3,18 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <style name="DotStyle">
-        <item name="android:layout_width">wrap_content</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:layout_centerHorizontal">true</item>
-        <item name="android:layout_centerVertical">true</item>
-        <item name="android:alpha">0</item>
-    </style>
-    <style name="LockscreenDotStyle" parent="@style/DotStyle">
-        <item name="android:alpha">0</item>
-        <item name="android:scaleX">0.8</item>
-        <item name="android:scaleY">0.8</item>
-    </style>
     <style name="ScreenProtectorNotification"/>
     <style name="ScreenProtectorNotification.UserAction" parent="@style/ScreenProtectorNotification">
         <item name="android:textSize">16sp</item>

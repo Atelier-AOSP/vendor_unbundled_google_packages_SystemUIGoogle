@@ -83,6 +83,22 @@ public class WirelessChargerImpl extends WirelessCharger implements IBinder.Deat
         }
 
         @Override
+        public void dockPresentChanged(DockPresent dockPresent) {
+            Log.i(
+                    TAG,
+                    "dockPresentChanged: docked="
+                            + dockPresent.docked
+                            + " id="
+                            + dockPresent.id
+                            + " src="
+                            + dockPresent.src
+                            + " ptmc="
+                            + dockPresent.ptmc
+                            + " product="
+                            + dockPresent.product);
+        }
+
+        @Override
         public void dump(FileDescriptor fd, PrintWriter pw, String[] args) {
             pw.printf("alignment callback in [%d]%s\n", Process.myPid(), mContext.getPackageName());
         }
@@ -122,7 +138,8 @@ public class WirelessChargerImpl extends WirelessCharger implements IBinder.Deat
                                 dockPresent.orientation,
                                 dockPresent.isGetInfoSupported,
                                 dockPresent.id,
-                                dockPresent.ptmc);
+                                dockPresent.ptmc,
+                                dockPresent.product);
                         mCallback = null;
                     } catch (Exception e) {
                         Log.i(TAG, "isDockPresent fail: " + e.getMessage());
