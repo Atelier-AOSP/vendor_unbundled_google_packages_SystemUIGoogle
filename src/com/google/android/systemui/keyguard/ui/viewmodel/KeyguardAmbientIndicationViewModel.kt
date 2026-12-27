@@ -4,9 +4,11 @@
 
 package com.google.android.systemui.keyguard.ui.viewmodel
 
+import android.graphics.Point
 import com.android.systemui.dagger.qualifiers.Background
 import com.android.systemui.dagger.qualifiers.Main
 import com.android.systemui.keyguard.domain.interactor.BurnInInteractor
+import com.android.systemui.keyguard.domain.interactor.KeyguardTouchHandlingInteractor
 import com.android.systemui.keyguard.domain.interactor.KeyguardTransitionInteractor
 import com.android.systemui.keyguard.shared.model.BurnInModel
 import com.android.systemui.keyguard.shared.model.KeyguardState
@@ -28,6 +30,7 @@ class KeyguardAmbientIndicationViewModel
 constructor(
     ambientIndicationInteractor: AmbientIndicationInteractor,
     burnInInteractor: BurnInInteractor,
+    keyguardTouchHandlingInteractor: KeyguardTouchHandlingInteractor,
     keyguardTransitionInteractor: KeyguardTransitionInteractor,
     @Background private val bgCoroutineContext: CoroutineContext,
     @Main private val mainDispatcher: CoroutineDispatcher,
@@ -40,6 +43,9 @@ constructor(
 
     val wirelessChargingMessage: StateFlow<String> =
         ambientIndicationInteractor.wirelessChargingMessage
+
+    val lastSceneTapPosition: StateFlow<Point?> =
+        keyguardTouchHandlingInteractor.lastSceneTapPosition
 
     private val burnIn: Flow<BurnInModel> =
         combine(

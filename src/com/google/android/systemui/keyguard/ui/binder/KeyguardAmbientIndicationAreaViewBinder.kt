@@ -20,6 +20,7 @@ import com.android.systemui.plugins.ActivityStarter
 import com.android.systemui.plugins.FalsingManager
 import com.android.systemui.power.domain.interactor.PowerInteractor
 import com.android.systemui.res.R as AR
+import com.android.systemui.scene.shared.flag.SceneContainerFlag
 import com.android.systemui.util.concurrency.DelayableExecutor
 import com.android.systemui.util.wakelock.DelayedWakeLock
 import com.google.android.systemui.ambientmusic.AmbientIndicationContainer
@@ -126,10 +127,15 @@ object KeyguardAmbientIndicationAreaViewBinder {
                     }
                 }
                 launch {
-                    keyguardRootViewModel?.lastRootViewTapPosition?.filterNotNull()?.collect { point
-                        ->
+                    val lastTapPosition =
+                        if (SceneContainerFlag.isEnabled) {
+                            viewModel.lastSceneTapPosition
+                        } else {
+                            keyguardRootViewModel?.lastRootViewTapPosition
+                        }
+                    lastTapPosition?.filterNotNull()?.collect { point ->
                         val rect = Rect()
-                        ambientIndicationArea.getHitRect(rect)
+                        ambientIndicationArea.getGlobalVisibleRect(rect)
                         if (!rect.contains(point.x, point.y)) {
                             ambientIndicationArea.restoreToCollapsedState()
                         }
