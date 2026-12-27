@@ -260,6 +260,15 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
                         ConstraintSet.BOTTOM,
                         R.id.ambient_indication,
                         ConstraintSet.BOTTOM);
+                if (mKeyguardUpdateMonitor.isUdfpsSupported()) {
+                    constraintSet.setMargin(
+                            R.id.ambient_indication_info_container,
+                            ConstraintSet.TOP,
+                            getResources()
+                                    .getDimensionPixelSize(
+                                            com.android.systemui.res.R.dimen
+                                                    .ambient_indication_container_margin_top));
+                }
             }
             constraintSet.applyTo(mAmbientIndicationContainer);
 
