@@ -56,6 +56,7 @@
                         android:gravity="start|center_vertical"
                         android:id="@+id/ambient_indication_text_container"
                         android:clipChildren="false"
+                        android:clipToPadding="false"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:paddingStart="2dp"

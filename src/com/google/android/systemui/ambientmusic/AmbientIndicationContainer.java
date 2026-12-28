@@ -743,8 +743,12 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
             }
         }
 
-        mTextView.setText(text);
-        mTextViewExtended.setText(artistText);
+        if (!TextUtils.equals(mTextView.getText(), text)) {
+            mTextView.setText(text);
+        }
+        if (!TextUtils.equals(mTextViewExtended.getText(), artistText)) {
+            mTextViewExtended.setText(artistText);
+        }
 
         if (mUsingExtendedIndication && hasContent && isExtendedIndicationRecognitionResult()) {
             ExpandedIndicationData expandedIndicationData =
@@ -1113,11 +1117,18 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
         int startPadding =
                 getResources()
                         .getDimensionPixelSize(
-                                mIsCurrentlyInExpandedState
-                                        ? R.dimen
-                                                .ambient_indication_extended_text_container_start_padding_expanded
-                                        : R.dimen
-                                                .ambient_indication_extended_text_container_start_padding_collapsed);
+                                R.dimen
+                                        .ambient_indication_extended_text_container_start_padding_collapsed);
+        int textOffset = 0;
+        if (mIsCurrentlyInExpandedState && mUsingExtendedIndication) {
+            textOffset =
+                    getResources()
+                                    .getDimensionPixelSize(
+                                            R.dimen
+                                                    .ambient_indication_extended_text_container_start_padding_expanded)
+                            - startPadding;
+        }
+        mRealTextSet.setTranslationX(isLayoutRtl() ? -textOffset : textOffset);
         int endPadding =
                 mUsingExtendedIndication && !TextUtils.isEmpty(mAmbientMusicText)
                         ? getResources()
